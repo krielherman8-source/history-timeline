@@ -6670,7 +6670,8 @@
     "giants-and-little-people",
     "human-origins",
     "denisovan-world",
-    "island-southeast-asia"
+    "island-southeast-asia",
+    "ghost-lineages"
    ]
   },
   {
@@ -8501,7 +8502,8 @@
    "threads": [
     "changed-understanding",
     "human-origins",
-    "cradle-of-humankind"
+    "cradle-of-humankind",
+    "ghost-lineages"
    ]
   },
   {
@@ -41994,7 +41996,8 @@
     "changed-understanding",
     "human-origins",
     "denisovan-world",
-    "mongolia-and-siberia"
+    "mongolia-and-siberia",
+    "ghost-lineages"
    ]
   },
   {
@@ -92356,6 +92359,662 @@
     "seeing-what-we-expect",
     "pareidolia",
     "out-of-place-artifacts"
+   ]
+  },
+  {
+   "id": "bruniquel-cave",
+   "title": "Bruniquel Cave: Neanderthal stone rings built 176,000 years ago, deep in the dark",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -174500,
+   "end": null,
+   "dateNote": "Built c. 176,500 years ago; found 1990; dated 2016",
+   "statusNote": "Construction and date confirmed; purpose unknown",
+   "evidenceTypes": [
+    "archaeological",
+    "uranium-series dating"
+   ],
+   "mainstream": "In 1990 cavers digging through the collapsed entrance of Bruniquel Cave (Tarn-et-Garonne, south-western France) found, 336 m from the entrance, two rings and four piles built from about 400 broken stalagmite pieces (roughly 112 m in total length and about 2.2 tonnes). A burnt bone gave a radiocarbon age beyond the method's limit (>47,600 years). After the lead researcher François Rouzaud died, work paused; in 2013 a team led by Jacques Jaubert re-studied the structures and in 2016 published uranium-series dates of calcite regrowth showing they were built about 176,500 (±2,100) years ago. All six structures show traces of fire (reddened and blackened pieces). As only early Neanderthals are known in Europe at that time, they are taken to be the builders. It is the oldest known human construction deep in a cave, beyond daylight, so it required artificial light.",
+   "alternatives": [
+    {
+     "label": "What were the rings for?",
+     "text": "The purpose is unknown. Suggestions have included a shelter or refuge, a place for fires, or a ritual or symbolic space; the excavators say no evidence decides between these. Chris Stringer has suggested occupation traces could still lie under unexcavated sediments."
+    },
+    {
+     "label": "Rethinking Neanderthals",
+     "text": "For much of the 20th century Neanderthals were portrayed as cognitively limited. Researchers have presented Bruniquel as evidence that they planned group construction projects, used fire as a light source deep underground and had more complex social organisation than once assumed. Some researchers stress that one site cannot show how widespread such behaviour was."
+    },
+    {
+     "label": "Older humans, older \"civilisations\"?",
+     "text": "Some writers on lost civilisations cite discoveries like Bruniquel as signs that the human past is deeper and more sophisticated than textbooks say. Archaeologists point out that the structures are simple arrangements of stalagmites made by a hunter-gatherer species, not evidence of a forgotten civilisation; any link beyond that is speculative."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Early Neanderthal constructions deep in Bruniquel Cave in southwestern France",
+     "authors": "Jaubert, J. et al.",
+     "year": 2016,
+     "doi": "10.1038/nature18291",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Bruniquel Cave",
+     "url": "https://en.wikipedia.org/wiki/Bruniquel_Cave",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/La_structure_de_la_grotte_de_Bruniquel.jpg/500px-La_structure_de_la_grotte_de_Bruniquel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:La_structure_de_la_grotte_de_Bruniquel.jpg",
+     "author": "Luc-Henri Fage/SSAC",
+     "license": "CC BY-SA 4.0",
+     "title": "La structure de la grotte de Bruniquel.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "underground-worlds",
+    "hunter-gatherer-monuments",
+    "dating-the-past",
+    "neanderthal-minds"
+   ]
+  },
+  {
+   "id": "krapina-eagle-talons",
+   "title": "The Krapina eagle talons: Neanderthal jewellery 130,000 years ago?",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -128000,
+   "end": null,
+   "dateNote": "c. 130,000 years ago (U-Th dating); excavated 1899-1905; talons restudied 2015",
+   "statusNote": "Talons and date confirmed; use as jewellery debated",
+   "evidenceTypes": [
+    "archaeological",
+    "uranium-series dating",
+    "use-wear analysis"
+   ],
+   "mainstream": "At the Krapina rock shelter (Hušnjakovo hill, northern Croatia) Dragutin Gorjanović-Kramberger excavated between 1899 and 1905 the remains of dozens of Neanderthals together with Mousterian stone tools; the site is dated to about 120,000-130,000 years ago. Among the finds were eight white-tailed eagle talons and a foot bone. A 2015 study by Davorka Radovčić and colleagues reported cut marks, polish and nicks on the talons, which it interpreted as signs that they were tied and worn together as a necklace or bracelet, making them one of the earliest known examples of Neanderthal ornaments, about 80,000 years before modern humans arrived in Europe. Krapina is also known for heavily fragmented, sometimes cut and burnt human bones, which Gorjanović-Kramberger in 1901 interpreted as evidence of cannibalism.",
+   "alternatives": [
+    {
+     "label": "Jewellery or butchery?",
+     "text": "The 2015 authors argue the marks reflect deliberate modification for wearing. Other researchers accept that the talons were handled but note that cut marks on raptor bones can also come from removing the claws for other purposes; the \"jewellery\" reading is widely discussed but not universally accepted."
+    },
+    {
+     "label": "Cannibalism, burial, or ritual?",
+     "text": "Gorjanović-Kramberger proposed cannibalism in 1901 and several later scholars agreed. Others have explained the damaged bones as the result of secondary burial, defleshing for ritual reasons, or natural processes; some incisions match none of these neatly. The question remains open."
+    },
+    {
+     "label": "A changing image",
+     "text": "When Krapina was excavated, Neanderthals were widely seen as brutish. Finds like the talons are now often cited in arguments that symbolic behaviour is not unique to Homo sapiens; others argue such claims should rest on many lines of evidence rather than a few objects."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Evidence for Neandertal Jewelry: Modified White-Tailed Eagle Claws at Krapina",
+     "authors": "Radovčić, D. et al.",
+     "year": 2015,
+     "doi": "10.1371/journal.pone.0119802",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Krapina Neanderthal site",
+     "url": "https://en.wikipedia.org/wiki/Krapina_Neanderthal_site",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Krapina-Neanderthal-1.JPG/500px-Krapina-Neanderthal-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Krapina-Neanderthal-1.JPG",
+     "author": "Modzzak",
+     "license": "Public domain",
+     "title": "Krapina-Neanderthal-1.JPG"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "first-art",
+    "neanderthal-minds"
+   ]
+  },
+  {
+   "id": "gorham-cave-engraving",
+   "title": "The Gorham's Cave \"hashtag\": a Neanderthal engraving in Gibraltar?",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": -37000,
+   "end": null,
+   "dateNote": "At least 39,000 years old; found July 2012; published 2014",
+   "statusNote": "Engraving and minimum age confirmed; Neanderthal symbolism debated",
+   "evidenceTypes": [
+    "archaeological",
+    "experimental"
+   ],
+   "mainstream": "Gorham's Cave, a sea-level cave on the Rock of Gibraltar, is considered one of the last known Neanderthal habitations in Europe; the Gorham's Cave Complex became a UNESCO World Heritage Site in 2016. In July 2012 excavators found deep criss-cross scratches cut into the bedrock floor at the back of the cave. They lay beneath an undisturbed sediment layer containing hundreds of Neanderthal (Mousterian) stone tools, so they are at least 39,000 years old. A 2014 study led by Joaquín Rodríguez-Vidal and Francesco d'Errico reported experiments showing the lines were made by repeatedly and deliberately cutting with a pointed stone tool, rather than by butchering or by animal claws, and called it the first known Neanderthal rock engraving.",
+   "alternatives": [
+    {
+     "label": "A deliberate abstract design",
+     "text": "The study's authors argue it is an intentional pattern made by Neanderthals and therefore evidence of abstract thought. Clive Finlayson noted that it lies where the cave turns 90 degrees and speculated it could be a kind of marker or \"map\"; d'Errico suggested it might signal ownership or presence. These meanings are speculative."
+    },
+    {
+     "label": "Scratches are not symbols",
+     "text": "Sceptics such as Harold Dibble argued that \"it takes more than a few scratches - deliberate or not\" to establish symbolic behaviour, and some question whether the dating rules out later human makers."
+    },
+    {
+     "label": "Part of a wider pattern",
+     "text": "Supporters link it to other proposed Neanderthal symbolic finds (eagle talons, pigments, cave constructions), while critics see each find as individually ambiguous. The debate continues."
+    }
+   ],
+   "sources": [
+    {
+     "title": "A rock engraving made by Neanderthals in Gibraltar",
+     "authors": "Rodríguez-Vidal, J. et al.",
+     "year": 2014,
+     "doi": "10.1073/pnas.1411529111",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Gorham's Cave",
+     "url": "https://en.wikipedia.org/wiki/Gorham's_Cave",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/View_from_Gorham%27s_Cave%2C_Gibraltar.JPG/500px-View_from_Gorham%27s_Cave%2C_Gibraltar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:View_from_Gorham%27s_Cave,_Gibraltar.JPG",
+     "author": "John Cummings",
+     "license": "CC BY-SA 3.0",
+     "title": "View from Gorham's Cave, Gibraltar.JPG"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "human-origins",
+    "first-art",
+    "neanderthal-minds"
+   ]
+  },
+  {
+   "id": "arene-candide-prince",
+   "title": "The \"Young Prince\" of Arene Candide: an Ice Age teenager buried like royalty",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -21500,
+   "end": null,
+   "dateNote": "Burial c. 23,500 years BP; excavated 1940s",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon",
+    "isotopic"
+   ],
+   "mainstream": "The Arene Candide cave at Finale Ligure on the Italian Riviera contains a long sequence from the Upper Palaeolithic to the Byzantine period. Excavations by Luigi Bernabò Brea and Luigi Cardini (1940-42 and 1948-50) found nineteen Palaeolithic burial pits. The most famous, the \"Young Prince\" (Giovane principe), is a male aged about 15, dated to about 23,500 years BP and attributed to the Gravettian. He lay on a bed of red ochre with a cap of shells and deer canines, shell jewellery, mammoth-ivory pendants, four antler batons and a 23 cm flint blade from the Forcalquier basin in south-eastern France in his right hand. He died from a severe injury to the jaw and shoulder, possibly from an animal attack. Isotope analysis suggests about a quarter of his dietary protein came from the sea. The cave also contains later Epigravettian burials, some with signs of deliberate skull modification.",
+   "alternatives": [
+    {
+     "label": "Why so rich a burial?",
+     "text": "The nickname \"prince\" reflects the wealth of grave goods, not known rank. Interpretations include high social status, a special role, a response to a violent or unusual death, or the investment of a group in honouring a young member; the evidence does not settle which."
+    },
+    {
+     "label": "Long-distance contacts",
+     "text": "The flint blade came from hundreds of kilometres away, which researchers take as evidence of exchange networks or wide mobility among Ice Age hunter-gatherers."
+    },
+    {
+     "label": "A pattern of special Gravettian burials",
+     "text": "Similar richly furnished Gravettian burials (for example at Sungir in Russia and Dolní Věstonice in Czechia) include young people. Some scholars see a shared Europe-wide funerary tradition; others caution against linking scattered sites thousands of years and kilometres apart."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Arene Candide",
+     "url": "https://en.wikipedia.org/wiki/Arene_Candide",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Resti_del_principe_delle_arene_candide.jpg/500px-Resti_del_principe_delle_arene_candide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Resti_del_principe_delle_arene_candide.jpg",
+     "author": "Lorenzo Donzelli",
+     "license": "CC0",
+     "title": "Resti del principe delle arene candide.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "trade-networks",
+    "ice-age-burials"
+   ]
+  },
+  {
+   "id": "gilgal-figs",
+   "title": "The figs of Gilgal: was the first crop a tree, 11,400 years ago?",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": -9400,
+   "end": null,
+   "dateNote": "Figs c. 11,400 years ago; village abandoned c. 11,200 years ago",
+   "statusNote": "Figs confirmed; whether they were cultivated is debated",
+   "evidenceTypes": [
+    "archaeobotanical",
+    "radiocarbon"
+   ],
+   "mainstream": "Gilgal I is an early Neolithic (Pre-Pottery Neolithic A) village in the Jordan Valley about 13 km north of Jericho, first excavated by Tamar Noy in 1979 and later by Ofer Bar-Yosef, Mordechai Kislev and Anat Hartmann. It was inhabited for roughly two centuries and abandoned about 11,200 years ago. In a burnt house dated about 11,400 years ago the team found carbonised figs of a parthenocarpic (seedless-fruit) type, together with large caches of wild barley, wild oats and acorns. In a 2006 paper in Science, Kislev and colleagues argued that because such figs cannot reproduce from seed, the trees must have been propagated by people planting cuttings, which would make the fig the earliest known domesticated plant, about a thousand years before wheat, barley and legumes. The site also produced some of the earliest baked-clay figurines in the Levant.",
+   "alternatives": [
+    {
+     "label": "First domesticated plant",
+     "text": "Kislev, Hartmann and Bar-Yosef interpret the figs as cultivated, pushing horticulture back before cereal farming."
+    },
+    {
+     "label": "Wild figs can do this too",
+     "text": "In a published comment the same year, Simcha Lev-Yadun and colleagues argued that parthenocarpic fruit also occurs on wild fig trees, so the find does not prove cultivation. The authors replied, and the interpretation remains debated."
+    },
+    {
+     "label": "Why does it matter?",
+     "text": "If correct, it supports the view that farming began with experiments on many plants, some later abandoned, rather than a single \"revolution\" based on cereals. Alternative writers who argue that agriculture appeared suspiciously suddenly after the Younger Dryas also cite early Levantine sites; mainstream researchers see a gradual process instead."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Early Domesticated Fig in the Jordan Valley",
+     "authors": "Kislev, M. et al.",
+     "year": 2006,
+     "doi": "10.1126/science.1125910",
+     "type": "paper"
+    },
+    {
+     "title": "Comment on \"Early Domesticated Fig in the Jordan Valley\"",
+     "authors": "Lev-Yadun, S. et al.",
+     "year": 2006,
+     "doi": "10.1126/science.1132636",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Gilgal I",
+     "url": "https://en.wikipedia.org/wiki/Gilgal_I",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "archaeology",
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "levant-crossroads",
+    "origins-of-farming"
+   ]
+  },
+  {
+   "id": "hallan-cemi",
+   "title": "Hallan Çemi: a village of hunter-gatherers that kept pigs, 11,500 years ago",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -9500,
+   "end": null,
+   "dateNote": "Founded c. 9500 BCE; excavated 1990-94",
+   "evidenceTypes": [
+    "archaeological",
+    "zooarchaeological",
+    "radiocarbon"
+   ],
+   "mainstream": "Hallan Çemi in south-eastern Turkey (Batman province) was found in 1990 during surveys before the Batman Dam reservoir and excavated in 1990-94 by Michael Rosenberg (University of Delaware) with Turkish partners. Founded about 9500 BCE, it is one of the oldest known permanent settlements in Anatolia. Its people built round semi-subterranean houses of stone and branches, lived mainly on wild plants such as lentils, almonds and pistachios, made decorated stone vessels, used flint and obsidian, and imported malachite (a copper ore), indicating trade networks. Unusually, the evidence suggests that pigs, rather than sheep and goats, were the first animals managed there. A pit used through all three building phases held animal bones and three horned sheep skulls, suggesting it had more than one function, possibly communal or ritual. It is roughly contemporary with the earliest phases of Göbekli Tepe, a few hundred kilometres to the west.",
+   "alternatives": [
+    {
+     "label": "Settlement before farming",
+     "text": "Mainstream archaeology sees Hallan Çemi as evidence that people became sedentary before adopting crop farming, reversing the older assumption that agriculture came first."
+    },
+    {
+     "label": "Early pig management",
+     "text": "The excavators argued that the age and sex profile of the pig bones shows early management or proto-domestication. Some zooarchaeologists consider the evidence suggestive rather than conclusive."
+    },
+    {
+     "label": "Part of a Taurus \"Göbekli Tepe culture\"?",
+     "text": "Some researchers group Hallan Çemi with Göbekli Tepe, Karahan Tepe and other sites as a regional tradition of early sedentary hunter-gatherers with shared symbolism. Alternative writers have linked the region's sudden monumental and settled life to post-Younger Dryas recovery or to lost knowledge from an earlier culture; these ideas are speculative and not supported by the excavators."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Hallan Çemi",
+     "url": "https://en.wikipedia.org/wiki/Hallan_%C3%87emi",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "trade-networks",
+    "hunter-gatherer-monuments",
+    "mesopotamia-and-anatolia",
+    "origins-of-farming"
+   ]
+  },
+  {
+   "id": "nahal-mishmar-hoard",
+   "title": "The Nahal Mishmar hoard: 429 copper treasures hidden in a desert cave",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -3700,
+   "end": null,
+   "dateNote": "Hidden c. 3700-3500 BCE; found 1961",
+   "statusNote": "Hoard and date confirmed; origin and purpose debated",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon",
+    "metallurgical"
+   ],
+   "mainstream": "In 1961 an expedition led by Pessah Bar-Adon, searching caves in the Judaean Desert near the Dead Sea for Bar Kokhba-era scrolls, found a hoard wrapped in a straw mat in a natural crevice of the \"Cave of the Treasure\" at Nahal Mishmar. It contained 442 objects: 429 of copper (including elaborate maceheads, sceptres, \"crowns\" and standards), six of hematite, one of stone, and six of hippopotamus and elephant ivory. Radiocarbon dating of the mat places it at least as early as about 3500 BCE, in the Chalcolithic period. Many objects were cast by the lost-wax method in arsenical copper alloys and are among the most complex metal castings of their age anywhere.",
+   "alternatives": [
+    {
+     "label": "Hidden temple treasure",
+     "text": "David Ussishkin proposed that the objects were the cult furniture of the Chalcolithic temple at Ein Gedi, about 11 km to the south, hidden when it was abandoned."
+    },
+    {
+     "label": "Burial of sacred objects or a warehouse",
+     "text": "Yosef Garfinkel argued no proof connects the hoard to Ein Gedi and suggested a ritual burial of cult objects; Miriam Tadmor suggested a merchant's store, given the mundane tools and raw materials included. Another view links it to other ruins near the cave."
+    },
+    {
+     "label": "Who made it, and how?",
+     "text": "Metallurgical studies trace some ore to distant sources and debate where the casting was done. Why a sophisticated metal tradition appeared and then vanished from the southern Levant at the end of the Chalcolithic is also debated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nahal Mishmar hoard",
+     "url": "https://en.wikipedia.org/wiki/Nahal_Mishmar_hoard",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Treasure_of_Nahal_Mishmar_%288%29.JPG/500px-Treasure_of_Nahal_Mishmar_%288%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Treasure_of_Nahal_Mishmar_(8).JPG",
+     "author": "Hanay",
+     "license": "CC BY-SA 3.0",
+     "title": "Treasure of Nahal Mishmar (8).JPG"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "ancient-technology",
+    "lost-treasures",
+    "trade-networks",
+    "levant-crossroads"
+   ]
+  },
+  {
+   "id": "goseck-circle",
+   "title": "The Goseck Circle: a 7,000-year-old solstice enclosure in Germany",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -4900,
+   "end": -4700,
+   "dateNote": "Built c. 4900 BCE; in use to c. 4700 BCE; found 1991",
+   "statusNote": "Solstice alignment confirmed; \"observatory\" label debated",
+   "evidenceTypes": [
+    "archaeological",
+    "archaeoastronomical"
+   ],
+   "mainstream": "The Goseck Circle in Saxony-Anhalt, Germany, was spotted in 1991 by Otto Braasch on an aerial photograph showing circular marks in a wheat field, and was excavated from 2002 by François Bertemes and Peter Biehl. Built around 4900 BCE and used until about 4700 BCE, it consisted of a circular ditch about 75 m across with an outer rampart and two concentric wooden palisades, entered by three gates. The south-eastern and south-western gates face the direction of sunrise and sunset around the winter solstice, and smaller gaps in the palisades line up with the summer solstice. It is one of about 140 known Neolithic circular enclosures in Central Europe, many with similar alignments. Excavators found animal and human bones, including a headless skeleton near a gate. The palisade was reconstructed with 1,675 oak posts and opened on the winter solstice, 21 December 2005.",
+   "alternatives": [
+    {
+     "label": "A solar observatory",
+     "text": "Promoters and some researchers describe Goseck as one of the oldest solar observatories in the world, used to track the sun's yearly path and fix a calendar."
+    },
+    {
+     "label": "A ritual enclosure, not an observatory",
+     "text": "Critics argue that solstice alignments show a ritual concern with key days rather than year-round observation, and that the \"observatory\" label was adopted partly for marketing. Archaeologist Ralf Schwarz has proposed that it helped reconcile lunar and solar calendars."
+    },
+    {
+     "label": "A pattern of solstice monuments",
+     "text": "Goseck predates Stonehenge by more than two thousand years. Some see a long European tradition of solstice architecture; others caution that alignments are common and need statistical testing to show they were intended."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Goseck Circle",
+     "url": "https://en.wikipedia.org/wiki/Goseck_Circle",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2013-Sonnenobservatorium-Goseck.jpg/500px-2013-Sonnenobservatorium-Goseck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:2013-Sonnenobservatorium-Goseck.jpg",
+     "author": "Kreuzschnabel",
+     "license": "CC BY-SA 3.0",
+     "title": "2013-Sonnenobservatorium-Goseck.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "ancient-astronomy",
+    "stone-circles"
+   ]
+  },
+  {
+   "id": "topper-site",
+   "title": "The Topper site: humans in America 50,000 years ago?",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": -48000,
+   "end": null,
+   "dateNote": "Lowest contested layer c. 50,000 years ago (announced 2004); Clovis layers c. 13,000 years ago",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon"
+   ],
+   "mainstream": "Topper is a chert quarry site on the Savannah River in Allendale County, South Carolina. It has abundant Clovis-era stone tools from intact deposits. In 1998 the archaeologist Albert Goodyear (University of South Carolina) dug below the Clovis level, which was then unusual, and found chert pieces he interpreted as tools. In 2004 he announced that charred plant remains from the deepest excavated level had been radiocarbon-dated to about 50,000 years ago, some 37,000 years earlier than Clovis. Before that, he had reported other objects he interpreted as tools dating to around 16,000 years ago, about 3,000 years before Clovis.",
+   "alternatives": [
+    {
+     "label": "Very early Americans",
+     "text": "Goodyear and supporters argue the lowest artefacts show humans in North America about 50,000 years ago, far earlier than standard models."
+    },
+    {
+     "label": "Natural rocks, not tools",
+     "text": "Many archaeologists consider the deepest \"tools\" to be naturally fractured chert (geofacts) and question whether the dated charcoal is related to human activity at all, possibly coming from natural fires. Their human manufacture has not been conclusively demonstrated."
+    },
+    {
+     "label": "A shifting consensus",
+     "text": "Since the 2000s the \"Clovis first\" model has been largely abandoned because of sites such as Monte Verde, Paisley Caves and the White Sands footprints, which most researchers accept as pre-Clovis. The remaining debate is about how much earlier: about 16,000-23,000 years ago is now widely discussed, while 50,000 years remains a minority view."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Topper site",
+     "url": "https://en.wikipedia.org/wiki/Topper_site",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "archaeology",
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "changed-understanding",
+    "first-americans",
+    "dating-the-past",
+    "voices-of-doubt"
+   ]
+  },
+  {
+   "id": "paisley-caves",
+   "title": "Paisley Caves: ancient human DNA from 14,300-year-old coprolites",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -12300,
+   "end": null,
+   "dateNote": "Coprolites c. 14,300 years BP; published 2008",
+   "statusNote": "Pre-Clovis human presence widely accepted; some details challenged",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon",
+    "ancient DNA"
+   ],
+   "mainstream": "The Paisley Five Mile Point Caves are eight caves in the Summer Lake basin of south-central Oregon, first studied by Luther Cressman in the 1930s. Excavations led by Dennis Jenkins of the University of Oregon from 2002 recovered human coprolites (preserved faeces) that were radiocarbon-dated to about 14,300 years before present and contained human mitochondrial DNA of lineages found among Native Americans and in north-east Asia. The finds, published in 2008, came from the same level as a small hearth and bones of waterfowl, fish and extinct camels, horses and bison. The site was added to the US National Register of Historic Places in 2014.",
+   "alternatives": [
+    {
+     "label": "Proof of pre-Clovis people",
+     "text": "Most researchers accept Paisley as one of the strongest pieces of evidence that people were in North America more than a thousand years before the Clovis culture."
+    },
+    {
+     "label": "Contamination questions",
+     "text": "Some critics argued that DNA could have leached downward through the sediments or come from modern handling, and questioned whether all coprolites were human. Follow-up studies (2012) reported that the dates came from coprolites in intact layers and that associated stone tools were of the Western Stemmed tradition, not Clovis."
+    },
+    {
+     "label": "Which route?",
+     "text": "The early date fits models in which people moved down the Pacific coast before an inland ice-free corridor opened, though this remains debated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "DNA from Pre-Clovis Human Coprolites in Oregon, North America",
+     "authors": "Gilbert, M. et al.",
+     "year": 2008,
+     "doi": "10.1126/science.1154116",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Paisley Caves",
+     "url": "https://en.wikipedia.org/wiki/Paisley_Caves",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Paisley_caves_-_Fossil_Cave5.jpg/500px-Paisley_caves_-_Fossil_Cave5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Paisley_caves_-_Fossil_Cave5.jpg",
+     "author": "BLM photo",
+     "license": "Public domain",
+     "title": "Paisley caves - Fossil Cave5.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "genetic-migrations",
+    "first-americans",
+    "dating-the-past"
+   ]
+  },
+  {
+   "id": "iho-eleru-skull",
+   "title": "The Iho Eleru skull: an \"archaic\" human living in West Africa 13,000 years ago",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": -11000,
+   "end": null,
+   "dateNote": "Skull c. 11,700-16,300 years ago (2011 dating); found 1965",
+   "statusNote": "Skull and date confirmed; what it represents debated",
+   "evidenceTypes": [
+    "archaeological",
+    "fossil",
+    "uranium-series dating"
+   ],
+   "mainstream": "Iho Eleru (\"Cave of Ashes\", formerly spelled Iwo Eleru) is a large rock shelter near Akure in Ondo State, Nigeria, found in 1961 and excavated by Thurstan Shaw. In 1965 his team found a buried human skeleton among about half a million Later Stone Age artefacts. It was first dated by associated charcoal to about 9250 BCE. In 2011 Katerina Harvati, Chris Stringer and colleagues re-dated it with uranium-series methods to about 11,700-16,300 years ago and reported that the skull's shape is intermediate between archaic humans (such as Neanderthals and Homo erectus) and modern humans, unusually for such a late date. The site also gives some of the earliest West African evidence for use of the canarium nut, around 11,300 years ago.",
+   "alternatives": [
+    {
+     "label": "Deep African population structure",
+     "text": "Harvati and colleagues argued it shows that the transition to anatomical modernity in Africa was more complicated than thought, with archaic features surviving late in some populations."
+    },
+    {
+     "label": "Hybrid or relict population",
+     "text": "Others have suggested it represents interbreeding with an unknown archaic African group, or a relict archaic population replaced at the start of the Holocene. Genetic studies of living West Africans have independently proposed \"ghost\" archaic admixture, though no DNA has been recovered from this skull."
+    },
+    {
+     "label": "A separate species?",
+     "text": "In 2014 Peter Waddell proposed the name \"Homo iwoelerueensis\", but other researchers, such as Fred Bookstein, cautioned against naming a new species from a single damaged skull."
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Later Stone Age Calvaria from Iwo Eleru, Nigeria: Morphology and Chronology",
+     "authors": "Harvati, K. et al.",
+     "year": 2011,
+     "doi": "10.1371/journal.pone.0024024",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Iho Eleru",
+     "url": "https://en.wikipedia.org/wiki/Iho_Eleru",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Journal.pone.0024024.g001-1.jpg/500px-Journal.pone.0024024.g001-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Journal.pone.0024024.g001-1.jpg",
+     "author": "Harvati K, Stringer C, Grün R, Aubert M, Allsworth-Jones P, et al.",
+     "license": "CC BY 4.0",
+     "title": "Journal.pone.0024024.g001-1.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "dating-the-past",
+    "ghost-lineages"
    ]
   }
  ]
