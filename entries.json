@@ -501,7 +501,8 @@
     "genetic-migrations",
     "denisovan-world",
     "out-of-africa-waves",
-    "neanderthal-minds"
+    "neanderthal-minds",
+    "neanderthal-encounters"
    ]
   },
   {
@@ -8680,7 +8681,8 @@
     "ancient-astronomy",
     "vanished-landscapes",
     "stone-circles",
-    "egypt-of-the-pharaohs"
+    "egypt-of-the-pharaohs",
+    "when-the-sahara-was-green"
    ]
   },
   {
@@ -10741,7 +10743,8 @@
    "threads": [
     "changed-understanding",
     "civilisation-collapses",
-    "vanished-landscapes"
+    "vanished-landscapes",
+    "when-the-sahara-was-green"
    ]
   },
   {
@@ -10802,7 +10805,8 @@
     "religion"
    ],
    "threads": [
-    "vanished-landscapes"
+    "vanished-landscapes",
+    "when-the-sahara-was-green"
    ]
   },
   {
@@ -15285,7 +15289,8 @@
    ],
    "threads": [
     "shapeshifters",
-    "native-north-america"
+    "native-north-america",
+    "cannibalism-real-and-imagined"
    ]
   },
   {
@@ -17645,7 +17650,8 @@
    "threads": [
     "changed-understanding",
     "vanished-landscapes",
-    "rain-and-drought"
+    "rain-and-drought",
+    "when-the-sahara-was-green"
    ]
   },
   {
@@ -49577,7 +49583,8 @@
    "threads": [
     "erased-from-history",
     "caribbean-worlds",
-    "myths-about-history"
+    "myths-about-history",
+    "cannibalism-real-and-imagined"
    ]
   },
   {
@@ -94500,6 +94507,777 @@
     "strange-sounds",
     "travellers-tales",
     "fortean-phenomena"
+   ]
+  },
+  {
+   "id": "mandrin-cave",
+   "title": "Grotte Mandrin: modern humans in Neanderthal France 54,000 years ago",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": -52000,
+   "end": null,
+   "dateNote": "Layer E dated c. 56,800–51,700 years ago; published 2022",
+   "statusNote": "Dates published; identification of the people debated",
+   "evidenceTypes": [
+    "archaeological",
+    "fossil (tooth)",
+    "soot-layer dating (fuliginochronology)",
+    "luminescence dating"
+   ],
+   "mainstream": "Grotte Mandrin is a small rock shelter above the Rhône valley at Malataverne (Drôme, France), excavated since 1991 (later under Ludovic Slimak). Its layers record alternating occupations by Neanderthals and modern humans between about 120,000 and 42,000 years ago. In 2022 Slimak and colleagues reported that one layer (layer E), sandwiched between layers with Neanderthal remains and Mousterian tools, contains a child's molar identified as Homo sapiens together with very small, standardised points (the 'Neronian' industry). Using soot films trapped in the cave wall's calcite (fuliginochronology) checked against luminescence dates, they placed this occupation at about 56,800–51,700 years ago, roughly 10,000 years earlier than the previously accepted arrival of modern humans in Europe (about 45,000–43,000 years ago). The soot sequence suggested that the two populations used the shelter within a very short time of each other, possibly a year or less. A Neanderthal nicknamed 'Thorin', found at the entrance in 2015, is still being excavated.",
+   "alternatives": [
+    {
+     "label": "A failed first wave",
+     "text": "The excavators interpret layer E as a short-lived \"incursion\" of modern humans into Neanderthal territory that did not lead to permanent settlement, after which Neanderthals returned. This fits genetic evidence that some early modern human groups in Europe left no living descendants."
+    },
+    {
+     "label": "Sceptical readings",
+     "text": "Some researchers question whether a single deciduous tooth can be securely assigned to Homo sapiens, whether the points are really distinct from Neanderthal tools, and how precise the soot-based chronology is. They regard the claim as important but still needing more fossils and independent dating."
+    },
+    {
+     "label": "Neighbours or rivals?",
+     "text": "How the two groups related is unknown. Proposals range from brief contact or avoidance to exchange of knowledge; the site itself does not show violence or interbreeding. Popular claims that modern humans simply out-competed or exterminated Neanderthals go beyond what Mandrin shows."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Modern human incursion into Neanderthal territories 54,000 years ago at Mandrin, France",
+     "authors": "Slimak, L. et al.",
+     "year": 2022,
+     "doi": "10.1126/sciadv.abj9496",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Mandrin Cave",
+     "url": "https://en.wikipedia.org/wiki/Mandrin_Cave",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Grotte_Mandrin_Malataverne_3.jpg/500px-Grotte_Mandrin_Malataverne_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Grotte_Mandrin_Malataverne_3.jpg",
+     "author": "Thilo Parg",
+     "license": "CC BY-SA 4.0",
+     "title": "Grotte_Mandrin_Malataverne_3.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "dating-the-past",
+    "voices-of-doubt",
+    "out-of-africa-waves",
+    "neanderthal-minds",
+    "ghost-lineages",
+    "neanderthal-encounters"
+   ]
+  },
+  {
+   "id": "oase-1",
+   "title": "Oase 1: a man in Romania whose great-great-great-grandparent was a Neanderthal",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -38000,
+   "end": null,
+   "dateNote": "c. 42,000–37,000 years ago; found 2002, genome 2015",
+   "evidenceTypes": [
+    "fossil",
+    "radiocarbon",
+    "ancient DNA"
+   ],
+   "mainstream": "In February 2002 cavers exploring a previously unknown chamber of the Peștera cu Oase ('Cave with Bones') in the south-western Carpathians of Romania found a human lower jaw on the cave floor among cave-bear bones. Called Oase 1, it is directly radiocarbon-dated to about 40,000 years ago (calibrated), making it one of the oldest modern human fossils in Europe; a second individual (Oase 2) was found in 2003–2005. Their anatomy mixes modern features (chin, no brow ridge) with archaic ones such as very large back teeth. In 2015 a team led by Qiaomei Fu, Svante Pääbo and David Reich published Oase 1's genome: about 6–9% of it is Neanderthal, far more than in present-day people (about 2%), and the long unbroken Neanderthal segments show he had a Neanderthal ancestor only about four to six generations back. Oase 1's population left little or no detectable ancestry in later Europeans.",
+   "alternatives": [
+    {
+     "label": "Proof of interbreeding in Europe",
+     "text": "Because the Neanderthal ancestor was so recent, the result is widely taken as direct evidence that modern humans and Neanderthals had children together in Europe itself, not only in the Near East as earlier genetic studies implied."
+    },
+    {
+     "label": "Lost pioneer populations",
+     "text": "Oase 1 belongs, with other early fossils such as those from Bacho Kiro and Zlatý kůň, to early modern human groups in Europe whose lines died out. Researchers debate why: climate swings, small numbers and competition have all been suggested; the evidence does not settle it."
+    },
+    {
+     "label": "Older ideas of separation",
+     "text": "Before ancient DNA, some anthropologists (for example Erik Trinkaus, who studied Oase from 2003) argued from anatomy that the groups mixed, while others favoured total replacement without mixing. The genome supported the mixing view for this individual, though how common such unions were is still studied."
+    }
+   ],
+   "changed": "2002: jaw found; 2003: anatomy described as a mosaic of modern and archaic traits; 2015: DNA shows a Neanderthal ancestor 4–6 generations back.",
+   "sources": [
+    {
+     "title": "An early modern human from Romania with a recent Neanderthal ancestor",
+     "authors": "Fu, Q. et al.",
+     "year": 2015,
+     "doi": "10.1038/nature14558",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Peștera cu Oase",
+     "url": "https://en.wikipedia.org/wiki/Pe%C8%99tera_cu_Oase",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Oase_2-Homo_Sapiens.jpg/500px-Oase_2-Homo_Sapiens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Oase_2-Homo_Sapiens.jpg",
+     "author": "Ryan Somma",
+     "license": "CC BY-SA 2.0",
+     "title": "Oase_2-Homo_Sapiens.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "genetic-migrations",
+    "out-of-africa-waves",
+    "ghost-lineages",
+    "neanderthal-encounters"
+   ]
+  },
+  {
+   "id": "lapedo-child",
+   "title": "The Lapedo child: a Neanderthal–modern human hybrid in Portugal?",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": -24000,
+   "end": null,
+   "dateNote": "Radiocarbon age c. 24,500 BP (calendar age older); found 1998",
+   "evidenceTypes": [
+    "fossil",
+    "archaeological",
+    "radiocarbon"
+   ],
+   "mainstream": "In late 1998 archaeologists led by João Zilhão excavated an Upper Palaeolithic burial at the Abrigo do Lagar Velho rock shelter in the Lapedo valley, central Portugal. It held the nearly complete skeleton of a child of about four, buried with a pierced shell and red ochre, dated to about 24,500 radiocarbon years BP – thousands of years after the last securely dated Neanderthals. In 1999 Cidália Duarte, Erik Trinkaus, Zilhão and colleagues described the skeleton as a mosaic of early modern human and Neanderthal features (for example short, stocky legs) and argued that it came from a population with mixed ancestry. No DNA has been recovered from the bones.",
+   "alternatives": [
+    {
+     "label": "Hybrid population",
+     "text": "The describers argued that Neanderthals and incoming modern humans in Iberia interbred and that Neanderthal traits persisted in the population for millennia, contradicting a model of complete replacement without mixing."
+    },
+    {
+     "label": "Just a stocky modern child",
+     "text": "Critics, including Ian Tattersall and Jeffrey Schwartz in a 1999 reply, and later Christoph Zollikofer and colleagues, argued that the features fall within the range of a robust modern human child and do not show Neanderthal affinity."
+    },
+    {
+     "label": "After the genomes",
+     "text": "Since 2010 ancient DNA has proved that Neanderthals and modern humans did interbreed, which made the hybrid idea plausible in principle. Whether this particular child shows such ancestry in its anatomy remains unresolved without genetic data."
+    }
+   ],
+   "sources": [
+    {
+     "title": "The early Upper Paleolithic human skeleton from the Abrigo do Lagar Velho (Portugal) and modern human emergence in Iberia",
+     "authors": "Duarte, C. et al.",
+     "year": 1999,
+     "doi": "10.1073/pnas.96.13.7604",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Lagar Velho 1",
+     "url": "https://en.wikipedia.org/wiki/Lagar_Velho_1",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Reconstruction_of_Lagar_Velho_1.jpg/500px-Reconstruction_of_Lagar_Velho_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_Lagar_Velho_1.jpg",
+     "author": "J iglar",
+     "license": "CC BY-SA 4.0",
+     "title": "Reconstruction of Lagar Velho 1.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "human-origins",
+    "ice-age-burials",
+    "voices-of-doubt",
+    "neanderthal-encounters"
+   ]
+  },
+  {
+   "id": "red-lady-paviland",
+   "title": "The Red \"Lady\" of Paviland: a 34,000-year-old man mistaken for a Roman woman",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -32000,
+   "end": null,
+   "dateNote": "Burial c. 34,000 years ago; excavated 1823",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon",
+    "historical (excavation records)"
+   ],
+   "mainstream": "In January 1823 the Oxford geologist William Buckland excavated Goat's Hole (Paviland cave) on the Gower peninsula, south Wales, and found a partial human skeleton stained with red ochre, buried with periwinkle shells and rods and rings of ivory. Buckland, who believed human remains could not be older than Noah's Flood, described it in his book Reliquiae Diluvianae (1823) as a woman of the Roman era, partly because of the ornaments. Later study showed the skeleton was a young adult man; mammoth-ivory objects and radiocarbon dating (refined several times, most recently to about 34,000 years ago) place him in the early Upper Palaeolithic. It is the oldest known ceremonial burial in western Europe; when he was buried the sea was far away and the cave overlooked a plain.",
+   "alternatives": [
+    {
+     "label": "A story of reinterpretation",
+     "text": "The Red Lady is often cited as a textbook example of how prior beliefs shape interpretation: Buckland fitted the find to a biblical chronology and to assumptions about what women wore. Later researchers corrected both the sex and the age."
+    },
+    {
+     "label": "Ritual and Ice Age Britain",
+     "text": "Archaeologists interpret the ochre and ornaments as evidence of deliberate ritual burial. Some have suggested the cave was a special place visited repeatedly over thousands of years; what the ochre meant to the mourners is unknown."
+    },
+    {
+     "label": "Name and ownership",
+     "text": "The bones are in the Oxford University Museum of Natural History; there have been calls from Wales for their return to a Welsh museum."
+    }
+   ],
+   "changed": "1823: Buckland calls it a Roman-era woman; 1912: Sollas recognises an Ice Age man; 1960s–2010: radiocarbon dates move from c. 18,000 to c. 34,000 years ago.",
+   "sources": [
+    {
+     "title": "Wikipedia: Red Lady of Paviland",
+     "url": "https://en.wikipedia.org/wiki/Red_Lady_of_Paviland",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Red_Lady_of_Paviland_from_feet.jpg/500px-Red_Lady_of_Paviland_from_feet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Red_Lady_of_Paviland_from_feet.jpg",
+     "author": "Ethan Doyle White",
+     "license": "CC BY-SA 3.0",
+     "title": "Red_Lady_of_Paviland_from_feet.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "flood-myths",
+    "changed-understanding",
+    "seeing-what-we-expect",
+    "ice-age-burials",
+    "dating-the-past"
+   ]
+  },
+  {
+   "id": "leang-karampuang",
+   "title": "Leang Karampuang: the oldest known story told in paint, 51,200 years ago",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -49200,
+   "end": null,
+   "dateNote": "Minimum age 51,200 years; published 2024",
+   "evidenceTypes": [
+    "rock art",
+    "laser-ablation uranium-series dating"
+   ],
+   "mainstream": "In July 2024 a team from Indonesia's National Research and Innovation Agency (BRIN), Griffith University and Southern Cross University (lead author Adhi Agus Oktaviana) published new dates for cave art in the Maros-Pangkep karst of South Sulawesi, Indonesia. Using laser-ablation uranium-series imaging of calcite crusts that formed over the paint, they dated a scene in Leang Karampuang showing three human-like figures interacting with a large pig to at least 51,200 years ago, and re-dated a hunting scene at Leang Bulu' Sipong 4 to at least about 50,200 years ago (±2,200), some 4,000 years older than previously reported. The authors describe Leang Karampuang as the earliest known surviving representational art and visual storytelling in the world. The dates are minimum ages: the art is at least that old.",
+   "alternatives": [
+    {
+     "label": "Storytelling as an old human trait",
+     "text": "The authors argue that the narrative scenes show that telling stories with pictures was part of the culture of the first modern humans to reach Sulawesi, much earlier than the famous painted caves of Europe."
+    },
+    {
+     "label": "Part-human figures",
+     "text": "Some figures in the Sulawesi scenes have been described as therianthropes (part human, part animal). The researchers suggest they may show beliefs about beings that cross the human–animal boundary; others caution that faded paintings are hard to read and such interpretations are tentative."
+    },
+    {
+     "label": "Who painted?",
+     "text": "The art is attributed to Homo sapiens. Because the dates are minimum ages and other hominins lived in the region, a few writers have asked whether earlier groups could be involved; there is no direct evidence for that."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Narrative cave art in Indonesia by 51,200 years ago",
+     "authors": "Oktaviana, A. et al.",
+     "year": 2024,
+     "doi": "10.1038/s41586-024-07541-7",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Karampuang cave",
+     "url": "https://en.wikipedia.org/wiki/Karampuang_cave",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Karampuang%2C_a_cave_which_has_world%27s_oldest_cave_painting.jpg/500px-Karampuang%2C_a_cave_which_has_world%27s_oldest_cave_painting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Karampuang,_a_cave_which_has_world%27s_oldest_cave_painting.jpg",
+     "author": "Anhar Karim",
+     "license": "CC BY-SA 4.0",
+     "title": "Karampuang, a cave which has world's oldest cave painting.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "shapeshifters",
+    "first-art",
+    "dating-the-past",
+    "out-of-africa-waves"
+   ]
+  },
+  {
+   "id": "mezhyrich",
+   "title": "Mezhyrich: Ice Age houses built from mammoth bones",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -13000,
+   "end": null,
+   "dateNote": "c. 15,000 years ago; found 1965",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon"
+   ],
+   "mainstream": "In 1965 a farmer in Mezhyrich, near the Dnieper in central Ukraine, found a mammoth jaw while enlarging his cellar. Excavations over the following decades revealed the remains of four round dwellings built from about 149 mammoth bones (one estimate), with jaws, skulls, long bones and tusks interlocked into walls, dated to around 15,000 years ago. Finds included amber, fossil shells brought from far away, and a mammoth skull painted with red ochre dots and lines that the excavators interpreted as a drum; an engraved bone has been read as a map of the settlement. Mezhyrich is the best known of several similar mammoth-bone sites on the East European plain (others include Mezin, Gontsy and Dobranichevka).",
+   "alternatives": [
+    {
+     "label": "Houses, or something else?",
+     "text": "Most archaeologists see the structures as winter dwellings, built where firewood was scarce. Some have suggested that the larger mammoth-bone circles of the region (such as at Kostenki 11) were food stores or monuments rather than homes."
+    },
+    {
+     "label": "Hunted or scavenged?",
+     "text": "Whether the builders killed the mammoths or collected bones from natural deaths is debated; it is likely both happened."
+    },
+    {
+     "label": "Music and maps",
+     "text": "Interpretations of the painted skull as a percussion instrument and of an engraved bone as a map are suggestive but cannot be tested directly."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Mezhyrich, Cherkasy Oblast",
+     "url": "https://en.wikipedia.org/wiki/Mezhyrich%2C_Cherkasy_Oblast",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Dwelling_made_with_mammoth_bones.jpg/500px-Dwelling_made_with_mammoth_bones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dwelling_made_with_mammoth_bones.jpg",
+     "author": "Momotarou2012",
+     "license": "CC BY-SA 3.0",
+     "title": "Dwelling made with mammoth bones.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology"
+   ],
+   "threads": [
+    "vanished-landscapes",
+    "trade-networks",
+    "hunter-gatherer-monuments",
+    "first-art"
+   ]
+  },
+  {
+   "id": "hilazon-tachtit",
+   "title": "The Hilazon Tachtit \"shaman\": a disabled woman buried with 50 tortoises and a human foot",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -10000,
+   "end": null,
+   "dateNote": "c. 12,000 years ago; published 2008",
+   "evidenceTypes": [
+    "archaeological",
+    "zooarchaeological"
+   ],
+   "mainstream": "Hilazon Tachtit is a small cave in western Galilee, Israel, used by the Natufians, a culture of the southern Levant (about 15,000–11,500 years ago) living through the shift from foraging to settled life and farming. In 2008 Leore Grosman, Natalie Munro and Anna Belfer-Cohen published a grave there, about 12,000 years old, built and arranged for a petite, elderly, physically disabled woman. With her were 50 complete tortoise shells and selected body parts of a wild boar, an eagle, a cow, a leopard and two martens, and a complete human foot; the grave was sealed with stone slabs. A 2010 study by Munro and Grosman reported unusually dense remains of butchered tortoises and wild cattle (aurochs) in two structures in the cave, interpreted as evidence of feasting connected with burials, one of the earliest known feasts.",
+   "alternatives": [
+    {
+     "label": "A shaman",
+     "text": "The excavators interpret her as a shaman, one of the earliest known, because of her exceptional treatment, the animal parts, and the fact that people with unusual bodies are often linked to spiritual roles in later societies."
+    },
+    {
+     "label": "Caution with labels",
+     "text": "Others point out that \"shaman\" is a modern category taken from Siberian and other ethnography, and that the burial could reflect high status, kinship or other roles; her own beliefs cannot be known directly."
+    },
+    {
+     "label": "Feasting and the first villages",
+     "text": "Archaeologists connect the feast to the social changes of the time: larger settled groups may have needed shared rituals to hold communities together, a theme also discussed for monumental sites such as Göbekli Tepe."
+    }
+   ],
+   "sources": [
+    {
+     "title": "A 12,000-year-old Shaman burial from the southern Levant (Israel)",
+     "authors": "Grosman, L. et al.",
+     "year": 2008,
+     "doi": "10.1073/pnas.0806030105",
+     "type": "paper"
+    },
+    {
+     "title": "Early evidence (ca. 12,000 B.P.) for feasting at a burial cave in Israel",
+     "authors": "Munro, N. et al.",
+     "year": 2010,
+     "doi": "10.1073/pnas.1001809107",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Natufian culture",
+     "url": "https://en.wikipedia.org/wiki/Natufian_culture",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "archaeology",
+    "religion"
+   ],
+   "threads": [
+    "altered-states",
+    "visionary-women",
+    "ice-age-burials",
+    "origins-of-farming"
+   ]
+  },
+  {
+   "id": "gough-cave-skull-cups",
+   "title": "Gough's Cave: Ice Age skull cups and ritual cannibalism in Cheddar Gorge",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -12700,
+   "end": null,
+   "dateNote": "c. 14,700 years ago; skull cups published 2011",
+   "evidenceTypes": [
+    "archaeological",
+    "cut-mark analysis",
+    "radiocarbon"
+   ],
+   "mainstream": "Gough's Cave in Cheddar Gorge (Somerset, England), opened as a show cave in the 1890s, contained human and animal bones from a short Magdalenian occupation about 14,700 years ago, when people returned to Britain after the coldest part of the last Ice Age. Bones from at least five to seven people, including a child of about three and two adolescents, bear cut marks from defleshing, breakage for marrow and human tooth marks, which are generally taken as clear evidence of cannibalism. In 2011 Silvia Bello and colleagues at the Natural History Museum, London, showed that three braincases had been carefully trimmed into cups, the earliest directly dated human skull cups. In 2017 they reported a human arm bone with zigzag engravings. Similar Magdalenian practices are known from about a dozen other European sites.",
+   "alternatives": [
+    {
+     "label": "Funerary cannibalism",
+     "text": "The researchers argue that the treatment was ritual: the dead (perhaps members of the group) were eaten and their skulls made into vessels as part of funerary rites, not out of starvation, since animal food was abundant."
+    },
+    {
+     "label": "Other readings",
+     "text": "Some archaeologists consider that the dead could have been enemies, or that survival cannibalism cannot be fully excluded. The meaning of the engravings and skull cups is inferred from later ethnography and is uncertain."
+    },
+    {
+     "label": "Skull cups across history",
+     "text": "Drinking from skulls appears in many later sources, from Herodotus on the Scythians to Byzantine chroniclers on Bulgar rulers and Tibetan Buddhist kapala; Gough's Cave shows the practice is very ancient, though there is no evidence of a single continuous tradition."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Earliest Directly-Dated Human Skull-Cups",
+     "authors": "Bello, S. et al.",
+     "year": 2011,
+     "doi": "10.1371/journal.pone.0017026",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Gough's Cave",
+     "url": "https://en.wikipedia.org/wiki/Gough's_Cave",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Skull_cup.jpg/500px-Skull_cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Skull_cup.jpg",
+     "author": "Velatrix",
+     "license": "CC0",
+     "title": "Skull cup.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "religion"
+   ],
+   "threads": [
+    "ice-age-burials",
+    "first-art",
+    "cannibalism-real-and-imagined"
+   ]
+  },
+  {
+   "id": "cheddar-man",
+   "title": "Cheddar Man: Britain's oldest complete skeleton, a DNA \"relative\" and a dark-skinned reconstruction",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -8300,
+   "end": null,
+   "dateNote": "Lived c. 10,300 years ago; found 1903; genome 2018",
+   "evidenceTypes": [
+    "skeletal",
+    "radiocarbon",
+    "ancient DNA"
+   ],
+   "mainstream": "Cheddar Man is the nearly complete skeleton of a young Mesolithic man found by workmen digging a drainage trench in Gough's Cave, Cheddar Gorge, in December 1903. He lived about 10,300 years ago and is the oldest nearly complete human skeleton found in Britain. In 1997 Bryan Sykes sequenced his mitochondrial DNA for a TV programme, which emphasised that a local history teacher, Adrian Targett, shared his maternal haplogroup (U5); media coverage presented this as a 10,000-year family link. In 2018 the Natural History Museum, London, sequenced his genome (published in 2019 by Selina Brace and colleagues): he belonged to the Western European hunter-gatherer population, and his genetic markers suggest he most likely had dark or dark-to-black skin, blue-green eyes and dark hair, and could not digest milk as an adult. A reconstruction by Adrie and Alfons Kennis showing these features attracted worldwide coverage.",
+   "alternatives": [
+    {
+     "label": "What the genome shows",
+     "text": "Geneticists say the pigmentation results are probabilistic predictions based on a few genes and low-coverage DNA; they are consistent with other western European hunter-gatherers, whose ancestry was largely replaced by Neolithic farmers from about 6,000 years ago."
+    },
+    {
+     "label": "Media and identity",
+     "text": "Coverage in 2018 often called him the \"first Brit\", although older human remains are known in Britain. The reconstruction was drawn into debates on immigration, race and national identity; some welcomed it, others rejected it as political. Researchers stressed that skin colour in prehistory has no bearing on modern identity either way."
+    },
+    {
+     "label": "The 1997 \"descendant\"",
+     "text": "The teacher shared only a common maternal lineage; mitochondrial DNA is a tiny part of the genome and many people in the area could share it, so the claim of direct descent was not demonstrated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ancient genomes indicate population replacement in Early Neolithic Britain",
+     "authors": "Brace, S. et al.",
+     "year": 2019,
+     "doi": "10.1038/s41559-019-0871-9",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Cheddar Man",
+     "url": "https://en.wikipedia.org/wiki/Cheddar_Man",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Cheddar_man_skull.jpg/500px-Cheddar_man_skull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cheddar_man_skull.jpg",
+     "author": "Photo by user:geni",
+     "license": "CC BY-SA 4.0",
+     "title": "Cheddar_man_skull.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "genetic-migrations",
+    "seeing-what-we-expect",
+    "ice-age-burials",
+    "myths-about-history"
+   ]
+  },
+  {
+   "id": "bouldnor-cliff",
+   "title": "Bouldnor Cliff: a drowned Stone Age site and the disputed 8,000-year-old wheat",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": -6000,
+   "end": null,
+   "dateNote": "Site c. 8,000 years old; found 1999; wheat DNA 2015",
+   "statusNote": "Site confirmed; wheat DNA disputed",
+   "evidenceTypes": [
+    "underwater archaeology",
+    "sedimentary ancient DNA",
+    "radiocarbon"
+   ],
+   "mainstream": "Bouldnor Cliff is a submerged Mesolithic site about 11 m deep in the Solent, off the Isle of Wight (England), found in 1999 when divers saw a lobster throwing worked flints out of its burrow. About 8,000 years ago, before rising seas flooded it, the area was a wooded river valley. Waterlogged silts have preserved worked timbers, burnt hazelnuts, string-like fibres and pits used for cooking with hot stones; some woodworking resembles techniques otherwise known only from the later Neolithic. In 2015 Oliver Smith, Robin Allaby and colleagues reported wheat DNA in the sediments, of a kind not native to Britain, and suggested it was traded from farming communities on the continent about 2,000 years before farming reached Britain. Two critiques followed: one noted that the DNA itself was not dated, and a re-analysis by Weiß and colleagues argued that the wheat DNA lacked the damage typical of ancient DNA and was probably modern contamination. The original authors published a response defending their results.",
+   "alternatives": [
+    {
+     "label": "Early contact with farmers",
+     "text": "On the original interpretation, Mesolithic hunter-gatherers in Britain were linked by exchange networks to farmers in Europe long before agriculture arrived, possibly across what remained of Doggerland."
+    },
+    {
+     "label": "Contamination",
+     "text": "Critics argue that the claim rests on DNA that cannot be shown to be ancient, and that no wheat grains or pollen have been found; until confirmed, they regard it as unproven."
+    },
+    {
+     "label": "Lost coastlines",
+     "text": "Independently of the wheat debate, Bouldnor shows how much of the Stone Age world now lies underwater around Britain and the North Sea, an idea that also features in flood traditions and lost-land stories."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sedimentary DNA from a submerged site reveals wheat in the British Isles 8000 years ago",
+     "authors": "Smith, O. et al.",
+     "year": 2015,
+     "doi": "10.1126/science.1261278",
+     "type": "paper"
+    },
+    {
+     "title": "Contesting the presence of wheat in the British Isles 8,000 years ago by assessing ancient DNA authenticity from low-coverage data",
+     "authors": "Weiß, C. et al.",
+     "year": 2015,
+     "doi": "10.7554/elife.10005",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Bouldnor Cliff",
+     "url": "https://en.wikipedia.org/wiki/Bouldnor_Cliff",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bouldnor.jpg/500px-Bouldnor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bouldnor.jpg",
+     "author": "Ranger Steve",
+     "license": "CC BY-SA 3.0",
+     "title": "Bouldnor.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "lost-civilisations"
+   ],
+   "threads": [
+    "changed-understanding",
+    "vanished-landscapes",
+    "genetic-migrations",
+    "trade-networks",
+    "origins-of-farming",
+    "dating-the-past",
+    "voices-of-doubt"
+   ]
+  },
+  {
+   "id": "gobero",
+   "title": "Gobero: the oldest cemetery in the Sahara, from the green Sahara",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -7700,
+   "end": -2500,
+   "dateNote": "Kiffian c. 7700–6200 BCE; Tenerian c. 5200–2500 BCE",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon",
+    "pollen",
+    "skeletal"
+   ],
+   "mainstream": "Gobero is a group of sites in the Ténéré desert of Niger, found on 13 October 2000 by photographer Mike Hettwer, a member of a dinosaur-hunting expedition led by Paul Sereno. Around the shores of a vanished lake, excavations in 2005–2006 uncovered dozens of burials. In 2008 Sereno, Elena Garcea and colleagues published two occupations separated by a dry gap: Kiffian fisher-hunter-gatherers (about 7700–6200 BCE), who fished Nile perch and catfish with bone harpoons, and Tenerian people (about 5200–2500 BCE) who also kept cattle. One Tenerian grave held a woman and two children laid together, with pollen indicating that flowers may have been placed in the grave. It is the oldest known cemetery in the Sahara, a record of the African Humid Period when today's desert held lakes and grassland.",
+   "alternatives": [
+    {
+     "label": "Climate and people",
+     "text": "The researchers present Gobero as evidence that people moved in and out of the Sahara with the monsoon-driven wet and dry phases, a pattern also seen in rock art and other sites."
+    },
+    {
+     "label": "Who were the Kiffians and Tenerians?",
+     "text": "Whether the two groups were related, and where each came from, is debated; skeletal differences suggest different populations, but ancient DNA has not been reported."
+    },
+    {
+     "label": "Memory of a green Sahara?",
+     "text": "Some writers link the Sahara's wet past to later stories of lost lands or paradises. There is no direct evidence that oral traditions preserve memories of the African Humid Period; such links are speculative."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Lakeside Cemeteries in the Sahara: 5000 Years of Holocene Population and Environmental Change",
+     "authors": "Sereno, P. et al.",
+     "year": 2008,
+     "doi": "10.1371/journal.pone.0002995",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Gobero",
+     "url": "https://en.wikipedia.org/wiki/Gobero",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Gobero.jpg/500px-Gobero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Gobero.jpg",
+     "author": "Paul C. Sereno, Elena A. A. Garcea, Hélène Jousse, Christopher M. Stojanowski, Jean-François Saliège, Abdoulaye Maga, Ou",
+     "license": "CC BY 2.5",
+     "title": "Gobero.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "catastrophes"
+   ],
+   "threads": [
+    "vanished-landscapes",
+    "abrupt-climate-shocks",
+    "when-the-sahara-was-green"
+   ]
+  },
+  {
+   "id": "lothagam-north",
+   "title": "Lothagam North: eastern Africa's first monument, built by herders as a lake shrank",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -3000,
+   "end": -2300,
+   "dateNote": "Built c. 3000–2300 BCE; published 2018",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon"
+   ],
+   "mainstream": "The Lothagam North Pillar Site, west of Lake Turkana in Kenya, was built by the region's first cattle, sheep and goat herders between about 3000 and 2300 BCE (about 5,000–4,300 years ago), as the African Humid Period ended and the lake shore retreated. Excavated by a team led by Elisabeth Hildebrand from 2009 to 2014 and published in 2018, it has a platform about 30 m across surrounded by megalithic basalt pillars, with stone circles and cairns nearby. A large mortuary cavity in the platform is estimated to hold several hundred people (estimates range from about 580 to over 1,000); 44 or more excavated individuals of both sexes and all ages were buried with stone, ivory and tooth ornaments. Grave placement and goods do not show clear differences in rank.",
+   "alternatives": [
+    {
+     "label": "Monuments without kings",
+     "text": "The excavators argue that the site overturns the expectation that monumental building needs a settled, hierarchical society: here mobile herders built a shared cemetery, perhaps to bind communities together through a time of environmental upheaval."
+    },
+    {
+     "label": "Other interpretations",
+     "text": "Some scholars suggest that social differences may still have existed but are not visible in grave goods, and that the pillars may have served as territorial markers as well as memorials."
+    },
+    {
+     "label": "Pillars and astronomy",
+     "text": "Nearby Namoratunga in the same region has been claimed as an astronomical alignment; that claim is debated, and no astronomical function has been proposed for Lothagam North by its excavators."
+    }
+   ],
+   "sources": [
+    {
+     "title": "A monumental cemetery built by eastern Africa’s first herders near Lake Turkana, Kenya",
+     "authors": "Hildebrand, E. et al.",
+     "year": 2018,
+     "doi": "10.1073/pnas.1721975115",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Lothagam North Pillar Site",
+     "url": "https://en.wikipedia.org/wiki/Lothagam_North_Pillar_Site",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Lothagam_North_Pillar_Site.jpg/500px-Lothagam_North_Pillar_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lothagam_North_Pillar_Site.jpg",
+     "author": "Ninafundisha",
+     "license": "CC BY-SA 4.0",
+     "title": "Lothagam_North_Pillar_Site.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology"
+   ],
+   "threads": [
+    "changed-understanding",
+    "giant-monuments",
+    "vanished-landscapes",
+    "hunter-gatherer-monuments",
+    "abrupt-climate-shocks",
+    "when-the-sahara-was-green"
    ]
   }
  ]
