@@ -10001,7 +10001,8 @@
    ],
    "threads": [
     "serpent-beings",
-    "water-spirits"
+    "water-spirits",
+    "serpent-women"
    ]
   },
   {
@@ -21316,7 +21317,8 @@
    "threads": [
     "sky-omens",
     "strange-sounds",
-    "night-demons"
+    "night-demons",
+    "cautionary-bogeymen"
    ]
   },
   {
@@ -21883,7 +21885,8 @@
    ],
    "threads": [
     "shapeshifters",
-    "otherworld-visits"
+    "otherworld-visits",
+    "cautionary-bogeymen"
    ]
   },
   {
@@ -36971,7 +36974,8 @@
    ],
    "threads": [
     "water-spirits",
-    "arctic-peoples"
+    "arctic-peoples",
+    "cautionary-bogeymen"
    ]
   },
   {
@@ -52322,7 +52326,8 @@
     "shapeshifters",
     "water-spirits",
     "founding-ancestors",
-    "royal-propaganda"
+    "royal-propaganda",
+    "serpent-women"
    ]
   },
   {
@@ -52383,7 +52388,8 @@
     "giants-and-little-people",
     "hidden-kingdoms",
     "myths-about-history",
-    "travellers-tales"
+    "travellers-tales",
+    "monsters-at-the-edge-of-the-map"
    ]
   },
   {
@@ -57162,7 +57168,8 @@
     "myth-legend"
    ],
    "threads": [
-    "vampire-panics"
+    "vampire-panics",
+    "spirit-possession"
    ]
   },
   {
@@ -89132,7 +89139,8 @@
     "serpent-beings",
     "shapeshifters",
     "elixirs-of-immortality",
-    "chinese-worlds"
+    "chinese-worlds",
+    "serpent-women"
    ]
   },
   {
@@ -96005,6 +96013,583 @@
     "balkan-crossroads",
     "byzantine-world",
     "royal-propaganda"
+   ]
+  },
+  {
+   "id": "unicorn",
+   "title": "The unicorn: from Ctesias' Indian wild ass to narwhal tusks sold as \"alicorn\"",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": -400,
+   "end": null,
+   "dateNote": "Ctesias c. 400 BCE; Indus seals c. 2600–1900 BCE; narwhal identification 1638",
+   "evidenceTypes": [
+    "textual (Greek natural history)",
+    "iconographic",
+    "zoological"
+   ],
+   "mainstream": "The earliest Western description of a unicorn comes from Ctesias, a Greek physician at the Persian court, who around 400 BCE described wild asses in India with a single horn a cubit and a half long, coloured white, red and black, from which drinking cups protected against poison. Aristotle, Pliny the Elder and Aelian repeated and expanded such reports; Pliny's 'monoceros' had a horse's body, a stag's head, elephant's feet and a single black horn. Some translations of the Hebrew Bible rendered the animal re'em as 'unicorn'. In medieval Europe the unicorn became a symbol of purity that only a virgin could capture, and an allegory of Christ. Its horn ('alicorn') was believed to neutralise poison and was sold at enormous prices; in 1638 the Danish physician Ole Worm showed that such horns were narwhal tusks, traded from the Arctic. The Bronze Age Indus Valley seals (c. 2600–1900 BCE) often show a one-horned bovine animal conventionally called a 'unicorn'.",
+   "alternatives": [
+    {
+     "label": "Travellers' misunderstandings",
+     "text": "Many historians think the classical unicorn combined second-hand reports of the Indian rhinoceros, antelopes such as the oryx (which can look one-horned in profile) and exotic objects traded from Asia. Marco Polo later described Sumatran \"unicorns\" that were clearly rhinoceroses and found them disappointing."
+    },
+    {
+     "label": "The Indus \"unicorn\"",
+     "text": "Some scholars see the Indus seal animal as a real two-horned bull shown in profile; others, noting small terracotta one-horned figurines, think it was a mythical creature. Archaeologist Jonathan Mark Kenoyer has said it has no direct connection with later unicorn myths, though a link has been suggested."
+    },
+    {
+     "label": "A real Ice Age one-horned giant?",
+     "text": "Elasmotherium, a giant rhinoceros with a single large horn, was nicknamed the \"Siberian unicorn\" in the press after a 2018 study showed it survived until at least about 39,000 years ago, overlapping with modern humans. Any link between it and unicorn legends is speculative; the classical legend appears tens of thousands of years later and points to India."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Unicorn",
+     "url": "https://en.wikipedia.org/wiki/Unicorn",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Evolution and extinction of the giant rhinoceros Elasmotherium sibiricum sheds light on late Quaternary megafaunal extinctions",
+     "authors": "Kosintsev, P. et al.",
+     "year": 2018,
+     "doi": "10.1038/s41559-018-0722-0",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Oftheunicorn.jpg/500px-Oftheunicorn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Oftheunicorn.jpg",
+     "author": "Conrad Gessner",
+     "license": "Public domain",
+     "title": "Oftheunicorn.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "hoaxes",
+    "science-cosmos"
+   ],
+   "threads": [
+    "dragons-and-fossils",
+    "hoaxes-exposed",
+    "travellers-tales",
+    "gulf-and-indus-trade",
+    "monsters-at-the-edge-of-the-map"
+   ]
+  },
+  {
+   "id": "blemmyes-headless-men",
+   "title": "The Blemmyes: a real desert people turned into headless men with faces on their chests",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -600,
+   "end": 750,
+   "dateNote": "Attested 7th century BCE – 8th century CE; headless legend from the 1st century CE",
+   "statusNote": "People historical; headless men a legend",
+   "evidenceTypes": [
+    "textual (Egyptian, Greek, Latin, Coptic)",
+    "epigraphic",
+    "archaeological"
+   ],
+   "mainstream": "The Blemmyes were a people of the Eastern Desert between the Nile and the Red Sea, mentioned in written sources from the 7th century BCE until the 8th century CE. By the late 4th century CE they controlled Lower Nubia and formed a kingdom whose structure is known from inscriptions at the temple of Isis at Philae, where they worshipped; in 298 the emperor Diocletian agreed to pay them and the Nobatae an annual subsidy. They are generally identified with the ancestors of the Beja people of Sudan, Egypt and Eritrea. At the same time Roman geographers turned them into monsters: Pomponius Mela and Pliny the Elder (1st century CE) wrote that the Blemmyes had no heads and had their eyes and mouths on their chests. These headless men passed into medieval world maps, the Travels of Sir John Mandeville and the Nuremberg Chronicle (1493); in 1596 Walter Raleigh reported hearsay of a similar headless people, the Ewaipanoma, in Guiana.",
+   "alternatives": [
+    {
+     "label": "How a people became monsters",
+     "text": "Historians see the headless Blemmyes as an example of how ancient writers filled the edges of the known world with \"monstrous races\" (headless men, dog-headed men, one-footed sciapods), often attaching them to real but distant peoples."
+    },
+    {
+     "label": "Possible origins of the image",
+     "text": "Suggestions include warriors seen at a distance with shields or high-shouldered garments, misunderstood reports, or purely literary invention; none can be proven."
+    },
+    {
+     "label": "Real history recovered",
+     "text": "Modern work on Greek and Coptic documents, temple inscriptions and archaeology (the X-Group culture) has reconstructed the Blemmyes as a real kingdom with kings, priests and diplomacy with Rome and Byzantium."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Blemmyes",
+     "url": "https://en.wikipedia.org/wiki/Blemmyes",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Nuremberg_chronicles_-_Strange_People_-_Headless_%28XIIr%29.jpg/500px-Nuremberg_chronicles_-_Strange_People_-_Headless_%28XIIr%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_-_Strange_People_-_Headless_(XIIr).jpg",
+     "author": "Hartmann Schedel (1440-1514)",
+     "license": "Public domain",
+     "title": "Nuremberg chronicles - Strange People - Headless (XIIr).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "erased-from-history",
+    "horn-of-africa",
+    "myths-about-history",
+    "travellers-tales",
+    "monsters-at-the-edge-of-the-map"
+   ]
+  },
+  {
+   "id": "shahmaran",
+   "title": "Shahmaran: the snake queen under the earth who taught healing",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1500,
+   "end": null,
+   "dateNote": "Age of the oral tradition unknown; written versions from medieval and early modern folk books",
+   "evidenceTypes": [
+    "oral tradition",
+    "textual (folk books, Arabian Nights versions)",
+    "folk art"
+   ],
+   "mainstream": "Shahmaran ('king of snakes' in Persian) is a half-woman, half-snake queen in the folklore of eastern and southern Anatolia, Iran and Iraq, told among Kurdish, Arab, Assyrian, Turkish and Persian communities. In a common version a young man, Jamasp (Camasb), is abandoned by friends in a cave while gathering honey, finds an underground garden where Shahmaran rules thousands of snakes, and lives with her, learning the secrets of medicinal plants. He promises never to reveal her, but when a king (often of Tarsus) falls ill and his vizier learns that Shahmaran's flesh is the cure, Jamasp is forced to betray her. Knowing her fate, she tells him how she is to be prepared: the king who eats her flesh recovers, the vizier who drinks the broth dies, and Jamasp, drinking her water, gains her wisdom and becomes a healer. In Tarsus a historic bathhouse, the Shahmeran Hamam, is associated with the story of her death. Versions appear in Arabian Nights collections ('The Queen of the Serpents') and Persian and Turkish folk books (Camasb-name). In Mardin and Tarsus her image is painted on glass and metal as a protective household charm.",
+   "alternatives": [
+    {
+     "label": "Snake women across cultures",
+     "text": "Folklorists compare Shahmaran with other serpent women associated with wisdom, healing or ancestry, such as the French Melusine and the Chinese White Snake; whether these share a common source or arose independently is debated."
+    },
+    {
+     "label": "Ancient roots?",
+     "text": "Some writers connect the snake-queen and healing themes to much older Near Eastern serpent symbolism (for example the snake that steals Gilgamesh's plant of life). Scholars note that a direct line from ancient myth to the modern tale cannot be demonstrated."
+    },
+    {
+     "label": "A modern symbol",
+     "text": "In recent decades Shahmaran has been taken up as a symbol of Kurdish women's strength by artists such as Zehra Doğan, and as a symbol by LGBTQ supporters in Turkey; others see these as new readings of a traditional tale."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Shahmaran",
+     "url": "https://en.wikipedia.org/wiki/Shahmaran",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%C5%9Eahmaran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:%C5%9Eahmaran.jpg",
+     "author": "MikaelF \n\nderivative work:Gomada",
+     "license": "CC BY-SA 2.0",
+     "title": "Şahmaran.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "serpent-beings",
+    "underground-worlds",
+    "elixirs-of-immortality",
+    "iranian-worlds",
+    "mesopotamia-and-anatolia",
+    "myths-that-travelled",
+    "serpent-women"
+   ]
+  },
+  {
+   "id": "dybbuk",
+   "title": "The dybbuk: the clinging soul of the dead in Jewish folklore",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1550,
+   "end": null,
+   "dateNote": "Possession-by-soul narratives from mid-16th century; An-sky's play 1920",
+   "evidenceTypes": [
+    "textual (rabbinic and kabbalistic writings)",
+    "folklore",
+    "theatre"
+   ],
+   "mainstream": "In Jewish folklore a dybbuk (from Hebrew davak, 'to cling') is the dislocated soul of a dead person that enters and possesses a living body, usually because of unfinished business or a sin, and leaves once its purpose is fulfilled or it is driven out by an exorcism led by a rabbi. Earlier Jewish sources describe possession by demons; according to historian J. H. Chajes, narratives of possession by a dead person's soul suddenly appear in the mid-16th century, especially in Ottoman Galilee around the kabbalists of Safed, linked with ideas of the transmigration of souls (gilgul). Such accounts then spread in Eastern European Jewish communities. S. An-sky's play The Dybbuk (written 1914, staged 1920) and the 1937 Yiddish film based on it made the idea internationally known.",
+   "alternatives": [
+    {
+     "label": "Religious belief",
+     "text": "In the kabbalistic framework, a dybbuk is a soul denied rest that seeks refuge in a living body; exorcism rituals aimed to help it move on as well as to free the possessed."
+    },
+    {
+     "label": "Psychological and social readings",
+     "text": "Modern scholars and doctors have interpreted dybbuk cases as forms of hysteria, dissociative or other psychiatric conditions, and note that many possessed people were young women whose possession allowed them to voice forbidden things. Some 20th-century rabbis also advised possessed people to see a psychiatrist."
+    },
+    {
+     "label": "Modern commercial legend",
+     "text": "In 2003 an eBay seller invented the \"dybbuk box\", a cabinet said to contain a dybbuk; he later admitted the story was fiction. It shows how the old belief continues to inspire new legends."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Dybbuk",
+     "url": "https://en.wikipedia.org/wiki/Dybbuk",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Dybbuk.jpg/500px-Dybbuk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dybbuk.jpg",
+     "author": "Ephraim Moses Lilien (1874–1925)",
+     "license": "Public domain",
+     "title": "Dybbuk.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "altered-states",
+    "spirit-possession"
+   ]
+  },
+  {
+   "id": "kelpie",
+   "title": "The kelpie: Scotland's shape-shifting water horse",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1674,
+   "end": null,
+   "dateNote": "Place-names recorded 1674; word for the creature recorded before 1759",
+   "evidenceTypes": [
+    "folklore",
+    "place-names"
+   ],
+   "mainstream": "In Scottish folklore the kelpie (often equated with the Gaelic each-uisge, 'water horse') is a shape-shifting spirit of rivers and lochs, usually seen as a grey or white horse that may take human form. In widespread tales children climb on to a beautiful horse by the water, find they are stuck to its back – which stretches to fit them all – and are carried into the loch and drowned; in some versions one boy cuts off his finger to escape. In human form the creature may betray itself by water weed in its hair or hooves. Almost every large body of water in Scotland has such a story, Loch Ness most of all. The place names 'Kelpie hoall' and 'Kelpie hooll' appear in 1674 burgh records for Kirkcudbright, and the word for the creature is first recorded in an ode by William Collins written before 1759. Related water horses appear in Irish, Manx, Welsh, Scandinavian (the bäckahäst and nøkk) and other folklore.",
+   "alternatives": [
+    {
+     "label": "Cautionary tale",
+     "text": "Folklorists note that kelpie stories would keep children away from dangerous water and warn young women against handsome strangers; similar child-scaring water beings exist worldwide, such as the Inuit qalupalik."
+    },
+    {
+     "label": "Memory of drownings and sacrifice",
+     "text": "Some writers suggest that water-horse stories reflect real drownings or memories of offerings in lakes; this is speculative."
+    },
+    {
+     "label": "From kelpie to Nessie",
+     "text": "Loch Ness had water-horse traditions long before the 20th-century monster; researchers of the Loch Ness phenomenon debate whether these local legends primed people to interpret sightings as a creature."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kelpie",
+     "url": "https://en.wikipedia.org/wiki/Kelpie",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Globe_fountain_detail_-_geograph.org.uk_-_894643.jpg/500px-Globe_fountain_detail_-_geograph.org.uk_-_894643.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Globe_fountain_detail_-_geograph.org.uk_-_894643.jpg",
+     "author": "Thomas Nugent",
+     "license": "CC BY-SA 2.0",
+     "title": "Globe_fountain_detail_-_geograph.org.uk_-_894643.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "cryptids",
+    "shapeshifters",
+    "water-spirits",
+    "celtic-worlds",
+    "cautionary-bogeymen"
+   ]
+  },
+  {
+   "id": "krampus",
+   "title": "Krampus: the horned companion of Saint Nicholas",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1600,
+   "end": null,
+   "dateNote": "Masked devils from 16th century; paired with St Nicholas by 17th century; banned in Austria in the 1930s",
+   "evidenceTypes": [
+    "folklore",
+    "ethnographic",
+    "folk custom"
+   ],
+   "mainstream": "In the Alpine regions of Austria, Bavaria, South Tyrol, Slovenia and neighbouring areas, Krampus is a horned, hairy, devil-like figure with a long tongue who accompanies Saint Nicholas on the night of 5 December (Krampusnacht). Nicholas rewards good children; Krampus threatens bad ones with birch rods or carries them off in a sack or basket. Young men in masks and fur costumes still run through towns in Krampus runs (Krampuslauf). Masked devils are recorded in German-speaking lands from at least the 16th century, and by the 17th century such a figure was paired with Nicholas as his helper, sparing the saint from administering punishment. In the 1930s the Austrian government of Engelbert Dollfuss, under the Fatherland Front, prohibited the Krampus tradition; it survived and since the late 20th century has spread to other countries.",
+   "alternatives": [
+    {
+     "label": "A pagan survival?",
+     "text": "Many local people and some folklorists consider Krampus to be a pre-Christian winter spirit or horned god later attached to the Christian devil and Saint Nicholas."
+    },
+    {
+     "label": "A Christian-era creation",
+     "text": "Most historians consider a pre-Christian origin unlikely, as the figure is not attested before the 16th century; they see it as a product of church plays, Counter-Reformation customs and folk masking traditions."
+    },
+    {
+     "label": "Winter bogeymen elsewhere",
+     "text": "Comparable figures include Knecht Ruprecht, Belsnickel and the Iceland Yule Lads; scholars debate whether they share roots or developed in parallel."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Krampus",
+     "url": "https://en.wikipedia.org/wiki/Krampus",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hl._Nikolaus_in_Begleitung_des_Krampus_und_Engeln.jpg/500px-Hl._Nikolaus_in_Begleitung_des_Krampus_und_Engeln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Hl._Nikolaus_in_Begleitung_des_Krampus_und_Engeln.jpg",
+     "author": "Naturpuur",
+     "license": "CC BY-SA 4.0",
+     "title": "Hl._Nikolaus_in_Begleitung_des_Krampus_und_Engeln.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "suppressed-beliefs",
+    "myths-about-history",
+    "cautionary-bogeymen"
+   ]
+  },
+  {
+   "id": "zmei-gorynych",
+   "title": "Zmei Gorynych: the many-headed fire-breathing dragon of Russian epics",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1000,
+   "end": null,
+   "dateNote": "Epics set in the 10th–12th centuries; recorded from the 18th century",
+   "evidenceTypes": [
+    "oral epic (byliny)",
+    "folktales"
+   ],
+   "mainstream": "In Russian folktales and epic songs (byliny), the zmei ('serpent') is a dragon, often flying and fire-breathing, sometimes appearing in human form. The best known, Zmei Gorynych, has several heads (from three to twelve or more), lives in the mountains or by a river, and abducts women, including the niece of Prince Vladimir of Kiev; he is defeated by the hero Dobrynya Nikitich. Another, Tugarin Zmeyevich, is a gluttonous half-human dragon slain by Alyosha Popovich. The epics are set in the time of Kievan Rus' (10th–12th centuries) but were written down from oral singers only from the 18th century onwards. In Slavic belief the 'fiery serpent' was also a demon lover who visited lonely women as a fiery light in the sky.",
+   "alternatives": [
+    {
+     "label": "Echoes of steppe enemies",
+     "text": "Some scholars have suggested that dragon adversaries in the byliny reflect the nomadic peoples who raided Rus', and that Tugarin's name derives from the Polovtsian (Cuman) khan Tugorkan, killed in 1096. Later commentators have rejected this etymology."
+    },
+    {
+     "label": "Indo-European dragon-slaying",
+     "text": "Comparative mythologists place Dobrynya's fight in a wide family of dragon-slaying myths (Perun and Veles, Thor and Jörmungandr, Indra and Vritra), though the byliny show mainly Christian-era heroes."
+    },
+    {
+     "label": "Lights in the sky",
+     "text": "Folk belief in a fiery serpent visiting women has been connected by some writers to meteors and ball lightning; others see it as a way of explaining grief, illness or unexplained pregnancy."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Zmei (Russian folklore)",
+     "url": "https://en.wikipedia.org/wiki/Zmei_(Russian_folklore)",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ivan_Bilibin_065.jpg/500px-Ivan_Bilibin_065.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ivan_Bilibin_065.jpg",
+     "author": "Ivan Bilibin",
+     "license": "Public domain",
+     "title": "Ivan_Bilibin_065.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "serpent-beings",
+    "shapeshifters",
+    "steppe-empires",
+    "slavic-worlds",
+    "dragon-slayers"
+   ]
+  },
+  {
+   "id": "sasabonsam",
+   "title": "Sasabonsam: the iron-toothed forest being of the Akan",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1700,
+   "end": null,
+   "dateNote": "Traditional; recorded in Jamaica in the 18th century; age of the belief unknown",
+   "evidenceTypes": [
+    "oral tradition",
+    "ethnographic"
+   ],
+   "mainstream": "The Sasabonsam (also asanbosam or asasabonsam) is a being of Akan folklore in southern Ghana and parts of Côte d'Ivoire and Togo. It is described as hairy, with bloodshot eyes, iron teeth and long legs with feet pointing both ways; it sits high in forest trees and dangles its legs to catch unwary hunters. Some descriptions make it a vampire-like blood drinker, others an ogre. In tradition it was associated with the rules of the forest, punishing those who broke them. Enslaved Akan people brought belief in the being to Jamaica in the 18th century.",
+   "alternatives": [
+    {
+     "label": "Guardian of the forest",
+     "text": "Some writers interpret the Sasabonsam as an enforcer of customary rules on hunting and forest use, a cautionary figure that discouraged people from going alone into the deep forest."
+    },
+    {
+     "label": "An African \"vampire\"?",
+     "text": "European and later popular writers often labelled it a vampire, a term from Balkan folklore; specialists caution that this imposes an outside category on a distinct Akan belief."
+    },
+    {
+     "label": "Across the Atlantic",
+     "text": "The Akan presence in Jamaica also left Anansi stories and other traditions; the Sasabonsam belief is one example of how West African traditions travelled with enslaved people."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sasabonsam",
+     "url": "https://en.wikipedia.org/wiki/Sasabonsam",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "night-demons",
+    "spirits-of-house-and-forest",
+    "myths-that-travelled",
+    "cautionary-bogeymen"
+   ]
+  },
+  {
+   "id": "vetala",
+   "title": "The vetala: the corpse-riding spirit who told King Vikramaditya 25 riddle-stories",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1070,
+   "end": null,
+   "dateNote": "Kathasaritsagara compiled in the 11th century; earlier versions likely",
+   "evidenceTypes": [
+    "textual (Sanskrit story literature)",
+    "folklore",
+    "temple cult"
+   ],
+   "mainstream": "In Hindu folklore a vetala is a spirit that haunts cremation grounds and animates corpses, using them as bodies; it knows past, present and future and can drive people mad, but can be controlled by mantras and freed by funeral rites. The Vetala Panchavimshati ('Twenty-five tales of the vetala'), included in Somadeva's Sanskrit Kathasaritsagara (11th century) and known in Hindi as Baital Pachisi, tells how a sorcerer asks King Vikramaditya to bring him a corpse hanging from a tree in a cremation ground. The corpse is possessed by a vetala, which tells the king a story on the way and ends with a riddle; whenever the king answers, breaking his silence, the vetala flies back to the tree. After twenty-four such stories the king cannot answer, and the impressed vetala warns him of the sorcerer's plan to kill him. In the Konkan region (including Goa), Vetal or Betal is worshipped as a protective deity, a form of Bhairava.",
+   "alternatives": [
+    {
+     "label": "Story frame",
+     "text": "Literary scholars treat the vetala tales as a classic frame story, like the Thousand and One Nights, used to explore questions of justice, duty and love through riddles."
+    },
+    {
+     "label": "Spirits of the unburied dead",
+     "text": "The vetala belongs to a wide family of beliefs about the restless dead who possess bodies, from the Jewish dybbuk to Chinese jiangshi; comparisons are common but the traditions developed separately."
+    },
+    {
+     "label": "A protective god",
+     "text": "In Konkan and Goan village religion, Vetal is not a ghoul but a guardian god with temples, showing how the same name can carry very different meanings in different communities."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Vetala",
+     "url": "https://en.wikipedia.org/wiki/Vetala",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Vetal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Vetal.jpg",
+     "author": "Harshadpd at English Wikipedia",
+     "license": "Public domain",
+     "title": "Vetal.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "south-asian-epics",
+    "trickster-tales",
+    "night-demons",
+    "spirit-possession"
+   ]
+  },
+  {
+   "id": "nagual",
+   "title": "The nagual: Mesoamerican shapeshifters, animal souls and Castaneda's \"don Juan\"",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1550,
+   "end": null,
+   "dateNote": "Pre-Columbian belief (age unknown); described in 16th-century Spanish sources; Castaneda's books from 1968",
+   "statusNote": "Folk belief; Castaneda's account widely considered fiction",
+   "evidenceTypes": [
+    "folklore",
+    "ethnographic",
+    "textual (colonial sources)",
+    "iconographic"
+   ],
+   "mainstream": "In Mesoamerican belief a nagual or nahual (from Nahuatl nāhualli) is a person with the power to transform into an animal or into natural forces such as lightning, wind or fireballs, or the animal counterpart into which they change. The idea is closely tied to the tonal (tonalli): the calendar day of a person's birth, and an animal associated with it, linked to their life force. Spanish friars of the 16th century described nahualli as sorcerers and treated the belief as witchcraft; it survives in many indigenous and mestizo communities of Mexico and Central America, where naguals may be feared as witches or respected as protectors. From 1968 the writer Carlos Castaneda, then an anthropology student at UCLA, popularised the word in bestselling books about his apprenticeship to a Yaqui sorcerer, don Juan Matus, using 'nagual' for a spiritual leader and a hidden dimension of reality.",
+   "alternatives": [
+    {
+     "label": "Ancient roots",
+     "text": "Many scholars connect nagualism with much older Mesoamerican imagery, such as Olmec figures that seem to show humans transforming into jaguars, and with Maya way spirits named in Classic-period inscriptions; how continuous the tradition is remains debated."
+    },
+    {
+     "label": "A slippery term",
+     "text": "Anthropologists caution that nahualli and tonalli have shifting, contested meanings across regions and centuries, and recommend describing specific local beliefs rather than a single \"nagualism\"."
+    },
+    {
+     "label": "Castaneda: ethnography or fiction?",
+     "text": "Castaneda presented his books as fieldwork, and UCLA awarded him a doctorate in 1973. From 1976 Richard de Mille and others documented inconsistencies and borrowed passages, and most scholars now regard the don Juan books as largely or wholly fictional; supporters value them as spiritual literature regardless of their factual basis."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nagual",
+     "url": "https://en.wikipedia.org/wiki/Nagual",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Carlos Castaneda",
+     "url": "https://en.wikipedia.org/wiki/Carlos_Castaneda",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Codex_Borgia_page_22.jpg/500px-Codex_Borgia_page_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Codex_Borgia_page_22.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Codex_Borgia_page_22.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion",
+    "hoaxes"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "shapeshifters",
+    "altered-states",
+    "suppressed-beliefs",
+    "central-america",
+    "literary-forgeries"
    ]
   }
  ]
