@@ -5578,6 +5578,7 @@
     "anomalies"
    ],
    "threads": [
+    "dragons-and-fossils",
     "hoaxes-exposed"
    ]
   },
@@ -5611,6 +5612,7 @@
     "hoaxes"
    ],
    "threads": [
+    "dragons-and-fossils",
     "hoaxes-exposed"
    ]
   },
@@ -20036,7 +20038,8 @@
     "cryptids",
     "collective-experiences",
     "shapeshifters",
-    "monster-panics"
+    "monster-panics",
+    "mistaken-animals"
    ]
   },
   {
@@ -20281,7 +20284,8 @@
     "hoaxes-exposed",
     "mysterious-lights",
     "monster-panics",
-    "close-encounters"
+    "close-encounters",
+    "mistaken-animals"
    ]
   },
   {
@@ -20453,7 +20457,8 @@
     "cryptids",
     "sky-omens",
     "collective-experiences",
-    "monster-panics"
+    "monster-panics",
+    "mistaken-animals"
    ]
   },
   {
@@ -96251,6 +96256,7 @@
    ],
    "threads": [
     "altered-states",
+    "curses-and-hauntings",
     "spirit-possession"
    ]
   },
@@ -96590,6 +96596,342 @@
     "suppressed-beliefs",
     "central-america",
     "literary-forgeries"
+   ]
+  },
+  {
+   "id": "chiles-whitted-1948",
+   "title": "The Chiles-Whitted encounter (1948): airline pilots, a \"rocket ship\" with windows, and a meteor",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1948,
+   "end": null,
+   "dateNote": "24 July 1948, about 2:45 a.m.",
+   "statusNote": "Sighting confirmed; meteor explanation accepted by USAF, disputed by some ufologists",
+   "evidenceTypes": [
+    "eyewitness (pilots)",
+    "official investigation (Project Sign / Blue Book)",
+    "astronomical records"
+   ],
+   "mainstream": "At about 2:45 a.m. on 24 July 1948, Eastern Air Lines pilots Clarence S. Chiles and John B. Whitted were flying a DC-3 near Montgomery, Alabama, when they saw a dull red glow ahead that rushed past the right side of their plane within seconds. They described a wingless, torpedo-shaped craft about 100 ft long, 'similar to a B-29 fuselage', with two rows of brightly lit windows and flame from its tail, which then pulled up into the clouds; the sighting lasted ten to fifteen seconds. One passenger saw only a bright streak of light. The Air Force's Project Sign interviewed them; the two pilots disagreed on some details. According to Edward Ruppelt, later head of Project Blue Book, the case helped convince Project Sign staff that UFOs were real, and they sent an 'Estimate of the Situation' to Air Force Chief of Staff Hoyt Vandenberg, who rejected it in October 1948 as insufficiently supported. Astronomer J. Allen Hynek concluded that the pilots had seen a very bright meteor, noting many bright meteors reported that night; in 1959 Project Blue Book formally listed the cause as a meteor.",
+   "alternatives": [
+    {
+     "label": "A bright meteor",
+     "text": "Hynek and later investigators argue that the flaming tail, speed and sudden disappearance fit a bolide (fireball), and that the mind can turn the glowing fragments of a meteor into a structured craft with windows; similar \"windows\" have been reported for re-entering space debris."
+    },
+    {
+     "label": "An unexplained craft",
+     "text": "Some ufologists maintain that two experienced pilots at close range are unlikely to mistake a meteor for a cigar-shaped object that changed course upward, and that the case should remain unidentified; a Project Sign officer argued the same at the time."
+    },
+    {
+     "label": "The lost \"Estimate\"",
+     "text": "No copy of the 1948 Estimate of the Situation, which reportedly concluded that some UFOs were interplanetary, has been found; its existence rests on Ruppelt's account and later testimony. Ufologists see its rejection as an early case of official suppression; historians note it was rejected for lack of evidence."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Chiles-Whitted UFO encounter",
+     "url": "https://en.wikipedia.org/wiki/Chiles-Whitted_UFO_encounter",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "aliens-ufo",
+    "anomalies",
+    "history"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "seeing-what-we-expect",
+    "official-ufo-investigations",
+    "falls-from-the-sky",
+    "secrets-kept-for-decades"
+   ]
+  },
+  {
+   "id": "van-tassel-integratron",
+   "title": "George Van Tassel and the Integratron: a desert dome designed with \"Venusians\"",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1953,
+   "end": 1978,
+   "dateNote": "Contact claimed August 1953; dome built 1954–c. 1959",
+   "statusNote": "Events and building confirmed; contact claims unverified",
+   "evidenceTypes": [
+    "documentary (writings, buildings)",
+    "testimony"
+   ],
+   "mainstream": "George Van Tassel (1910–1978), a former aircraft inspector who had worked for Douglas, Hughes and Lockheed, moved in 1947 to Giant Rock, a huge boulder in the Mojave Desert near Landers, California, where he ran an airstrip and café. He began holding group meditations in a room dug under the rock, and said that in August 1953 a visitor from Venus woke him, took him aboard a spaceship and gave him a technique to rejuvenate human cells. From 1954 he and supporters built the Integratron, a 38-foot-high (12 m) wooden dome which he said contained no metal screws or nails, which he described as a machine for rejuvenation, anti-gravity and time travel, drawing on ideas of Nikola Tesla and Georges Lakhovsky. It was funded largely by donations (reportedly including money from Howard Hughes) and by the Giant Rock Spacecraft Conventions, which Van Tassel hosted for nearly 25 years and which drew thousands of UFO enthusiasts. The dome was structurally completed around 1959, but the 'machine' was never finished before his sudden death in 1978. Today it is privately owned and offers 'sound baths'.",
+   "alternatives": [
+    {
+     "label": "Contactee movement",
+     "text": "Historians of religion place Van Tassel among the 1950s \"contactees\", such as George Adamski, who reported friendly, human-like Space Brothers bringing messages of peace and warnings about nuclear weapons; they see these groups as new religious movements shaped by the atomic age."
+    },
+    {
+     "label": "Believers' view",
+     "text": "Supporters regard Van Tassel's messages as genuine contact and the dome as a carefully placed energy device; visitors report feelings of relaxation and remarkable acoustics. No scientific evidence shows rejuvenation, anti-gravity or time-travel effects."
+    },
+    {
+     "label": "Sceptical view",
+     "text": "Sceptics view the claims as sincere belief or showmanship; the dome's striking acoustics are explained by its shape and wooden construction."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: George Van Tassel",
+     "url": "https://en.wikipedia.org/wiki/George_Van_Tassel",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Integratron",
+     "url": "https://en.wikipedia.org/wiki/Integratron",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Integratron-3.jpg/500px-Integratron-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Integratron-3.jpg",
+     "author": "Jessie Eastland",
+     "license": "CC BY-SA 4.0",
+     "title": "Integratron-3.jpg"
+    }
+   ],
+   "categories": [
+    "aliens-ufo",
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "sky-beings",
+    "elixirs-of-immortality",
+    "nuclear-age",
+    "contactees",
+    "showmen-and-spectacle",
+    "sacred-rocks-and-mountains"
+   ]
+  },
+  {
+   "id": "loveland-frog",
+   "title": "The Loveland frog: a frog-man in Ohio, and the officer who said it was an iguana",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1955,
+   "end": null,
+   "dateNote": "Legend set in 1955; police sightings March 1972",
+   "evidenceTypes": [
+    "eyewitness",
+    "police reports",
+    "folklore"
+   ],
+   "mainstream": "The Loveland frog (or frogman) is a legend of Loveland, Ohio, USA. According to stories first circulated in later accounts, in 1955 a travelling businessman driving at night saw three upright, frog-faced figures about 3–4 ft tall at the roadside, one holding a wand that threw sparks. The legend revived on 3 March 1972, when police officer Ray Shockey saw a leathery animal, 3–4 ft long, cross Riverside Drive near the Little Miami River, crouch like a frog, then stand briefly to climb a guardrail. Two weeks later officer Mark Matthews saw a similar animal in the same area, shot it, and found it was a large iguana missing its tail, probably an escaped or released pet; he said Shockey confirmed it was what he had seen. Matthews complained that a book on urban legends omitted this explanation. Reports resurfaced in 2016 from people playing Pokémon Go, and the frogman has inspired a musical (2014) and films.",
+   "alternatives": [
+    {
+     "label": "An escaped iguana",
+     "text": "The officer's account gives a mundane explanation for the 1972 sighting; the 1955 story has no contemporary documentation and is generally treated as folklore."
+    },
+    {
+     "label": "A real unknown creature",
+     "text": "Some cryptid enthusiasts maintain that the 1955 sighting and other reports describe an unknown amphibious humanoid, or even visitors from elsewhere (because of the sparking \"wand\"); there is no physical evidence."
+    },
+    {
+     "label": "How legends grow",
+     "text": "Folklorists use the frogman as an example of how a local story, retold in books and media, loses its explanation and gains detail over time."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Loveland frog",
+     "url": "https://en.wikipedia.org/wiki/Loveland_frog",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Loveland_frog.png/500px-Loveland_frog.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Loveland_frog.png",
+     "author": "Tim Bertelink",
+     "license": "CC BY-SA 4.0",
+     "title": "Loveland frog.png"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "hoaxes",
+    "myth-legend"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "cryptids",
+    "seeing-what-we-expect",
+    "modern-legends",
+    "mistaken-animals"
+   ]
+  },
+  {
+   "id": "british-big-cats",
+   "title": "The Beast of Bodmin and Britain's phantom big cats",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1976,
+   "end": null,
+   "dateNote": "Wave of reports from the 1960s–1970s; Dangerous Wild Animals Act 1976",
+   "statusNote": "Individual escapees confirmed; breeding population unproven",
+   "evidenceTypes": [
+    "eyewitness",
+    "physical traces (disputed)",
+    "government investigation"
+   ],
+   "mainstream": "Since the 1960s and 1970s many people in Britain have reported large black 'panthers' or 'pumas' in the countryside, often blamed for killing livestock: the Surrey Puma (1960s), the Beast of Exmoor (1980s) and the Beast of Bodmin Moor in Cornwall are the best known. Proven captures are rare and involve escaped or released animals: a puma (later named Felicity) caught alive in Inverness-shire in 1980, a lynx captured in Cricklewood, London, in 2001, and four lynx in the Cairngorms near Kingussie in January 2025, apparently released illegally. A common explanation for releases is the Dangerous Wild Animals Act 1976, which required licences for keeping such animals. In the case of Bodmin, a skull found in the River Fowey and presented as proof was identified by the Natural History Museum as having been cut from a leopard-skin rug. The British government and most experts reject the existence of a breeding population of big cats.",
+   "alternatives": [
+    {
+     "label": "Escaped pets, no population",
+     "text": "Sceptics and most zoologists say that occasional escapees cannot form a lasting breeding population without leaving bodies, road kills or clear DNA, and that most sightings are domestic cats or dogs misjudged at a distance. One folklorist has called the phenomenon partly a \"media artefact\"."
+    },
+    {
+     "label": "A hidden population",
+     "text": "Enthusiast groups argue that big cats released in the 1970s have survived and bred, citing hair, droppings and livestock kills; some claimed DNA results have been publicised but none has convinced the scientific community."
+    },
+    {
+     "label": "Older tales",
+     "text": "Medieval Welsh poetry describes the monstrous cat Cath Palug of Anglesey, and the writer William Cobbett recalled seeing a cat as big as a spaniel in Surrey in the 1760s; whether such accounts describe real animals (such as lynx, native to Britain until the early Middle Ages) is uncertain."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: British big cats",
+     "url": "https://en.wikipedia.org/wiki/British_big_cats",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Big_Cats_in_Sussex.jpg/500px-Big_Cats_in_Sussex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Big_Cats_in_Sussex.jpg",
+     "author": "Midnightblueowl at English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "title": "Big Cats in Sussex.jpg"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "myth-legend",
+    "science-cosmos"
+   ],
+   "threads": [
+    "cryptids",
+    "collective-experiences",
+    "seeing-what-we-expect",
+    "modern-legends",
+    "rumour-and-disinformation",
+    "mistaken-animals"
+   ]
+  },
+  {
+   "id": "tucson-artifacts",
+   "title": "The Tucson lead crosses (1924): \"Calalus\", a lost Roman colony in Arizona?",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 2,
+   "start": 1924,
+   "end": 1930,
+   "dateNote": "Found 1924–1930; inscribed dates 790–900",
+   "evidenceTypes": [
+    "archaeological (context)",
+    "linguistic analysis",
+    "geological"
+   ],
+   "mainstream": "On 13 September 1924 Charles Manier found a heavy lead cross protruding from caliche (lime-cemented soil) near old lime kilns on Silverbell Road, north-west of Tucson, Arizona. Digging between 1924 and 1930, he and his friend Thomas Bent recovered 31 lead objects – crosses, swords, spears and ceremonial items – inscribed in Latin and some Hebrew, with dates from 790 to 900, pictures of temples, rulers and angels, and on one sword a drawing of what looks like a dinosaur. The Latinist Frank Fowler of the University of Arizona translated one phrase as 'Calalus, the unknown land'; supporters read the texts as the history of a Roman–Jewish colony in Arizona that fought a people called 'Toltezus'. Fowler came to believe the Latin was copied piecemeal from school textbooks and classical authors (Virgil, Cicero, Livy, Horace and others). Archaeologists including Neil Judd of the Smithsonian and Bashford Dean of the Metropolitan Museum judged them fakes, and the site produced no pottery, bones, hearths or other traces of settlement. A geologist later reported that caliche can form or be packed around objects relatively quickly.",
+   "alternatives": [
+    {
+     "label": "A hoax",
+     "text": "The mainstream view is that the objects are modern forgeries: their Latin is borrowed from textbooks, their context is empty of normal settlement debris, and their style is inconsistent. Who made them is unknown."
+    },
+    {
+     "label": "Lost Old World visitors",
+     "text": "A small number of supporters, from the 1920s to today, have argued that the objects are genuine evidence of pre-Columbian voyagers from the Mediterranean, and that their rejection reflects academic unwillingness to consider such contact. No other evidence of such a colony has been found."
+    },
+    {
+     "label": "The dinosaur",
+     "text": "Some fringe writers cite the \"dinosaur\" image as proof that ancient people knew such animals; others take it as a sign the objects are modern or a joke. Similar claims are made for the Ica stones and Acámbaro figures."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Tucson artifacts",
+     "url": "https://en.wikipedia.org/wiki/Tucson_artifacts",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "hoaxes",
+    "archaeology",
+    "lost-civilisations"
+   ],
+   "threads": [
+    "dragons-and-fossils",
+    "hoaxes-exposed",
+    "forged-documents",
+    "out-of-place-artifacts",
+    "old-world-inscriptions-in-america",
+    "who-got-there-first"
+   ]
+  },
+  {
+   "id": "dybbuk-box",
+   "title": "The \"dybbuk box\" (2003): an eBay haunted cabinet its creator admitted inventing",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 2003,
+   "end": null,
+   "dateNote": "eBay listing 2003; creator's admission 2021",
+   "evidenceTypes": [
+    "documentary (auction listing, interviews)"
+   ],
+   "mainstream": "In 2003 Kevin Mannis, a furniture refinisher in Portland, Oregon, bought an old wine cabinet at a yard sale and listed it on eBay with a story that it had belonged to a Holocaust survivor from Poland and contained a dybbuk, a malicious spirit from Jewish folklore, which caused nightmares and misfortune. Later owners retold and added to the story; one, Jason Haxton, director of a medical museum in Missouri, built a website about it, sold film rights, and wrote a book; the story inspired the 2012 horror film The Possession. The cabinet was later given to television ghost-hunter Zak Bagans for his haunted museum in Las Vegas. In 2018 fans of the rapper Post Malone blamed his run of bad luck on contact with it. In 2021 Mannis told Input magazine that the story was entirely fictional: 'I conceived of the Dybbuk Box – the name, the term, the idea – and wrote this creative story around it'.",
+   "alternatives": [
+    {
+     "label": "A creative hoax",
+     "text": "The creator's own admission and the lack of any evidence for the Holocaust-survivor backstory make it a modern invented legend that grew through the internet, sales and media."
+    },
+    {
+     "label": "Believers",
+     "text": "Some owners and visitors still report strange experiences around the cabinet and argue that, whatever its origin, it has become \"haunted\"; sceptical investigator Kenny Biddle, reviewing it for Skeptical Inquirer in 2019, concluded that the box and its legend were a fabrication."
+    },
+    {
+     "label": "Folklore transformed",
+     "text": "In traditional Jewish folklore a dybbuk possesses a living person, not an object; the box story recast the idea in the modern genre of cursed or haunted objects."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Dybbuk box",
+     "url": "https://en.wikipedia.org/wiki/Dybbuk_box",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "hoaxes",
+    "anomalies",
+    "myth-legend"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "modern-legends",
+    "curses-and-hauntings",
+    "showmen-and-spectacle",
+    "internet-folklore",
+    "spirit-possession"
    ]
   }
  ]
