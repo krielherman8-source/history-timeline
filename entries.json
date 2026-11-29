@@ -22494,7 +22494,8 @@
     "mysterious-lights",
     "seeing-what-we-expect",
     "mystery-airships-wave",
-    "phantom-aircraft-scares"
+    "phantom-aircraft-scares",
+    "ships-in-the-sky"
    ]
   },
   {
@@ -27854,7 +27855,8 @@
     "hoaxes-exposed",
     "knowledge-and-power",
     "forged-documents",
-    "byzantine-world"
+    "byzantine-world",
+    "papal-dramas"
    ]
   },
   {
@@ -29345,7 +29347,8 @@
    ],
    "threads": [
     "hoaxes-exposed",
-    "erased-from-history"
+    "erased-from-history",
+    "papal-dramas"
    ]
   },
   {
@@ -56159,7 +56162,8 @@
     "ufo-encounters",
     "hoaxes-exposed",
     "modern-legends",
-    "mystery-airships-wave"
+    "mystery-airships-wave",
+    "ships-in-the-sky"
    ]
   },
   {
@@ -71998,7 +72002,8 @@
     "world-ages-and-resets",
     "dragon-slayers",
     "thunder-gods",
-    "norse-worlds"
+    "norse-worlds",
+    "christianising-the-north"
    ]
   },
   {
@@ -95278,6 +95283,728 @@
     "hunter-gatherer-monuments",
     "abrupt-climate-shocks",
     "when-the-sahara-was-green"
+   ]
+  },
+  {
+   "id": "staffordshire-hoard",
+   "title": "The Staffordshire Hoard: 4,600 pieces of Anglo-Saxon war gold found by a metal detectorist",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 650,
+   "end": 675,
+   "dateNote": "Buried c. 650–675; found 5 July 2009",
+   "evidenceTypes": [
+    "archaeological",
+    "metalwork analysis",
+    "textual (inscription)"
+   ],
+   "mainstream": "On 5 July 2009 metal detectorist Terry Herbert found gold objects in a ploughed field near Hammerwich, close to Lichfield in Staffordshire, England. Excavation by archaeologists recovered almost 4,600 items and fragments: about 5.1 kg of gold, 1.4 kg of silver and some 3,500 pieces of garnet cloisonné. It is the largest hoard of Anglo-Saxon gold and silver metalwork yet found. Almost everything is martial – sword hilt fittings and pommels, pieces of a helmet – and many items were deliberately bent or stripped from their weapons; there are no objects specific to women. A gold strip carries a Latin biblical quotation (Numbers 10:35: 'Rise up, O Lord, and may your enemies be scattered…'). The objects were made in the 6th and 7th centuries and buried probably between about 650 and 675, in the kingdom of Mercia. Valued at £3.285 million, the hoard was bought by the Birmingham Museum and Art Gallery and the Potteries Museum & Art Gallery after a public appeal; the reward was shared between Herbert and the landowner.",
+   "alternatives": [
+    {
+     "label": "War booty",
+     "text": "Many researchers think the hoard represents fittings stripped from the weapons of defeated warriors, collected as trophies or tribute in the wars of the 7th century, a time when Mercia under Penda and his successors fought Northumbria and East Anglia."
+    },
+    {
+     "label": "Offering or hidden treasure",
+     "text": "Whether it was buried for safekeeping and never recovered, or deliberately offered (to a god or as a political act), is unknown. The Christian inscription next to pagan-style animal ornament shows a society in religious transition."
+    },
+    {
+     "label": "Linking to named kings",
+     "text": "Attempts to tie the hoard to particular battles or rulers (such as Penda) are speculative; no object names an owner."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Staffordshire Hoard",
+     "url": "https://en.wikipedia.org/wiki/Staffordshire_Hoard",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Staffordshire_hoard_annotated.jpg/500px-Staffordshire_hoard_annotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Staffordshire_hoard_annotated.jpg",
+     "author": "David Rowan, Birmingham Museum and Art Gallery",
+     "license": "CC BY 2.0",
+     "title": "Staffordshire_hoard_annotated.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "lost-treasures",
+    "holy-wars",
+    "accidental-discoveries"
+   ]
+  },
+  {
+   "id": "birka-bj581",
+   "title": "Birka grave Bj 581: the Viking warrior who turned out to be a woman",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 950,
+   "end": null,
+   "dateNote": "Burial mid-10th century; excavated 1870s; DNA 2017",
+   "statusNote": "Female sex confirmed; warrior role debated",
+   "evidenceTypes": [
+    "archaeological",
+    "osteological",
+    "ancient DNA",
+    "strontium isotopes"
+   ],
+   "mainstream": "Grave Bj 581 at the Viking-Age trading town of Birka, on the island of Björkö in Lake Mälaren, Sweden, was excavated by Hjalmar Stolpe in the 1870s. It was a richly furnished 10th-century chamber grave on a terrace next to the town's garrison, containing a sword, an axe, a spear, armour-piercing arrows, a battle knife, two shields, two bridled horses and a gaming set, and it was long treated as the model of a high-status male warrior burial. Osteologists identified the skeleton as female in the 1970s and again in the 2010s (Anna Kjellström). In 2017 Charlotte Hedenstierna-Jonson and colleagues published genomic analysis showing that the person, aged over 30, had no Y chromosome, and interpreted her as a high-ranking professional warrior, perhaps involved in planning battles (the gaming set). A follow-up paper by Neil Price and colleagues in 2019 answered criticisms and maintained the interpretation.",
+   "alternatives": [
+    {
+     "label": "A female warrior",
+     "text": "On the excavators' reading, the grave is that of a woman who was a professional warrior and officer; they argue that the same goods in a man's grave would have been read as a warrior without question."
+    },
+    {
+     "label": "Weapons grave, not warrior grave",
+     "text": "Critics, including historian Judith Jesch and archaeologist Fedir Androshchuk, argue that grave goods do not prove a person's occupation, that weapons might be symbolic or gifts, and that the Birka graves were disturbed and poorly documented in the 19th century, so bones and objects might have been mixed. The DNA work did show that the sampled bones came from one individual."
+    },
+    {
+     "label": "Shieldmaidens of legend",
+     "text": "Norse sagas and Saxo Grammaticus tell of shieldmaidens such as Lagertha and Hervor; historians debate whether these reflect reality or literary invention. Bj 581 is often cited in this debate, though it cannot settle what the sagas meant."
+    }
+   ],
+   "sources": [
+    {
+     "title": "A female Viking warrior confirmed by genomics",
+     "authors": "Hedenstierna‐Jonson, C. et al.",
+     "year": 2017,
+     "doi": "10.1002/ajpa.23308",
+     "type": "paper"
+    },
+    {
+     "title": "Viking warrior women? Reassessing Birka chamber grave Bj.581",
+     "authors": "Price, N. et al.",
+     "year": 2019,
+     "doi": "10.15184/aqy.2018.258",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Birka grave Bj 581",
+     "url": "https://en.wikipedia.org/wiki/Birka_grave_Bj_581",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Birka%2C_Sweden_Viking_grave_Bj_581_by_Hjalmar_Stolpe_in_1889.jpg/500px-Birka%2C_Sweden_Viking_grave_Bj_581_by_Hjalmar_Stolpe_in_1889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Birka,_Sweden_Viking_grave_Bj_581_by_Hjalmar_Stolpe_in_1889.jpg",
+     "author": "Evalo Hansen",
+     "license": "Public domain",
+     "title": "Birka, Sweden Viking grave Bj 581 by Hjalmar Stolpe in 1889.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "warrior-women",
+    "seeing-what-we-expect",
+    "voices-of-doubt",
+    "norse-worlds"
+   ]
+  },
+  {
+   "id": "paektu-millennium-eruption",
+   "title": "The Millennium Eruption of Mount Paektu (946): heaven's drums and white ash like snow",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 946,
+   "end": null,
+   "dateNote": "Late 946 CE (ash fall in Nara recorded 3 November 946)",
+   "evidenceTypes": [
+    "volcanological",
+    "tree rings",
+    "ice core",
+    "textual (chronicles)"
+   ],
+   "mainstream": "Mount Paektu (Changbaishan), on today's border between North Korea and China, produced one of the largest eruptions of the last few thousand years (VEI 6, or 7 by some estimates), ejecting roughly 13–47 km³ of magma and forming the caldera that holds Heaven Lake. Its ash (the Baegdusan-Tomakomai layer) fell over about 1.5 million km² of the Sea of Japan and northern Japan. The date was long debated. In 2017 Clive Oppenheimer and colleagues counted 172 tree rings between the 774/775 CE cosmic-ray spike (the Miyake event) and the bark of a tree killed by the eruption, giving 946 CE, matching volcanic glass found in Greenland ice. Korean records note that in the first year of King Jeongjong of Goryeo (946) 'heaven's drums sounded', and a Japanese temple diary records that on 3 November 946 'white ash fell gently like snow' over Nara.",
+   "alternatives": [
+    {
+     "label": "Did it destroy Balhae?",
+     "text": "Some researchers had linked the eruption to the sudden fall of the Balhae kingdom, whose heartland lay near the volcano, to the Khitans in 926. The 946 date shows the eruption came about twenty years later, so it could not have caused that collapse, although it may have affected the region afterwards."
+    },
+    {
+     "label": "A small climate signal",
+     "text": "Despite its size, the eruption left only a modest sulphate signal in ice cores and no clear global cooling, possibly because the magma was relatively poor in sulphur; researchers continue to study why."
+    },
+    {
+     "label": "Sacred mountain",
+     "text": "In Korean tradition the mountain is often identified with the \"great white mountain\" on which the divine father of Dangun, the legendary founder of the first Korean kingdom, descended, and North Korean state accounts claim Kim Jong Il was born on its slopes (Soviet records place his birth in Russia). Such traditions concern the mountain, not the eruption itself."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Multi-proxy dating the ‘Millennium Eruption’ of Changbaishan to late 946 CE",
+     "authors": "Oppenheimer, C. et al.",
+     "year": 2017,
+     "doi": "10.1016/j.quascirev.2016.12.024",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: 946 eruption of Mount Paektu",
+     "url": "https://en.wikipedia.org/wiki/946_eruption_of_Mount_Paektu",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Millenium-Eruption-map.jpg/500px-Millenium-Eruption-map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Millenium-Eruption-map.jpg",
+     "author": "seokjihyang",
+     "license": "CC0",
+     "title": "Millenium-Eruption-map.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "sky-omens",
+    "volcanoes-and-memory",
+    "korean-kingdoms",
+    "dating-the-past",
+    "sacred-rocks-and-mountains",
+    "japanese-worlds"
+   ]
+  },
+  {
+   "id": "jelling-stones",
+   "title": "The Jelling stones: Denmark's \"baptismal certificate\" and Harald Bluetooth's boast",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 965,
+   "end": null,
+   "dateNote": "Large stone c. 965",
+   "evidenceTypes": [
+    "runic inscriptions",
+    "archaeological"
+   ],
+   "mainstream": "At Jelling in Jutland stand two runestones beside two huge mounds and a church. The smaller was raised by King Gorm the Old in memory of his wife Thyra and contains one of the earliest mentions of the name Denmark. The larger, carved about 965 for Gorm's son Harald Bluetooth, commemorates his parents and declares that Harald 'won for himself all of Denmark and Norway and made the Danes Christian'; one face carries an image of the crucified Christ, among the oldest in Scandinavia. Art historian Rudolf Broby-Johansen called it 'Denmark's baptismal certificate'. The site was inscribed on the UNESCO World Heritage List in 1994; the stones are now protected in glass cases. The Bluetooth wireless standard (1998) is named after Harald.",
+   "alternatives": [
+    {
+     "label": "Conversion as politics",
+     "text": "Historians note that Harald's conversion (described by the chronicler Widukind of Corvey as following a priest's ordeal by hot iron) brought him closer to the German emperor and the Church; the stone is a royal statement as much as a religious one."
+    },
+    {
+     "label": "A pagan past rewritten",
+     "text": "The northern mound may have held Gorm's first burial; a skeleton found under the church has been suggested to be Gorm moved there after the conversion. That identification is not proven."
+    },
+    {
+     "label": "How much did change?",
+     "text": "Archaeology suggests Christianity spread gradually in Denmark, with pagan and Christian practices coexisting for generations after Harald's claim."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Jelling stones",
+     "url": "https://en.wikipedia.org/wiki/Jelling_stones",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Jelling Mounds, Runic Stones and Church",
+     "url": "https://whc.unesco.org/en/list/697/",
+     "type": "official"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Runesten_i_Jelling.jpg/500px-Runesten_i_Jelling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Runesten_i_Jelling.jpg",
+     "author": "Alicudi",
+     "license": "CC BY-SA 3.0",
+     "title": "Runesten_i_Jelling.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion",
+    "archaeology"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "royal-propaganda",
+    "norse-worlds",
+    "christianising-the-north"
+   ]
+  },
+  {
+   "id": "magonia-agobard",
+   "title": "Magonia: the cloud-ships that stole the harvest (Agobard of Lyon, c. 815)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 815,
+   "end": null,
+   "dateNote": "Treatise written c. 815",
+   "evidenceTypes": [
+    "textual (treatise)",
+    "folklore"
+   ],
+   "mainstream": "Around 815 Agobard, bishop of Lyon, wrote a treatise On Hail and Thunder (De grandine et tonitruis) attacking popular weather beliefs in his diocese. He complains that many people believed in a region called Magonia from which ships sailed in the clouds; the 'aerial sailors' paid local weather-makers (tempestarii) to raise storms and then carried off the grain beaten down by hail. Agobard says he witnessed a crowd displaying four captives – three men and a woman – chained for days as if they had fallen from these ships, whom the people wanted to stone; he says reason prevailed and they were spared. He refuted the belief with Scripture, arguing that only God sends hail and thunder.",
+   "alternatives": [
+    {
+     "label": "Folk belief and Church reform",
+     "text": "Historians read the text as evidence of everyday Carolingian beliefs about weather magic and of clerical efforts to suppress them; the episode also shows how communities sought scapegoats for crop losses."
+    },
+    {
+     "label": "Early \"UFO\" story?",
+     "text": "In Passport to Magonia (1969) the ufologist Jacques Vallée used Agobard's account as an example of a long tradition of sky-vehicle and abduction-like stories, arguing that modern UFO reports continue folklore patterns. Sceptics and folklorists agree on the folklore parallel but note that Agobard describes beliefs about storms, not observations of craft."
+    },
+    {
+     "label": "Ships in the sky elsewhere",
+     "text": "Medieval Irish annals and later texts describe ships seen in the air (for example over Clonmacnoise); these, like the 1896–97 airship scares, are often grouped with Magonia, although their origins differ."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Magonia",
+     "url": "https://en.wikipedia.org/wiki/Magonia",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Sancti_Agobardi_episcopi_%281605%29.jpg/500px-Sancti_Agobardi_episcopi_%281605%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sancti_Agobardi_episcopi_(1605).jpg",
+     "author": "Agobard",
+     "license": "Public domain",
+     "title": "Sancti Agobardi episcopi (1605).jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "aliens-ufo",
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "sky-beings",
+    "suppressed-beliefs",
+    "disasters-and-scapegoats",
+    "storm-raisers",
+    "ships-in-the-sky"
+   ]
+  },
+  {
+   "id": "cadaver-synod",
+   "title": "The Cadaver Synod (897): a dead pope put on trial",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 897,
+   "end": null,
+   "dateNote": "January 897",
+   "evidenceTypes": [
+    "textual (chronicles)"
+   ],
+   "mainstream": "In January 897 Pope Stephen VI had the corpse of his predecessor Pope Formosus (died 896) exhumed, dressed in papal vestments and propped on a throne in the Lateran basilica to stand trial. A deacon answered for the dead man. Formosus was found guilty of breaching canon law, chiefly by having moved from one diocese to another; his acts and ordinations were declared invalid, the three blessing fingers of his right hand were cut off, and his body was later thrown into the Tiber. Rumours that the corpse, washed ashore, worked miracles fed public anger; Stephen was deposed and strangled in prison later in 897. Pope Theodore II annulled the synod and reburied Formosus in St Peter's, and John IX forbade trials of the dead. The episode is part of the period sometimes called the 'Pornocracy' or 'dark age' of the papacy, when Roman factions and Italian rulers fought over the office.",
+   "alternatives": [
+    {
+     "label": "Political revenge",
+     "text": "Historians generally explain the trial as factional politics: Formosus had crowned Arnulf of Carinthia emperor, angering the rival Spoleto family, which backed Stephen."
+    },
+    {
+     "label": "Unreliable details?",
+     "text": "Most details come from later partisan writers such as Auxilius and Liutprand of Cremona, so some colourful elements may be exaggerated, though the trial itself is well attested."
+    },
+    {
+     "label": "Later revival",
+     "text": "Pope Sergius III (904–911), who had taken part in the trial, reaffirmed the condemnation of Formosus; the question of his ordinations caused confusion in the Church for years."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Cadaver Synod",
+     "url": "https://en.wikipedia.org/wiki/Cadaver_Synod",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg/500px-Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg",
+     "author": "Jean-Paul Laurens",
+     "license": "Public domain",
+     "title": "Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "knowledge-and-power",
+    "papal-dramas"
+   ]
+  },
+  {
+   "id": "ragnar-lodbrok",
+   "title": "Ragnar Lodbrok: the Viking king of the sagas, his sons and the snake pit",
+   "lane": "myth",
+   "status": "disputed",
+   "priority": 2,
+   "start": 845,
+   "end": 865,
+   "dateNote": "Sources set his deeds in the mid-9th century; sack of Paris 845; Great Heathen Army 865",
+   "statusNote": "Legendary figure; some events and sons historical",
+   "evidenceTypes": [
+    "textual (sagas, chronicles)"
+   ],
+   "mainstream": "Ragnar Lodbrok ('hairy breeches') is the hero of Old Norse sagas (Ragnars saga loðbrókar, the Tale of Ragnar's Sons), of Saxo Grammaticus' Gesta Danorum (c. 1200) and of the poem Krákumál. In the legends he wins his wife Thóra by killing a giant serpent, raids across Europe, and is finally captured by King Ælla of Northumbria and thrown into a snake pit; his sons – Ivar the Boneless, Björn Ironside, Sigurd Snake-in-the-Eye and others – avenge him with the Great Heathen Army that invaded England in 865. The army and several of the sons (notably Ivar and Halfdan, named in the Chronicle as brothers) are historical, attested in the Anglo-Saxon Chronicle. Frankish annals record that a Viking leader named Reginherus (Ragnar) sacked Paris in 845. Ragnar's story became widely known again through the TV series Vikings (2013–2020).",
+   "alternatives": [
+    {
+     "label": "A real man behind the legend",
+     "text": "Some historians identify the saga Ragnar with the Reginherus who attacked Paris in 845, or think he combines one or more real 9th-century chieftains."
+    },
+    {
+     "label": "A literary creation",
+     "text": "Others regard Ragnar as largely legendary: the sources are centuries later, contradict one another, and borrow motifs (the snake pit was also the fate of the legendary Burgundian king Gunnar). On this view he was attached as a father to historical warlords to give them a heroic ancestry."
+    },
+    {
+     "label": "Revenge as explanation",
+     "text": "The idea that the 865 invasion was revenge for Ragnar's death appears only in later Scandinavian sources; English contemporary sources give no such motive."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ragnar Lodbrok",
+     "url": "https://en.wikipedia.org/wiki/Ragnar_Lodbrok",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Harley_MS_2278%2C_folio_39r_excerpt.jpg/500px-Harley_MS_2278%2C_folio_39r_excerpt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Harley_MS_2278,_folio_39r_excerpt.jpg",
+     "author": "Uncertain. The manuscript may have been compiled under the direction of John Lydgate (d. 1449/1450).",
+     "license": "Public domain",
+     "title": "Harley_MS_2278,_folio_39r_excerpt.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "serpent-beings",
+    "founding-ancestors",
+    "myths-about-history",
+    "dragon-slayers",
+    "norse-worlds"
+   ]
+  },
+  {
+   "id": "donar-oak",
+   "title": "Donar's Oak: Saint Boniface fells the thunder god's tree (c. 723)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 723,
+   "end": null,
+   "dateNote": "c. 723–724",
+   "evidenceTypes": [
+    "textual (hagiography)"
+   ],
+   "mainstream": "According to the Life of Saint Boniface written by the priest Willibald a few decades after the event, the Anglo-Saxon missionary Boniface, working among the Hessians in what is now Germany, cut down a huge oak sacred to the god Donar (Thor), called in Latin the 'oak of Jove', at a place named Gaesmere (usually identified as Geismar near Fritzlar), around 723. Willibald says that after a few blows the tree crashed down and split into four parts, and that the watching pagans converted; Boniface used the timber to build a church dedicated to Saint Peter. Sacred trees and groves were widespread in Germanic religion, and missionaries deliberately destroyed them. Later legend connects Boniface with the origin of the Christmas tree; this link appears only many centuries later.",
+   "alternatives": [
+    {
+     "label": "History or hagiography",
+     "text": "Historians accept that Boniface destroyed pagan sanctuaries, but Willibald's account is written to glorify the saint, so the miraculous splitting and the instant conversion are likely literary."
+    },
+    {
+     "label": "World tree",
+     "text": "Scholars such as Ken Dowden see Donar's Oak, the Saxon Irminsul and the sacred tree at Uppsala as local versions of the cosmic world tree of Norse myth, Yggdrasil."
+    },
+    {
+     "label": "Suppression of the old religion",
+     "text": "Modern pagan and some popular writers present the felling as an example of the deliberate destruction of indigenous European religion; church historians stress the missionary context of the time. Both agree that it was an intentional symbolic act."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Donar's Oak",
+     "url": "https://en.wikipedia.org/wiki/Donar's_Oak",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bonifacius_by_Emil_Doepler.jpg/500px-Bonifacius_by_Emil_Doepler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bonifacius_by_Emil_Doepler.jpg",
+     "author": "Emil Doepler",
+     "license": "Public domain",
+     "title": "Bonifacius_by_Emil_Doepler.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion",
+    "myth-legend"
+   ],
+   "threads": [
+    "suppressed-beliefs",
+    "thunder-gods",
+    "world-trees",
+    "last-pagan-sanctuaries",
+    "christianising-the-north"
+   ]
+  },
+  {
+   "id": "irminsul",
+   "title": "The Irminsul: the Saxon pillar Charlemagne destroyed, and the Externsteine theory",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 772,
+   "end": null,
+   "dateNote": "Destroyed 772",
+   "statusNote": "Destruction recorded; form and meaning debated",
+   "evidenceTypes": [
+    "textual (annals)",
+    "folklore"
+   ],
+   "mainstream": "The Royal Frankish Annals record that in 772, at the start of his Saxon Wars, Charlemagne destroyed the Irminsul, a sacred object of the pagan Saxons near the fortress of Eresburg (today Obermarsberg, Germany), and took its gold and silver. Later writers describe it as a great wooden pillar or tree trunk; Rudolf of Fulda (9th century) calls it a column 'supporting all things'. What exactly it was, and the meaning of the name (possibly 'great pillar'), are debated. The Saxon Wars lasted until 804 and included forced baptism and the massacre of Saxons at Verden (782).",
+   "alternatives": [
+    {
+     "label": "A world pillar",
+     "text": "Many scholars compare the Irminsul with the Norse world tree Yggdrasil and with Donar's Oak, as a pillar holding up the sky."
+    },
+    {
+     "label": "The Externsteine claim",
+     "text": "In 1929 the lay archaeologist Wilhelm Teudt, later involved with the SS research institute Ahnenerbe, claimed that a bent tree-like shape in the medieval Descent from the Cross relief at the Externsteine rocks near Detmold showed the Irminsul bowing before Christianity, and that the rocks had been a great Germanic sanctuary. Archaeological excavations found no evidence of a pagan cult site, and most scholars interpret the shape as a chair or seat; the idea remains popular in some neo-pagan and far-right circles."
+    },
+    {
+     "label": "Remembered destruction",
+     "text": "Saxon resistance under Widukind and the brutality of the conversion became important in 19th- and 20th-century German nationalist memory, which used the Irminsul as a symbol."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Irminsul",
+     "url": "https://en.wikipedia.org/wiki/Irminsul",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Zerst%C3%B6rung_der_Irminsaule_durch_Karl_den_Gro%C3%9Fen_by_Heinrich_Leutemann.jpg/500px-Zerst%C3%B6rung_der_Irminsaule_durch_Karl_den_Gro%C3%9Fen_by_Heinrich_Leutemann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Zerst%C3%B6rung_der_Irminsaule_durch_Karl_den_Gro%C3%9Fen_by_Heinrich_Leutemann.jpg",
+     "author": "Heinrich Leutemann (1824-1904).",
+     "license": "Public domain",
+     "title": "Zerstörung_der_Irminsaule_durch_Karl_den_Großen_by_Heinrich_Leutemann.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion",
+    "myth-legend",
+    "hoaxes"
+   ],
+   "threads": [
+    "suppressed-beliefs",
+    "holy-wars",
+    "myths-about-history",
+    "fringe-theories",
+    "world-trees",
+    "last-pagan-sanctuaries",
+    "christianising-the-north"
+   ]
+  },
+  {
+   "id": "papar-iceland",
+   "title": "The papar: Irish monks in Iceland before the Vikings?",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 795,
+   "end": 874,
+   "dateNote": "Dicuil: c. 795; traditional Norse settlement 874; Íslendingabók written c. 1122–1133",
+   "evidenceTypes": [
+    "textual (Dicuil, Íslendingabók)",
+    "place-names",
+    "archaeological (inconclusive)"
+   ],
+   "mainstream": "The Icelandic historian Ari Þorgilsson, writing his Íslendingabók between about 1122 and 1133, states that when the Norse settlers arrived (traditionally 874) Christian men whom the Norse called papar ('fathers') were already living in Iceland; they left because they would not live among heathens, leaving behind Irish books, bells and croziers. Earlier, about 825, the Irish monk Dicuil wrote that clerics had lived on an island called Thule from February to August some thirty years before (about 795), where in midsummer the sun barely set. Place-names such as Papey ('papar island') and Papafjörður appear in Iceland, and similar names in Orkney, Shetland and the Faroes.",
+   "alternatives": [
+    {
+     "label": "Irish hermits reached Iceland first",
+     "text": "Many historians accept that Irish monks seeking remote solitude, like those of the Brendan voyage tradition, reached Iceland before the Norse, citing Dicuil, Ari and place-names."
+    },
+    {
+     "label": "Not proven archaeologically",
+     "text": "No clear archaeological trace of the papar has been found in Iceland despite excavations at places such as Papey. Some scholars argue that Ari may have drawn on Dicuil or on Norse ideas about the Celtic Church, or that the papar were Christians from Norse-Gaelic communities."
+    },
+    {
+     "label": "Earlier still?",
+     "text": "Some claims of pre-Norse cave dwellings or Roman coins in Iceland have been made; these remain unproven or are explained as later losses."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Papar",
+     "url": "https://en.wikipedia.org/wiki/Papar",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Papey_2023.jpg/500px-Papey_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Papey_2023.jpg",
+     "author": "Eysteinn Guðni Guðnason",
+     "license": "CC BY-SA 4.0",
+     "title": "Papey 2023.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology",
+    "religion"
+   ],
+   "threads": [
+    "ocean-voyagers",
+    "celtic-worlds",
+    "voices-of-doubt",
+    "who-got-there-first",
+    "norse-worlds",
+    "christianising-the-north"
+   ]
+  },
+  {
+   "id": "olga-of-kiev",
+   "title": "Olga of Kiev: a queen's fourfold revenge and a saint",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 945,
+   "end": 969,
+   "dateNote": "Revenge 945–946; baptism c. 955–957; died 969",
+   "statusNote": "Ruler and baptism confirmed; revenge stories legendary",
+   "evidenceTypes": [
+    "textual (Primary Chronicle, Byzantine sources)"
+   ],
+   "mainstream": "Olga was the wife of Prince Igor of Kiev, who was killed by the Drevlians, a neighbouring East Slavic tribe, in 945 while collecting tribute. She ruled as regent for her young son Sviatoslav. The Russian Primary Chronicle (compiled in the early 12th century) tells of her revenge: Drevlian envoys proposing she marry their prince were buried alive in their boat; a second embassy was burned in a bathhouse; Drevlians were massacred at a funeral feast; and finally she took their town of Iskorosten by asking for three pigeons and three sparrows from each house as tribute, then releasing the birds with burning tinder so they set fire to their nests in the town. Olga visited Constantinople (described in the Byzantine Book of Ceremonies) and was baptised, taking the name Helena; she is venerated as a saint, equal to the apostles, in Orthodox churches. She died in 969; her grandson Vladimir made Christianity the official religion of Kievan Rus' in 988.",
+   "alternatives": [
+    {
+     "label": "Historical core",
+     "text": "Historians accept Igor's death, Olga's regency, her tax reforms, her visit to Constantinople and baptism, which are also attested in Byzantine and Western sources."
+    },
+    {
+     "label": "Literary revenge",
+     "text": "The revenge stories are generally regarded as legend or oral saga shaped by the chroniclers: each step plays on riddles and funeral customs, and the trick of setting a town alight with birds appears also in stories about Harald Hardrada, Genghis Khan and others, suggesting a travelling motif."
+    },
+    {
+     "label": "Saint and avenger",
+     "text": "The Chronicle presents the pagan avenger and the Christian saint as the same woman, which scholars read as a deliberate narrative of conversion."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Olga of Kiev",
+     "url": "https://en.wikipedia.org/wiki/Olga_of_Kiev",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/St_Olga_by_Nesterov_in_1892_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:St_Olga_by_Nesterov_in_1892_(cropped).jpg",
+     "author": "Mikhail Nesterov",
+     "license": "Public domain",
+     "title": "St_Olga_by_Nesterov_in_1892_(cropped).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "warrior-women",
+    "slavic-worlds",
+    "byzantine-world",
+    "myths-about-history",
+    "myths-that-travelled",
+    "christianising-the-north"
+   ]
+  },
+  {
+   "id": "krum-skull-cup",
+   "title": "Khan Krum and the emperor's skull cup (811)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 811,
+   "end": null,
+   "dateNote": "Battle of Pliska, 26 July 811",
+   "evidenceTypes": [
+    "textual (Byzantine chronicles)"
+   ],
+   "mainstream": "In 811 the Byzantine emperor Nikephoros I invaded the First Bulgarian Empire with a large army, captured and burned the Bulgar capital Pliska and refused peace offers. Khan Krum gathered all the forces he could, reportedly arming women as well, and on 26 July 811 trapped the retreating Byzantines in a mountain pass (the Varbitsa pass). The army was destroyed and Nikephoros killed; his son Staurakios was carried away with a paralysing neck wound and died months later. According to the Byzantine chronicler Theophanes the Confessor, Krum had the emperor's skull lined with silver and made his nobles drink from it. Krum went on to besiege Constantinople in 813 and died in 814; he is also remembered in Bulgaria as a lawgiver.",
+   "alternatives": [
+    {
+     "label": "A steppe custom",
+     "text": "Historians connect the skull cup to an old Eurasian steppe practice described by Herodotus for the Scythians; in 972 the Pecheneg khan Kurya is said to have made a cup from the skull of Sviatoslav, Olga's son."
+    },
+    {
+     "label": "Propaganda on both sides",
+     "text": "The story comes from a hostile Byzantine source and served to portray the Bulgars as barbarous; Bulgarian tradition remembers Krum as a strong founder-ruler. The skull cup itself does not survive."
+    },
+    {
+     "label": "Krum's laws",
+     "text": "Later Byzantine sources (the Suda) credit Krum with harsh laws, such as uprooting vineyards to curb drunkenness; how reliable these anecdotes are is debated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Krum",
+     "url": "https://en.wikipedia.org/wiki/Krum",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Krum33.jpg/500px-Krum33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Krum33.jpg",
+     "author": "Manasias",
+     "license": "Public domain",
+     "title": "Krum33.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "steppe-empires",
+    "balkan-crossroads",
+    "byzantine-world",
+    "royal-propaganda"
    ]
   }
  ]
