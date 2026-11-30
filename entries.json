@@ -97545,6 +97545,585 @@
     "star-lore",
     "doomsday-dates"
    ]
+  },
+  {
+   "id": "goree-house-of-slaves",
+   "title": "Gorée's House of Slaves and the \"Door of No Return\": memorial and historical debate",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1776,
+   "end": null,
+   "dateNote": "House built c. 1776; museum 1962; UNESCO 1978",
+   "statusNote": "Slave trade on Gorée confirmed; the scale and the door's role disputed",
+   "evidenceTypes": [
+    "architectural",
+    "archival (trade records)",
+    "oral tradition / museum interpretation"
+   ],
+   "mainstream": "The Maison des Esclaves on Gorée Island, 3 km off Dakar, Senegal, was built around 1776 by Nicolas Pépin, brother of the signare (wealthy Afro-European woman trader) Anne Pépin; his daughter Anna Colas Pépin lived there in the early 19th century. The Pépin family took part in the slave trade, and the house held enslaved people in cramped cells before they were sold. In 1962 it was restored and opened as a museum, curated by Boubacar Joseph Ndiaye (1922–2009), who taught that it was a major point of departure for the Atlantic trade and that millions passed through its seaward 'Door of No Return'. Gorée became a UNESCO World Heritage Site in 1978 and receives some 200,000 visitors a year; Pope John Paul II, Nelson Mandela (1997) and Barack Obama (2013) have visited. Historians such as Philip Curtin, using shipping records, estimated that Gorée exported at most a few hundred people a year between about 1670 and 1810, a small share of the Senegambian trade, and that the house was built late in the era of the trade.",
+   "alternatives": [
+    {
+     "label": "A site of memory",
+     "text": "Ndiaye and many Senegalese defend the house as a genuine site of the trade and argue that Anglophone historians underrate Gorée. They regard the debate over numbers as missing the point of a memorial to the whole trade."
+    },
+    {
+     "label": "A symbol more than a site",
+     "text": "Many historians accept that the house held some enslaved people but argue that the door had little practical role, that the main embarkation point was a fort about 300 m away, and that figures in the millions are not supported by records. Ana Lucia Araujo has said it is \"not a real place from where real people left in the numbers they say\"."
+    },
+    {
+     "label": "Counting the dead",
+     "text": "Others note that Curtin's counts leave out people who died before embarkation, and a 1998 conference cited Nantes records of 103,000 enslaved people taken from the region in 1763–1775, though that figure appears to cover the wider Upper Guinea coast, not Gorée alone."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: House of Slaves",
+     "url": "https://en.wikipedia.org/wiki/House_of_Slaves",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Gorée",
+     "url": "https://en.wikipedia.org/wiki/Gor%C3%A9e",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_maison_des_esclaves.jpg/500px-La_maison_des_esclaves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:La_maison_des_esclaves.jpg",
+     "author": "Charlottedkr",
+     "license": "CC BY-SA 4.0",
+     "title": "La_maison_des_esclaves.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "erased-from-history",
+    "myths-about-history"
+   ]
+  },
+  {
+   "id": "wessel-islands-kilwa-coins",
+   "title": "Coins of an African sultanate on an Australian beach (found 1944)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1944,
+   "end": null,
+   "dateNote": "Found 1944, identified 1979; coins possibly 10th–14th century",
+   "evidenceTypes": [
+    "archaeological (surface finds)",
+    "numismatic"
+   ],
+   "mainstream": "In 1944 Morry Isenberg, an Australian soldier stationed on Marchinbar Island in the Wessel Islands off Arnhem Land, found nine coins in the sand near Jensen Bay while fishing. In 1979 he sent them for identification: four were Dutch East India Company duits dating from 1690 to the 1780s, and five, with Arabic inscriptions, were coins of the Kilwa Sultanate on the coast of present-day Tanzania. Until then only one Kilwa coin had been found outside East Africa, in Oman. The ruler named on them may be from the 10th or the 14th century; this is unclear. In 2018 a similar coin, also thought to be from Kilwa, was found on Elcho Island in the same group by the amateur 'Past Masters' team.",
+   "alternatives": [
+    {
+     "label": "Indirect arrival",
+     "text": "The coins could have travelled by stages along Indian Ocean and Indonesian trade routes long after they were minted, for example with later visitors such as Makassan trepangers or Dutch ships; the Dutch coins found with them show that later material was mixed in. How they arrived is not known."
+    },
+    {
+     "label": "Early visitors to Australia",
+     "text": "Some historians and enthusiasts take the coins as possible evidence that seafarers reached northern Australia before Willem Janszoon's generally accepted landfall in 1606. No other evidence of an East African or Arab landing has been found, and the possibility is speculative."
+    },
+    {
+     "label": "No datable context",
+     "text": "Because the coins were surface finds on a beach, recorded decades after discovery, there is no archaeological context to show when they were deposited."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Marchinbar Island",
+     "url": "https://en.wikipedia.org/wiki/Marchinbar_Island",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Wessel Islands",
+     "url": "https://en.wikipedia.org/wiki/Wessel_Islands",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pesa_ya_sarafu.jpg/500px-Pesa_ya_sarafu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pesa_ya_sarafu.jpg",
+     "author": "Jacobgijjah",
+     "license": "CC BY-SA 4.0",
+     "title": "Pesa ya sarafu.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology",
+    "anomalies"
+   ],
+   "threads": [
+    "trade-networks",
+    "out-of-place-artifacts",
+    "who-got-there-first",
+    "aboriginal-australia"
+   ]
+  },
+  {
+   "id": "makassan-trepangers",
+   "title": "The Makassans: Indonesian trepang fleets and the Yolŋu of Arnhem Land",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1720,
+   "end": 1907,
+   "dateNote": "c. 1720 (possibly earlier) to 1907",
+   "evidenceTypes": [
+    "historical records",
+    "oral tradition",
+    "rock art",
+    "linguistic"
+   ],
+   "mainstream": "From at least about 1720, and perhaps earlier, fleets of perahu (praus) from Makassar in southern Sulawesi sailed to northern Australia each December on the north-west monsoon to collect trepang (sea cucumber), which they boiled, dried and smoked for sale to Chinese markets. They called the Kimberley coast Kayu Jawa and Arnhem Land Marege'. At its height, about a thousand men a year came, camping on the shore during the season. Matthew Flinders met a Makassan fleet under its chief Pobasso in February 1803. The Yolŋu and other coastal peoples traded turtle shell, pearls and cypress pine for cloth, tobacco, metal axes and knives, rice and gin; some worked on the boats, and some travelled to Makassar and lived there. Makassarese words such as rupiah (money) and balanda (white person) entered northern Aboriginal languages, dugout canoes replaced bark canoes in some communities, and Makassan themes appear in Yolŋu art, song and ceremony. Contact was mostly peaceful but sometimes violent. South Australian licence fees from the 1880s and later border controls ended the trade; the last recorded fleet left in 1907.",
+   "alternatives": [
+    {
+     "label": "Earlier than the records",
+     "text": "Campbell Macknight's classic study puts the start of the industry around 1720 (first recorded voyage 1751). Regina Ganter notes a Sulawesi historian's date of about 1640, and rock-art images of praus dated in 2010 suggest contact in the mid-1600s or earlier. Some propose that contact with Austronesian voyagers began even earlier."
+    },
+    {
+     "label": "A fair exchange?",
+     "text": "Anthropologist John Bradley describes the relationship as a success of fair trade without racial hierarchy, in contrast to later colonial contact. Others note conflicts, and the possibility, unproven, that smallpox reached the north in the 1820s through Makassan contact."
+    },
+    {
+     "label": "Islam in the north",
+     "text": "Ganter and Peta Stephenson suggest that some Yolŋu ceremonies and stories creatively adapted Muslim references, and Stephenson speculates that the Makassans were the first to bring elements of Islam to Australia."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Makassan contact with Australia",
+     "url": "https://en.wikipedia.org/wiki/Makassan_contact_with_Australia",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Macassan_prau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Macassan_prau.jpg",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "Macassan_prau.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "ocean-voyagers",
+    "trade-networks",
+    "island-southeast-asia",
+    "who-got-there-first",
+    "aboriginal-australia"
+   ]
+  },
+  {
+   "id": "kondoa-rock-art",
+   "title": "Kondoa: Tanzania's painted rock shelters, a living tradition",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -8000,
+   "end": null,
+   "dateNote": "Undated; possibly thousands of years old; Kisese II deposits more than 40,000 years old; still used today",
+   "evidenceTypes": [
+    "archaeological",
+    "rock art",
+    "ethnographic"
+   ],
+   "mainstream": "In the Kondoa district of central Tanzania, between 150 and 450 rock shelters among granite boulders on the western edge of the Maasai steppe are decorated with paintings of elongated people, animals and hunting scenes. The area was declared a set of national monuments in 1937 and a UNESCO World Heritage Site in 2006. Older red paintings in a 'naturalistic tradition' are attributed to hunter-gatherers; they are often overlain by 'late white' paintings, many showing cattle, attributed to Bantu-speaking farmers, and red-and-white paintings attributed to Cushitic- and Nilotic-speaking herders. Except for recent paintings there is no direct dating. At the Kisese II shelter, deposits beneath painted walls go back more than 40,000 years. The shelters are still used: Sandawe people perform simbó healing ceremonies there and Maasai hold ritual feasts. Around 1970 Sandawe men were still making rock paintings, which the anthropologist ten Raa grouped as magical, casual or sacrificial (linked to rain-making and healing).",
+   "alternatives": [
+    {
+     "label": "Who painted them, and when",
+     "text": "The oldest red paintings are attributed to hunter-gatherers, the later white and red-and-white styles to farmers and herders who arrived later. Without direct dates, how old any of the paintings are remains an open question."
+    },
+    {
+     "label": "Using the present to read the past",
+     "text": "Researchers Bwasiri and Smith caution that Sandawe rain-making ceremonies are themselves of Bantu origin, so modern rituals may not explain what the ancient painters meant."
+    },
+    {
+     "label": "A living heritage",
+     "text": "The continuing use of the shelters by Sandawe and Maasai suggests cultural continuity between the different groups who have lived in the area, and shows that the paintings are not only relics of the past. South Africa's Nelson Mandela called Africa's rock art \"the common heritage of humanity\"."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kondoa Rock-Art Sites",
+     "url": "https://en.wikipedia.org/wiki/Kondoa_Rock-Art_Sites",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Kondoa_mchoro_mwambani_2012_Tamino.jpg/500px-Kondoa_mchoro_mwambani_2012_Tamino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kondoa_mchoro_mwambani_2012_Tamino.jpg",
+     "author": "D. Tamino Boehm, assent by email 9+10 June 2014, for license CC-Lizenz by-sa attribution",
+     "license": "CC BY-SA 4.0",
+     "title": "Kondoa_mchoro_mwambani_2012_Tamino.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "religion"
+   ],
+   "threads": [
+    "rain-and-drought",
+    "first-art",
+    "sacred-rocks-and-mountains"
+   ]
+  },
+  {
+   "id": "pulemelei-mound",
+   "title": "Pulemelei: the great stone mound of Savai'i, Samoa",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1100,
+   "end": 1800,
+   "dateNote": "Built c. 1100–1400 CE; modified 16th century; disused c. 1700–1800",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon"
+   ],
+   "mainstream": "The Pulemelei mound (Tia Seu) in the Letolo plantation in the Palauli district of Savai'i is the largest and oldest human-made structure in the Samoan Islands: a stepped platform of basalt stones about 65 by 60 m at the base and up to 12 m high, roughly oriented to the cardinal directions. A 1977–1978 survey by Gregory Jackmond recorded about 3,000 features around it, including platforms, walls, paths and earth ovens. Excavations in 2002–2004 by Helene Martinsson-Wallin and Paul Wallin of the Kon-Tiki Museum and Geoffrey Clark of the Australian National University found settlement layers beneath the mound about 2,000 and 900 years old, dated its first platform phase to between 1100 and 1400 CE, and found that sunken walkways were added in the 16th century. It went out of use around 1700–1800. Nearby ovens were used to cook ti (Cordyline) root, perhaps for ceremonies.",
+   "alternatives": [
+    {
+     "label": "Seat of rising chiefs",
+     "text": "The excavators interpret Pulemelei as a central place and ceremonial site linked to the growth of social ranking and chiefdoms in Samoa."
+    },
+    {
+     "label": "A Polynesian \"pyramid\"",
+     "text": "It is often described as a pyramid and compared with stepped monuments elsewhere in the world. The excavators instead place it in a local sequence of settlement on the same spot going back some 2,000 years."
+    },
+    {
+     "label": "A \"Dark Age\" rethought",
+     "text": "Samoan archaeology has spoken of a \"Dark Age\" (c. 700–1000 CE) with few known sites. The Pulemelei research found stronger evidence of human activity in the area in the later part of that period, leading into the building of the mound."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Pulemelei Mound",
+     "url": "https://en.wikipedia.org/wiki/Pulemelei_Mound",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Pulemelei_Mound_%281%29.jpg/500px-Pulemelei_Mound_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pulemelei_Mound_(1).jpg",
+     "author": "Виктор Пинчук",
+     "license": "CC BY-SA 4.0",
+     "title": "Pulemelei Mound (1).jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "giant-monuments",
+    "sacred-kingship",
+    "pacific-wayfinding"
+   ]
+  },
+  {
+   "id": "prince-philip-movement",
+   "title": "The Prince Philip movement: a royal consort as the son of a Tanna mountain spirit",
+   "lane": "myth",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1974,
+   "end": null,
+   "dateNote": "Belief formed probably 1950s–60s; royal visit 1974; Philip died 2021",
+   "statusNote": "The movement is real; its beliefs are myth",
+   "evidenceTypes": [
+    "ethnographic",
+    "press reports"
+   ],
+   "mainstream": "Around the villages of Yaohnanen and Yakel in southern Tanna, Vanuatu, some kastom (traditional) people believe that Prince Philip, Duke of Edinburgh (1921–2021), was the son of a mountain spirit who travelled to a distant land, married a powerful woman and would one day return. Seeing the respect that colonial officials showed to Queen Elizabeth II, they concluded that her husband was this figure. The belief probably formed in the 1950s or 1960s and was strengthened when the royal couple visited the New Hebrides (now Vanuatu) in 1974. When the British Resident Commissioner John Champion told Philip about it, he sent a signed photograph; the villagers sent a traditional pig-killing club (nal-nal), and he sent a photo of himself holding it. In 2007 five men from the movement visited Britain for a Channel 4 programme and met him privately. When he died in April 2021 the villages mourned; anthropologist Kirk Huffman suggested their veneration might pass to Charles, who had visited Vanuatu in 2018.",
+   "alternatives": [
+    {
+     "label": "A cargo cult?",
+     "text": "The movement is usually grouped with Tanna's John Frum movement as a \"cargo cult\", and some tellings make the spirit's son a brother of John Frum. The label is contested, since the belief centres on an ancestral story, not on the arrival of goods."
+    },
+    {
+     "label": "An old legend, a new identification",
+     "text": "On the villagers' own account the story of the mountain spirit's son is old, and only its identification with Philip is recent, drawn from what they saw of colonial respect for the Queen."
+    },
+    {
+     "label": "A story told through media",
+     "text": "Most outsiders know the movement through television (Channel 4's Meet the Natives, 2007; An Idiot Abroad, 2011; SBS Dateline, 2010), Matthew Baylis's book Man Belong Mrs Queen (2013) and podcasts, which select and frame what is shown."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Prince Philip movement",
+     "url": "https://en.wikipedia.org/wiki/Prince_Philip_movement",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Yaohnanen_Tribesmen_Show_Pictures_of_2007_Visit_with_Prince_Philip.jpg/500px-Yaohnanen_Tribesmen_Show_Pictures_of_2007_Visit_with_Prince_Philip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Yaohnanen_Tribesmen_Show_Pictures_of_2007_Visit_with_Prince_Philip.jpg",
+     "author": "Christopher Hogue Thompson",
+     "license": "CC BY-SA 3.0",
+     "title": "Yaohnanen Tribesmen Show Pictures of 2007 Visit with Prince Philip.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "returning-saviours",
+    "millenarian-movements",
+    "kings-who-became-gods"
+   ]
+  },
+  {
+   "id": "saimaluu-tash",
+   "title": "Saimaluu-Tash: 10,000 engraved stones high in Kyrgyzstan's mountains",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -2500,
+   "end": null,
+   "dateNote": "Mostly Bronze Age (c. 2500–900 BCE); recorded 1902",
+   "evidenceTypes": [
+    "rock art",
+    "archaeological"
+   ],
+   "mainstream": "Saimaluu-Tash ('patterned' or 'embroidered stones' in Kyrgyz) lies at about 3,200 m in two high valleys of the Fergana Range, south of Kazarman in Kyrgyzstan, reachable only in summer on foot or horseback. More than 10,000 stones in glacial moraines carry pecked images, perhaps as many as 98,000 pictures in all, cut through the dark desert varnish, mostly of animals, humans and symbols. Most are thought to date from the Bronze Age (roughly 2500–900 BCE), with fewer from the Iron Age and Middle Ages; reliable dating starts only with the Saka-Scythian 'animal style' of the 1st millennium BCE. One distinctive style shows animals and people with wasp waists made of two triangles. Russian surveyors heard of the 'painted stones' from a shepherd in 1902 and recorded the site. It has been on Kyrgyzstan's UNESCO tentative list since 2001 and lies within a nature park.",
+   "alternatives": [
+    {
+     "label": "A sacred mountain sanctuary",
+     "text": "Researchers interpret the galleries as a sacred display of offerings, tied to worship of mountains, nature, totems and the sun; a small lake at the site may have been used for rites. It is still regarded as sacred and healing by some Kyrgyz today."
+    },
+    {
+     "label": "A people in a style",
+     "text": "The \"bitriangular\" style may be the signature of a particular group in the prehistoric Fergana valley; this link is a hypothesis."
+    },
+    {
+     "label": "Dating debates",
+     "text": "Exact dating of the rock art is disputed: Bronze Age attributions rest on style, and only the Saka-Scythian images can be dated with some confidence. Some images may be much later than they look."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Saymaluu-Tash",
+     "url": "https://en.wikipedia.org/wiki/Saymaluu-Tash",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Saimaluu_Tash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Saimaluu_Tash.jpg",
+     "author": "Sraosha 9~enwiki at English Wikipedia",
+     "license": "Public domain",
+     "title": "Saimaluu_Tash.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "religion"
+   ],
+   "threads": [
+    "steppe-empires",
+    "first-art",
+    "sacred-rocks-and-mountains"
+   ]
+  },
+  {
+   "id": "darvaza-crater",
+   "title": "The Darvaza \"Door to Hell\": a gas crater burning in the Karakum Desert",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1971,
+   "end": null,
+   "dateNote": "Burning since 1971 by the usual account (possibly 1960s/1980s)",
+   "statusNote": "Crater and fire confirmed; origin story uncertain",
+   "evidenceTypes": [
+    "eyewitness and local accounts",
+    "satellite and infrared monitoring"
+   ],
+   "mainstream": "Near the village of Darvaza in the middle of Turkmenistan's Karakum Desert, about 260 km north of Ashgabat, a collapsed crater about 60–70 m wide and 30 m deep has been burning with hundreds of natural gas flames, by most accounts since 1971. Officially called the 'Shining of Karakum', it became the country's best-known tourist sight. The usual story is that Soviet engineers drilled into a gas pocket, the ground collapsed, and they set the gas alight expecting it to burn out in days, but records are missing, classified or inaccessible. In 2013 the Canadian explorer George Kourounis became the first person known to reach the bottom, collecting soil samples for microbial study. In 2010 and again in 2022 President Gurbanguly Berdimuhamedow called for the fire to be put out. From 2025 the authorities reported that new wells to capture methane had cut the fire about threefold, and infrared analyses suggest the flames have weakened sharply.",
+   "alternatives": [
+    {
+     "label": "The 1971 drilling story",
+     "text": "The most common account dates the collapse and the deliberate ignition to a Soviet exploration well in 1971."
+    },
+    {
+     "label": "An older crater",
+     "text": "Some Turkmen geologists say the crater collapsed in the 1960s and was only set alight in the 1980s. No published documents settle the question."
+    },
+    {
+     "label": "Gateway to the underworld",
+     "text": "Its nickname \"Gates of Hell\" has made it a fixture of travel writing and online myths. Its real interest is as a methane leak, which climate monitors and the Turkmen government want to reduce."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Darvaza gas crater",
+     "url": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Darvasa_gas_crater_panorama.jpg/500px-Darvasa_gas_crater_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Darvasa_gas_crater_panorama.jpg",
+     "author": "Tormod Sandtorv",
+     "license": "CC BY-SA 2.0",
+     "title": "Darvasa_gas_crater_panorama.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "lost-evidence",
+    "underground-worlds",
+    "myths-about-history"
+   ]
+  },
+  {
+   "id": "mes-aynak",
+   "title": "Mes Aynak: a Buddhist city above Afghanistan's largest copper deposit",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 400,
+   "end": null,
+   "dateNote": "Buddhist city c. 5th–9th century CE; mining lease 2007; mine road begun 2024",
+   "evidenceTypes": [
+    "archaeological",
+    "geological survey"
+   ],
+   "mainstream": "Mes Aynak ('little source of copper'), 40 km south-east of Kabul in Logar province, is a large Buddhist settlement covering about 40 hectares, with monasteries, stupas, houses, market areas and more than 400 Buddha statues. It flourished between the 5th and 7th centuries CE; coins of the Alchon Hun rulers Khingila and Mehama show their presence around 450–500. It declined from the 8th century and was abandoned about 200 years later. Remains of an earlier Bronze Age settlement, including an ancient copper smelter, lie beneath. Russian and Afghan geologists recorded the site in 1973–1974. In 2007 the China Metallurgical Group (MCC) won a 30-year lease for about US$3 billion to mine the copper, which made the site the focus of a large international rescue excavation, with dozens of archaeologists and hundreds of workers by 2013, filmed in the documentary Saving Mes Aynak (2014). After returning to power, the Taliban government pressed ahead with the mine, and work on its access road was inaugurated on 24 July 2024.",
+   "alternatives": [
+    {
+     "label": "Development first",
+     "text": "Afghan governments have presented the mine as a source of jobs and revenue worth tens of billions of dollars; on this view archaeology must be recorded quickly and give way."
+    },
+    {
+     "label": "Heritage first",
+     "text": "Archaeologists and campaigners argue that the site is a unique record of Buddhist Afghanistan and of ancient copper working, and that even the largest rescue excavation cannot record all of it before mining."
+    },
+    {
+     "label": "Contested meanings",
+     "text": "Excavators have been denounced by the Taliban for \"promoting Buddhism\", recalling the destruction of the Bamiyan Buddhas in 2001. Many local workers on the dig were there for wages and felt no particular connection to the Buddhist finds."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Mes Aynak",
+     "url": "https://en.wikipedia.org/wiki/Mes_Aynak",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mes_Aynak_Jerome_Starkey.jpg/500px-Mes_Aynak_Jerome_Starkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mes_Aynak_Jerome_Starkey.jpg",
+     "author": "Jerome Starkey",
+     "license": "CC BY-SA 2.0",
+     "title": "Mes_Aynak_Jerome_Starkey.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "lost-evidence",
+    "trade-networks",
+    "silk-road",
+    "repatriation-debates"
+   ]
+  },
+  {
+   "id": "lake-eacham-yidyam",
+   "title": "Lake Eacham (Yidyam): a crater lake and a Ngadjon-Jii story that may remember an eruption",
+   "lane": "myth",
+   "status": "hypothesis",
+   "priority": 3,
+   "start": -7100,
+   "end": null,
+   "dateNote": "Lake formed more than 9,130 years ago; story recorded in modern times",
+   "statusNote": "Eruption confirmed; that the story remembers it is a hypothesis",
+   "evidenceTypes": [
+    "geological",
+    "oral tradition"
+   ],
+   "mainstream": "Lake Eacham, called Yidyam or Wiinggina, is a crater lake on the Atherton Tableland in the Wet Tropics of Queensland. Geologists date its formation to more than 9,130 years ago, when rising magma heated groundwater and steam explosions blasted open a crater (a maar) that later filled with rainwater; the nearby Lake Barrine formed in a similar way over 17,300 years ago. The Ngadjon-Jii people tell how two uninitiated young men, disobeying their elders, speared a wallaby, hit a sacred flame tree and cut it down for grubs; the ground shook, the rainbow serpent Yamini grew angry, the sky turned orange, the earth swallowed the camp and the people drowned where the lake now lies.",
+   "alternatives": [
+    {
+     "label": "Memory of an eruption",
+     "text": "The story, in its local versions, is widely seen as an oral record of real volcanic events: shaking ground, red skies and land collapsing into water. If so, it would have been passed down for around 9,000 years or more, similar to claims made for Budj Bim in Victoria and for Aboriginal sea-level stories."
+    },
+    {
+     "label": "Teaching story",
+     "text": "A more sceptical view stresses the story's role as law: it warns against disobeying elders and damaging sacred trees. A match to geological events does not prove it was transmitted from eyewitnesses, since people could also have inferred a violent origin from the landscape."
+    },
+    {
+     "label": "How long can memory last?",
+     "text": "Proposals that oral traditions preserve events for 7,000–10,000 years or more remain debated among geologists, linguists and anthropologists; they are hard to test because the stories were written down only recently."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lake Eacham (Queensland)",
+     "url": "https://en.wikipedia.org/wiki/Lake_Eacham_(Queensland)",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Lake_Eacham_North_Queensland.jpg/500px-Lake_Eacham_North_Queensland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lake_Eacham_North_Queensland.jpg",
+     "author": "Auszen21",
+     "license": "CC BY-SA 4.0",
+     "title": "Lake Eacham North Queensland.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "catastrophes",
+    "science-cosmos"
+   ],
+   "threads": [
+    "stories-proven-true",
+    "deep-oral-memory",
+    "serpent-beings",
+    "volcanoes-and-memory",
+    "divine-punishment",
+    "aboriginal-australia"
+   ]
   }
  ]
 }
