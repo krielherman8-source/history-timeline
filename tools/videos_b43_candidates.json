@@ -1,0 +1,105 @@
+{
+ "crow-creek-massacre": [],
+ "moundville": [],
+ "maine-penny": [],
+ "white-buffalo-calf-woman": [],
+ "naylamp-sican": [],
+ "pachacamac": [],
+ "san-agustin-statues": [],
+ "huaca-prieta": [],
+ "cowboy-wash": [],
+ "new-fire-ceremony": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=s11eI6RmSvs",
+   "title": "The Teotihuacan Fire Ceremony | Native America | Sacred Stories | PBS",
+   "channel": "PBS"
+  }
+ ],
+ "goree-house-of-slaves": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=bsLkpztXI_k",
+   "title": "Obama visits Goree Island, a slavery site with disputed importance",
+   "channel": "CBS News"
+  }
+ ],
+ "kondoa-rock-art": [],
+ "darvaza-crater": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=cWUoAoeJb08",
+   "title": "How the Soviets accidentally discovered the 'Gates of Hell' - BBC REEL",
+   "channel": "BBC Global"
+  }
+ ],
+ "mes-aynak": [],
+ "prince-philip-movement": [],
+ "great-frost-1709": [],
+ "cock-lane-ghost": [],
+ "affair-of-the-necklace": [],
+ "dark-day-1780": [],
+ "montgolfier-first-flight": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=unOrdJtr7HU",
+   "title": "The Launch of the First Hot Air Balloon | The History of Science | BBC Earth Science",
+   "channel": "BBC Earth Science"
+  },
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=EsCEvJBOI_E",
+   "title": "The Forgotten Flight of 1783 | BBC Timestamp",
+   "channel": "BBC Timestamp"
+  }
+ ],
+ "hutton-siccar-point": [],
+ "hubble-deep-field-1995": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=WRHIGuoH6ic",
+   "title": "The deepest image of the Universe ever taken | Hubble: The Wonders of Space Revealed - BBC",
+   "channel": "BBC"
+  },
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=95Tc0Rk2cNg",
+   "title": "The 1995 Hubble photo that changed astronomy",
+   "channel": "Vox"
+  },
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=2_64uPLOvOA",
+   "title": "The image that changed our view of the Universe forever | BBC Global",
+   "channel": "BBC Global"
+  }
+ ],
+ "enceladus-plumes-2005": [],
+ "pluto-reclassified-2006": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=pTZMgoh663I",
+   "title": "Why Is Pluto Not A Planet?",
+   "channel": "SciShow Space"
+  }
+ ],
+ "mh370-2014": [],
+ "atacama-skeleton": [],
+ "ancient-apocalypse-2022": [],
+ "stonehenge-altar-stone": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=CQfrnkCJ-CI",
+   "title": "Scientists 'shocked' at new Stonehenge discovery | BBC News",
+   "channel": "BBC News"
+  }
+ ],
+ "k2-18b-dms": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=HjWwTw-zEIM",
+   "title": "Scientists find 'strongest evidence yet' of life on distant planet | BBC News",
+   "channel": "BBC News"
+  }
+ ]
+}

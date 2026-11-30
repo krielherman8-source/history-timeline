@@ -1,0 +1,50 @@
+{
+ "goree-house-of-slaves": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=bsLkpztXI_k",
+   "title": "Obama visits Goree Island, a slavery site with disputed importance",
+   "channel": "CBS News"
+  }
+ ],
+ "darvaza-crater": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=cWUoAoeJb08",
+   "title": "How the Soviets accidentally discovered the 'Gates of Hell' - BBC REEL",
+   "channel": "BBC Global"
+  }
+ ],
+ "hubble-deep-field-1995": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=95Tc0Rk2cNg",
+   "title": "The 1995 Hubble photo that changed astronomy",
+   "channel": "Vox"
+  }
+ ],
+ "pluto-reclassified-2006": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=pTZMgoh663I",
+   "title": "Why Is Pluto Not A Planet?",
+   "channel": "SciShow Space"
+  }
+ ],
+ "k2-18b-dms": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=HjWwTw-zEIM",
+   "title": "Scientists find 'strongest evidence yet' of life on distant planet | BBC News",
+   "channel": "BBC News"
+  }
+ ],
+ "montgolfier-first-flight": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=unOrdJtr7HU",
+   "title": "The Launch of the First Hot Air Balloon | The History of Science | BBC Earth Science",
+   "channel": "BBC Earth Science"
+  }
+ ]
+}
