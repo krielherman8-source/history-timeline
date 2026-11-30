@@ -96933,6 +96933,618 @@
     "internet-folklore",
     "spirit-possession"
    ]
+  },
+  {
+   "id": "crow-creek-massacre",
+   "title": "The Crow Creek massacre: nearly 500 villagers killed on the Missouri River",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1350,
+   "end": null,
+   "dateNote": "Mid-14th century CE",
+   "evidenceTypes": [
+    "archaeological",
+    "osteological"
+   ],
+   "mainstream": "Crow Creek (site 39BF11), near Chamberlain, South Dakota, is a fortified village on the Missouri River, now within the Crow Creek Indian Reservation. Siouan-speaking Middle Missouri people, ancestral to the Mandan, lived there after about 900 CE. Caddoan-speaking Central Plains people of the Initial Coalescent variant, related to the later Arikara, moved in around 1150 CE and built at least 55 earth lodges. In the mid-14th century, while the villagers were digging a new fortification ditch to replace an older dry moat, the village was attacked and its people killed. Excavations in the 1950s, and in 1978 by the University of South Dakota under Larry Zimmerman (with Thomas Emerson and osteologist P. Willey), recovered at least 486 individuals from the ditch, counted from right temporal bones. Most showed scalping and other mutilation: tongues removed, teeth broken, beheading, cut-off hands and feet. The bodies had lain exposed before being covered with clay. Many victims also had signs of chronic malnutrition and older healed wounds. The excavation went ahead with the tribal council's permission, on condition that the remains were reburied at the site.",
+   "alternatives": [
+    {
+     "label": "Competition in a drought",
+     "text": "Zimmerman and Bradley proposed that drought and crop failure set village against village, and that the attackers were probably other Initial Coalescent groups competing for farmland and resources. The malnutrition and older wounds suggest long-term stress, not a single bad year."
+    },
+    {
+     "label": "Who the attackers were",
+     "text": "No direct evidence identifies the attackers. There is no clear sign of conflict between the Initial Coalescent villagers and their Middle Missouri neighbours, whose cultures seem to have influenced each other gradually, so the identity of the attackers remains open."
+    },
+    {
+     "label": "Rethinking a \"peaceful\" past",
+     "text": "The site is often cited against romantic images of a peaceful pre-contact America, and alongside Talheim and Nataruk as evidence that large-scale massacres long predate states. Others caution against generalising from one catastrophic event."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Crow Creek massacre",
+     "url": "https://en.wikipedia.org/wiki/Crow_Creek_massacre",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Crow_Creek_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Crow_Creek_Site.jpg",
+     "author": "Vergil Noble, administrator for archaeological National Historic Landmarks in the Midwest Region",
+     "license": "Public domain",
+     "title": "Crow Creek Site.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "rain-and-drought",
+    "native-north-america",
+    "repatriation-debates",
+    "prehistoric-violence"
+   ]
+  },
+  {
+   "id": "moundville",
+   "title": "Moundville: the second great Mississippian capital, and the return of its dead",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1150,
+   "end": 1450,
+   "dateNote": "Occupied c. 1000–1450 CE; mounds built after c. 1200",
+   "evidenceTypes": [
+    "archaeological",
+    "ethnohistorical"
+   ],
+   "mainstream": "Moundville, on the Black Warrior River near Tuscaloosa, Alabama, is the second-largest classic Mississippian site in the United States after Cahokia. People lived there from about 1000 CE; around 1150 its leaders turned it into a regional centre, and after about 1200 they built 29 platform mounds around a rectangular plaza, enclosed on three sides by a bastioned wooden palisade. At its height some 1,000–3,000 people lived inside the walls, with perhaps 10,000 more in the valley, farming maize and importing copper, mica, galena and marine shell. From about 1300 it became mainly a political and religious centre with fewer residents, and in the 14th century people moved away and mound building stopped, though the dead were still brought back for burial. Clarence B. Moore dug there in 1906, looting followed, and in the 1930s the land became a park; Civilian Conservation Corps workers stabilised the mounds. Archaeologists trace the descendants of its people to the Muskogee (Creek), Choctaw and Chickasaw. In 2021 a federal NAGPRA review committee found the site culturally linked to seven Muskogean-speaking tribes, who had asked for the return of 5,982 human remains and funerary objects; in 2024 the remains and many associated artefacts were repatriated.",
+   "alternatives": [
+    {
+     "label": "A map of society",
+     "text": "A widely used interpretation reads the layout as a \"sociogram\": paired mounds of different sizes around the plaza standing for ranked clans. Christopher Peebles' study of the burials found that rich ornaments were buried with some children, suggesting inherited rank."
+    },
+    {
+     "label": "Why people left",
+     "text": "Why the town was depopulated is not known. Suggestions include a shift to a purely ceremonial centre, political change and the founding of new single-mound centres nearby."
+    },
+    {
+     "label": "The \"lost race\" myth",
+     "text": "In the 19th century, sites like Moundville were often attributed to a vanished non-Native race (see the Mound Builders myth). Archaeology and the 2024 repatriation to descendant nations reflect the now standard view that the builders were ancestors of living Native peoples."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Moundville Archaeological Site",
+     "url": "https://en.wikipedia.org/wiki/Moundville_Archaeological_Site",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Moundville_aerial_HRoe_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Moundville_aerial_HRoe_2020.jpg",
+     "author": "Herb Roe",
+     "license": "CC BY-SA 4.0",
+     "title": "Moundville_aerial_HRoe_2020.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "giant-monuments",
+    "sacred-kingship",
+    "outsider-builder-claims",
+    "native-north-america",
+    "repatriation-debates"
+   ]
+  },
+  {
+   "id": "maine-penny",
+   "title": "The Maine penny: a Norse coin in a Native American trading site",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1180,
+   "end": null,
+   "dateNote": "Coin minted 1065–1080; site occupied c. 1180–1235; found 1957",
+   "statusNote": "Coin genuine; how it got there disputed",
+   "evidenceTypes": [
+    "archaeological (single find)",
+    "numismatic"
+   ],
+   "mainstream": "The 'Maine penny' or Goddard coin is a Norwegian silver penny of King Olaf Kyrre, minted between 1065 and 1080 according to Kolbjørn Skaare of the University of Oslo. Amateur archaeologist Guy Mellgren said he found it on 18 August 1957 at the Goddard site at Naskeag Point, Brooklin, on Penobscot Bay, a large Native American settlement and trading site that produced about 30,000 artefacts. It was first misidentified as a 12th-century English penny and recognised as Norse in 1978. It had been pierced, probably to wear as a pendant. The site has been dated to about 1180–1235, when its inhabitants were ancestors of the Penobscot and when the Norse were living in Greenland. It is the only Norse object from the site, which also yielded a tool attributed to the Dorset culture of the far north.",
+   "alternatives": [
+    {
+     "label": "Traded south",
+     "text": "The Maine State Museum, which holds the coin, regards it as genuine and as most likely obtained by Native people further north, perhaps from Norse visitors to Newfoundland or Labrador, and passed south along trade networks."
+    },
+    {
+     "label": "Norse visitors to Maine",
+     "text": "Some writers take it as evidence that Norse sailors themselves reached the coast of Maine. There is no other Norse material at the site to support a visit."
+    },
+    {
+     "label": "A planted coin",
+     "text": "Such coins could be bought in 1957, and the find was poorly documented. The anthropologist Edmund Carpenter judged the case \"not proven\", and in 2006 the numismatist Robert Hoge of the American Numismatic Society wrote that it \"should probably be considered a hoax\". In 2017 the Norwegian numismatist Svein Gullbekk argued that it is a genuine find."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Maine penny",
+     "url": "https://en.wikipedia.org/wiki/Maine_penny",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Olav_Kyrre_mynt_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Olav_Kyrre_mynt_1.jpg",
+     "author": "Stenersen, L. B (1843-1921)",
+     "license": "Public domain",
+     "title": "Olav Kyrre mynt 1.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "anomalies"
+   ],
+   "threads": [
+    "trade-networks",
+    "out-of-place-artifacts",
+    "who-got-there-first",
+    "norse-worlds"
+   ]
+  },
+  {
+   "id": "white-buffalo-calf-woman",
+   "title": "White Buffalo Calf Woman: the Lakota bringer of the sacred pipe",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 950,
+   "end": null,
+   "dateNote": "Traditionally c. 10th century; white calf \"Miracle\" born 1994",
+   "evidenceTypes": [
+    "oral tradition",
+    "ethnography"
+   ],
+   "mainstream": "In Lakota tradition, Ptesáŋwiŋ, White Buffalo Calf Woman, appeared during a famine to two scouts sent out to look for game. One approached her with lust and was enveloped by a cloud, leaving only his bones; the other was told to prepare his camp for her arrival. She taught the people seven sacred rites, among them the purification lodge (inípi), the vision quest (haŋbléčheyapi) and the Sun Dance, and gave them the čhaŋnúŋpa, the sacred pipe, whose parts stand for the relationships between people, the natural world and the spirits. Tellings that follow the winter counts place her coming around the tenth century. She is said to have promised to return as a white buffalo calf, a blessing and a warning. When white bison calves were born in the 1990s, notably 'Miracle' near Janesville, Wisconsin, on 20 August 1994, they drew many visitors, and Lakota spiritual leaders such as Arvol Looking Horse, keeper of the sacred pipe, read the births as a call to restore balance with the earth.",
+   "alternatives": [
+    {
+     "label": "Sacred history",
+     "text": "For many Lakota the story is a true account of the origin of their central rites, and the pipe kept by the Looking Horse family is regarded as the one she brought."
+    },
+    {
+     "label": "Ethnographic record",
+     "text": "Versions were recorded from Lakota holy men in the late 19th and early 20th centuries (for example in James R. Walker's papers and Black Elk's accounts), and differ in details. Historians cannot date the events independently; the tenth-century date comes from traditional reckoning."
+    },
+    {
+     "label": "White animals as omens",
+     "text": "Biologically, white bison calves arise from rare genetic conditions such as leucism or albinism, or from cattle ancestry. Their religious significance for many Plains nations does not depend on that explanation, and both readings coexist."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: White Buffalo Calf Woman",
+     "url": "https://en.wikipedia.org/wiki/White_Buffalo_Calf_Woman",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: White buffalo",
+     "url": "https://en.wikipedia.org/wiki/White_buffalo",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Detail_from_%E2%80%9CApparition_of_the_Buffalo_Calf_Maiden%E2%80%9D_%281959%29_by_Frithjof_Schuon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Detail_from_%E2%80%9CApparition_of_the_Buffalo_Calf_Maiden%E2%80%9D_(1959)_by_Frithjof_Schuon.jpg",
+     "author": "Frithjof Schuon",
+     "license": "CC0",
+     "title": "Detail from “Apparition of the Buffalo Calf Maiden” (1959) by Frithjof Schuon.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "returning-saviours",
+    "civilising-teachers",
+    "native-north-america",
+    "prophecies"
+   ]
+  },
+  {
+   "id": "naylamp-sican",
+   "title": "Naylamp and the Sicán: a king from the sea, a cursed idol and a real gold-working civilisation",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 750,
+   "end": 1375,
+   "dateNote": "Sicán culture c. 750–1375 CE; legend recorded 1586",
+   "evidenceTypes": [
+    "oral tradition (recorded 1586)",
+    "archaeological"
+   ],
+   "mainstream": "The Spanish chronicler Miguel Cabello Valboa, in his Miscelánea Antártica (1586), recorded a legend from the Lambayeque coast of northern Peru. Naylamp (Ñaimlap) arrived by sea on a fleet of balsa rafts with his wife Ceterni, concubines and a court of officials, built a temple called Chot and installed a green stone idol, Yampallec, made in his image, from which the name Lambayeque is said to come. When he died his followers said he had grown wings and flown away. Twelve rulers of his line followed, until the last, Fempellec, tried to move the idol. A demon in the form of a beautiful woman seduced him; thirty days of rain were followed by drought and famine, and the priests tied him up and threw him into the sea. Soon afterwards the Chimú of Chan Chan conquered the valley. Archaeologically the region was home to the Sicán (Lambayeque) culture, about 750–1375 CE, studied by Izumi Shimada. Its Middle Sicán capital at Batán Grande produced huge quantities of gold, silver and arsenical copper, including the famous gold tumi knives and masks with winged eyes. After a long drought around 1020, the temples of Sicán were burned and abandoned between 1050 and 1100, El Niño floods followed, and a new capital was built at Túcume before the Chimú conquest around 1375.",
+   "alternatives": [
+    {
+     "label": "Memory of real events",
+     "text": "Many archaeologists see echoes of real events: a dynasty founded by newcomers, the end of a dynasty amid catastrophic El Niño rains and famine, and the Chimú conquest. Ancient DNA from elite tombs at Batán Grande suggests a mixed elite, which some read as consistent with founders from elsewhere."
+    },
+    {
+     "label": "Naylamp in the art",
+     "text": "The winged figure with almond-shaped eyes on Sicán gold is often identified as Naylamp; Shimada calls it the \"Sicán Deity\" and does not equate it with the legendary king."
+    },
+    {
+     "label": "Distant origins",
+     "text": "In the early 20th century Max Uhle suggested Naylamp was a Maya from Mesoamerica; Julio C. Tello countered that Andean civilisation was older than the Maya, and Cabello Valboa's text says Naylamp came from the south. Some modern alternative writers cite the story as a \"civiliser from the sea\" legend comparable to Quetzalcoatl or Viracocha; this is a speculative comparison."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sican culture",
+     "url": "https://en.wikipedia.org/wiki/Sican_culture",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia (Spanish): Naimlap",
+     "url": "https://es.wikipedia.org/wiki/Naylamp",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Grantocadolambayeque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Grantocadolambayeque.jpg",
+     "author": "Sican123",
+     "license": "CC BY-SA 4.0",
+     "title": "Grantocadolambayeque.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "ocean-voyagers",
+    "civilisation-collapses",
+    "sacred-kingship",
+    "rain-and-drought",
+    "divine-punishment",
+    "civilising-teachers",
+    "founding-ancestors",
+    "andean-empires"
+   ]
+  },
+  {
+   "id": "pachacamac",
+   "title": "Pachacamac: the oracle of the Earth-Maker, plundered by Hernando Pizarro",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 200,
+   "end": 1533,
+   "dateNote": "c. 200 CE – 1533; Inca rule from c. 1470",
+   "evidenceTypes": [
+    "archaeological",
+    "textual (Spanish chronicles)",
+    "radiocarbon"
+   ],
+   "mainstream": "Pachacamac, 40 km south-east of Lima in the Lurín valley, was a pilgrimage centre for about 1,300 years, from around 200 CE until the Spanish conquest, named after Pacha Kamaq, the 'Earth-Maker' creator god of the coast. Its oracle was consulted from far away. The Ychsma (Ichma) polity ruled the site before the Inca took it over around 1470; the Inca added Pacha Kamaq to their pantheon, below Viracocha, built a Temple of the Sun and a house for the chosen women (mamakuna), and let the oracle's priests continue. After the capture of Atahualpa at Cajamarca, Francisco Pizarro sent his brother Hernando to collect the shrine's gold; Hernando left on 5 January 1533, entered the sanctuary and desecrated it, returning on 14 April. According to Pedro Cieza de León the priests had already removed large amounts of gold, which has never been found. In 1938 a carved wooden idol 2.34 m tall was found in the Painted Temple; radiocarbon dating places it about 760–876 CE, in the time of the Wari, and it was once painted with cinnabar. Excavations led by Peter Eeckhout have found Ychsma palaces and cemeteries, and DNA from feathers in elite tombs shows that live Amazonian macaws and parrots were brought across the Andes.",
+   "alternatives": [
+    {
+     "label": "Pilgrim embassies or palaces",
+     "text": "For decades the pyramids with ramps were seen as \"embassies\" where delegations from distant communities stayed while consulting the oracle. Eeckhout argues that they were palaces of Ychsma rulers."
+    },
+    {
+     "label": "The idol that survived?",
+     "text": "The wooden idol found in 1938 is commonly associated with the oracle that Hernando Pizarro is said to have destroyed; whether it is the very image he saw cannot be proven. It is now in the site museum."
+    },
+    {
+     "label": "The hidden gold",
+     "text": "Cieza wrote that the priests hid the gold before the Spaniards arrived. It has never been found, and it has joined the many stories of lost Inca treasure."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Pachacamac",
+     "url": "https://en.wikipedia.org/wiki/Pachacamac",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/%C3%8Ddolo_del_santuario_de_Pachacamac.jpg/500px-%C3%8Ddolo_del_santuario_de_Pachacamac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:%C3%8Ddolo_del_santuario_de_Pachacamac.jpg",
+     "author": "Mayumitorres",
+     "license": "CC BY-SA 4.0",
+     "title": "Ídolo del santuario de Pachacamac.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "lost-treasures",
+    "trade-networks",
+    "andean-empires"
+   ]
+  },
+  {
+   "id": "san-agustin-statues",
+   "title": "San Agustín: the largest group of megalithic statues in South America",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1,
+   "end": 900,
+   "dateNote": "Main statue period roughly 1–400 CE (uncertain); described 1756",
+   "evidenceTypes": [
+    "archaeological"
+   ],
+   "mainstream": "Near San Agustín in the upper Magdalena valley of Huila, Colombia, more than 600 carved stone figures and many burial mounds and stone-lined tombs are spread over some 300 km² on either side of the river canyon. The statues show humans and animals such as jaguars, crocodiles, bats, snakes, frogs and birds, and were once painted in yellow, red, black and white; the tallest, at Alto de los Ídolos in Isnos, is about 7 m high. They are generally thought to be funerary sculptures guarding tombs; UNESCO dates the culture that made them to the 1st–8th centuries CE, and many statues are placed in the first centuries CE, though dating is uncertain. Statues of solar (male) and lunar (female) deities are also identified. They were first described by the Spanish friar Juan de Santa Gertrudis, who passed through in 1756. The park became a UNESCO World Heritage Site in 1995 and is often called the world's largest necropolis.",
+   "alternatives": [
+    {
+     "label": "Guardians of the dead",
+     "text": "The usual interpretation links the figures to a funerary cult: statues stood at tombs and burial mounds, with fiercer figures such as snakes, frogs and birds placed to guard the dead in the afterlife."
+    },
+    {
+     "label": "An unknown people",
+     "text": "Because much of the area is unexcavated and the makers left no writing, popular accounts often call them a \"mysterious\" vanished people. Archaeologists stress that this reflects gaps in research, and that the culture developed over centuries within the Andean region."
+    },
+    {
+     "label": "Statues abroad",
+     "text": "In 1913 the German ethnologist Konrad Theodor Preuss excavated in the area for Berlin's Ethnological Museum and took 21 smaller sculptures to Germany. In 2022 Colombia announced it would seek their return, joining wider debates about repatriation."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: San Agustín Archaeological Park",
+     "url": "https://en.wikipedia.org/wiki/San_Agust%C3%ADn_Archaeological_Park",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "San Agustín Archaeological Park (UNESCO World Heritage List)",
+     "url": "https://whc.unesco.org/en/list/744",
+     "type": "official"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Parque_Arqueol%C3%B3gico_de_San_Agust%C3%ADn-Mesita_A_06.jpg/500px-Parque_Arqueol%C3%B3gico_de_San_Agust%C3%ADn-Mesita_A_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Parque_Arqueol%C3%B3gico_de_San_Agust%C3%ADn-Mesita_A_06.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "title": "Parque_Arqueológico_de_San_Agustín-Mesita_A_06.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "religion"
+   ],
+   "threads": [
+    "giant-monuments",
+    "hidden-tombs",
+    "repatriation-debates"
+   ]
+  },
+  {
+   "id": "huaca-prieta",
+   "title": "Huaca Prieta: a Peruvian mound with 15,000 years of human traces and the oldest indigo",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -12500,
+   "end": null,
+   "dateNote": "Earliest traces c. 15,000–14,500 years ago; indigo cotton c. 6,000 years old",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon",
+    "chemical (dye analysis)"
+   ],
+   "mainstream": "Huaca Prieta, in the Chicama valley north of Trujillo on Peru's coast, is a large mound of ash, stones, shell, plant remains and textiles, part of the El Brujo complex. Junius Bird excavated it in 1946–1947 and found twined cotton textiles with designs of humans, condors, snakes and crabs, and simple stone tools but no projectile points. New excavations by Tom Dillehay and colleagues (2007–2013) traced intermittent visits back to about 15,000–14,500 years ago; in 2017 they reported more than a million simple unifacial stone tools and debris from the earliest levels, but no bifacial points, harpoons or fishhooks, suggesting foragers who gathered, trapped and clubbed food along the shore. The site has also produced very early maize cobs and stalks and early avocado remains. In 2016 Jeffrey Splitstoser and colleagues identified indigotin, an indigo dye, in cotton fabric about 6,000 years old from the site, the oldest known use of indigo dye.",
+   "alternatives": [
+    {
+     "label": "Coastal pioneers",
+     "text": "The early dates support the view that people were on the Pacific coast of South America around the time of Monte Verde in Chile, well before Clovis. The researchers see a coastal adaptation, but how people reached the site is debated."
+    },
+    {
+     "label": "Simple tools, complex lives",
+     "text": "Dillehay's team argues that the absence of points does not mean a simple society: people combined many food sources and later built the mound as a ceremonial place. As with all very early sites, the dating of the deepest levels remains open to further testing."
+    },
+    {
+     "label": "Disputed firsts",
+     "text": "Claims of \"earliest\" maize, avocado and indigo depend on what has been found and dated so far, and may change with new finds elsewhere."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Huaca Prieta",
+     "url": "https://en.wikipedia.org/wiki/Huaca_Prieta",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Simple technologies and diverse food strategies of the Late Pleistocene and Early Holocene at Huaca Prieta, Coastal Peru",
+     "authors": "Dillehay, T. et al.",
+     "year": 2017,
+     "doi": "10.1126/sciadv.1602778",
+     "type": "paper"
+    },
+    {
+     "title": "Early pre-Hispanic use of indigo blue in Peru",
+     "authors": "Splitstoser, J. et al.",
+     "year": 2016,
+     "doi": "10.1126/sciadv.1501623",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Huaca_Prieta-1.jpg/500px-Huaca_Prieta-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Huaca_Prieta-1.jpg",
+     "author": "AlisonRuthHughes",
+     "license": "CC BY-SA 4.0",
+     "title": "Huaca Prieta-1.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "first-americans",
+    "andean-empires",
+    "origins-of-farming"
+   ]
+  },
+  {
+   "id": "cowboy-wash",
+   "title": "Cowboy Wash: the Ancestral Puebloan cannibalism debate",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1150,
+   "end": 1175,
+   "dateNote": "c. 1150–1175 CE; excavated 1993; myoglobin study 2000",
+   "statusNote": "Processed bones confirmed; cannibalism disputed",
+   "evidenceTypes": [
+    "archaeological",
+    "osteological",
+    "biochemical"
+   ],
+   "mainstream": "Cowboy Wash is a group of nine small Ancestral Puebloan sites on the south slopes of Ute Mountain near Towaoc, Colorado, about 15 miles west of Mesa Verde, excavated in 1993 under Brian Billman for the Ute Mountain Ute Tribe on whose land it lies. At one pit-house site (5MT10010), dated about 1150–1175 CE, five people had been buried normally, but the remains of seven others showed cut marks from defleshing, broken long bones as if for marrow, and burning. The site appeared to have been abandoned suddenly, with belongings left behind. In 2000 Richard Marlar and colleagues reported in Nature that a human coprolite (preserved faeces) from the site contained human myoglobin, a muscle protein, which they also detected on a cooking pot; it was absent from 20 control coprolites. The bones were reburied after study.",
+   "alternatives": [
+    {
+     "label": "Cannibalism under stress",
+     "text": "Billman and others interpret the evidence as cannibalism linked to severe drought and the breakdown of the Chacoan system in the mid-1100s, perhaps during violent raids. Christy and Jacqueline Turner's book Man Corn (1999) argued for many such cases in the Southwest."
+    },
+    {
+     "label": "Outsiders, rituals or witch executions",
+     "text": "Some suggest the perpetrators were outsiders rather than local Puebloans; others propose that the processed bones reflect execution of suspected witches or mortuary rituals, which would not necessarily involve eating."
+    },
+    {
+     "label": "Methodological and community objections",
+     "text": "Critics questioned the myoglobin test and suggested the coprolite might not be human. Native American groups, including the Ute, have objected to the cannibalism label as stigmatising, and point to oral traditions of peaceful relations."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Cowboy Wash",
+     "url": "https://en.wikipedia.org/wiki/Cowboy_Wash",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Biochemical evidence of cannibalism at a prehistoric Puebloan site in southwestern Colorado",
+     "authors": "Marlar, R. et al.",
+     "year": 2000,
+     "doi": "10.1038/35024064",
+     "type": "paper"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "civilisation-collapses",
+    "rain-and-drought",
+    "native-north-america",
+    "prehistoric-violence",
+    "cannibalism-real-and-imagined"
+   ]
+  },
+  {
+   "id": "new-fire-ceremony",
+   "title": "The New Fire: the Aztec ceremony that restarted the world every 52 years",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1507,
+   "end": null,
+   "dateNote": "Every 52 years; last pre-conquest ceremony 1507",
+   "evidenceTypes": [
+    "textual (codices and colonial chronicles)",
+    "archaeological",
+    "astronomical"
+   ],
+   "mainstream": "In central Mexico the 260-day ritual calendar and the 365-day year returned to the same combination every 52 years (18,980 days). At the end of each cycle, the 'binding of the years' (xiuhmolpilli), the Aztecs feared the sun might not rise again and that the star demons called tzitzimime would descend to devour the earth. During the final days people fasted and kept silent, put out all fires and threw away hearth stones, cooking vessels and images. At night priests dressed as gods walked from Tenochtitlan to the summit of Huixachtecatl, now Cerro de la Estrella in Iztapalapa. According to Sahagún's sources, they watched for the Pleiades (tianquiztli, 'the marketplace') to cross the zenith at midnight; then a fire was drilled on the chest of a sacrificed captive, his heart was given to the flames, and the new fire was carried to temples and homes, while people cut their ears and offered blood. The ceremony was much older than the Aztecs and was widespread in Postclassic central Mexico. Mexica ceremonies are usually dated to 1351, 1403, 1455 and 1507; the 1507 ceremony, under Moctezuma II, was the last before the Spanish conquest. Archaeologists have excavated the remains of its temple on the hill.",
+   "alternatives": [
+    {
+     "label": "Cosmic renewal",
+     "text": "The mainstream reading sees the ceremony as a renewal of time and of the political order, tied to Aztec ideas of successive \"Suns\" or world ages, each ending in destruction."
+    },
+    {
+     "label": "Which stars?",
+     "text": "Scholars disagree on which constellation was the \"fire drill\" (mamalhuaztli): sources and modern scholars point variously to stars near the Pleiades, to Taurus or to Orion's belt, and to how the date related to the sun's nadir passage in November."
+    },
+    {
+     "label": "A politicised rite",
+     "text": "Archaeologist Miguel Pérez Negrete argues that the Mexica moved the ceremony's date to the year 2 Reed, linked to their patron god Huitzilopochtli, and that only the 1507 ceremony used the new temple on the hill, showing imperial control over a shared tradition."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: New Fire ceremony",
+     "url": "https://en.wikipedia.org/wiki/New_Fire_ceremony",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Aztec New Fire Ceremony (World History Encyclopedia)",
+     "url": "https://www.worldhistory.org/article/866/the-aztec-new-fire-ceremony/",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Aztec mamalhuaztli or fire drill (Mexicolore)",
+     "url": "https://www.mexicolore.co.uk/aztecs/artefacts/fire-drill",
+     "type": "educational"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Codex_Borbonicus_%28p._34%29.jpg/500px-Codex_Borbonicus_%28p._34%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Codex_Borbonicus_(p._34).jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Codex Borbonicus (p. 34).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion",
+    "science-cosmos"
+   ],
+   "threads": [
+    "world-ages-and-resets",
+    "ancient-astronomy",
+    "human-sacrifice",
+    "central-america",
+    "star-lore",
+    "doomsday-dates"
+   ]
   }
  ]
 }
