@@ -98712,6 +98712,630 @@
     "deep-time-earth",
     "dating-the-past"
    ]
+  },
+  {
+   "id": "hubble-deep-field-1995",
+   "title": "The Hubble Deep Field (1995): about 3,000 galaxies in a speck of sky",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1995,
+   "end": null,
+   "dateNote": "Observed 18-28 Dec 1995; released Jan 1996",
+   "evidenceTypes": [
+    "astronomical observation"
+   ],
+   "mainstream": "Between 18 and 28 December 1995 the Hubble Space Telescope took 342 exposures of one tiny patch of sky in Ursa Major – about 2.6 arcminutes across, roughly a 24-millionth of the whole sky, the size of a tennis ball seen from 100 metres. The project used the director's discretionary time of Robert Williams, then head of the Space Telescope Science Institute, and a 'typical' field at high galactic latitude was chosen deliberately, away from bright stars and the dust of the Milky Way. The images, released in January 1996, showed about 3,000 objects, almost all of them galaxies, many very faint and very distant. A similar field in the southern sky (HDF-South, 1998) looked much the same, and deeper successors followed: the Hubble Ultra-Deep Field (2004) and the eXtreme Deep Field (2012).",
+   "alternatives": [
+    {
+     "label": "Mainstream reading",
+     "text": "Astronomers treat the HDF as a landmark in the study of the early universe: it revealed large numbers of high-redshift galaxies and a higher share of disturbed and irregular galaxies than nearby, consistent with collisions and mergers being more common when the universe was younger and smaller."
+    },
+    {
+     "label": "A typical patch?",
+     "text": "Because the northern and southern deep fields look so alike, they were taken to support the cosmological principle – that on the largest scales the universe is uniform and Earth occupies no special place. That principle is a working assumption of modern cosmology, and its limits are still tested by newer surveys."
+    },
+    {
+     "label": "Open questions",
+     "text": "How the earliest galaxies formed and grew remains an active research field; the most distant objects are not visible in Hubble's images at all and needed longer-wavelength observations, and one of the first observations planned for the James Webb Space Telescope was an infrared image of the Ultra-Deep Field."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Hubble Deep Field",
+     "url": "https://en.wikipedia.org/wiki/Hubble_Deep_Field",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Hubble Deep Field: Observations, Data Reduction, and Galaxy Photometry",
+     "authors": "Williams, R. et al.",
+     "year": 1996,
+     "doi": "10.1086/118105",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Hubble Ultra-Deep Field",
+     "url": "https://en.wikipedia.org/wiki/Hubble_Ultra-Deep_Field",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/HubbleDeepField.800px.jpg/500px-HubbleDeepField.800px.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:HubbleDeepField.800px.jpg",
+     "author": "Robert Williams (NASA, ESA, STScI)",
+     "license": "Public domain",
+     "title": "HubbleDeepField.800px.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding"
+   ]
+  },
+  {
+   "id": "enceladus-plumes-2005",
+   "title": "Enceladus (2005): Cassini finds water jets from a hidden ocean",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 2005,
+   "end": null,
+   "dateNote": "Plumes imaged 2005; global ocean inferred from later Cassini data",
+   "evidenceTypes": [
+    "spacecraft observation",
+    "chemical analysis"
+   ],
+   "mainstream": "Enceladus, a small icy moon of Saturn discovered by William Herschel in 1789, was barely known until the Voyager flybys of 1980-81. In 2005 the Cassini spacecraft began close flybys and found that the moon's south pole is active: in November 2005 it imaged geyser-like jets of ice particles rising from long fractures nicknamed 'tiger stripes', moving about 250 kg of water vapour a second into space and feeding Saturn's E ring. Later flybys flew through the plumes and found salts, simple organic compounds and molecular hydrogen, and gravity and 'wobble' measurements pointed to a global ocean of liquid water beneath an ice shell tens of kilometres thick.",
+   "alternatives": [
+    {
+     "label": "Mainstream view",
+     "text": "The plumes are accepted as evidence of a salty subsurface ocean in contact with a rocky core, with signs of hydrothermal activity. This makes Enceladus one of the main targets in the search for habitable environments beyond Earth."
+    },
+    {
+     "label": "Life or chemistry?",
+     "text": "Some researchers suggest that the hydrogen and methane in the plumes could be produced by microbes like those at Earth's hydrothermal vents; others stress that non-biological processes such as serpentinisation of rock can produce the same chemistry. No direct sign of life has been found."
+    },
+    {
+     "label": "Next steps",
+     "text": "A 2025 paper reported further organic molecules in Cassini dust data. Researchers stress that a potentially habitable ocean is not the same thing as an inhabited one."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Enceladus",
+     "url": "https://en.wikipedia.org/wiki/Enceladus",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Cassini Observes the Active South Pole of Enceladus",
+     "authors": "Porco, C. et al.",
+     "year": 2006,
+     "doi": "10.1126/science.1123013",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Cassini–Huygens",
+     "url": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Enceladus_geysers_June_2009.jpg/500px-Enceladus_geysers_June_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Enceladus_geysers_June_2009.jpg",
+     "author": "NASA/JPL/SSI",
+     "license": "Public domain",
+     "title": "Enceladus geysers June 2009.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "aliens-ufo"
+   ],
+   "threads": [
+    "life-beyond-earth"
+   ]
+  },
+  {
+   "id": "pluto-reclassified-2006",
+   "title": "Pluto loses planet status (2006) - and New Horizons visits (2015)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 2006,
+   "end": null,
+   "dateNote": "IAU vote 24 Aug 2006; New Horizons flyby 14 Jul 2015",
+   "evidenceTypes": [
+    "scientific classification",
+    "spacecraft observation"
+   ],
+   "mainstream": "From its discovery by Clyde Tombaugh at Lowell Observatory in 1930, Pluto was counted as the ninth planet. From the 1990s, astronomers found more and more Kuiper Belt objects beyond Neptune, and the discovery of Eris – comparable to Pluto – forced a choice. On 24 August 2006, at its 26th General Assembly, the International Astronomical Union adopted a definition: a planet orbits the Sun, is massive enough to be nearly round, and has 'cleared the neighbourhood' around its orbit. Pluto fails the third test and became a 'dwarf planet', leaving eight planets. Public reaction was mixed: the New Mexico House of Representatives declared that Pluto would always be a planet in New Mexican skies. On 14 July 2015 NASA's New Horizons made the first flyby of Pluto, revealing nitrogen-ice plains and the bright 'heart' of Tombaugh Regio.",
+   "alternatives": [
+    {
+     "label": "IAU definition",
+     "text": "Supporters, including Eris's discoverer Mike Brown, argue that a growing list of similar objects made a clear dividing line necessary, and that Pluto belongs with the Kuiper Belt bodies."
+    },
+    {
+     "label": "Planetary scientists object",
+     "text": "Many planetary scientists still reject the definition. Alan Stern, principal investigator of New Horizons, derided the decision and noted that fewer than five per cent of astronomers voted. Marc Buie of Lowell Observatory petitioned against it. Critics say \"clearing the neighbourhood\" depends on location: an Earth-sized body far out could fail it."
+    },
+    {
+     "label": "A cultural word",
+     "text": "Brown himself questioned whether a scientific definition was needed at all, comparing \"planet\" to \"continent\" – a cultural category rather than a physical one."
+    }
+   ],
+   "changed": "1930: discovered and called the ninth planet. 1990s-2005: Kuiper Belt objects and Eris found. 2006: IAU reclassifies Pluto as a dwarf planet. 2015: New Horizons flyby; debate continues.",
+   "sources": [
+    {
+     "title": "Wikipedia: IAU definition of planet",
+     "url": "https://en.wikipedia.org/wiki/IAU_definition_of_planet",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Pluto",
+     "url": "https://en.wikipedia.org/wiki/Pluto",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: New Horizons",
+     "url": "https://en.wikipedia.org/wiki/New_Horizons",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Pluto_in_True_Color_-_High-Res.png/500px-Pluto_in_True_Color_-_High-Res.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png",
+     "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+     "license": "Public domain",
+     "title": "Pluto_in_True_Color_-_High-Res.png"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "phantom-planets"
+   ]
+  },
+  {
+   "id": "mh370-2014",
+   "title": "Malaysia Airlines Flight 370 (2014): the airliner that vanished",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 1,
+   "start": 2014,
+   "end": null,
+   "statusNote": "Loss confirmed; cause and wreck location unknown",
+   "evidenceTypes": [
+    "satellite data",
+    "wreckage",
+    "official reports"
+   ],
+   "mainstream": "On 8 March 2014 a Boeing 777 flying from Kuala Lumpur to Beijing with 227 passengers and 12 crew disappeared from air-traffic radar about 38 minutes after take-off; the last radio call was 'Good night Malaysian Three Seven Zero'. Malaysian military radar tracked it turning back west across the peninsula for about another hour. Automated 'handshakes' with an Inmarsat satellite then indicated that it flew for hours more and ended far south in the Indian Ocean. A three-year underwater search over 120,000 km² was suspended in January 2017. A wing flaperon washed up on Réunion in July 2015 and other debris on western Indian Ocean shores was confirmed or judged likely to come from the plane. Ocean Infinity searched on a 'no find, no fee' basis in 2018 and again in 2025-26 without success; in June 2026 Malaysia extended the agreement to June 2027.",
+   "alternatives": [
+    {
+     "label": "What is established",
+     "text": "Investigators agree the aircraft was diverted manually and came down in the southern Indian Ocean, and that everyone aboard died. Who diverted it, and why, has not been determined."
+    },
+    {
+     "label": "Unresponsive crew",
+     "text": "The Australian Transport Safety Bureau concluded that an unresponsive crew or hypoxia event \"best fit the available evidence\" for the long final flight, and said it was not under control at the end. Investigators have not reached a consensus on this."
+    },
+    {
+     "label": "Deliberate act",
+     "text": "Some analysts, including retired engineers and pilots, argue for a deliberate act by someone on board, including the captain; supporters point to a route closely matching the projected flight that the FBI recovered from his home flight simulator, while a Malaysian government spokesman said \"nothing sinister\" had been found on it. Hijacking and cargo theories were also investigated. Many further theories circulated in the media; none has been confirmed by evidence."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Malaysia Airlines Flight 370",
+     "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_370",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Malaysia Airlines Flight 370 disappearance theories",
+     "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_370_disappearance_theories",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/MAS_plane.jpg/500px-MAS_plane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:MAS_plane.jpg",
+     "author": "The original uploader was Ohconfucius at English Wikipedia.",
+     "license": "CC BY-SA 2.0",
+     "title": "MAS_plane.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "anomalies",
+    "history"
+   ],
+   "threads": [
+    "disappearances",
+    "sea-mysteries",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "starchild-skull",
+   "title": "The Starchild skull: alien hybrid or a sick child?",
+   "lane": "myth",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1999,
+   "end": null,
+   "dateNote": "Obtained by Pye Feb 1999; said to have been found c. 1930",
+   "evidenceTypes": [
+    "osteological",
+    "genetic",
+    "claim/testimony"
+   ],
+   "mainstream": "In February 1999 the paranormal author Lloyd Pye obtained a malformed child's skull from a couple in El Paso, Texas, who said it had been found around 1930 in a mine tunnel about 100 miles (160 km) south-west of Chihuahua, Mexico, alongside a normal adult skeleton. Pye promoted it as the hybrid offspring of an extraterrestrial and a human woman. The skull is unusually large inside (about 1,600 cm³), with shallow oval eye sockets, no frontal sinuses and a flattened back. Dental evidence puts the child at 4.5 to 5 years old. DNA testing in 1999 found ordinary human X and Y chromosomes, and a 2003 test found Native American mitochondrial haplogroup C – different from the adult woman found with it (haplogroup A).",
+   "alternatives": [
+    {
+     "label": "Medical explanation",
+     "text": "The neurologist Steven Novella says the skull shows every feature of a child who died of congenital hydrocephalus, with fluid pressure deforming the cranium. He calls the X and Y chromosome results conclusive evidence that the child was male and human, with two human parents."
+    },
+    {
+     "label": "Pye's claim",
+     "text": "Pye argued that the skull's unusual size and features pointed to an alien-human hybrid; his supporters see it as an anomaly that mainstream science dismissed too quickly."
+    },
+    {
+     "label": "Wider point",
+     "text": "The paranormal investigator Benjamin Radford argues that anything not immediately explainable is often presented as a baffling mystery, and that such speculation can overshadow the real human story of the remains."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Starchild skull",
+     "url": "https://en.wikipedia.org/wiki/Starchild_skull",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Lloyd Pye",
+     "url": "https://en.wikipedia.org/wiki/Lloyd_Pye",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "aliens-ufo",
+    "hoaxes",
+    "anomalies"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "out-of-place-artifacts",
+    "fringe-theories"
+   ]
+  },
+  {
+   "id": "atacama-skeleton",
+   "title": "The Atacama skeleton (\"Ata\"): a 15 cm \"alien\" that was a human fetus",
+   "lane": "myth",
+   "status": "debunked",
+   "priority": 2,
+   "start": 2003,
+   "end": null,
+   "dateNote": "Found 2003; genome study 2018",
+   "evidenceTypes": [
+    "genetic",
+    "osteological",
+    "claim/testimony"
+   ],
+   "mainstream": "In 2003 a tiny mummified skeleton, about 15 cm long with an elongated skull and only 10 ribs (adult humans have 12), was found by Oscar Muñoz near the abandoned nitrate town of La Noria in Chile's Atacama Desert. It was sold on and ended up with a private collector in Spain, Ramón Navia-Osorio. In 2013 the documentary Sirius, produced by the UFO researcher Steven Greer, presented 'Ata' as a possible extraterrestrial. The Stanford geneticist Garry Nolan, contacted by the filmmakers, found it human, and in March 2018 his team published whole-genome sequencing identifying a premature human fetus, with a mitochondrial lineage (haplogroup B2) and unusual mutations in genes linked to skeletal development. The remains have been dated to as recently as the late 1970s.",
+   "alternatives": [
+    {
+     "label": "Human, with mutations",
+     "text": "Nolan's team (Bhattacharya et al., 2018) concluded the remains were those of a premature human fetus and proposed rare mutations to explain features such as apparent advanced bone age."
+    },
+    {
+     "label": "Human, without the anomalies",
+     "text": "In September 2018 the bioarchaeologist Siân Halcrow and an international team agreed the remains are human but published a critical evaluation challenging the claimed skeletal abnormalities and the interpretation of the genetic findings. Researchers also raised ethical concerns about how the remains were removed, sold and studied."
+    },
+    {
+     "label": "Alien hypothesis",
+     "text": "Promoters of the Sirius film and some UFO researchers presented Ata as non-human; the genetic evidence was the decisive point against this. Chilean authorities investigated whether the remains had left the country illegally, and bioarchaeologists called for their repatriation; Nolan and his co-author Atul Butte said they supported returning them to Chile."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Atacama skeleton",
+     "url": "https://en.wikipedia.org/wiki/Atacama_skeleton",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Whole-genome sequencing of Atacama skeleton shows novel mutations linked with dysplasia",
+     "authors": "Bhattacharya, S. et al.",
+     "year": 2018,
+     "doi": "10.1101/gr.223693.117",
+     "type": "paper"
+    },
+    {
+     "title": "On engagement with anthropology: A critical evaluation of skeletal and developmental abnormalities in the Atacama preterm baby and issues of forensic and bioarchaeological research ethics. Response to Bhattacharya et al. “Whole-genome sequencing of Atacama skeleton shows novel mutations linked with dysplasia” in Genome Research, 2018, 28: 423–431. Doi: 10.1101/gr.223693.117",
+     "authors": "Halcrow, S. et al.",
+     "year": 2018,
+     "doi": "10.1016/j.ijpp.2018.06.007",
+     "type": "paper"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "aliens-ufo",
+    "anomalies",
+    "archaeology"
+   ],
+   "threads": [
+    "mummies",
+    "repatriation-debates"
+   ]
+  },
+  {
+   "id": "morristown-ufo-hoax-2009",
+   "title": "The Morristown UFO hoax (2009): flares on balloons",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 2009,
+   "end": null,
+   "dateNote": "Lights 5 Jan-17 Feb 2009; hoax revealed 1 Apr 2009",
+   "evidenceTypes": [
+    "eyewitness",
+    "photograph",
+    "confession"
+   ],
+   "mainstream": "On the evening of 5 January 2009 residents of Morristown, New Jersey, reported a line of red lights in the sky; similar sightings followed on 26 and 29 January and on 7 and 17 February, and photographs and video circulated widely in UFO circles and the news. On 1 April 2009 two local men, Joe Rudy and Chris Russo, revealed that they had made the lights by tying road flares to helium balloons, describing the stunt as a 'social experiment' to show how easily people can be fooled and how the media treats such stories. On 7 April they pleaded guilty to disorderly conduct and were fined $250 each and ordered to do 50 hours of community service.",
+   "alternatives": [
+    {
+     "label": "Hoax confirmed",
+     "text": "The pranksters came forward with video evidence of what they had done, matching the dates and appearance of the sightings, so the case is treated as solved."
+    },
+    {
+     "label": "Lessons drawn",
+     "text": "Before the confession several witnesses were confident the lights were not ordinary: a pilot said they were not planes, a local health officer said they left no trails and seemed to move against the wind, and one resident said they were \"no way\" weather balloons. Sceptics cite the case as a lesson in how sincere observers can misjudge simple lights."
+    },
+    {
+     "label": "Wider debates",
+     "text": "UFO researchers point out that one exposed hoax does not explain other sightings; sceptics reply that it shows why eyewitness reports and video need careful checking."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Morristown UFO hoax",
+     "url": "https://en.wikipedia.org/wiki/Morristown_UFO_hoax",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Morristown_UFO_January_2009.jpg/500px-Morristown_UFO_January_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Morristown_UFO_January_2009.jpg",
+     "author": "soron616",
+     "license": "CC BY-SA 2.0",
+     "title": "Morristown_UFO_January_2009.jpg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "aliens-ufo"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "mysterious-lights",
+    "seeing-what-we-expect",
+    "media-hoaxes"
+   ]
+  },
+  {
+   "id": "ancient-apocalypse-2022",
+   "title": "Ancient Apocalypse (2022): Graham Hancock's lost civilisation on Netflix",
+   "lane": "myth",
+   "status": "disputed",
+   "priority": 2,
+   "start": 2022,
+   "end": null,
+   "dateNote": "Season 1: 10 Nov 2022; Season 2: 16 Oct 2024",
+   "evidenceTypes": [
+    "media",
+    "claim/testimony"
+   ],
+   "mainstream": "Ancient Apocalypse, a documentary series presented by the writer Graham Hancock and produced by ITN Productions, was released on Netflix on 10 November 2022 and was the second most-watched series on the platform in its first week. Visiting sites such as Göbekli Tepe and the Megalithic Temples of Malta, Hancock argues that an advanced ice-age civilisation was destroyed in a cataclysm around 12,000 years ago, at the start of the Younger Dryas, and that its survivors passed their knowledge to hunter-gatherers around the world. A second season, with the actor Keanu Reeves, focused on the Americas and was released in October 2024. Plans to film parts of it in the USA were cancelled after opposition from Indigenous groups.",
+   "alternatives": [
+    {
+     "label": "Hancock's case",
+     "text": "Hancock, a former newspaper journalist, presents himself as asking questions that academic archaeology refuses to take seriously. He argues that the age and sophistication of sites like Göbekli Tepe, and flood myths worldwide, point to a forgotten civilisation, and he repeatedly alleges that archaeologists are ignoring or covering up evidence. His audience sees the series as a legitimate challenge to an overconfident establishment."
+    },
+    {
+     "label": "Archaeologists respond",
+     "text": "The Society for American Archaeology wrote to Netflix asking for the series to be reclassified as science fiction. Archaeologists such as Flint Dibble and John Hoopes argue that it misrepresents evidence, cherry-picks and omits counter-evidence, and delegitimises the achievements of Indigenous peoples; the religious-studies scholar Andreas Grünschloß says Hancock repeats a Spanish colonial invention in describing Quetzalcoatl as \"white\". Katya Stroud of Heritage Malta and Necmi Karul, who directs excavations at Göbekli Tepe, said their interviews were presented out of context."
+    },
+    {
+     "label": "The impact hypothesis",
+     "text": "The idea that a comet impact or airburst triggered the Younger Dryas cooling is rejected by most relevant experts for lack of clear evidence, who favour a flood of glacial meltwater or volcanism; its proponents, organised around the Comet Research Group, continue to defend it. No archaeological trace of the proposed advanced civilisation has been found."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ancient Apocalypse",
+     "url": "https://en.wikipedia.org/wiki/Ancient_Apocalypse",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Younger Dryas impact hypothesis",
+     "url": "https://en.wikipedia.org/wiki/Younger_Dryas_impact_hypothesis",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/500px-G%C3%B6bekli_Tepe%2C_Urfa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg",
+     "author": "Teomancimit",
+     "license": "CC BY-SA 3.0",
+     "title": "Göbekli_Tepe,_Urfa.jpg"
+    }
+   ],
+   "categories": [
+    "lost-civilisations",
+    "archaeology",
+    "myth-legend"
+   ],
+   "threads": [
+    "lost-civilisations",
+    "gobekli-cluster",
+    "fringe-theories",
+    "younger-dryas-debate"
+   ]
+  },
+  {
+   "id": "stonehenge-altar-stone",
+   "title": "Stonehenge's Altar Stone: from Wales, to Scotland, to unknown (2024-2026)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 2024,
+   "end": null,
+   "evidenceTypes": [
+    "geochemical",
+    "archaeological"
+   ],
+   "mainstream": "The Altar Stone (Stone 80) is a 4.9-metre slab of purplish-green sandstone lying flat at the centre of Stonehenge, partly under a fallen sarsen. It dates to around 2600 BCE, and its name probably comes from Inigo Jones, who wrote in 1620 'whether it might be an Altar or no I leave to the judgment of others'. For decades it was thought to come from the Senni Beds of the Old Red Sandstone in south Wales, though more recent work had cast doubt on a Welsh source. In August 2024 a team led by Anthony Clarke of Curtin University dated zircon, apatite and rutile grains in fragments of the stone and reported in Nature that they matched the Old Red Sandstone of the Orcadian Basin in north-east Scotland, at least 750 km away. In November 2026 a follow-up study led by Duncan Pirrie, after sampling outcrops there, concluded a north-east Scottish origin was 'very unlikely'. The stone did not come from southern Britain and may have come from elsewhere in Scotland, northern England or Ireland.",
+   "alternatives": [
+    {
+     "label": "Scotland (2024)",
+     "text": "The Clarke team argued that the grain ages tie the six-tonne block to the Orcadian Basin; given the difficulty of hauling it overland, they suggested it went by sea, implying a high level of social organisation in Neolithic Britain."
+    },
+    {
+     "label": "Not north-east Scotland (2026)",
+     "text": "Pirrie's team compared about 70 samples with the stone and fragments in museums and found no match in north-east Scotland. Nick Pearce called ruling out a source area \"just as important\" as finding one. The source remains unknown."
+    },
+    {
+     "label": "Glaciers or people?",
+     "text": "For Stonehenge's Welsh bluestones, a minority view holds that they were carried towards Salisbury Plain by the Irish Sea Glacier rather than by people; most archaeologists reject this, citing Neolithic quarries in the Preseli Hills and a lack of glacial deposits in southern central England."
+    }
+   ],
+   "changed": "Before 2024: thought to come from the Senni Beds, south Wales. Aug 2024: Nature study points to the Orcadian Basin, NE Scotland. Nov 2026: follow-up study rules out NE Scotland; source unknown.",
+   "sources": [
+    {
+     "title": "A Scottish provenance for the Altar Stone of Stonehenge",
+     "authors": "Clarke, A. et al.",
+     "year": 2024,
+     "doi": "10.1038/s41586-024-07652-1",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Altar Stone (Stonehenge)",
+     "url": "https://en.wikipedia.org/wiki/Altar_Stone_(Stonehenge)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Origin of Stonehenge's altar remains enigma as north-east Scotland theory ruled out (The Guardian, 2026)",
+     "url": "https://www.theguardian.com/uk-news/2026/nov/05/origin-stonehenge-altar-remains-enigma-north-east-scotland-ruled-out",
+     "type": "news"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Stonehenge-Altar-Stone_P1110732.jpg/500px-Stonehenge-Altar-Stone_P1110732.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Stonehenge-Altar-Stone_P1110732.jpg",
+     "author": "The Stones of Stonehenge",
+     "license": "CC BY 4.0",
+     "title": "Stonehenge-Altar-Stone_P1110732.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "stone-circles",
+    "megalithic-europe"
+   ]
+  },
+  {
+   "id": "k2-18b-dms",
+   "title": "K2-18b (2023-2025): a possible sign of life on a distant planet?",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 2025,
+   "end": null,
+   "dateNote": "Discovered 2015; DMS hints 2023, 2025",
+   "evidenceTypes": [
+    "astronomical observation",
+    "spectroscopy"
+   ],
+   "mainstream": "K2-18b is a planet about 2.6 times Earth's radius, orbiting a red dwarf 124 light-years away in the constellation Leo. It was discovered in 2015 by the Kepler space telescope and orbits in the star's habitable zone every 33 days. The James Webb Space Telescope detected methane and carbon dioxide in its atmosphere. A team led by Nikku Madhusudhan proposed that it is a 'hycean' world – an ocean under a hydrogen-rich atmosphere – and in 2023 reported a tentative hint of dimethyl sulfide (DMS), a gas that on Earth is produced by marine life. In April 2025 the team reported a stronger signal of DMS or the related DMDS from new Webb data.",
+   "alternatives": [
+    {
+     "label": "Possible biosignature",
+     "text": "Madhusudhan's team argued that DMS at the levels reported would be hard to explain without life, while stressing that more observations were needed before claiming a detection."
+    },
+    {
+     "label": "Insufficient evidence",
+     "text": "Other teams reanalysed the same data and found that the signal depends on how it is processed, could come from other molecules, or is consistent with a featureless spectrum; a 2025 paper by Luque and colleagues was titled \"Insufficient evidence for DMS and DMDS in the atmosphere of K2-18 b\". DMS can also form without life through photochemistry."
+    },
+    {
+     "label": "What kind of planet?",
+     "text": "Whether K2-18b even has a liquid ocean is uncertain; other models make it a gas-rich mini-Neptune, or with water too hot to be habitable."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: K2-18b",
+     "url": "https://en.wikipedia.org/wiki/K2-18b",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "New Constraints on DMS and DMDS in the Atmosphere of K2-18 b from JWST MIRI",
+     "authors": "Madhusudhan, N. et al.",
+     "year": 2025,
+     "doi": "10.3847/2041-8213/adc1c8",
+     "type": "paper"
+    },
+    {
+     "title": "Insufficient evidence for DMS and DMDS in the atmosphere of K2-18 b",
+     "authors": "Luque, R. et al.",
+     "year": 2025,
+     "doi": "10.1051/0004-6361/202555580",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Exoplanet_K2-18_b_%28Illustration%29.jpg/500px-Exoplanet_K2-18_b_%28Illustration%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Exoplanet_K2-18_b_(Illustration).jpg",
+     "author": "Illustration: NASA, ESA, CSA, Joseph Olmsted (STScI)\n\nScience: Nikku Madhusudhan (IoA)",
+     "license": "Public domain",
+     "title": "Exoplanet_K2-18_b_(Illustration).jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "aliens-ufo",
+    "anomalies"
+   ],
+   "threads": [
+    "life-beyond-earth",
+    "pathological-science"
+   ]
   }
  ]
 }
