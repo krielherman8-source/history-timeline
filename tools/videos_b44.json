@@ -1,0 +1,26 @@
+{
+ "irish-great-famine": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=OUieqzVZdQc",
+   "title": "What really caused the Irish Potato Famine - Stephanie Honchell Smith",
+   "channel": "TED-Ed"
+  }
+ ],
+ "kola-well-to-hell": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=zz6v6OfoQvs",
+   "title": "The Deepest Hole in the World, And What We've Learned From It",
+   "channel": "SciShow"
+  }
+ ],
+ "oh-my-god-particle": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=osvOr5wbkUw",
+   "title": "The Oh My God Particle",
+   "channel": "PBS Space Time"
+  }
+ ]
+}

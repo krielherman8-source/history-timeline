@@ -90655,11 +90655,11 @@
     "radiocarbon",
     "sea-level evidence"
    ],
-   "mainstream": "In 1985 the professional diver Henri Cosquer found a submerged entrance in the Calanque de Morgiou near Marseille. It leads through a 175 m tunnel, starting 37 m below sea level, to dry chambers. In July 1991 Cosquer and fellow divers noticed a hand stencil on the wall, and the cave turned out to be filled with Palaeolithic art; it was made public after three divers from Grenoble became lost in the tunnel and died on 1 September 1991. The art falls into two main phases: about 27,000 years ago (Gravettian), including 65 hand stencils, some with apparently missing fingers, and about 19,000 years ago (Solutrean), with animals including horses, ibex, bison and, unusually, 16 marine animals such as seals, great auks and possible jellyfish. When it was painted, sea level was far lower and the coast lay several kilometres away. Rising seas have since flooded much of the cave. A full-size replica, Cosquer Méditerranée, opened in Marseille in 2022.",
+   "mainstream": "In 1985 the professional diver Henri Cosquer found a submerged entrance in the Calanque de Morgiou near Marseille. It leads through a 175 m tunnel, starting 37 m below sea level, to dry chambers. In July 1991 Cosquer and fellow divers noticed a hand stencil on the wall, and the cave turned out to be filled with Palaeolithic art; it was made public after three divers from Grenoble became lost in the tunnel and died on 1 September 1991. The art falls into two main phases: about 27,000 years ago (Gravettian), including 65 hand stencils, some with incomplete fingers, and about 19,000 years ago (Solutrean), with animals including horses, ibex, bison and, unusually, 16 marine animals such as seals, great auks and possible jellyfish. When it was painted, sea level was far lower and the coast lay several kilometres away. Rising seas have since flooded much of the cave. A full-size replica, Cosquer Méditerranée, opened in Marseille in 2022.",
    "alternatives": [
     {
      "label": "Missing fingers",
-     "text": "Hand stencils with apparently missing fingers (also seen at Gargas) have been explained as a sign language or hunting signals made by folding fingers, as ritual or frostbite amputation, or as deliberate artistic convention; it is not known which, if any, is right."
+     "text": "Some Cosquer stencils show fingers with phalanges missing. The cave's scientific lead, Cyril Montoya, told CNRS Le Journal in 2022 that mutilated or injured hands are imaginable, but that the strongest hypothesis is that the fingers were folded to form a code or sign language among hunter-gatherers; he stresses that the meaning of these signs is no longer accessible. A 2006 study by Rouillon in L'Anthropologie asked whether the Gravettian visitors to Cosquer were counting on their fingers."
     },
     {
      "label": "Doubts at first",
@@ -90675,6 +90675,18 @@
      "title": "Wikipedia: Cosquer Cave",
      "url": "https://en.wikipedia.org/wiki/Cosquer_Cave",
      "type": "encyclopedia"
+    },
+    {
+     "title": "CNRS Le Journal: Les mystères de la grotte Cosquer (Brigitte Perucca, 3 June 2022)",
+     "url": "https://lejournal.cnrs.fr/articles/les-mysteres-de-la-grotte-cosquer",
+     "type": "magazine"
+    },
+    {
+     "title": "Au Gravettien, dans la grotte Cosquer (Marseille, Bouches-du-Rhône), l'Homme a-t-il compté sur ses doigts ?",
+     "authors": "Rouillon",
+     "year": 2006,
+     "doi": "10.1016/j.anthro.2006.07.003",
+     "type": "paper"
     }
    ],
    "media": [
@@ -91425,7 +91437,7 @@
    "alternatives": [
     {
      "label": "Early knowledge of cyclones",
-     "text": "The Cuban anthropologist Fernando Ortiz (in his 1947 book El huracán) and others have argued that the curved-arm images show the Taíno understood the rotating, spiral structure of hurricanes, centuries before European meteorologists described it; others caution that spiral motifs are common in art and the interpretation cannot be proven."
+     "text": "The Cuban anthropologist Fernando Ortiz, in his 1947 book El huracán, su mitología y sus símbolos, argued that Indo-Cuban figures of a head with two curved, S-shaped arms depict rotation – almost always counter-clockwise – and represent the hurricane, implying the Taíno understood its rotating structure centuries before European meteorologists described it; others caution that spiral motifs are common in art and the interpretation cannot be proven."
     },
     {
      "label": "Colonial filter",
@@ -91451,6 +91463,11 @@
      "title": "Wikipedia: Atabey (goddess)",
      "url": "https://en.wikipedia.org/wiki/Atabey_(goddess)",
      "type": "encyclopedia"
+    },
+    {
+     "title": "Fernando Ortiz, El huracán, su mitología y sus símbolos (Fondo de Cultura Económica, 1947) – Internet Archive",
+     "url": "https://archive.org/details/el-huracan-mitologia-y-simbolos-por-fernando-ortiz",
+     "type": "primary text"
     }
    ],
    "media": [
@@ -100744,6 +100761,12 @@
      "author": "James Mahony",
      "license": "Public domain",
      "title": "Skibbereen_by_James_Mahony,_1847.JPG"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=OUieqzVZdQc",
+     "title": "What really caused the Irish Potato Famine - Stephanie Honchell Smith",
+     "channel": "TED-Ed"
     }
    ],
    "categories": [
@@ -101211,6 +101234,12 @@
      "author": "Andre Belozeroff",
      "license": "CC BY-SA 3.0",
      "title": "Кольская_сверхглубокая_скважина_crop.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=zz6v6OfoQvs",
+     "title": "The Deepest Hole in the World, And What We've Learned From It",
+     "channel": "SciShow"
     }
    ],
    "categories": [
@@ -101740,6 +101769,12 @@
      "author": "Theturnipmaster",
      "license": "CC BY-SA 3.0",
      "title": "TelescopeArray.svg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=osvOr5wbkUw",
+     "title": "The Oh My God Particle",
+     "channel": "PBS Space Time"
     }
    ],
    "categories": [
