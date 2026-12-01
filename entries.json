@@ -100094,6 +100094,600 @@
     "myths-that-travelled",
     "south-asian-worlds"
    ]
+  },
+  {
+   "id": "el-cid",
+   "title": "El Cid (d. 1099): mercenary lord of Valencia, and the legend of the dead knight's last charge",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1099,
+   "end": null,
+   "dateNote": "Ruled Valencia 1094-1099",
+   "statusNote": "Historical figure; the posthumous charge is legend",
+   "evidenceTypes": [
+    "documentary (charters, Arabic and Latin chronicles)",
+    "epic poetry"
+   ],
+   "mainstream": "Rodrigo Díaz de Vivar (c. 1043 – 10 July 1099) was a Castilian knight born at Vivar near Burgos. He served Christian and Muslim rulers alike: exiled by King Alfonso VI, he fought for the Muslim rulers of Zaragoza against Aragon and Christian Barcelona, before returning to Christian service after the Almoravid victory over Castile in 1086. In 1094, after a siege of about 20 months, he took Valencia and ruled it as his own principality, defeating an Almoravid army outside the city that year. Arabic sources call him Rudriq or al-Kanbiyatur ('the Campeador'); the title 'Cid', from Arabic sayyid ('lord'), is first recorded in a poem of the 1140s. After his death his widow Jimena held Valencia until 1102, when she abandoned it and took his body to the monastery of San Pedro de Cardeña near Burgos; his remains now lie in Burgos Cathedral. The epic Cantar de mio Cid presents him as the ideal loyal, pious knight, and he became Spain's most celebrated national hero.",
+   "alternatives": [
+    {
+     "label": "The corpse that won a battle",
+     "text": "A later legend says that Jimena had the dead Cid strapped in armour onto his horse Babieca, and that the sight of him put the besieging Moors to flight. Historians think the story may have grown from the procession in which Jimena brought his body back to Castile; there is no contemporary evidence for it."
+    },
+    {
+     "label": "Crusader or soldier of fortune?",
+     "text": "For centuries the Cid was celebrated as a hero of the Christian Reconquista. Many modern historians stress instead that he was a professional warrior who served Muslim and Christian masters and fought both, typical of the frontier politics of 11th-century Iberia."
+    },
+    {
+     "label": "Poem and history",
+     "text": "The Cantar de mio Cid mixes real people and events with invented episodes, such as the humiliation of his daughters by the Infantes of Carrión; scholars debate how close its composition is to his lifetime."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: El Cid",
+     "url": "https://en.wikipedia.org/wiki/El_Cid",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Cantar de mio Cid",
+     "url": "https://en.wikipedia.org/wiki/Cantar_de_mio_Cid",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Estatua_del_Cid_%28Burgos%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Estatua_del_Cid_(Burgos).jpg",
+     "author": "photographer: ElCaminodeSantiago09 2006",
+     "license": "CC BY-SA 2.0",
+     "title": "Estatua_del_Cid_(Burgos).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "holy-wars",
+    "founding-ancestors",
+    "myths-about-history",
+    "medieval-legends-and-chronicles"
+   ]
+  },
+  {
+   "id": "shen-kuo-pearl",
+   "title": "Shen Kuo's Dream Pool Essays (1088): petrified bamboo, shifting coasts and a glowing \"pearl\" in the sky",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1088,
+   "end": null,
+   "statusNote": "Text confirmed; nature of the \"pearl\" unknown",
+   "evidenceTypes": [
+    "textual (Song dynasty essays)",
+    "early geological observation"
+   ],
+   "mainstream": "Shen Kuo (1031–1095) was a Northern Song polymath and official – finance minister, inspector, head of the Bureau of Astronomy – who in 1088 retired to his 'Dream Brook' estate near modern Zhenjiang and completed the Dream Pool Essays. The book covers mathematics, astronomy, optics, the magnetic compass, Bi Sheng's movable type and much else. From fossil shells in mountain strata far from the sea he inferred that land was formed by erosion, uplift and the deposition of silt. Around 1080 a landslide near Yanzhou (modern Yan'an) exposed hundreds of petrified bamboo stems underground in a region too dry for bamboo; Shen concluded that the climate there must have changed over time. In a chapter on 'strange happenings' he also recorded that during the reign of Emperor Renzong (1022–1063) an object as bright as a pearl had been seen hovering at night over the city of Yangzhou, after earlier sightings in eastern Anhui and Jiangsu. A man near Xingkai Lake said it emitted powerful light from its interior, like sunbeams lighting up the woods for miles around, before departing at tremendous speed; the poet Yibo wrote a poem about it, and locals built a 'Pearl Pavilion' where people waited in boats hoping to see it again.",
+   "alternatives": [
+    {
+     "label": "An early geologist",
+     "text": "Historians of science, following Joseph Needham, credit Shen with remarkably early ideas of geomorphology and climate change; others caution that his insights are scattered observations in a miscellany rather than a systematic theory."
+    },
+    {
+     "label": "An ancient UFO report",
+     "text": "UFO writers often cite the Yangzhou \"pearl\" as an early sighting of a structured craft. This reading is speculative; the account is second-hand, and it sits among other marvels that Shen recorded without endorsing."
+    },
+    {
+     "label": "Natural explanations",
+     "text": "Suggested natural explanations for the pearl include ball lightning, marsh gas or other luminous phenomena over the lakes and wetlands of the area, or a bright planet; none can be tested from the brief description."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Shen Kuo",
+     "url": "https://en.wikipedia.org/wiki/Shen_Kuo",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Dream Pool Essays",
+     "url": "https://en.wikipedia.org/wiki/Dream_Pool_Essays",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Beijing_Ancient_Observatory_20090715-19_%28cropped%29.jpg/500px-Beijing_Ancient_Observatory_20090715-19_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Beijing_Ancient_Observatory_20090715-19_(cropped).jpg",
+     "author": "Hans A. Rosbach",
+     "license": "CC BY-SA 3.0",
+     "title": "Beijing_Ancient_Observatory_20090715-19_(cropped).jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "aliens-ufo",
+    "anomalies",
+    "history"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "mysterious-lights",
+    "deep-time-earth",
+    "abrupt-climate-shocks",
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "su-song-clock-tower",
+   "title": "Su Song's astronomical clock tower (1088–1094): gears, a chain drive and 133 mechanical figures",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1088,
+   "end": 1094,
+   "dateNote": "Pilot model 1088; completed 1094",
+   "evidenceTypes": [
+    "textual (illustrated treatise)",
+    "modern reconstruction"
+   ],
+   "mainstream": "Su Song (1020–1101) was a Song dynasty statesman and polymath who served as Minister of Justice and ambassador. His greatest project was a water-powered astronomical clock tower about 12 metres (40 ft) tall in the capital Kaifeng: a wooden pilot model was completed in 1088, bronze parts were cast by 1090 and the whole was finished by 1094. A waterwheel about 3.4 m across with 36 scoops, regulated by an escapement, turned a bronze armillary sphere on the top platform – the first known to be driven by clockwork – and a celestial globe below, while 133 clock jacks (mechanical figures) appeared to sound and show the hours. Power reached the sphere through the earliest known illustrated endless power-transmitting chain drive, the 'celestial ladder'. The escapement principle went back to the monk Yi Xing and Liang Lingzan in 725. Su described the machine in an illustrated treatise, the Xinyi Xiangfayao (written 1092, printed 1094). When the Jurchen captured Kaifeng in 1127 they took the clock north to Beijing, but it was never successfully reassembled.",
+   "alternatives": [
+    {
+     "label": "Mainstream reading",
+     "text": "Following Joseph Needham, historians see the tower as the culmination of a Chinese tradition of water-driven astronomical machines and an important step in the history of mechanical timekeeping, though its water-wheel escapement differs from the later European verge-and-foliot clocks."
+    },
+    {
+     "label": "Not quite a clock?",
+     "text": "Some historians stress that the tower depended on a continuous flow of water to a waterwheel, so it was not fully mechanical like late medieval European clocks driven by descending weights; others count its escapement as a true clockwork mechanism of a different type."
+    },
+    {
+     "label": "A lost machine rebuilt",
+     "text": "Because the original was lost, everything known comes from Su's 47 illustrations and text; John Christiansen's 1956 reconstruction drawing drew Western attention to it, and several scale models have since been built from the treatise."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Su Song",
+     "url": "https://en.wikipedia.org/wiki/Su_Song",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Clock_Tower_from_Su_Song%27s_Book_desmear.JPG/500px-Clock_Tower_from_Su_Song%27s_Book_desmear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Clock_Tower_from_Su_Song%27s_Book_desmear.JPG",
+     "author": "Su Song",
+     "license": "Public domain",
+     "title": "Clock_Tower_from_Su_Song's_Book_desmear.JPG"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "ancient-astronomy",
+    "ancient-technology",
+    "automata-and-robots",
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "gervase-1178-moon",
+   "title": "The Canterbury monks' Moon (1178): did five witnesses see a crater form?",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1178,
+   "end": null,
+   "statusNote": "Chronicle genuine; crater link widely doubted",
+   "evidenceTypes": [
+    "textual (chronicle)",
+    "lunar remote sensing",
+    "impact modelling"
+   ],
+   "mainstream": "The chronicle of Gervase of Canterbury records that shortly after sunset on 18 June 1178, five men saw the upper horn of the new crescent Moon split in two. 'From the midpoint of the division a flaming torch sprang up, spewing out, over a considerable distance, fire, hot coals and sparks', while the Moon 'throbbed like a wounded snake'; this happened a dozen times or more, after which the whole crescent took on a blackish appearance. In 1976 geologist Jack Hartung proposed that the men had seen the impact that formed Giordano Bruno, a 22-km crater just beyond the Moon's north-eastern limb with an exceptionally bright, fresh ray system. Supporters pointed to the location, the crater's youthful appearance and an apparent wobble in the Moon's libration measured by laser ranging.",
+   "alternatives": [
+    {
+     "label": "Impact hypothesis",
+     "text": "Hartung (1976) argued that the description matches an ejecta plume rising from the lunar limb at the right place, and that Giordano Bruno is young enough to fit."
+    },
+    {
+     "label": "Objections",
+     "text": "Paul Withers (2001) calculated that an impact of that size would have thrown up some 10 million tonnes of debris and caused a week-long meteor storm on Earth, yet no such storm appears in European, Chinese, Arabic, Japanese or Korean records. The chance of a crater this large forming in the last few thousand years is around 0.1%, and an estimate from lunar orbiter images puts Giordano Bruno's age at about 4 million years."
+    },
+    {
+     "label": "Atmospheric explanation",
+     "text": "An alternative suggested by Withers is that the witnesses saw a meteor or fireball in Earth's atmosphere happen to line up with the Moon, possibly distorted by turbulent air near the horizon; the account itself is the only evidence for the event."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Giordano Bruno (crater)",
+     "url": "https://en.wikipedia.org/wiki/Giordano_Bruno_(crater)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Was the formation of a 20-km-diameter impact crater on the Moon observed on June 18, 1178?",
+     "authors": "Hartung, J.",
+     "year": 1976,
+     "doi": "10.1111/j.1945-5100.1976.tb00319.x",
+     "type": "paper"
+    },
+    {
+     "title": "Meteor storm evidence against the recent formation of lunar crater Giordano Bruno",
+     "authors": "Withers, P.",
+     "year": 2001,
+     "doi": "10.1111/j.1945-5100.2001.tb01894.x",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Wfm_giordano_bruno.jpg/500px-Wfm_giordano_bruno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Wfm_giordano_bruno.jpg",
+     "author": "NASA",
+     "license": "Public domain",
+     "title": "Wfm_giordano_bruno.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "anomalies",
+    "catastrophes"
+   ],
+   "threads": [
+    "cosmic-impacts",
+    "sky-omens",
+    "seeing-what-we-expect",
+    "moon-myths",
+    "medieval-legends-and-chronicles"
+   ]
+  },
+  {
+   "id": "becket-murder-1170",
+   "title": "The murder of Thomas Becket (1170): a \"turbulent priest\", miracles and a shrine destroyed",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1170,
+   "end": null,
+   "evidenceTypes": [
+    "textual (contemporary biographies, chronicles)",
+    "pilgrimage records"
+   ],
+   "mainstream": "Thomas Becket (c. 1120–1170) was Henry II's Lord Chancellor before the king made him Archbishop of Canterbury in 1162. He then resisted royal claims over the church, was convicted of contempt of royal authority in 1164 and spent six years in exile in France. Soon after his return, on 29 December 1170, four knights who had heard Henry's angry words against him killed him in Canterbury Cathedral; the clerk Edward Grim, who was wounded trying to protect him, wrote an eyewitness account. Veneration began at once: Becket was canonised in 1173, Henry did public penance at his tomb in 1174, and Canterbury became one of the great pilgrimage centres of Europe – the destination of Chaucer's Canterbury Tales. Pilgrims drank 'water of St Thomas', water said to contain traces of the martyr's blood, and churches across Europe, from Spain to Sicily and Hungary, honoured him. In 1538, during the Reformation, Henry VIII had the shrine destroyed, ordered his bones destroyed and his name erased from service books.",
+   "alternatives": [
+    {
+     "label": "What did the king say?",
+     "text": "The famous line \"Will no one rid me of this turbulent priest?\" is a later invention handed down from the 18th century. Grim's contemporary Latin account has Henry complaining of the \"miserable drones and traitors\" in his household who let their lord be mocked by a low-born cleric."
+    },
+    {
+     "label": "Miracles",
+     "text": "Collections of miracles at the tomb were compiled by monks soon after the murder; believers saw them as signs of sanctity, while modern historians study them as evidence of medieval health, hope and pilgrimage economics."
+    },
+    {
+     "label": "Did his bones survive?",
+     "text": "Henry VIII's commissioners were ordered to destroy the relics, and most historians accept that they did; claims that the bones were hidden and survive elsewhere have never been verified."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Thomas Becket",
+     "url": "https://en.wikipedia.org/wiki/Thomas_Becket",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/London._British_Library%2C_Cotton_MS_Claudius_B_II._f.341r_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:London._British_Library,_Cotton_MS_Claudius_B_II._f.341r_(cropped).jpg",
+     "author": "Unknown Miniaturist, English (active 1170s in Cirenchester)",
+     "license": "Public domain",
+     "title": "London._British_Library,_Cotton_MS_Claudius_B_II._f.341r_(cropped).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "sacred-relics",
+    "myths-about-history",
+    "miracle-workers",
+    "medieval-legends-and-chronicles"
+   ]
+  },
+  {
+   "id": "battle-of-hattin-1187",
+   "title": "The Horns of Hattin (1187): thirst, smoke, and the loss of the True Cross",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1187,
+   "end": null,
+   "evidenceTypes": [
+    "textual (Arabic and Latin chronicles)",
+    "topographical"
+   ],
+   "mainstream": "On 4 July 1187 Saladin, Ayyubid sultan of Egypt and Syria, destroyed the army of the Kingdom of Jerusalem near the twin hill called the Horns of Hattin, an extinct volcano west of the Sea of Galilee. After Raynald of Châtillon raided a Muslim pilgrim caravan during a truce, Saladin besieged Tiberias. King Guy of Lusignan, against the advice of Raymond III of Tripoli, marched his army across dry country in summer heat. Harassed by mounted archers, the Franks camped on 3 July without water; overnight the Muslims set fire to the dry grass, and in the morning the exhausted, thirsty army was surrounded and broken. The relic of the True Cross, carried into battle with the army, was captured; one account says it was fixed upside down on a lance and sent to Damascus. Saladin spared King Guy – 'kings do not kill kings' – but executed Raynald and had about 200 captured Templars and Hospitallers beheaded. Within months Jerusalem and most crusader cities fell, prompting the Third Crusade.",
+   "alternatives": [
+    {
+     "label": "Where did the True Cross go?",
+     "text": "The relic was never recovered. Later crusaders tried to negotiate its return, and there are stories of it being kept in Damascus or buried, but its fate is unknown."
+    },
+    {
+     "label": "A self-inflicted defeat?",
+     "text": "Historians long blamed the disaster on Guy's decision to leave the springs of Sephoria, influenced by Gerard of Ridefort and court factionalism. Others emphasise that Saladin's siege of Tiberias was designed to draw the Franks away from water, and that the crusaders \"took the bait\"."
+    },
+    {
+     "label": "Two kinds of memory",
+     "text": "In Muslim tradition Hattin is remembered as a decisive victory and the prelude to the recovery of Jerusalem; in Europe it became a symbol of defeat brought on by sin and division."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Battle of Hattin",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Hattin",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Saladin_Guy.jpg/500px-Saladin_Guy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Saladin_Guy.jpg",
+     "author": "Matthew Paris",
+     "license": "Public domain",
+     "title": "Saladin_Guy.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "sacred-relics",
+    "holy-wars",
+    "levant-crossroads",
+    "medieval-legends-and-chronicles"
+   ]
+  },
+  {
+   "id": "rabban-bar-sauma",
+   "title": "Rabban Bar Sauma (1287–88): a monk from Beijing at the courts of Europe",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1287,
+   "end": 1288,
+   "evidenceTypes": [
+    "textual (Syriac travel account, letters)"
+   ],
+   "mainstream": "Rabban Bar Sauma (c. 1220 – 1294) was a Christian monk of the Church of the East, of Uyghur or Öngüd Turkic origin, born near modern Beijing. In middle age he set out with his student Markos on pilgrimage to Jerusalem, travelling via Khotan, Kashgar and Khorasan, but warfare stopped them in the Mongol Ilkhanate of Persia. In 1281 Markos was elected Patriarch of the Church of the East as Yahballaha III. In 1287 the Ilkhan Arghun, seeking a Franco-Mongol alliance against the Mamluks of Egypt, sent the elderly Bar Sauma to the West. He met the Byzantine emperor Andronikos II in Constantinople, saw Mount Etna erupt on 18 June 1287 and watched a naval battle in the Bay of Sorrento, negotiated with cardinals in Rome, spent a month with King Philip IV of France, met Edward I of England in Gascony, and received communion from the new Pope Nicholas IV on Palm Sunday 1288. The alliance never materialised, but the account of his travels, written in his last years in Baghdad, gives a rare view of Europe through Asian eyes.",
+   "alternatives": [
+    {
+     "label": "Marco Polo in reverse",
+     "text": "Historians often pair Bar Sauma with Marco Polo: at almost the same moment, a European was travelling to China and a man from China was travelling to Europe, under the umbrella of the Mongol empire."
+    },
+    {
+     "label": "A missed alliance",
+     "text": "Some historians see the embassy as a real opportunity for a Mongol–Christian alliance that might have changed the history of the Middle East; others think differences of aim and distance made it unrealistic from the start."
+    },
+    {
+     "label": "A forgotten Christianity",
+     "text": "His life shows how far the Church of the East had spread across Asia by the 13th century – a branch of Christianity that most Europeans of his time barely knew existed."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Rabban Bar Sauma",
+     "url": "https://en.wikipedia.org/wiki/Rabban_Bar_Sauma",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/VoyagesOfRabbanBarSauma.jpg/500px-VoyagesOfRabbanBarSauma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:VoyagesOfRabbanBarSauma.jpg",
+     "author": "PHGCOM",
+     "license": "CC BY-SA 3.0",
+     "title": "VoyagesOfRabbanBarSauma.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "silk-road",
+    "steppe-empires",
+    "travellers-tales"
+   ]
+  },
+  {
+   "id": "great-famine-1315",
+   "title": "The Great Famine of 1315–1317: when it would not stop raining",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1315,
+   "end": 1317,
+   "evidenceTypes": [
+    "documentary (chronicles, price records, manorial accounts)",
+    "climate reconstruction"
+   ],
+   "mainstream": "In spring 1315 unusually heavy rain began across much of northern Europe, from the British Isles to Poland and south to the Alps, and continued through cold, wet summers. Crops rotted, salt could not be produced by evaporation, and food prices soared – in England prices doubled between spring and midsummer 1315, and in Lorraine wheat prices rose 320%. A cattle and sheep disease, the Great Bovine Pestilence, killed up to 80% of livestock in some areas. People ate draft animals and seed grain; chroniclers reported abandoned children, crime and even cannibalism. The worst came in 1317, and food supplies were not back to normal until about 1325. An estimated 10–25% of the population of many towns died; south-east England lost about 10–15% and northern France about 10%. Climate reconstructions rank 1314–1316 as one of the wettest periods in Europe since 1300. The famine ended two and a half centuries of population growth and left a weakened population when the Black Death arrived in 1347–48.",
+   "alternatives": [
+    {
+     "label": "Climate and causes",
+     "text": "Historians link the famine to the end of the Medieval Warm Period and the onset of the Little Ice Age; a volcanic eruption has also been proposed as a trigger. Others emphasise that Europe's population had reached the limits of medieval farming, so any run of bad weather was disastrous."
+    },
+    {
+     "label": "Hansel and Gretel",
+     "text": "It is sometimes suggested that folk tales of children abandoned in the forest, such as \"Hansel and Gretel\", preserve memories of famines like this one. The link is speculative: the tale was recorded much later and similar stories are told in many times and places."
+    },
+    {
+     "label": "Cannibalism reports",
+     "text": "Chroniclers' accounts of cannibalism may reflect real desperation, but historians note that such reports were also a standard way of signalling extreme famine in medieval writing, and are hard to verify."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Great Famine of 1315–1317",
+     "url": "https://en.wikipedia.org/wiki/Great_Famine_of_1315%E2%80%931317",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Great_famine.jpg/500px-Great_famine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Great_famine.jpg",
+     "author": "Scanned (by me) from the cover of The Great Famine (1996) by William Chester Jordan. Original cover art from a photograp",
+     "license": "Public domain",
+     "title": "Great_famine.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "catastrophes"
+   ],
+   "threads": [
+    "rain-and-drought",
+    "abrupt-climate-shocks",
+    "cannibalism-real-and-imagined",
+    "medieval-legends-and-chronicles"
+   ]
+  },
+  {
+   "id": "william-tell",
+   "title": "William Tell and the apple shot: a Swiss founding hero with Danish and Norse doubles",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 1,
+   "start": 1307,
+   "end": null,
+   "dateNote": "Traditional date 1307; first recorded 1474",
+   "evidenceTypes": [
+    "textual (15th-century chronicles and songs)",
+    "comparative folklore"
+   ],
+   "mainstream": "In the legend, the Habsburg bailiff Albrecht Gessler set up a hat on a pole at Altdorf in the canton of Uri and ordered passers-by to bow to it. William Tell, a marksman with the crossbow, refused; as punishment he was ordered to shoot an apple off his son's head. He split the apple, admitted that his second bolt was meant for Gessler if he had missed, escaped from Gessler's boat in a storm on Lake Lucerne, and later killed the bailiff – sparking the revolt that founded the Swiss Confederacy. The earliest mention of Tell is in the White Book of Sarnen (1474), followed by the Tellenlied of the 1470s; Aegidius Tschudi's chronicle of about 1570 added the name Wilhelm, his home in Bürglen and the date 18 November 1307. Schiller's play Wilhelm Tell (1804) made the story world-famous. Since the later 19th century historians have largely agreed that there is no 14th-century evidence for Tell as a real person, let alone for the apple shot.",
+   "alternatives": [
+    {
+     "label": "A wandering motif",
+     "text": "The apple shot is much older than Tell. Saxo Grammaticus (12th century) tells it of the Danish archer Toko (Palnatoki) under King Harald Bluetooth, who also kept spare arrows to kill the king; the 13th-century Thidrekssaga tells it of Egil, brother of Wayland the smith; and versions appear in the Malleus Maleficarum (1486), a Holstein folk tale and the English ballad of William of Cloudesley. As early as 1760 a pamphlet argued that Tell was a \"Danish fable\" – and a translation was burned in Altdorf."
+    },
+    {
+     "label": "A historical core?",
+     "text": "Some scholars have argued for a real nucleus behind the liberation stories of the early Confederacy, and occasional attempts have been made to identify a historical Tell; these remain outside the historiographical mainstream."
+    },
+    {
+     "label": "Politics of a legend",
+     "text": "In 1891 the Swiss federal government chose 1 August 1291 – the date of a surviving charter – as national day rather than Tell's 1307; in response the canton of Uri put up the Tell monument in Altdorf in 1895 with \"1307\" on its base."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Shooting an apple off one's child's head",
+     "url": "https://en.wikipedia.org/wiki/Shooting_an_apple_off_one%27s_child%27s_head",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: William Tell",
+     "url": "https://en.wikipedia.org/wiki/William_Tell",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tell_Deutsch_M%C3%BCnster_1554.jpg/500px-Tell_Deutsch_M%C3%BCnster_1554.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Tell_Deutsch_M%C3%BCnster_1554.jpg",
+     "author": "Daniel Schwegler (ca. 1480 - ca. 1546), Hans Rudolf Manuel Deutsch (1525–1571)",
+     "license": "Public domain",
+     "title": "Tell_Deutsch_Münster_1554.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "founding-ancestors",
+    "myths-about-history",
+    "resistance-to-empire",
+    "myths-that-travelled",
+    "medieval-legends-and-chronicles"
+   ]
+  },
+  {
+   "id": "robin-hood",
+   "title": "Robin Hood: from \"rhymes\" in the 1370s to the outlaw of Sherwood",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1377,
+   "end": null,
+   "dateNote": "First literary reference c. 1377 (Piers Plowman)",
+   "evidenceTypes": [
+    "textual (ballads, literary references, court records)"
+   ],
+   "mainstream": "Robin Hood is the legendary outlaw of English folklore, a skilled archer who in later tradition robs the rich to give to the poor and opposes the Sheriff of Nottingham. The first clear reference is to 'rhymes of Robin Hood' in William Langland's poem Piers Plowman, composed around the 1370s; a proverb, 'many men speak of Robin Hood and never shot his bow', follows soon after. The earliest surviving ballad, 'Robin Hood and the Monk', is in a manuscript written after 1450, and the first printed collection, A Gest of Robyn Hode, dates to about 1500. In these early stories Robin is a yeoman, not a nobleman, devoted to the Virgin Mary and hostile to the sheriff and to greedy churchmen. Maid Marian, Friar Tuck and the setting in the reign of Richard the Lionheart were added or became fixed later; the idea that he was a dispossessed earl appears in plays of the 1590s. The legend has been retold in May games, ballads, novels and many films.",
+   "alternatives": [
+    {
+     "label": "A real outlaw?",
+     "text": "Historians have searched court records for a historical Robin; many references to men called Robin Hood or Robehod from the 13th century onwards have been found, and at least eight possible originals proposed, but none can be firmly linked to the legend."
+    },
+    {
+     "label": "Which king?",
+     "text": "Popular culture places Robin under Richard the Lionheart and his brother John in the 1190s. That setting first gained currency in the 16th century and is not supported by the earliest ballads: A Gest of Robyn Hode names the reigning king as Edward."
+    },
+    {
+     "label": "Folk hero and social bandit",
+     "text": "Others read Robin as one of many \"social bandit\" figures found around the world – outlaws remembered as defenders of ordinary people – which may explain why his story kept being reshaped for new audiences."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Robin Hood",
+     "url": "https://en.wikipedia.org/wiki/Robin_Hood",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Robin Hood Project (University of Rochester, TEAMS Middle English Texts)",
+     "url": "https://d.lib.rochester.edu/robin-hood/",
+     "type": "educational"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Robin_Hood_on_a_Horse.jpg/500px-Robin_Hood_on_a_Horse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Robin_Hood_on_a_Horse.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Robin_Hood_on_a_Horse.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "myths-about-history",
+    "resistance-to-empire",
+    "medieval-legends-and-chronicles"
+   ]
   }
  ]
 }
