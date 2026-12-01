@@ -71,9 +71,9 @@ function colorForView(){
 
 function resize(){
   var parent=canvas.parentNode;if(!parent)return;
-  var r=parent.getBoundingClientRect();
+  // clientWidth/Height are untransformed layout sizes (needed when #app is CSS-rotated).
   dpr=window.devicePixelRatio||1;
-  W=r.width;H=r.height;
+  W=parent.clientWidth;H=parent.clientHeight;
   canvas.style.width=W+'px';canvas.style.height=H+'px';
   canvas.width=Math.round(W*dpr);canvas.height=Math.round(H*dpr);
   ctx.setTransform(dpr,0,0,dpr,0,0);
@@ -124,8 +124,9 @@ function paint(now){
     if(x<-4||x>W+4||y<-4||y>H+4)continue;
     fade=Math.abs(y-mid);
     fade=fade<30?0.12+0.88*(fade/30):1; // keep the timeline line clear
-    // also ease off the top-left filters / bottom-left legend a little
+    // ease off the top buttons (filters left, effects/rotate right) and the legend
     if(x<130&&y<56)fade*=0.35;
+    if(x>W-230&&y<56)fade*=0.35;
     if(x<170&&y>H-120)fade*=0.45;
     tw=(!reduced&&fxOn)?0.70+0.30*Math.sin(now*s.spd+s.phase):0.88;
     a=s.b*tw*fade*0.90;
@@ -196,7 +197,19 @@ document.addEventListener('visibilitychange',function(){
   hidden=document.hidden;
   if(hidden)stop();else start();
 });
-window.addEventListener('resize',resize);
+var _rt=0;
+function onLayoutChange(){
+  resize();
+  if(_rt)clearTimeout(_rt);
+  _rt=setTimeout(function(){
+    _rt=0;
+    requestAnimationFrame(function(){requestAnimationFrame(resize);});
+  },80);
+}
+window.addEventListener('resize',onLayoutChange);
+window.addEventListener('orientationchange',onLayoutChange);
+if(screen.orientation&&screen.orientation.addEventListener)screen.orientation.addEventListener('change',onLayoutChange);
+if(window.visualViewport)visualViewport.addEventListener('resize',onLayoutChange);
 
 window.TLBG={setView:setView,resize:resize,setFx:setFx};
 resize();
