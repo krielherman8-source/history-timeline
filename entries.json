@@ -100688,6 +100688,543 @@
     "resistance-to-empire",
     "medieval-legends-and-chronicles"
    ]
+  },
+  {
+   "id": "irish-great-famine",
+   "title": "The Great Famine in Ireland (1845–1852) and the blight behind it",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 1,
+   "start": 1845,
+   "end": 1852,
+   "evidenceTypes": [
+    "documentary (government records, census)",
+    "genetic (herbarium specimens)",
+    "folk memory"
+   ],
+   "mainstream": "From 1845 to 1852 Ireland suffered mass starvation and disease after potato blight, caused by the oomycete Phytophthora infestans, destroyed the potato crop on which much of the rural poor depended; blight also hit crops across Europe. Between about 775,000 and 1.5 million people died, and more than a million emigrated; at least 2.1 million left between 1845 and 1855. The worst year, 1847, became known as 'Black '47'. Ireland's population of about 8.5 million fell by 20–25% between 1841 and 1871. Longer-term causes included absentee landlordism and dependence on a single crop. Early government relief was ended by a Whig administration committed to laissez-faire economics; large quantities of food continued to be exported from Ireland, and many families were evicted, partly because of a rule denying workhouse aid to anyone holding more than a quarter-acre of land. Aid came from abroad, including $170 collected by the Choctaw Nation in 1847, only sixteen years after their own Trail of Tears. In 2013 a genetic study of 19th-century herbarium specimens identified the famine strain as a distinct lineage (HERB-1), not the US-1 strain previously assumed.",
+   "alternatives": [
+    {
+     "label": "Policy failure or genocide?",
+     "text": "Most academic historians, such as Cormac Ó Gráda, describe the British government's response as a disastrous failure shaped by laissez-faire ideology and prejudice, but reject the charge of genocide because there was no intent to exterminate. Some writers and campaigners, including an opinion by law professors Francis Boyle and Charles Rice for the New Jersey Holocaust Commission, argue that it meets the definition; the question remains part of public debate."
+    },
+    {
+     "label": "The Sultan's gift",
+     "text": "A popular story says the Ottoman Sultan Abdülmecid I offered £10,000 but was asked to reduce it to £1,000 so as not to outdo Queen Victoria's £2,000, The account is recorded as legend rather than firmly documented fact."
+    },
+    {
+     "label": "Divine judgement",
+     "text": "A widespread belief among the British upper class at the time saw the famine as divine judgement or proof that the Irish lacked moral character. In Ireland and the diaspora the famine became part of folk memory and fuelled nationalism and anti-British feeling."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Great Famine (Ireland)",
+     "url": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The rise and fall of the Phytophthora infestans lineage that triggered the Irish potato famine",
+     "authors": "Yoshida, K. et al.",
+     "year": 2013,
+     "doi": "10.7554/eLife.00731",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Skibbereen_by_James_Mahony%2C_1847.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Skibbereen_by_James_Mahony,_1847.JPG",
+     "author": "James Mahony",
+     "license": "Public domain",
+     "title": "Skibbereen_by_James_Mahony,_1847.JPG"
+    }
+   ],
+   "categories": [
+    "history",
+    "catastrophes",
+    "science-cosmos"
+   ],
+   "threads": [
+    "plagues-and-epidemics",
+    "divine-punishment",
+    "myths-about-history",
+    "disasters-and-scapegoats",
+    "industrial-age-disasters"
+   ]
+  },
+  {
+   "id": "peshtigo-fire-1871",
+   "title": "The Peshtigo firestorm and the Chicago fire (8 October 1871): a cow, a comet, and a dry autumn",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1871,
+   "end": null,
+   "statusNote": "Fires confirmed; comet cause rejected by mainstream science",
+   "evidenceTypes": [
+    "documentary (eyewitness accounts, legislative report)",
+    "meteorological"
+   ],
+   "mainstream": "On the night of 8 October 1871 a firestorm swept through north-eastern Wisconsin and parts of Michigan's Upper Peninsula, burning about 1.2–1.5 million acres and destroying Peshtigo and 16 other communities. With between about 1,200 and 2,500 dead, it is the deadliest wildfire in recorded history; local records burned, and more than 350 unidentified bodies were buried in a mass grave. Survivors described a fire 'tornado' throwing rail cars and houses into the air, and many escaped by standing in the Peshtigo River. The same night the Great Chicago Fire began; it burned until 10 October, killed about 300 people and left more than 100,000 homeless, and large fires also broke out in Holland, Manistee and Port Huron, Michigan. The causes were ordinary: many small land-clearing fires after a tinder-dry summer, fanned by strong winds ahead of a cold front. Chicago's fire was popularly blamed on Mrs Catherine O'Leary's cow kicking over a lantern; in 1893 reporter Michael Ahern admitted he had made the story up, and in 1997 the city council formally exonerated her – and the cow.",
+   "alternatives": [
+    {
+     "label": "Mainstream reading",
+     "text": "Fire historians attribute all the fires to drought, widespread slash-and-burn clearing and a powerful weather front; no external ignition source is needed to explain them."
+    },
+    {
+     "label": "Biela's Comet hypothesis",
+     "text": "Since 1883 some writers have suggested that fragments of Biela's Comet, which had broken up in the 1840s, struck the Midwest and started the fires simultaneously; a 1985 book revived the idea and a 2004 paper by Robert Wood at an American Institute of Aeronautics and Astronautics conference examined it. Supporters cite reports of blue flames and sudden ignition."
+    },
+    {
+     "label": "Objections",
+     "text": "Scientists reply that there has never been a credible report of a meteorite starting a fire, that blue flames are explained by burning carbon monoxide in poorly ventilated spaces, and that small fires were already burning everywhere. The scapegoating of Mrs O'Leary, an Irish Catholic immigrant, is now seen as a product of anti-Irish prejudice."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Peshtigo fire",
+     "url": "https://en.wikipedia.org/wiki/Peshtigo_fire",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Great Chicago Fire",
+     "url": "https://en.wikipedia.org/wiki/Great_Chicago_Fire",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Did Biela's Comet Cause the Chicago and Midwest Fires?",
+     "authors": "Wood, R.",
+     "year": 2004,
+     "doi": "10.2514/6.2004-1419",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/The_ruins_of_Peshtigo_and_the_surrounding_landscape_after_1871_fire.jpg/500px-The_ruins_of_Peshtigo_and_the_surrounding_landscape_after_1871_fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_ruins_of_Peshtigo_and_the_surrounding_landscape_after_1871_fire.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "The_ruins_of_Peshtigo_and_the_surrounding_landscape_after_1871_fire.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history",
+    "anomalies"
+   ],
+   "threads": [
+    "cosmic-impacts",
+    "myths-about-history",
+    "fringe-theories",
+    "disasters-and-scapegoats",
+    "industrial-age-disasters"
+   ]
+  },
+  {
+   "id": "johnstown-flood-1889",
+   "title": "The Johnstown Flood (1889): a millionaires' lake breaks its dam",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1889,
+   "end": null,
+   "evidenceTypes": [
+    "documentary (engineering report, court records)",
+    "hydraulic modelling"
+   ],
+   "mainstream": "On 31 May 1889, after days of extremely heavy rain, the South Fork Dam on the Little Conemaugh River failed and released about 14.5 million cubic metres of water toward Johnstown, Pennsylvania, 23 km downstream – for a short time a flow equal to the average of the Mississippi. The flood killed 2,208 people, the worst flash flood in US history. The reservoir had been bought by a group led by Henry Clay Frick and turned into a private resort lake for the South Fork Fishing and Hunting Club, whose more than fifty members were wealthy steel, coal and railroad industrialists, many linked to Carnegie Steel. Clara Barton and the new American Red Cross led a major relief effort. The club was defended in court by a law firm whose partners were club members and argued that the failure was an Act of God; no legal compensation was ever paid to survivors. An American Society of Civil Engineers investigation report was held back until 1891. The survivors' legal defeats later helped push American tort law toward strict liability.",
+   "alternatives": [
+    {
+     "label": "Act of God",
+     "text": "The club and its lawyers argued that the rainfall was so extreme that the dam would have failed regardless, and the 1891 engineers' report concluded that the dam would have failed even if maintained to its original design."
+    },
+    {
+     "label": "Negligence",
+     "text": "A hydraulic analysis published in 2016 by Coleman and colleagues found that the club's changes – lowering the dam crest by up to about a metre and failing to replace the discharge pipes – severely reduced its capacity, cutting the dam's safe discharge capacity in half and virtually eliminating its margin in a major storm."
+    },
+    {
+     "label": "Class and memory",
+     "text": "Newspapers at the time and later historians framed the disaster as a story of rich men's pleasure endangering a working town; others note that many club members gave generously to relief, and Andrew Carnegie built Johnstown a new library, now the Johnstown Flood Museum."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Johnstown Flood",
+     "url": "https://en.wikipedia.org/wiki/Johnstown_Flood",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Dam-Breach hydrology of the Johnstown flood of 1889–challenging the findings of the 1891 investigation report",
+     "authors": "Coleman, N. et al.",
+     "year": 2016,
+     "doi": "10.1016/j.heliyon.2016.e00120",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Johnstown_Tree_in_House.jpg/500px-Johnstown_Tree_in_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Johnstown_Tree_in_House.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Johnstown_Tree_in_House.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history"
+   ],
+   "threads": [
+    "knowledge-and-power",
+    "storms-that-changed-history",
+    "disasters-and-scapegoats",
+    "industrial-age-disasters"
+   ]
+  },
+  {
+   "id": "galveston-hurricane-1900",
+   "title": "The Galveston hurricane (1900): the deadliest US disaster and a forecast that was blocked",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1900,
+   "end": null,
+   "evidenceTypes": [
+    "documentary (Weather Bureau records, newspapers)",
+    "meteorological reconstruction"
+   ],
+   "mainstream": "On 8–9 September 1900 a Category 4 hurricane with sustained winds of about 235 km/h struck Galveston, Texas, a prosperous port city built on a low, sandbar-like island. A storm surge of 2.4–3.7 m covered the city. Between 6,000 and 12,000 people died – 8,000 is the figure most often cited – making it the deadliest natural disaster in US history. About 7,000 buildings were destroyed and roughly 10,000 of fewer than 38,000 residents were left homeless. Residents had earlier proposed a seawall, but in 1891 Isaac Cline, head of the Weather Bureau's Galveston office, had written that a seawall was unnecessary because a severe hurricane was unlikely to strike the island. Weather Bureau director Willis Moore had also blocked telegraph reports from Cuban meteorologists at the Belén observatory in Havana, then among the most advanced in the world, amid tensions after the Spanish–American War. After the storm, engineers raised the level of the city by up to 5.2 m and built a 16 km seawall; investors turned to Houston, which overtook Galveston.",
+   "alternatives": [
+    {
+     "label": "Hero or culprit?",
+     "text": "Isaac Cline later described riding along the beach warning people to leave, and he is credited with issuing a hurricane warning without permission from headquarters. Author Erik Larson and others point instead to his earlier insistence that the island was safe and question parts of his and his brother Joseph's accounts."
+    },
+    {
+     "label": "Politics of forecasting",
+     "text": "Historians see the exclusion of Cuban warnings – which had suggested a track toward Texas while US forecasters expected the storm to curve toward Florida and the Atlantic – as an example of national rivalry undermining science."
+    },
+    {
+     "label": "Complacency",
+     "text": "Before 1900 residents believed no future storm would be worse than earlier ones, and development had removed protective sand dunes; some historians see the disaster as much a result of human choices as of the storm itself."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1900 Galveston hurricane",
+     "url": "https://en.wikipedia.org/wiki/1900_Galveston_hurricane",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/1900_Galveston_hurricane_weather_map_%28high_quality%29_%2819877020%29.jpg/500px-1900_Galveston_hurricane_weather_map_%28high_quality%29_%2819877020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:1900_Galveston_hurricane_weather_map_(high_quality)_(19877020).jpg",
+     "author": "NOAA",
+     "license": "Public domain",
+     "title": "1900_Galveston_hurricane_weather_map_(high_quality)_(19877020).jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history",
+    "science-cosmos"
+   ],
+   "threads": [
+    "knowledge-and-power",
+    "storms-that-changed-history",
+    "industrial-age-disasters"
+   ]
+  },
+  {
+   "id": "dreyfus-affair",
+   "title": "The Dreyfus affair (1894–1906): a forged case against a Jewish officer",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1894,
+   "end": 1906,
+   "evidenceTypes": [
+    "documentary (court records, forged documents, press)"
+   ],
+   "mainstream": "In December 1894 Captain Alfred Dreyfus, a 35-year-old Alsatian artillery officer of Jewish descent, was wrongly convicted by a French court-martial of passing military secrets to the German Embassy, on the basis of a torn, unsigned memorandum (the 'bordereau') and dubious handwriting analysis. He was publicly degraded and sent to Devil's Island in French Guiana. In 1896 Lieutenant-Colonel Georges Picquart, head of counter-intelligence, identified the real author as Major Ferdinand Walsin Esterhazy, but senior officers suppressed the evidence and Esterhazy was acquitted in two days. Émile Zola's open letter 'J'Accuse…!' in L'Aurore (January 1898) turned the case into a national crisis that split France into Dreyfusards and anti-Dreyfusards. In 1898 a key document against Dreyfus – the 'faux Henry' – was exposed as a forgery by Major Hubert-Joseph Henry, who confessed and cut his own throat in prison; an antisemitic newspaper then raised money for a monument to him as a 'patriotic forger'. A second court-martial in 1899 again found Dreyfus guilty but he was pardoned; he was fully exonerated in 1906, reinstated and served through the First World War.",
+   "alternatives": [
+    {
+     "label": "Mainstream reading",
+     "text": "Historians regard the affair as one of the most notable miscarriages of justice and examples of antisemitism in modern Europe, driven by an army that preferred protecting its honour to correcting an error."
+    },
+    {
+     "label": "Contemporary anti-Dreyfusard view",
+     "text": "Opponents of revision argued that the honour and authority of the army and the security of the state mattered more than one man's case, and some presented forgery in the army's cause as patriotic. This view is now generally rejected."
+    },
+    {
+     "label": "Wider legacy",
+     "text": "Some historians link the affair to the rise of political Zionism: journalist Theodor Herzl reported on it, though the extent of its influence on his ideas is debated. It also hardened the division between republican, anticlerical France and its Catholic, nationalist opponents."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Dreyfus affair",
+     "url": "https://en.wikipedia.org/wiki/Dreyfus_affair",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Alfred_Dreyfus_%281859-1935%29_-_photo_originale.jpg/500px-Alfred_Dreyfus_%281859-1935%29_-_photo_originale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Alfred_Dreyfus_(1859-1935)_-_photo_originale.jpg",
+     "author": "Aron Gerschel",
+     "license": "Public domain",
+     "title": "Alfred_Dreyfus_(1859-1935)_-_photo_originale.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "hoaxes"
+   ],
+   "threads": [
+    "knowledge-and-power",
+    "forged-documents",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "zinoviev-letter-1924",
+   "title": "The Zinoviev letter (1924): a forgery four days before an election",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1924,
+   "end": null,
+   "evidenceTypes": [
+    "documentary (Foreign Office and intelligence archives)",
+    "historiographical"
+   ],
+   "mainstream": "On 25 October 1924, four days before a British general election, the Daily Mail published a letter supposedly from Grigory Zinoviev, head of the Communist International in Moscow, instructing the Communist Party of Great Britain to prepare for sedition and to use the Labour government's normalisation of relations with the Soviet Union to radicalise British workers. Ramsay MacDonald's minority Labour government, the first in British history, had recognised the USSR and proposed a trade treaty and loan. The Conservatives under Stanley Baldwin won a landslide. Zinoviev denounced the letter as a forgery 'from the first to the last word', but a Conservative cabinet committee declared it genuine. A 1967 Sunday Times investigation attributed it to Russian émigré monarchists in Berlin. In 1999 Gill Bennett, Chief Historian of the Foreign Office, with access to Foreign Office, MI5 and MI6 files and to Moscow archives, concluded that 'it is impossible to say who wrote the Zinoviev Letter', but her best guess was that it was commissioned by White Russian intelligence circles from forgers in Berlin or the Baltic, probably Riga, and leaked to the press most likely via MI6 contacts. In 2017 the government admitted it had lost a file on the affair.",
+   "alternatives": [
+    {
+     "label": "Did it swing the election?",
+     "text": "Historians generally think the Conservatives would have won anyway; the letter may have hastened the collapse of the Liberal vote. A. J. P. Taylor argued its main effect was on Labour, whose members long blamed foul play rather than examining their own weaknesses."
+    },
+    {
+     "label": "An establishment plot?",
+     "text": "Some Labour supporters and later writers saw the letter as a deliberate conspiracy by intelligence officers and Conservative politicians to bring down the government. Bennett's report pointed to a leak via MI6 contacts and said of the SIS officer Desmond Morton: \"I have my doubts as to whether [he] thought it was genuine but he treated it as if it was.\""
+    },
+    {
+     "label": "Genuine after all?",
+     "text": "At the time many believed it authentic because it echoed real Comintern rhetoric. Historians now agree it was forged; Nigel West noted that the Soviet secret police never opened the leak inquiry they would normally have launched over a genuine document."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Zinoviev letter",
+     "url": "https://en.wikipedia.org/wiki/Zinoviev_letter",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Grigorii_Zinovieff_1920_%28cropped%29%28b%29.jpg/500px-Grigorii_Zinovieff_1920_%28cropped%29%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Grigorii_Zinovieff_1920_(cropped)(b).jpg",
+     "author": "Moisei Nappelbaum",
+     "license": "Public domain",
+     "title": "Grigorii_Zinovieff_1920_(cropped)(b).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "hoaxes"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "forged-documents",
+    "cold-war-secrets",
+    "secrets-kept-for-decades",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "lizzie-borden-1892",
+   "title": "Lizzie Borden and the Fall River axe murders (1892)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1892,
+   "end": null,
+   "statusNote": "Murders confirmed; perpetrator never legally established",
+   "evidenceTypes": [
+    "court records",
+    "forensic evidence (1890s)",
+    "folklore (rhyme)"
+   ],
+   "mainstream": "On the morning of 4 August 1892, Andrew Borden, a wealthy banker and property developer, and his second wife Abby were killed with a hatchet-like weapon in their home in Fall River, Massachusetts. Abby was struck about 18 or 19 times in an upstairs guest room; later that morning, around 11 a.m., Andrew was struck 10 or 11 times while lying on the sitting-room sofa. Andrew's 32-year-old daughter Lizzie, who was at home with the maid Bridget Sullivan, raised the alarm. Police found a broken-handled hatchet head in the basement. A friend testified that a few days later Lizzie burned a dress in the kitchen stove, saying it had been ruined by paint. Evidence that she had tried to buy prussic acid the day before was excluded. At her 1893 trial Lizzie Borden was acquitted, and no one else was ever charged. She lived on in Fall River until her death in 1927. A skipping rhyme – 'Lizzie Borden took an axe / And gave her mother forty whacks…' – kept the case alive, though the numbers are exaggerated and Abby was her stepmother.",
+   "alternatives": [
+    {
+     "label": "Lizzie did it",
+     "text": "Although acquitted, Lizzie remained the prime suspect for most commentators; motives suggested include money and family tension with her stepmother, and writers have proposed a fugue state (Victoria Lincoln, 1967) or abuse by her father, for which there is little evidence."
+    },
+    {
+     "label": "Other suspects",
+     "text": "Her uncle John Morse, who had stayed in the house the night before, gave what police called an \"absurdly perfect\" alibi and was briefly a suspect; others have suggested the maid Bridget Sullivan or an unknown intruder. A story that Sullivan made a deathbed confession has been contradicted."
+    },
+    {
+     "label": "A media case",
+     "text": "Historians note how the press coverage and the rhyme turned a local tragedy into enduring American folklore, shaping perceptions independently of the evidence."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lizzie Borden",
+     "url": "https://en.wikipedia.org/wiki/Lizzie_Borden",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Lizzie_Borden_1890.jpg/500px-Lizzie_Borden_1890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lizzie_Borden_1890.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Lizzie_Borden_1890.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "modern-legends",
+    "unsolved-crimes"
+   ]
+  },
+  {
+   "id": "villisca-axe-murders-1912",
+   "title": "The Villisca axe murders (1912): eight dead in one night, never solved",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1912,
+   "end": null,
+   "statusNote": "Murders confirmed; unsolved",
+   "evidenceTypes": [
+    "police and court records",
+    "grand jury records"
+   ],
+   "mainstream": "In the night of 9–10 June 1912, in the small town of Villisca, Iowa, Josiah and Sarah Moore, their four children (aged 5 to 11) and two visiting girls, Ina and Lena Stillinger, were bludgeoned to death in their beds with Josiah's own axe after returning from a Children's Day programme at the Presbyterian church. A neighbour raised the alarm the next morning when the family did not appear for chores. Two cigarette butts in the attic suggested the killer had hidden there. Suspects included Frank F. Jones, a Villisca businessman and later Iowa state senator, for whom Josiah Moore had worked before setting up a rival farm-equipment business; William Mansfield, alleged to have been hired by Jones but released when a grand jury declined to indict him in 1916; and Reverend George Kelly, an itinerant preacher who had left town by an early train that morning, later wrote obsessively about the case and confessed in 1917 after long interrogation, then recanted. Kelly's first trial ended in a hung jury and the second in acquittal. The case was never solved. The house was restored in the 1990s and is known as the Villisca Axe Murder House.",
+   "alternatives": [
+    {
+     "label": "A travelling serial killer?",
+     "text": "Investigators at the time considered links with other axe murders of the period. In 2017 Bill James and Rachel McCarthy James proposed that Villisca was one of a long series committed by a single drifter, whom they identified as Paul Mueller, a farmhand sought for the 1897 Newton family murders in Massachusetts. This remains unproven."
+    },
+    {
+     "label": "A local conspiracy",
+     "text": "Others favour a local motive, pointing to Josiah Moore's business rivalry with Frank Jones, the alleged hiring of Mansfield, and the political tensions the case caused in Villisca."
+    },
+    {
+     "label": "A disturbed suspect",
+     "text": "Reverend Kelly's detailed letters, his history of mental illness and his confession convinced some investigators, while others thought his confession was produced by long interrogation of a vulnerable man; two juries declined to convict him."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Villisca axe murders",
+     "url": "https://en.wikipedia.org/wiki/Villisca_axe_murders",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Josiah_B._and_Sara_Moore_House_-_NRHP97001471_-_Villisca_-_Montgomery_County_-_Iowa_-10-23-2016.jpg/500px-Josiah_B._and_Sara_Moore_House_-_NRHP97001471_-_Villisca_-_Montgomery_County_-_Iowa_-10-23-2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Josiah_B._and_Sara_Moore_House_-_NRHP97001471_-_Villisca_-_Montgomery_County_-_Iowa_-10-23-2016.jpg",
+     "author": "Jason McLaren",
+     "license": "CC BY-SA 4.0",
+     "title": "Josiah_B._and_Sara_Moore_House_-_NRHP97001471_-_Villisca_-_Montgomery_County_-_Iowa_-10-23-2016.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "curses-and-hauntings",
+    "unsolved-crimes"
+   ]
+  },
+  {
+   "id": "kola-well-to-hell",
+   "title": "The Kola Superdeep Borehole and the \"Well to Hell\" hoax (1989)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 2,
+   "start": 1989,
+   "end": 1994,
+   "statusNote": "Borehole real; hell recording a hoax",
+   "evidenceTypes": [
+    "scientific drilling records",
+    "folklore tracing"
+   ],
+   "mainstream": "Between 1970 and 1994 Soviet scientists drilled the Kola Superdeep Borehole SG-3 on the Kola Peninsula near the Norwegian border to probe the continental crust. In 1989 one branch reached 12,262 m, still the deepest point humans have reached underground. Drilling was halted by temperatures of about 180 °C, much hotter than expected, and the basalt expected below about 7 km was never found – instead there was more granite, so the seismic boundary must reflect a different change in the rock. Around the same time a story spread that Soviet engineers led by a 'Mr Azakov' had drilled 14.4 km into a cavity in Siberia where it was 1,000 °C and lowered a microphone that recorded the screams of the damned. Researcher Rich Buhler traced it through a Finnish Pentecostal newsletter and other Christian newsletters in 1989 to a Californian newsletter, Jewels of Jericho. The American Christian broadcaster TBN aired it as proof of Hell. A Norwegian teacher, Åge Rendalen, then deliberately fed TBN a fake 'translation' adding a bat-like demon rising from the well, with his real contact details; TBN broadcast that too. The 'hell sounds' recording circulating online has been traced to looped sound effects, sometimes identified as the soundtrack of the 1972 film Baron Blood.",
+   "alternatives": [
+    {
+     "label": "Science",
+     "text": "For geologists the real borehole was a scientific success and surprise: it found granite where basalt was predicted, water held 3–6 km down beneath impermeable rock, and higher temperatures than expected, changing ideas about the continental crust."
+    },
+    {
+     "label": "Belief",
+     "text": "The story was spread in good faith by some religious broadcasters and newsletters as evidence for a literal Hell, and still circulates online."
+    },
+    {
+     "label": "Folklore",
+     "text": "Folklorists treat the Well to Hell as a classic modern legend: a real project with an impressive number, attached to an older idea of the underworld beneath our feet, amplified by tabloids and later the internet."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kola Superdeep Borehole",
+     "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Well to Hell",
+     "url": "https://en.wikipedia.org/wiki/Well_to_Hell",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%D0%9A%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F_%D1%81%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0_crop.jpg/500px-%D0%9A%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F_%D1%81%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F_%D1%81%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0_crop.jpg",
+     "author": "Andre Belozeroff",
+     "license": "CC BY-SA 3.0",
+     "title": "Кольская_сверхглубокая_скважина_crop.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "hoaxes",
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "changed-understanding",
+    "hoaxes-exposed",
+    "underground-worlds",
+    "modern-legends",
+    "cold-war-secrets",
+    "media-hoaxes",
+    "rumour-and-disinformation",
+    "descents-to-the-underworld",
+    "internet-folklore"
+   ]
   }
  ]
 }
