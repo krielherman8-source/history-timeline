@@ -20052,7 +20052,8 @@
     "collective-experiences",
     "shapeshifters",
     "monster-panics",
-    "mistaken-animals"
+    "mistaken-animals",
+    "age-of-enlightenment"
    ]
   },
   {
@@ -20117,7 +20118,8 @@
     "changed-understanding",
     "divine-punishment",
     "earthquake-lore",
-    "tsunami-memory"
+    "tsunami-memory",
+    "age-of-enlightenment"
    ]
   },
   {
@@ -29681,7 +29683,8 @@
    "threads": [
     "hoaxes-exposed",
     "seeing-what-we-expect",
-    "automata-and-robots"
+    "automata-and-robots",
+    "age-of-enlightenment"
    ]
   },
   {
@@ -29742,7 +29745,8 @@
     "altered-states",
     "seeing-what-we-expect",
     "tested-by-experiment",
-    "fringe-theories"
+    "fringe-theories",
+    "age-of-enlightenment"
    ]
   },
   {
@@ -39831,7 +39835,8 @@
    ],
    "threads": [
     "hoaxes-exposed",
-    "scientific-revolution"
+    "scientific-revolution",
+    "age-of-enlightenment"
    ]
   },
   {
@@ -58471,7 +58476,8 @@
    "threads": [
     "volcanoes-and-memory",
     "divine-punishment",
-    "abrupt-climate-shocks"
+    "abrupt-climate-shocks",
+    "age-of-enlightenment"
    ]
   },
   {
@@ -63221,7 +63227,8 @@
    ],
    "threads": [
     "tested-by-experiment",
-    "raised-in-isolation"
+    "raised-in-isolation",
+    "wild-people-of-the-woods"
    ]
   },
   {
@@ -78764,7 +78771,8 @@
    "threads": [
     "collective-experiences",
     "trade-networks",
-    "scientists-and-the-occult"
+    "scientists-and-the-occult",
+    "age-of-enlightenment"
    ]
   },
   {
@@ -98368,7 +98376,8 @@
     "poltergeists",
     "voices-of-doubt",
     "children-as-witnesses",
-    "media-hoaxes"
+    "media-hoaxes",
+    "age-of-enlightenment"
    ]
   },
   {
@@ -98539,7 +98548,8 @@
     "returning-saviours",
     "impostors-and-lost-heirs",
     "slavic-worlds",
-    "resistance-to-empire"
+    "resistance-to-empire",
+    "age-of-enlightenment"
    ]
   },
   {
@@ -98722,7 +98732,8 @@
     "seeing-what-we-expect",
     "ancient-flight",
     "tested-by-experiment",
-    "scientific-revolution"
+    "scientific-revolution",
+    "age-of-enlightenment"
    ]
   },
   {
@@ -102414,6 +102425,744 @@
     "caucasus-crossroads",
     "miracle-workers",
     "christianising-the-north"
+   ]
+  },
+  {
+   "id": "marseille-plague-1720",
+   "title": "The Great Plague of Marseille (1720): the ship that was let in",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1720,
+   "end": 1722,
+   "evidenceTypes": [
+    "textual (archives, chronicles)",
+    "ancient DNA",
+    "archaeological (plague wall, mass graves)"
+   ],
+   "mainstream": "In May 1720 the merchant ship Grand-Saint-Antoine arrived at Marseille from Sidon in Lebanon, having called at Smyrna, Tripoli and plague-stricken Cyprus; a passenger, several crew and the ship's surgeon had already died on board. Marseille had one of the most elaborate quarantine systems in Europe, but powerful merchants wanted its silk and cotton cargo for the great fair at Beaucaire, and the quarantine was relaxed. Plague broke out in the city within weeks. About 50,000 of Marseille's roughly 90,000 inhabitants died over two years, and another 50,000 in the surrounding region. Bodies piled up in the streets; on 16 September 1720 the Chevalier Nicolas Roze led 150 volunteers and convicts to clear some 1,200 corpses, some three weeks old, from the Esplanade de la Tourette. To contain the epidemic, the Parlement of Aix made any contact between Marseille and the rest of Provence punishable by death, and a dry-stone 'plague wall' (mur de la peste), about 2 metres high, was built across the countryside; stretches still stand. It was the last major outbreak of bubonic plague in Western Europe, and the city's population did not recover until about 1765.",
+   "alternatives": [
+    {
+     "label": "Where did it come from?",
+     "text": "The traditional account blames the ship from the Levant. A 2016 genetic study of victims of the 1722 outbreak found a plague lineage descended from strains of the 14th-century Black Death and not found in any living plague reservoir, suggesting that a now-vanished focus of plague, possibly in Europe, persisted for some 400 years; this does not rule out the ship as the carrier of that strain."
+    },
+    {
+     "label": "Who was to blame?",
+     "text": "Responsibility has been sought with the ship's captain Jean-Baptiste Chataud and the first magistrate (premier échevin) Jean-Baptiste Estelle, both part-owners of the cargo; no formal proof of wrongdoing was established, though the health officials clearly acted carelessly. Others stress that the danger was not obvious at first because early deaths were attributed to other fevers."
+    },
+    {
+     "label": "Faith and the plague",
+     "text": "Bishop Henri de Belsunce, who stayed to tend the sick, consecrated Marseille to the Sacred Heart of Jesus on 1 November 1720, and in 1722 the city magistrates made a vow, still renewed every year, to offer a candle; for believers these acts are linked with the end of the epidemic."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Great Plague of Marseille",
+     "url": "https://en.wikipedia.org/wiki/Great_Plague_of_Marseille",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipédia (French): Peste de Marseille (1720)",
+     "url": "https://fr.wikipedia.org/wiki/Peste_de_Marseille_(1720)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Eighteenth century Yersinia pestis genomes reveal the long-term persistence of an historical plague focus",
+     "authors": "Bos, K. et al.",
+     "year": 2016,
+     "doi": "10.7554/eLife.12994",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Chevalier_Roze_%C3%A0_la_Tourette_-_1720.PNG/500px-Chevalier_Roze_%C3%A0_la_Tourette_-_1720.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Chevalier_Roze_%C3%A0_la_Tourette_-_1720.PNG",
+     "author": "Michel Serre",
+     "license": "Public domain",
+     "title": "Chevalier_Roze_à_la_Tourette_-_1720.PNG"
+    }
+   ],
+   "categories": [
+    "history",
+    "catastrophes"
+   ],
+   "threads": [
+    "changed-understanding",
+    "plagues-and-epidemics",
+    "disasters-and-scapegoats",
+    "age-of-enlightenment"
+   ]
+  },
+  {
+   "id": "black-hole-of-calcutta-1756",
+   "title": "The Black Hole of Calcutta (1756): how many died in the room?",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1756,
+   "end": null,
+   "statusNote": "Imprisonment confirmed; number of dead strongly disputed",
+   "evidenceTypes": [
+    "textual (survivor's account)",
+    "historiography"
+   ],
+   "mainstream": "In June 1756 Siraj-ud-Daulah, the Nawab of Bengal, angered that the British East India Company continued fortifying Calcutta against his orders, captured Fort William. On the night of 20 June, British prisoners were locked in the fort's small punishment cell, measuring about 14 by 18 feet (4.3 × 5.5 m). John Zephaniah Holwell, a Company official and former surgeon who survived, later wrote that 146 people were shut in during the hot night and that 123 died of suffocation, heat and crushing, as prisoners fought to reach the two small windows for air and water. The 'Black Hole' became one of the most famous episodes of the British Empire, taught to generations of schoolchildren and used to justify Robert Clive's campaign that led to the Battle of Plassey in 1757 and British rule over Bengal. Holwell erected a memorial on the site; when Lord Curzon became Viceroy in 1899 he had a new marble obelisk built (1901). After protests by Indian nationalists it was moved in 1940 to the churchyard of St John's Church, Kolkata.",
+   "alternatives": [
+    {
+     "label": "Substantially true",
+     "text": "Scholars C. R. Wilson and S. C. Hill, supported by Lord Curzon, maintained that Holwell's narrative was essentially accurate."
+    },
+    {
+     "label": "Real but exaggerated",
+     "text": "Indian historian Jadunath Sarkar judged that probably no more than about 60 people were confined; historian Stanley Wolpert estimated 64 prisoners with 21 survivors. Many historians accept that deaths occurred but consider Holwell's figure inflated, and note that the Nawab may not have ordered or known about the imprisonment."
+    },
+    {
+     "label": "A \"gigantic hoax\"",
+     "text": "Historian J. H. Little argued that the tragedy was exaggerated beyond all proportion and that only a few men were confined, of whom only those already badly wounded died. Historians also discuss how the story served as imperial propaganda, independent of the death toll."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Black Hole of Calcutta",
+     "url": "https://en.wikipedia.org/wiki/Black_Hole_of_Calcutta",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Black Hole Incident",
+     "authors": "Gupta, B.",
+     "year": 1959,
+     "doi": "10.2307/2943449",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/The_Black_hole%27_june_20_1756.jpg/500px-The_Black_hole%27_june_20_1756.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Black_hole%27_june_20_1756.jpg",
+     "author": "Stanley Llewelyn Wood",
+     "license": "Public domain",
+     "title": "The_Black_hole'_june_20_1756.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "royal-propaganda",
+    "myths-about-history",
+    "south-asian-worlds",
+    "age-of-enlightenment"
+   ]
+  },
+  {
+   "id": "franklin-kite-1752",
+   "title": "Benjamin Franklin's kite (1752): proof that lightning is electricity – or a story never performed?",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1752,
+   "end": null,
+   "statusNote": "Electrical nature of lightning confirmed; details of the kite flight debated",
+   "evidenceTypes": [
+    "textual (letters, Priestley's 1767 account)",
+    "replicated experiments"
+   ],
+   "mainstream": "In 1750–52 Benjamin Franklin proposed that lightning was a form of electricity and suggested drawing it from storm clouds with a tall pointed iron rod. In May 1752, before news of any kite reached Europe, Thomas-François Dalibard successfully performed the rod experiment at Marly-la-Ville in France. In a letter published in the Pennsylvania Gazette on 19 October 1752 and read to the Royal Society in December, Franklin described how a silk kite with a pointed wire, a wet hemp string and a key could charge a Leyden jar during a thunderstorm, but did not say when or how he had done it himself. The fullest account came 15 years later from Joseph Priestley (1767), presumably from Franklin himself: in June 1752 Franklin flew the kite with the help of his son William, holding a silk ribbon tied to the key and sheltering from the rain, and drew sparks from the key. The experiment was dangerous: in August 1753 Georg Wilhelm Richmann was killed in St Petersburg while trying to replicate the rod experiment. Franklin's work led to the lightning rod.",
+   "alternatives": [
+    {
+     "label": "As traditionally told",
+     "text": "Most historians accept that Franklin performed a kite experiment in 1752 roughly as Priestley describes, though popular images showing lightning striking the kite are wrong – the experiment collected charge from the charged air and clouds, and a direct strike would probably have killed him."
+    },
+    {
+     "label": "A hoax?",
+     "text": "In Bolt of Fate (2003), writer Tom Tucker argued that the kite experiment was never carried out as described, pointing to the vague, late and conditional language of the accounts and to Franklin's fondness for hoaxes; reviewers in history-of-science journals discussed the argument but most were not persuaded."
+    },
+    {
+     "label": "Who was first?",
+     "text": "The French physicist Jacques de Romas proposed similar ideas in 1750 and later defended them as independent of Franklin's; credit for demonstrating the electrical nature of lightning is often shared with Dalibard."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kite experiment",
+     "url": "https://en.wikipedia.org/wiki/Kite_experiment",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Tom Tucker. Bolt of Fate: Benjamin Franklin and His Electric Kite Hoax. xviii + 300 pp., illus., bibl., index. New York: Public Affairs Books, 2003. $25 (cloth).",
+     "authors": "Levitt, M.",
+     "year": 2004,
+     "doi": "10.1086/423555",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Benjamin_West%2C_English_%28born_America%29_-_Benjamin_Franklin_Drawing_Electricity_from_the_Sky_-_Google_Art_Project.jpg/500px-Benjamin_West%2C_English_%28born_America%29_-_Benjamin_Franklin_Drawing_Electricity_from_the_Sky_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Benjamin_West,_English_(born_America)_-_Benjamin_Franklin_Drawing_Electricity_from_the_Sky_-_Google_Art_Project.jpg",
+     "author": "Benjamin West",
+     "license": "Public domain",
+     "title": "Benjamin_West,_English_(born_America)_-_Benjamin_Franklin_Drawing_Electricity_from_the_Sky_-_Google_Art_Project.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "tested-by-experiment",
+    "scientific-revolution",
+    "myths-about-history",
+    "age-of-enlightenment"
+   ]
+  },
+  {
+   "id": "harrison-h4-longitude",
+   "title": "John Harrison's H4 (1761): a self-taught clockmaker solves longitude",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1761,
+   "end": null,
+   "evidenceTypes": [
+    "museum objects (H1–H5)",
+    "textual (Board of Longitude records)"
+   ],
+   "mainstream": "Ships at sea could find their latitude from the Sun, but not their longitude, which requires knowing the time at a reference place; errors caused many wrecks. In 1714 the British Parliament offered a prize of up to £20,000 for a practical method. John Harrison (1693–1776), a carpenter and self-taught clockmaker from Lincolnshire, spent decades building a series of marine timekeepers (H1–H3) and finally a large pocket watch, H4. On a voyage from Portsmouth to Jamaica aboard HMS Deptford beginning on 18 November 1761, H4 kept time accurately enough to fix longitude within the prize's limits; on a second trial to Barbados in 1764 it was again highly accurate. The Board of Longitude, which included astronomers favouring the rival 'lunar distance' method championed by Nevil Maskelyne, insisted on further proofs and paid him only in instalments. After King George III personally tested Harrison's later watch H5 in 1772, Parliament in 1773 awarded the 80-year-old Harrison £8,750. Captain James Cook took K1, a copy of H4 made by Larcum Kendall, on his second and third voyages and praised it highly. H1–H4 are preserved at the Royal Observatory, Greenwich.",
+   "alternatives": [
+    {
+     "label": "Hero against the establishment",
+     "text": "Popular accounts, such as Dava Sobel's Longitude (1995), present Harrison as a lone genius obstructed by jealous astronomers."
+    },
+    {
+     "label": "A more complicated story",
+     "text": "Historians of science point out that the Board had good reasons to demand that the watch could be reproduced and understood by others, that the lunar method was also useful and widely used for decades, and that chronometers became common only when they could be mass-produced cheaply in the early 19th century."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: John Harrison",
+     "url": "https://en.wikipedia.org/wiki/John_Harrison",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Longitude rewards",
+     "url": "https://en.wikipedia.org/wiki/Longitude_rewards",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/John_Harrison_%28Gem%C3%A4lde%29.jpg/500px-John_Harrison_%28Gem%C3%A4lde%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:John_Harrison_(Gem%C3%A4lde).jpg",
+     "author": "Thomas King († circa 1796date QS:P,+1796-00-00T00:00:00Z/9,P1480,Q5727902)",
+     "license": "Public domain",
+     "title": "John_Harrison_(Gemälde).jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "rejected-pioneers",
+    "tested-by-experiment",
+    "scientific-revolution",
+    "age-of-enlightenment"
+   ]
+  },
+  {
+   "id": "herschel-uranus-1781",
+   "title": "Herschel finds Uranus (1781): the first planet unknown to the ancients",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1781,
+   "end": null,
+   "evidenceTypes": [
+    "astronomical observation",
+    "textual"
+   ],
+   "mainstream": "On 13 March 1781 William Herschel, a German-born musician living in Bath, England, who built his own reflecting telescopes, noticed an object in the constellation Gemini that appeared as a small disc rather than a point of light. He first reported it as a probable comet. Within months other astronomers – Anders Lexell, who computed its orbit, and Johann Elert Bode – showed that its nearly circular orbit lay far beyond Saturn: it was a new planet, the first discovered since antiquity, doubling the known size of the Solar System. Herschel named it Georgium Sidus ('George's star') after King George III, who granted him a pension; in France it was called 'Herschel', and Bode's proposal of Uranus, the Greek sky god and father of Saturn, was eventually adopted. Records show that it had been seen before without being recognised: John Flamsteed catalogued it as a star, '34 Tauri', in 1690, and Pierre Charles Le Monnier observed it at least twelve times between 1750 and 1769. Herschel, with his sister Caroline, went on to discover two moons of Uranus, infrared radiation and thousands of nebulae.",
+   "alternatives": [
+    {
+     "label": "Seen but not noticed",
+     "text": "The many earlier sightings are often cited as an example of how observers see what they expect: a faint \"star\" was recorded repeatedly without anyone checking whether it moved."
+    },
+    {
+     "label": "An ancient sighting?",
+     "text": "Some writers have suggested that one of the stars listed by Hipparchus in Virgo, which does not exist, may have been Uranus in 128 BCE, since the planet was at that position then; the identification is suggestive but cannot be confirmed."
+    },
+    {
+     "label": "Myth and naming",
+     "text": "The choice of a mythological name continued the ancient custom of naming planets after gods, rather than after a living king."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: William Herschel",
+     "url": "https://en.wikipedia.org/wiki/William_Herschel",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Uranus",
+     "url": "https://en.wikipedia.org/wiki/Uranus",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/William_Herschel01.jpg/500px-William_Herschel01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:William_Herschel01.jpg",
+     "author": "Lemuel Francis Abbott",
+     "license": "Public domain",
+     "title": "William_Herschel01.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "ancient-astronomy",
+    "seeing-what-we-expect",
+    "scientific-revolution",
+    "age-of-enlightenment"
+   ]
+  },
+  {
+   "id": "potemkin-villages-1787",
+   "title": "Potemkin villages (1787): fake settlements for an empress – or a slander?",
+   "lane": "myth",
+   "status": "debunked",
+   "priority": 2,
+   "start": 1787,
+   "end": null,
+   "statusNote": "Catherine's 1787 tour real; portable fake villages a legend",
+   "evidenceTypes": [
+    "textual (diplomats' accounts, memoirs)",
+    "historiography"
+   ],
+   "mainstream": "After Russia annexed Crimea from the Ottoman Empire in 1783, Prince Grigory Potemkin – Catherine the Great's former lover and closest partner in government – was made governor of the newly conquered southern lands ('New Russia') and charged with settling and developing them. In 1787, on the eve of a new war with the Ottomans, Catherine made an unprecedented six-month journey down the Dnieper to Crimea, accompanied by foreign ambassadors, and met Emperor Joseph II of Austria. A story then spread that Potemkin had deceived her with painted façades and portable villages along the riverbank, populated by his men dressed as peasants, which were taken down after her barge passed and rebuilt further downstream. The tale was popularised by the Saxon diplomat Georg von Helbig, who arrived in St Petersburg in 1787 and later wrote a hostile biography of Potemkin. 'Potemkin village' has since become a common term in many languages for any false front designed to hide a poor reality, especially in politics.",
+   "alternatives": [
+    {
+     "label": "Largely fiction",
+     "text": "Potemkin's biographer Simon Sebag Montefiore and the Russian scholar Aleksandr Panchenko consider the story of portable fake villages largely fictional, noting that Potemkin did found real towns and settlements such as Kherson and Mykolaiv; foreign visitors on the journey reported real development."
+    },
+    {
+     "label": "A grain of truth",
+     "text": "Some historians accept that, like any organiser of a royal tour, Potemkin decorated towns, staged festivities and arranged for crowds and fireworks, which hostile observers may have interpreted as deception."
+    },
+    {
+     "label": "Why the legend spread",
+     "text": "The story was spread by Potemkin's rivals at court and by foreign diplomats suspicious of Russian power at a time of war, and it suited later critics of autocracy."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Potemkin village",
+     "url": "https://en.wikipedia.org/wiki/Potemkin_village",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Grigory Potemkin",
+     "url": "https://en.wikipedia.org/wiki/Grigory_Potemkin",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Princepotemkin.jpg/500px-Princepotemkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Princepotemkin.jpg",
+     "author": "After Johann Baptist von Lampi the Elder",
+     "license": "Public domain",
+     "title": "Princepotemkin.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "hoaxes",
+    "myth-legend"
+   ],
+   "threads": [
+    "royal-propaganda",
+    "myths-about-history",
+    "rumour-and-disinformation",
+    "age-of-enlightenment"
+   ]
+  },
+  {
+   "id": "macartney-embassy-1793",
+   "title": "The Macartney Embassy (1793): Britain's first envoy to China and the kowtow",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1793,
+   "end": null,
+   "evidenceTypes": [
+    "textual (diaries, Qing archives, imperial edicts)"
+   ],
+   "mainstream": "In 1792 Britain sent George Macartney with a large delegation and an array of gifts – a planetarium, telescopes, clocks and other instruments – to the Qianlong Emperor of the Qing dynasty. The aims were to open new ports for British trade beyond Guangzhou (Canton), to establish a permanent embassy in Beijing and to obtain a small island for British use. A long dispute arose over the kowtow, the full ritual of kneeling and touching the forehead to the ground; it was finally agreed that Macartney would kneel on one knee before the emperor, as he would before his own king. Qianlong received him at the summer resort of Chengde (Jehol) in September 1793, but rejected every request. His edict to King George III declared that the 'Celestial Empire possesses all things in prolific abundance and lacks no product within its borders. There is therefore no need to import the manufactures of outside barbarians in exchange for our own produce.' Though it failed diplomatically, the mission produced detailed descriptions and drawings of China, and some members later wrote influential accounts. Britain's next attempt, the Amherst embassy of 1816, also failed, and conflict over trade led to the Opium War of 1839–42.",
+   "alternatives": [
+    {
+     "label": "A symbol of China's isolation",
+     "text": "For a long time historians in China and abroad presented the failure as evidence of an arrogant, inward-looking empire unable to modernise – a view popularised by Alain Peyrefitte's The Immobile Empire."
+    },
+    {
+     "label": "Clever operators",
+     "text": "After fuller Qing archives were published in the 1990s, historians such as James Hevia argued that the court acted within its own ritual and political logic; one historian described Qianlong and his court as \"clearly clever and competent political operators\" who were wary of British expansion in India and tried to placate the British without making concessions."
+    },
+    {
+     "label": "What the emperor knew",
+     "text": "Some scholars note that the Qing court already owned many European clocks and instruments, so the gifts did not impress as the British hoped, and that the famous edict was partly addressed to a domestic audience."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Macartney Embassy",
+     "url": "https://en.wikipedia.org/wiki/Macartney_Embassy",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/LordMacartneyEmbassyToChina1793.jpg/500px-LordMacartneyEmbassyToChina1793.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:LordMacartneyEmbassyToChina1793.jpg",
+     "author": "William Alexander",
+     "license": "Public domain",
+     "title": "LordMacartneyEmbassyToChina1793.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "myths-about-history",
+    "chinese-worlds",
+    "age-of-enlightenment"
+   ]
+  },
+  {
+   "id": "soulstealers-1768",
+   "title": "The soulstealer panic of 1768: queue-cutting sorcerers in Qing China",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1768,
+   "end": null,
+   "evidenceTypes": [
+    "textual (Qing imperial archives)"
+   ],
+   "mainstream": "In the spring of 1768, in the most prosperous period of the Qing dynasty under the Qianlong Emperor (Hongli), a mass panic spread through the lower Yangzi region and beyond. People feared that wandering sorcerers were stealing souls by clipping the ends of men's queues – the braids that all male subjects were required to wear as a sign of loyalty to the Manchu dynasty – or pieces of their clothing, and chanting spells over them. Strangers, beggars, wandering monks and Taoist priests were seized; some were lynched by crowds, and others were interrogated under torture by magistrates. Many provincial officials were sceptical and regarded the rumours as popular superstition, but the emperor became convinced that the queue-clipping hid political sedition against Manchu rule and ordered a nationwide hunt, threatening officials who failed to find culprits. By the autumn the cases had collapsed: confessions were found to have been produced by torture, and the campaign was quietly ended. The episode is known mainly from the detailed reports in the Qing archives studied by historian Philip Kuhn in his book Soulstealers (1990).",
+   "alternatives": [
+    {
+     "label": "Panic as a window",
+     "text": "Kuhn used the episode to show how fear of strangers grew among a crowded, economically insecure population, and how the emperor used the campaign to discipline his own bureaucracy and assert his authority over officials."
+    },
+    {
+     "label": "Echoes in later times",
+     "text": "The Chinese translation of the book sold more than 100,000 copies; one of its translators wrote that similar mass hysteria recurred in China, reaching a peak during the Cultural Revolution, a reading debated by readers."
+    },
+    {
+     "label": "Belief in soul-stealing",
+     "text": "Folk beliefs in the power of hair, names and clothing to carry part of a person's soul are found in many cultures; to those involved in 1768 the threat was entirely real."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Philip A. Kuhn",
+     "url": "https://en.wikipedia.org/wiki/Philip_A._Kuhn",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Soulstealers: The Chinese Sorcery Scare of 1768, by Philip A. Kuhn (Harvard University Press)",
+     "url": "https://www.hup.harvard.edu/books/9780674821521",
+     "type": "book"
+    },
+    {
+     "title": "Soulstealers: The Chinese Sorcery Scare of 1768",
+     "authors": "Spence, J. et al.",
+     "year": 1992,
+     "doi": "10.2307/2719182",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Barbar_of_qing.jpg/500px-Barbar_of_qing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Barbar_of_qing.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Barbar_of_qing.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "collective-experiences",
+    "knowledge-and-power",
+    "witch-hunts",
+    "moral-panics-and-warnings",
+    "rumour-and-disinformation",
+    "chinese-worlds",
+    "age-of-enlightenment"
+   ]
+  },
+  {
+   "id": "louis-xvii-lost-dauphin",
+   "title": "Louis XVII: the boy king who died in a prison tower – and the men who claimed to be him",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1795,
+   "end": null,
+   "dateNote": "Died 8 June 1795; DNA identification 2000",
+   "evidenceTypes": [
+    "DNA (mitochondrial)",
+    "textual (prison records)"
+   ],
+   "mainstream": "Louis-Charles (1785–1795), the younger son of Louis XVI and Marie Antoinette, became heir to the French throne in 1789. In August 1792 the royal family was imprisoned in the Temple tower in Paris; when his father was guillotined in January 1793 royalists proclaimed the eight-year-old boy King Louis XVII. Separated from his mother, he was held in increasingly harsh isolation and neglect. He died in the Temple on 8 June 1795, aged ten; the autopsy report described a long-standing 'scrofulous' infection, today understood as a form of tuberculosis. Because no formal identification of the body was made, rumours spread that he had been smuggled out and another child substituted. Over the 19th century dozens of men claimed to be the lost dauphin; the most famous was Karl Wilhelm Naundorff, a Prussian clockmaker whose descendants kept the claim alive. At the autopsy the physician Philippe-Jean Pelletan secretly removed and kept the boy's heart, which passed through many hands. In 2000, mitochondrial DNA from the heart was compared with hair from Marie Antoinette and samples from living relatives in her maternal line: it matched, while bone samples attributed to Naundorff did not. The heart was interred in the royal basilica of Saint-Denis in 2004.",
+   "alternatives": [
+    {
+     "label": "Settled by DNA",
+     "text": "Most historians regard the DNA results as showing that the boy who died in the Temple was Louis-Charles and that the claimants, including Naundorff, were not."
+    },
+    {
+     "label": "Remaining doubts",
+     "text": "Some supporters of the survival theory question the heart's chain of custody over two centuries of theft, gifts and inheritance, so they do not accept that the tested heart is the one removed in 1795."
+    },
+    {
+     "label": "Why the legend thrived",
+     "text": "The story of a hidden true king echoes older \"sleeping king\" and lost-heir legends and suited royalist hopes after the Revolution."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Louis XVII",
+     "url": "https://en.wikipedia.org/wiki/Louis_XVII",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Mitochondrial DNA analysis of the putative heart of Louis XVII, son of Louis XVI and Marie-Antoinette",
+     "authors": "Jehaes, E. et al.",
+     "year": 2001,
+     "doi": "10.1038/sj.ejhg.5200602",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Louis_Charles_of_France5.jpg/500px-Louis_Charles_of_France5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Louis_Charles_of_France5.jpg",
+     "author": "Alexander Kucharsky",
+     "license": "Public domain",
+     "title": "Louis_Charles_of_France5.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "stories-proven-true",
+    "impostors-and-lost-heirs",
+    "sleeping-heroes",
+    "age-of-enlightenment"
+   ]
+  },
+  {
+   "id": "mozart-salieri-poisoning",
+   "title": "Did Salieri poison Mozart? The death of 1791 and a legend of envy",
+   "lane": "myth",
+   "status": "debunked",
+   "priority": 2,
+   "start": 1791,
+   "end": null,
+   "statusNote": "Poisoning by Salieri rejected; exact cause of death unknown",
+   "evidenceTypes": [
+    "textual (letters, memoirs)",
+    "epidemiological study",
+    "literature and drama"
+   ],
+   "mainstream": "Wolfgang Amadeus Mozart died at home in Vienna on 5 December 1791, aged 35, after an illness of about two weeks with swelling, fever and pain; his death record gives 'severe miliary fever', a description of a rash rather than a disease. He had been working on his Requiem, commissioned anonymously, and his widow Constanze later said he had told her he felt he had been poisoned and was writing the Requiem for himself. Rumours that he had been poisoned circulated, and in the 1820s they fixed on Antonio Salieri (1750–1825), the court composer, an eminent Italian musician who was in fact a respected teacher of Beethoven, Schubert and Liszt and had worked with Mozart. In his last years Salieri was ill and suffered from dementia, and rumours that he had confessed circulated in Vienna; no reliable evidence of a confession exists. Alexander Pushkin's short play Mozart and Salieri (1831) turned the rumour into a drama of envy, followed by Rimsky-Korsakov's opera (1898) and Peter Shaffer's play Amadeus (1979) and its 1984 film, which made the legend world-famous.",
+   "alternatives": [
+    {
+     "label": "Natural illness",
+     "text": "Historians and physicians reject the poisoning story; Mozart's symptoms do not match poisoning. Proposed causes include rheumatic fever, kidney failure and trichinosis (suggested in 2001). A 2009 epidemiological study of Viennese death records found an excess of deaths from oedema among young men around the time Mozart died and proposed a streptococcal infection leading to kidney inflammation."
+    },
+    {
+     "label": "The rivalry exaggerated",
+     "text": "Salieri and Mozart were professional competitors, but there is evidence of cooperation: they jointly composed a cantata, Per la ricuperata salute di Ofelia (printed 1785, rediscovered in 2016), Salieri performed Mozart's masses, and he later taught Mozart's son Franz Xaver."
+    },
+    {
+     "label": "Other suspects",
+     "text": "Other 19th-century poisoning stories blamed the Freemasons, to whose lodge Mozart belonged; none is supported by evidence."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Death of Wolfgang Amadeus Mozart",
+     "url": "https://en.wikipedia.org/wiki/Death_of_Wolfgang_Amadeus_Mozart",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Antonio Salieri",
+     "url": "https://en.wikipedia.org/wiki/Antonio_Salieri",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Death of Wolfgang Amadeus Mozart: An Epidemiologic Perspective",
+     "authors": "Zegers, R. et al.",
+     "year": 2009,
+     "doi": "10.7326/0003-4819-151-4-200908180-00010",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mozart_%28unfinished%29_by_Lange_1782.jpg/500px-Mozart_%28unfinished%29_by_Lange_1782.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mozart_(unfinished)_by_Lange_1782.jpg",
+     "author": "Joseph Lange",
+     "license": "Public domain",
+     "title": "Mozart_(unfinished)_by_Lange_1782.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "plagues-and-epidemics",
+    "myths-about-history",
+    "rumour-and-disinformation",
+    "age-of-enlightenment"
+   ]
+  },
+  {
+   "id": "nader-shah-delhi-1739",
+   "title": "Nader Shah sacks Delhi (1739): the Peacock Throne and the Koh-i-Noor carried to Persia",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1739,
+   "end": null,
+   "evidenceTypes": [
+    "textual (Persian and Mughal chronicles, European reports)"
+   ],
+   "mainstream": "Nader Shah, a soldier of Turkmen origin who had seized power in Iran and founded the Afsharid dynasty, invaded the weakening Mughal Empire in 1738. On 24 February 1739 his army routed the much larger Mughal forces at Karnal, north of Delhi; the emperor Muhammad Shah surrendered and the two rulers entered Delhi together on 20 March. The next night, a rumour that Nader had been killed set off riots in which about 3,000 of his soldiers were killed. On the morning of 22 March Nader ordered a general massacre (qatl-e-aam); in about six hours an estimated 20,000–30,000 men, women and children were killed. The city was plundered for days and a huge levy imposed. Nader carried off the treasury of the Mughals, including Shah Jahan's jewelled Peacock Throne and the Koh-i-Noor and Darya-i-Noor diamonds, now among the crown jewels of Britain and Iran respectively. He left Delhi on 16 May 1739, returning to Muhammad Shah the lands east of the Indus. The plunder was so large that Nader suspended taxes in Iran for three years. After Nader was assassinated in 1747 the Peacock Throne disappeared, probably broken up for its jewels.",
+   "alternatives": [
+    {
+     "label": "The end of Mughal power",
+     "text": "Historians widely see the sack as fatally exposing Mughal weakness, opening the way for the Marathas, Afghan invaders and eventually the British East India Company."
+    },
+    {
+     "label": "Images of a conqueror",
+     "text": "In Iran Nader is often remembered as a military genius who restored the country's power; in Indian memory he is remembered for the massacre. Both images are drawn from partisan sources."
+    },
+    {
+     "label": "Treasure legends",
+     "text": "The fate of the Peacock Throne has fed rumours, including claims that it was sent to the Ottoman sultan; later Persian thrones called \"Peacock Thrones\" were made in Iran but are not the Mughal original."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nader Shah's invasion of India",
+     "url": "https://en.wikipedia.org/wiki/Nader_Shah's_invasion_of_India",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Peacock Throne",
+     "url": "https://en.wikipedia.org/wiki/Peacock_Throne",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Nadir_Shah_at_the_sack_of_Delhi_-_Battle_scene_with_Nader_Shah_on_horseback%2C_possibly_by_Muhammad_Ali_ibn_Abd_al-Bayg_ibn_Ali_Quli_Jabbadar%2C_mid-18th_century%2C_Museum_of_Fine_Arts%2C_Boston.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Nadir_Shah_at_the_sack_of_Delhi_-_Battle_scene_with_Nader_Shah_on_horseback,_possibly_by_Muhammad_Ali_ibn_Abd_al-Bayg_ibn_Ali_Quli_Jabbadar,_mid-18th_century,_Museum_of_Fine_Arts,_Boston.jpg",
+     "author": "possibly by Muhammad Ali ibn Abd al-Bayg ibn Ali Quli Jabbadar",
+     "license": "Public domain",
+     "title": "Nadir_Shah_at_the_sack_of_Delhi_-_Battle_scene_with_Nader_Shah_on_horseback,_possibly_by_Muhammad_Ali_ibn_Abd_al-Bayg_ibn_Ali_Quli_Jabbadar,_mid-18th_century,_Museum_of_Fine_Arts,_Boston.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "lost-treasures",
+    "iranian-worlds",
+    "south-asian-worlds",
+    "age-of-enlightenment"
+   ]
+  },
+  {
+   "id": "anna-goldi-1782",
+   "title": "Anna Göldi (1782): Europe's \"last witch\", exonerated in 2008",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1782,
+   "end": null,
+   "evidenceTypes": [
+    "textual (court records, newspapers)"
+   ],
+   "mainstream": "Anna Göldi (1734–1782) was a Swiss maidservant from Sennwald. In 1780 she began working for the physician Johann Jacob Tschudi in Glarus, a member of a powerful local family, looking after his five daughters. After she reportedly complained of harassment by her employer, Tschudi accused her of putting needles into the bread and milk of one of his daughters by supernatural means. A reward for her capture was advertised in the Zürcher Zeitung in February 1782. Under torture she confessed to a pact with the Devil, who had appeared to her as a black dog; she withdrew the confession when the torture stopped. She was beheaded in Glarus on 13 June 1782. The court avoided the word witchcraft and convicted her of 'poisoning', although non-fatal poisoning did not carry the death penalty, and many court records were destroyed. The execution caused outrage across Switzerland and the Holy Roman Empire, and the historian August Ludwig von Schlözer denounced it as a 'judicial murder'. In 2008 the parliament of the canton of Glarus formally exonerated her.",
+   "alternatives": [
+    {
+     "label": "The last witch?",
+     "text": "She is often called the last person executed as a witch in Europe; historians note that the charge was formally poisoning, and that a few later killings for witchcraft occurred, for example in Poland and by lynching elsewhere, so the title is symbolic."
+    },
+    {
+     "label": "A cover-up",
+     "text": "Writers and historians have argued that the trial was arranged to silence a servant who could embarrass a powerful family; the destruction of records makes the exact motives impossible to prove."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Anna Göldi",
+     "url": "https://en.wikipedia.org/wiki/Anna_G%C3%B6ldi",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Witch trials in the early modern period",
+     "url": "https://en.wikipedia.org/wiki/Witch_trials_in_the_early_modern_period",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Anna_G%C3%B6ldi.jpg/500px-Anna_G%C3%B6ldi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Anna_G%C3%B6ldi.jpg",
+     "author": "Patrick Lo Giudice",
+     "license": "CC BY-SA 2.0 de",
+     "title": "Anna_Göldi.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "knowledge-and-power",
+    "witch-hunts",
+    "age-of-enlightenment"
    ]
   }
  ]
