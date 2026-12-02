@@ -27877,7 +27877,8 @@
     "knowledge-and-power",
     "forged-documents",
     "byzantine-world",
-    "papal-dramas"
+    "papal-dramas",
+    "image-wars"
    ]
   },
   {
@@ -38751,7 +38752,8 @@
    ],
    "threads": [
     "erased-from-history",
-    "silk-road"
+    "silk-road",
+    "image-wars"
    ]
   },
   {
@@ -101844,6 +101846,574 @@
     "strange-sounds",
     "sea-mysteries",
     "anomalies-in-the-data"
+   ]
+  },
+  {
+   "id": "byzantine-iconoclasm",
+   "title": "Byzantine Iconoclasm (c. 726–843): the empire's war over holy images",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 726,
+   "end": 843,
+   "evidenceTypes": [
+    "textual (chronicles, council acts)",
+    "archaeological (altered mosaics, coins)"
+   ],
+   "mainstream": "For over a century the Byzantine Empire was divided over whether images of Christ, the Virgin and the saints could rightly be venerated. The traditional account says that between 726 and 730 Emperor Leo III the Isaurian ordered the removal of an image of Christ over the Chalke Gate of the Great Palace in Constantinople and replaced it with a cross, and that a general ban on icons followed. His son Constantine V summoned the Council of Hieria in 754, where 338 bishops condemned religious images; surviving pro-image sources accuse him of burning monasteries and persecuting monks. Empress Irene restored icon veneration at the Second Council of Nicaea in 787. A second iconoclast period began in 815 under Leo V and ended in 843, when Empress Theodora, regent for her young son Michael III, restored the icons – an event still celebrated in the Orthodox Church as the 'Triumph of Orthodoxy' on the first Sunday of Lent. Arguments for iconoclasm drew on the biblical commandment against graven images. The dispute widened the gap between Constantinople and the papacy, which consistently supported images. Some apse mosaics, such as the plain cross in Hagia Irene in Istanbul, date from the iconoclast period.",
+   "alternatives": [
+    {
+     "label": "Islamic influence?",
+     "text": "Older explanations, such as Arnold Toynbee's, linked iconoclasm to the prestige of Muslim military success and Islamic hostility to images; many recent historians see this as at most one factor among internal religious and political pressures after the crises of the 7th century."
+    },
+    {
+     "label": "A history written by the winners",
+     "text": "Because almost all surviving texts were written by the victorious iconophiles, historians Leslie Brubaker and John Haldon argue that the scale of persecution and destruction was exaggerated and that the story of Leo III's Chalke Gate icon is a later invention; others think the traditional picture is broadly reliable even if coloured."
+    },
+    {
+     "label": "Images and power",
+     "text": "Some scholars read the controversy partly as a struggle between emperors and monasteries over religious authority and wealth, a reading that is debated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Byzantine Iconoclasm",
+     "url": "https://en.wikipedia.org/wiki/Byzantine_Iconoclasm",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Byzantium in the Iconoclast Era (ca 680–850): The Sources",
+     "authors": "Brubaker, L.",
+     "year": 2017,
+     "doi": "10.4324/9781315260976",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Irenekirken.jpg/500px-Irenekirken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Irenekirken.jpg",
+     "author": "Unknown",
+     "license": "CC BY 2.5",
+     "title": "Irenekirken.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "knowledge-and-power",
+    "suppressed-beliefs",
+    "byzantine-world",
+    "image-wars"
+   ]
+  },
+  {
+   "id": "basil-ii-blinding-1014",
+   "title": "Basil the \"Bulgar-slayer\" and the blinding of an army (1014)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1014,
+   "end": null,
+   "statusNote": "Battle confirmed; scale of the blinding and the nickname debated",
+   "evidenceTypes": [
+    "textual (Byzantine chronicles)"
+   ],
+   "mainstream": "On 29 July 1014, at Kleidion in the Belasitsa mountains (on today's border of Bulgaria, Greece and North Macedonia), the Byzantine emperor Basil II defeated the army of the Bulgarian emperor Samuel after decades of war, sending a force under the general Nikephoros Xiphias round the mountain to attack the Bulgarian defences from behind. According to the 11th-century historian John Skylitzes, Basil took 15,000 prisoners (14,000 according to Kekaumenos), divided them into groups of 100, blinded 99 men in each group and left the hundredth with one eye to lead the others home. When Samuel saw his returning soldiers he is said to have collapsed and he died on 6 October 1014. Bulgaria was fully annexed in 1018. Basil became known as 'Boulgaroktonos', the Bulgar-slayer, and the story became one of the best known episodes of Byzantine history.",
+   "alternatives": [
+    {
+     "label": "Numbers questioned",
+     "text": "Modern historians such as Vasil Zlatarski consider the figures exaggerated; the 14th-century Bulgarian translation of the Manasses Chronicle gives 8,000 prisoners, and the four further years of war suggest the victory was less complete than the chroniclers say."
+    },
+    {
+     "label": "A legend that grew later",
+     "text": "Historian Paul Stephenson shows that Basil was not called \"Bulgar-slayer\" (Voulgaroktonos) until Byzantine wars with Bulgaria resumed more than 150 years after his death in 1025, and that his image as the Bulgar-slayer was revived in Greece in the 19th century and during the \"Macedonian Struggle\" of 1904-08."
+    },
+    {
+     "label": "Blinding as punishment",
+     "text": "Blinding was a standard Byzantine punishment for rebels, so some historians read the act as treating Samuel's men as rebels against the emperor rather than as a unique atrocity; Bulgarian national memory remembers it as a tragedy."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Battle of Kleidion",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Kleidion",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Basil II",
+     "url": "https://en.wikipedia.org/wiki/Basil_II",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The legend of Basil the Bulgar-slayer",
+     "authors": "Stephenson, P.",
+     "year": 2000,
+     "doi": "10.1179/byz.2000.24.1.102",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/SamuilsDeathBGhistory.jpg/500px-SamuilsDeathBGhistory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:SamuilsDeathBGhistory.jpg",
+     "author": "from the Middle Ages, unknown",
+     "license": "Public domain",
+     "title": "SamuilsDeathBGhistory.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "balkan-crossroads",
+    "byzantine-world",
+    "royal-propaganda",
+    "myths-about-history"
+   ]
+  },
+  {
+   "id": "sack-of-constantinople-1204",
+   "title": "The Fourth Crusade sacks Constantinople (1204)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1204,
+   "end": null,
+   "evidenceTypes": [
+    "textual (chronicles, treaties)",
+    "surviving looted objects"
+   ],
+   "mainstream": "The Fourth Crusade was called to recover Jerusalem, but the crusaders, deep in debt to Venice for the fleet that carried them, were persuaded by the Byzantine prince Alexios Angelos to restore his deposed father to the throne of Constantinople in exchange for money and troops. When the restored emperors could not pay and Alexios IV was overthrown and killed, the crusader and Venetian leaders agreed in March 1204 to conquer the city and divide the empire. On 12–13 April 1204 they broke in and plundered Constantinople for three days. Churches, including Hagia Sophia, were looted; many ancient bronzes were melted down for their metal; relics and treasures were carried to the West. The four bronze horses of the Hippodrome were taken to Venice and placed on the façade of St Mark's Basilica. Baldwin of Flanders was crowned emperor of a new 'Latin Empire' in Hagia Sophia. The Byzantines recovered the city in 1261, but the empire never regained its former strength. In 2001 and 2004 Pope John Paul II expressed sorrow for the events to Orthodox leaders.",
+   "alternatives": [
+    {
+     "label": "Accident or plan?",
+     "text": "Some historians see the diversion as the product of debt, chance and the crusaders' political entanglements; others argue that Venice (under the aged Doge Enrico Dandolo) or western rulers deliberately steered the crusade towards Constantinople."
+    },
+    {
+     "label": "A turning point in the schism",
+     "text": "The sack is widely seen as a decisive moment in the estrangement of the Catholic and Orthodox churches, more than the mutual excommunications of 1054."
+    },
+    {
+     "label": "Lost and saved",
+     "text": "Many relics in western churches, and some theories about the later history of the Shroud of Turin, trace back to the looting of 1204; historians stress that the provenance of most such relics cannot be proven."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sack of Constantinople",
+     "url": "https://en.wikipedia.org/wiki/Sack_of_Constantinople",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Fourth Crusade",
+     "url": "https://en.wikipedia.org/wiki/Fourth_Crusade",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Fourth Crusade",
+     "authors": "Angold, M.",
+     "year": 2015,
+     "doi": "10.4324/9781315839660",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/ConquestOfConstantinopleByTheCrusadersIn1204.jpg/500px-ConquestOfConstantinopleByTheCrusadersIn1204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ConquestOfConstantinopleByTheCrusadersIn1204.jpg",
+     "author": "Loyset Liédet",
+     "license": "Public domain",
+     "title": "ConquestOfConstantinopleByTheCrusadersIn1204.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "sacred-relics",
+    "lost-treasures",
+    "holy-wars",
+    "byzantine-world"
+   ]
+  },
+  {
+   "id": "image-of-edessa",
+   "title": "The Image of Edessa (Mandylion): a face of Christ \"not made by hands\"",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 544,
+   "end": null,
+   "dateNote": "Tradition from c. 300; miraculous image first reported for the siege of 544",
+   "evidenceTypes": [
+    "textual (Eusebius, Doctrine of Addai, Evagrius)",
+    "icons"
+   ],
+   "mainstream": "According to a tradition recorded in the early 4th century by Eusebius of Caesarea, King Abgar V of Edessa (modern Şanlıurfa in Turkey) wrote to Jesus asking him to come and cure his illness; Jesus replied declining but promising to send a disciple, and the apostle Thaddeus (Addai) later healed the king. Eusebius claimed to have translated the letters from Edessa's archives but says nothing about a picture. The Syriac Doctrine of Addai (c. 400) adds a painter who made a portrait of Jesus for Abgar. Writing around 593, Evagrius Scholasticus describes a portrait of divine origin – an image not made by human hands – that saved Edessa from the Persian siege of 544. In 944 a Byzantine army besieging Edessa obtained the cloth in exchange for Muslim prisoners and it was carried in triumph to Constantinople, where it was kept among the imperial relics. It disappears from view after the sack of 1204. Copies and claimants survive, notably the Holy Face of Genoa and the Holy Face of San Silvestro, once in Rome and now in the Vatican.",
+   "alternatives": [
+    {
+     "label": "Legend developing over time",
+     "text": "Most historians see the story growing in stages: a letter legend in the 4th century, a painted portrait around 400, and a miraculous image by the late 6th century, probably as Edessa's defenders sought a protective relic."
+    },
+    {
+     "label": "The Shroud of Turin?",
+     "text": "Author Ian Wilson argued that the Mandylion was the Shroud of Turin folded so that only the face showed, which would give the Shroud a history before its first documented appearance in 14th-century France. Historian Andrea Nicolotti and others argue that the sources describe two different objects and that the theory is unsupported."
+    },
+    {
+     "label": "Faith tradition",
+     "text": "In Orthodox and Eastern churches the Mandylion is the archetype of the icon \"not made by hands\" and was used as a key argument for images during the Iconoclast controversy."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Image of Edessa",
+     "url": "https://en.wikipedia.org/wiki/Image_of_Edessa",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Abgar V",
+     "url": "https://en.wikipedia.org/wiki/Abgar_V",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "From the Mandylion of Edessa to the Shroud of Turin",
+     "authors": "Nicolotti, A.",
+     "year": 2014,
+     "doi": "10.1163/9789004278523",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Abgarwithimageofedessa10thcentury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Abgarwithimageofedessa10thcentury.jpg",
+     "author": "Anonymous (Category:Artists)Unknown author.",
+     "license": "Public domain",
+     "title": "Abgarwithimageofedessa10thcentury.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "myth-legend"
+   ],
+   "threads": [
+    "sacred-relics",
+    "byzantine-world",
+    "miracle-workers",
+    "image-wars"
+   ]
+  },
+  {
+   "id": "simeon-stylites",
+   "title": "Simeon Stylites: the saint who lived on a pillar for decades (died 459)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 423,
+   "end": 459,
+   "dateNote": "On the pillar from c. 423 (accounts differ) until his death in 459",
+   "evidenceTypes": [
+    "textual (contemporary biographies)",
+    "archaeological (Qal'at Sim'an)"
+   ],
+   "mainstream": "Simeon (c. 390–459), the son of a shepherd from Cilicia, became a monk as a teenager but practised such extreme fasting and self-mortification that his first monastery asked him to leave. He settled on a hillside north-west of Aleppo in Syria, and when crowds of pilgrims seeking healing and advice gave him no peace he began to live on top of a pillar – at first about 3 metres high, later raised to more than 15 metres – on a small platform. Accounts of how long he stayed range from 35 to 42 years; he died on 2 September 459. From the pillar he preached, settled disputes and corresponded with emperors. His life is known from three early biographies, one by Theodoret, bishop of Cyrrhus, written during Simeon's lifetime and partly as an eyewitness. After his death a huge pilgrimage church with four basilicas around an octagon was built round the pillar; its ruins, known in Arabic as Qal'at Sim'an ('the fortress of Simeon'), survive, though the pillar has been reduced to a stump by pilgrims taking pieces. Many 'stylites' later imitated him across the Christian East.",
+   "alternatives": [
+    {
+     "label": "Holy man as social pillar",
+     "text": "In an influential 1971 article historian Peter Brown argued that holy men like Simeon served as patrons and arbitrators for villagers in late Roman Syria, explaining their popularity in social terms."
+    },
+    {
+     "label": "Faith account",
+     "text": "For the churches that venerate him he is a model of prayer and endurance, and miracles were attributed to him in life and after death."
+    },
+    {
+     "label": "Medical speculation",
+     "text": "Modern writers have speculated about the physical effects of his life on the pillar; such diagnoses at a distance of 1,500 years are speculative."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Simeon Stylites",
+     "url": "https://en.wikipedia.org/wiki/Simeon_Stylites",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Church of Saint Simeon Stylites",
+     "url": "https://en.wikipedia.org/wiki/Church_of_Saint_Simeon_Stylites",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Rise and Function of the Holy Man in Late Antiquity",
+     "authors": "Brown, P.",
+     "year": 1971,
+     "doi": "10.2307/300008",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Plaque_de_Saint-Simeon_%28Louvre%2C_Bj_2180%29_%28cropped%29.jpg/500px-Plaque_de_Saint-Simeon_%28Louvre%2C_Bj_2180%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Plaque_de_Saint-Simeon_(Louvre,_Bj_2180)_(cropped).jpg",
+     "author": "Tangopaso",
+     "license": "Public domain",
+     "title": "Plaque_de_Saint-Simeon_(Louvre,_Bj_2180)_(cropped).jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "byzantine-world",
+    "miracle-workers"
+   ]
+  },
+  {
+   "id": "skanderbeg",
+   "title": "Skanderbeg (1443–1468): the Albanian commander who held off the Ottomans",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1443,
+   "end": 1468,
+   "evidenceTypes": [
+    "textual (chronicles, letters, Barleti's biography)"
+   ],
+   "mainstream": "Gjergj Kastrioti (c. 1405–1468), known as Skanderbeg (from the Turkish 'Iskender Bey', 'Lord Alexander'), was the son of an Albanian nobleman. He was sent as a hostage to the Ottoman court, was educated in the palace school and served Sultan Murad II for some twenty years, becoming governor (sanjakbey) of Dibra in 1440. During the Battle of Niš in 1443 he deserted the Ottomans, seized the fortress of Krujë and in March 1444 formed the League of Lezhë, uniting Albanian princes. For 25 years his small, mobile army defeated a series of larger Ottoman forces, including sieges of Krujë in 1450 and in 1466–67. He won support from the papacy, Naples and Venice, and in 1463 was earmarked to command Pope Pius II's planned crusade, which collapsed when the pope died. Skanderbeg died of illness – malaria, or poison according to rumour – at Lezhë on 17 January 1468; Krujë fell in 1478. He is Albania's national hero.",
+   "alternatives": [
+    {
+     "label": "Hero and legend",
+     "text": "Stories credit him with killing 3,000 enemies by his own hand and with cleaving men in two; a well-known tradition says that Ottoman soldiers opened his grave in Lezhë and wore pieces of his bones as amulets to gain courage. Historians treat these as legend; much of his image comes from Marin Barleti's admiring Latin biography, written decades after his death."
+    },
+    {
+     "label": "Contested memory",
+     "text": "Albanian national movements made him a symbol of unity across Muslim and Christian Albanians; scholars have also debated how far he fought for an \"Albanian\" cause in the modern sense versus as a regional lord within shifting alliances."
+    },
+    {
+     "label": "A shield for Europe?",
+     "text": "Later European writers celebrated him as a defender of Christendom who delayed Ottoman expansion into Italy; others think his impact on the wider Ottoman advance is overstated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Skanderbeg",
+     "url": "https://en.wikipedia.org/wiki/Skanderbeg",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: League of Lezhë",
+     "url": "https://en.wikipedia.org/wiki/League_of_Lezh%C3%AB",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Portrait_of_Skanderbeg_%281466%29.png/500px-Portrait_of_Skanderbeg_%281466%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Skanderbeg_(1466).png",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Portrait_of_Skanderbeg_(1466).png"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "sleeping-heroes",
+    "holy-wars",
+    "balkan-crossroads",
+    "myths-about-history",
+    "resistance-to-empire"
+   ]
+  },
+  {
+   "id": "miorita",
+   "title": "Miorița: the Romanian ballad of the talking lamb and a shepherd's cosmic wedding",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1790,
+   "end": null,
+   "dateNote": "Oldest written version from the 1790s; Alecsandri's text 1850; the oral ballad is older but undatable",
+   "evidenceTypes": [
+    "oral tradition (over 1,000 recorded versions)",
+    "textual"
+   ],
+   "mainstream": "Miorița ('the little ewe lamb') is a pastoral ballad regarded as one of the central works of Romanian folklore. In the best-known version, three shepherds – a Moldavian, a Transylvanian and a Vrâncean – meet with their flocks. A magical ewe lamb warns the Moldavian that the other two plan to kill him and take his sheep, horses and dogs. Instead of fleeing or fighting, the shepherd calmly gives the lamb instructions: he should be buried by the sheepfold with his flutes at his head so the wind can play them; his mother is to be told he has married a 'queen-bride of the world' at a wedding where the Sun and Moon held the crown, the mountains were priests and the stars were torches. Over a thousand versions have been collected across the Romanian lands, with Moldavia at the core; folklorist Adrian Fochi compiled 538 in 1964. The poet Vasile Alecsandri published a polished literary version in 1850, which became the classic text.",
+   "alternatives": [
+    {
+     "label": "Fatalism or serenity?",
+     "text": "Many Romanian writers read the shepherd's acceptance of death as an expression of a national fatalism; historian of religion Mircea Eliade instead saw in it a \"cosmic Christianity\" that transforms a tragic death into a mystical marriage with the cosmos, and linked it to older beliefs about death and nature."
+    },
+    {
+     "label": "Folk or literary?",
+     "text": "Because Alecsandri's text was long the earliest written version, some suspected he had largely composed it; the discovery of a version from the 1790s, and the many variants collected from singers, support a genuinely popular origin, though Alecsandri's editing shaped the famous text."
+    },
+    {
+     "label": "Ritual roots",
+     "text": "Some folklorists connect the variants with funeral laments and \"death-wedding\" customs for those who die unmarried; dating such roots is difficult."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Miorița",
+     "url": "https://en.wikipedia.org/wiki/Miori%C8%9Ba",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Miori%C8%9Ba_Fountain_in_Bucharest_%2801%29.jpg/500px-Miori%C8%9Ba_Fountain_in_Bucharest_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Miori%C8%9Ba_Fountain_in_Bucharest_(01).jpg",
+     "author": "Neoclassicism Enthusiast",
+     "license": "CC BY-SA 4.0",
+     "title": "Miorița_Fountain_in_Bucharest_(01).jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "origin-of-death",
+    "balkan-crossroads"
+   ]
+  },
+  {
+   "id": "ivan-terrible-library",
+   "title": "The lost library of Ivan the Terrible: Byzantine books under the Kremlin?",
+   "lane": "myth",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1472,
+   "end": null,
+   "statusNote": "Existence of a great hidden library unproven",
+   "evidenceTypes": [
+    "textual (later accounts)",
+    "archaeological searches (negative)"
+   ],
+   "mainstream": "A long-lived legend holds that the grand princes of Moscow possessed a great library of Greek, Latin and Hebrew manuscripts – often said to have come from the libraries of Constantinople as part of the dowry of Sophia Palaiologina, niece of the last Byzantine emperor, who married Ivan III in 1472 – and that Ivan IV 'the Terrible' (r. 1533–1584) hid it in vaults under the Kremlin. The earliest reference is to Maximus the Greek, a scholar who came to Moscow in 1518 and is said to have been shown 'countless multitudes of Greek books' by Grand Prince Vasili III. The Livonian chronicler Franz Nyenstädt later wrote that a German pastor, Johann Wettermann, was shown the books by Ivan IV. In the early 19th century Professor Dabelow of Dorpat claimed to have seen a document listing about 800 manuscripts held by the tsar, which could not be found again. The archaeologist Ignatius Stelletsky searched underground passages in the Kremlin in the early 20th century, and later searches have continued, but no library has ever been found.",
+   "alternatives": [
+    {
+     "label": "It existed and is still hidden",
+     "text": "Seekers argue that independent accounts point to a real collection that was walled up in underground chambers and may survive."
+    },
+    {
+     "label": "It existed but perished",
+     "text": "Historian Ivan Zabelin concluded in 1893 that the library had existed but was destroyed, perhaps in the 17th century; Moscow suffered many great fires."
+    },
+    {
+     "label": "It never existed",
+     "text": "Historian S. A. Belokurov argued in 1898 that the key sources were late, inconsistent or forged – including Dabelow's vanished document – and that there was no great hidden library; some later scholars thought his critique too dismissive."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lost Library of Ivan the Terrible",
+     "url": "https://en.wikipedia.org/wiki/Lost_Library_of_Ivan_the_Terrible",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Sophia Palaiologina",
+     "url": "https://en.wikipedia.org/wiki/Sophia_Palaiologina",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ivan_III_of_Russia_3.jpg/500px-Ivan_III_of_Russia_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ivan_III_of_Russia_3.jpg",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "Ivan_III_of_Russia_3.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "underground-worlds",
+    "lost-treasures",
+    "lost-libraries",
+    "slavic-worlds",
+    "byzantine-world"
+   ]
+  },
+  {
+   "id": "saint-nino-robe",
+   "title": "Saint Nino, the grapevine cross and Christ's robe buried in Mtskheta (Georgia, c. 326)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 326,
+   "end": null,
+   "dateNote": "Traditional date of the conversion c. 326; the oldest account (Rufinus) was written c. 403",
+   "evidenceTypes": [
+    "textual (Georgian chronicles, hagiography)",
+    "architecture (Svetitskhoveli)"
+   ],
+   "mainstream": "The Kingdom of Kartli (Iberia, in today's eastern Georgia) is one of the earliest states to adopt Christianity, traditionally around 326 under King Mirian III. Georgian tradition credits a woman, Nino, a Greek-speaking Christian from Cappadocia, who is said to have arrived from Armenia carrying a cross made of grapevine branches bound with her own hair. Through healings she converted Queen Nana; King Mirian, struck blind and lost in darkness on a hunt, regained his sight after praying to 'Nino's God' and declared Christianity the religion of his kingdom. A further legend tells that a Jew of Mtskheta named Elias was in Jerusalem at the crucifixion, bought Jesus' robe from a Roman soldier and brought it home; his sister Sidonia died clutching it and was buried with it. A great cedar grew from her grave; when Nino had it cut to make columns for the first church, the seventh column rose into the air until her prayers brought it down, and it oozed healing myrrh. The church there is named Svetitskhoveli, 'the living pillar'. The present cathedral dates from the 11th century, and the grapevine cross is still the symbol of the Georgian Orthodox Church.",
+   "alternatives": [
+    {
+     "label": "Historical core",
+     "text": "Historians accept that Christianity became the court religion of Kartli in the 4th century, and the oldest account, written by Rufinus around 403 from information given by the Georgian prince Bacurius, tells of a captive Christian woman converting the Iberian king and queen; the details of Nino's life come from later hagiography."
+    },
+    {
+     "label": "Political context",
+     "text": "Some scholars connect the conversion with Kartli's alignment with the Christian Roman Empire under Constantine, alongside neighbouring Armenia, rather than solely with missionary events."
+    },
+    {
+     "label": "Faith tradition",
+     "text": "For the Georgian Orthodox Church Nino is \"Equal to the Apostles\", and the robe of Christ is believed to lie beneath Svetitskhoveli."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Saint Nino",
+     "url": "https://en.wikipedia.org/wiki/Saint_Nino",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Svetitskhoveli Cathedral",
+     "url": "https://en.wikipedia.org/wiki/Svetitskhoveli_Cathedral",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Svetitskhoveli_Cathedral_09.23_%283%29.jpg/500px-Svetitskhoveli_Cathedral_09.23_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Svetitskhoveli_Cathedral_09.23_(3).jpg",
+     "author": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author an",
+     "license": "CC BY 4.0",
+     "title": "Svetitskhoveli_Cathedral_09.23_(3).jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "sacred-relics",
+    "visionary-women",
+    "caucasus-crossroads",
+    "miracle-workers",
+    "christianising-the-north"
    ]
   }
  ]
