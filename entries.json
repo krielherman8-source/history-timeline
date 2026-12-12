@@ -2071,7 +2071,8 @@
    "threads": [
     "returning-saviours",
     "sleeping-heroes",
-    "scythia-to-camelot"
+    "scythia-to-camelot",
+    "father-son-combat"
    ]
   },
   {
@@ -21156,7 +21157,8 @@
     "returning-saviours",
     "millenarian-movements",
     "visionary-women",
-    "southern-africa"
+    "southern-africa",
+    "prophets-and-awakenings"
    ]
   },
   {
@@ -21531,7 +21533,8 @@
     "native-north-america",
     "resistance-to-empire",
     "eclipses-in-history",
-    "bulletproof-magic"
+    "bulletproof-magic",
+    "prophets-and-awakenings"
    ]
   },
   {
@@ -22578,7 +22581,8 @@
    "threads": [
     "hoaxes-exposed",
     "strange-sounds",
-    "poltergeists"
+    "poltergeists",
+    "prophets-and-awakenings"
    ]
   },
   {
@@ -27371,7 +27375,8 @@
    "threads": [
     "millenarian-movements",
     "suppressed-beliefs",
-    "visionary-women"
+    "visionary-women",
+    "prophets-and-awakenings"
    ]
   },
   {
@@ -31843,7 +31848,8 @@
     "altered-states",
     "millenarian-movements",
     "holy-wars",
-    "chinese-worlds"
+    "chinese-worlds",
+    "prophets-and-awakenings"
    ]
   },
   {
@@ -32757,7 +32763,8 @@
     "millenarian-movements",
     "secret-societies",
     "suppressed-beliefs",
-    "ottoman-and-safavid"
+    "ottoman-and-safavid",
+    "prophets-and-awakenings"
    ]
   },
   {
@@ -44331,7 +44338,8 @@
     "sacred-kingship",
     "shapeshifters",
     "sleeping-heroes",
-    "celtic-worlds"
+    "celtic-worlds",
+    "father-son-combat"
    ]
   },
   {
@@ -71079,7 +71087,8 @@
    ],
    "threads": [
     "classical-world",
-    "prophecies"
+    "prophecies",
+    "father-son-combat"
    ]
   },
   {
@@ -81888,7 +81897,8 @@
     "millenarian-movements",
     "sleeping-heroes",
     "resistance-to-empire",
-    "prophecies"
+    "prophecies",
+    "prophets-and-awakenings"
    ]
   },
   {
@@ -105101,7 +105111,8 @@
     "suppressed-beliefs",
     "iranian-worlds",
     "miracle-workers",
-    "doomsday-dates"
+    "doomsday-dates",
+    "prophets-and-awakenings"
    ]
   },
   {
@@ -105164,6 +105175,768 @@
     "resistance-to-empire",
     "dating-the-past",
     "star-lore"
+   ]
+  },
+  {
+   "id": "millerites-great-disappointment-1844",
+   "title": "The Great Disappointment (22 October 1844): the day the world was supposed to end",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1844,
+   "end": null,
+   "evidenceTypes": [
+    "textual (sermons, newspapers, diaries)"
+   ],
+   "mainstream": "William Miller (1782–1849), a farmer and Baptist lay preacher from upstate New York, concluded from the prophecy of Daniel 8:14 – 'unto two thousand and three hundred days; then shall the sanctuary be cleansed' – read as 2,300 years counted from a decree in 457 BCE, that Christ would return around 1843–44. From 1831 he and other preachers spread the message through lectures, camp meetings, giant prophetic charts and newspapers during the Second Great Awakening, and tens of thousands of Americans (estimates range from about 50,000 to several hundred thousand) became 'Millerites'. After a spring 1844 date passed, the preacher Samuel S. Snow fixed the date at 22 October 1844. Many believers left crops unharvested, sold property and gathered to wait. When nothing happened, the movement fragmented amid public ridicule. Some former Millerites concluded that the date had been correct but the event misunderstood – Christ had begun a final work in a heavenly sanctuary – and this view became a foundation of the Seventh-day Adventist Church, formally organised in 1863, which today has over 20 million members.",
+   "alternatives": [
+    {
+     "label": "Ascension robes",
+     "text": "Popular stories that Millerites waited on hilltops in white \"ascension robes\" were spread by newspapers at the time; historians such as Francis D. Nichol have argued that they were largely invented to ridicule the movement, while others think a few such cases may have occurred."
+    },
+    {
+     "label": "How prophecy survives failure",
+     "text": "Social psychologists, beginning with Leon Festinger's When Prophecy Fails (1956), cite the Millerites as an example of how groups may reinterpret failed predictions and grow more committed; others caution that most Millerites in fact left the movement."
+    },
+    {
+     "label": "A theological reading",
+     "text": "Seventh-day Adventists regard 1844 as a correctly calculated date for the start of Christ's \"investigative judgment\", a doctrine debated by other Christians."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Great Disappointment",
+     "url": "https://en.wikipedia.org/wiki/Great_Disappointment",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Millerism",
+     "url": "https://en.wikipedia.org/wiki/Millerism",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: William Miller (preacher)",
+     "url": "https://en.wikipedia.org/wiki/William_Miller_(preacher)",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Millerite_1843_chart.jpg/500px-Millerite_1843_chart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Millerite_1843_chart.jpg",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "Millerite 1843 chart.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "returning-saviours",
+    "millenarian-movements",
+    "prophecies",
+    "doomsday-dates",
+    "prophets-and-awakenings"
+   ]
+  },
+  {
+   "id": "golden-plates-1827",
+   "title": "The golden plates and the Book of Mormon (1823–1830)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1827,
+   "end": 1830,
+   "statusNote": "Book and witnesses historical; nature and origin of the plates disputed",
+   "evidenceTypes": [
+    "textual (Joseph Smith's accounts, witness statements, Book of Mormon)"
+   ],
+   "mainstream": "Joseph Smith (1805–1844) said that on 22 September 1823 an angel named Moroni directed him to a stone box buried in a hill near his home in Manchester, New York, containing a record engraved on gold plates in 'reformed Egyptian'. He said he was allowed to take them only on 22 September 1827. He dictated a translation to scribes, according to eyewitnesses often by looking at a seer stone placed in a hat rather than at the plates, and published it in March 1830 as the Book of Mormon, which describes Israelite peoples who sailed to the Americas around 600 BCE and a visit by the risen Christ. Smith obtained written statements from eleven men – the Three and the Eight Witnesses – who said they had seen the plates; he said he returned them to the angel. The book is the founding scripture of the Latter Day Saint movement, the largest branch of which, The Church of Jesus Christ of Latter-day Saints, reports more than 17 million members.",
+   "alternatives": [
+    {
+     "label": "Faith view",
+     "text": "Latter-day Saints accept the plates as a real ancient record translated \"by the gift and power of God\", and point to the witnesses, some of whom never retracted even after leaving the church, as well as to literary features of the text."
+    },
+    {
+     "label": "Critical view",
+     "text": "Most historians and archaeologists outside the church regard the Book of Mormon as a 19th-century work: no Book of Mormon sites have been identified, it mentions animals, metals and technologies (such as horses and steel) of which there is little or no evidence in pre-Columbian America, and genetic studies link Native Americans to Asian rather than Middle Eastern ancestors."
+    },
+    {
+     "label": "Middle positions",
+     "text": "Some believing scholars have proposed a limited Mesoamerican geography or read the book as inspired scripture without being literal history; how the witnesses saw the plates (physically or \"with spiritual eyes\") is also debated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Golden plates",
+     "url": "https://en.wikipedia.org/wiki/Golden_plates",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Book of Mormon",
+     "url": "https://en.wikipedia.org/wiki/Book_of_Mormon",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Book of Mormon Translation (Gospel Topics essay, The Church of Jesus Christ of Latter-day Saints)",
+     "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-translation",
+     "type": "church statement"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hill-cumorah-crop.jpg/500px-Hill-cumorah-crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Hill-cumorah-crop.jpg",
+     "author": "George Edward Anderson",
+     "license": "Public domain",
+     "title": "Hill-cumorah-crop.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "outsider-builder-claims",
+    "hidden-scriptures",
+    "old-world-inscriptions-in-america",
+    "contested-texts",
+    "prophets-and-awakenings"
+   ]
+  },
+  {
+   "id": "kinderhook-plates-1843",
+   "title": "The Kinderhook plates (1843): a prank to test a prophet",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1843,
+   "end": null,
+   "evidenceTypes": [
+    "textual (letters, diaries, confessions)",
+    "metallurgical testing (1980)"
+   ],
+   "mainstream": "In April 1843, six small bell-shaped brass plates covered in strange engravings were 'discovered' with a skeleton in an Indian mound near Kinderhook, Illinois. They had in fact been made by local men – Robert Wiley, Wilburn Fugate and the blacksmith Bridge Whitton – who etched them with acid and buried them, and who later said they wanted to 'prove the prophecy by way of a joke' after Latter Day Saint missionaries quoted the phrase 'truth would spring up out of the earth'. Latter Day Saints took the plates to Joseph Smith in Nauvoo. His secretary William Clayton recorded in his journal that Smith translated a portion, saying they contained the history of a descendant of Ham. Fugate confessed in 1879. One plate survives, in the Chicago History Museum; in 1980 analysis at Northwestern University showed that it had been made with 19th-century tools and acids, and in 1981 the Church of Jesus Christ of Latter-day Saints' magazine Ensign published an article accepting that the plates were a hoax.",
+   "alternatives": [
+    {
+     "label": "A test that worked",
+     "text": "Critics of Mormonism see Smith's reported translation as evidence that his claimed gift could be fooled."
+    },
+    {
+     "label": "Doubtful attribution",
+     "text": "Latter-day Saint historians note that the translation is recorded second-hand in Clayton's journal, that Smith never published one, and suggest he may only have compared the characters with those on his Egyptian papyri; the church had defended the plates as genuine until 1980."
+    },
+    {
+     "label": "A wider pattern",
+     "text": "The Kinderhook plates belong to a large group of 19th-century American \"ancient\" inscriptions and relics – some genuine finds misread, many forged – produced while people argued about who had built the continent's mounds."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kinderhook plates",
+     "url": "https://en.wikipedia.org/wiki/Kinderhook_plates",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Kinderhook Plates Brought to Joseph Smith Appear to Be a Nineteenth-Century Hoax (Ensign, August 1981)",
+     "url": "https://www.churchofjesuschrist.org/study/ensign/1981/08/kinderhook-plates-brought-to-joseph-smith-appear-to-be-a-nineteenth-century-hoax",
+     "type": "article"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Kinderhook_plates.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Kinderhook_plates.png",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "Kinderhook_plates.png"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "religion",
+    "archaeology"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "outsider-builder-claims",
+    "forged-documents",
+    "tested-by-experiment",
+    "old-world-inscriptions-in-america",
+    "prophets-and-awakenings"
+   ]
+  },
+  {
+   "id": "joanna-southcott-box",
+   "title": "Joanna Southcott's box: a prophetess, a phantom pregnancy and a box for 24 bishops (1814)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1814,
+   "end": null,
+   "statusNote": "Life, pregnancy claim and 1927 opening documented; authenticity of boxes disputed",
+   "evidenceTypes": [
+    "textual (prophecies, newspapers)",
+    "surviving objects"
+   ],
+   "mainstream": "Joanna Southcott (1750–1814), a farmer's daughter and domestic servant from Devon, became convinced around 1792 that she had prophetic gifts and wrote and dictated thousands of pages of prophecy in rhyme. She proclaimed herself the 'Woman clothed with the Sun' of Revelation 12 and sold paper 'seals' that were said to ensure a place among the 144,000 elect; tens of thousands of followers bought them. At the age of 64 she announced that she was pregnant with Shiloh, a new messiah, due on 19 October 1814. No child came, and she died on 26 December 1814; a post-mortem found no pregnancy. She left a sealed box of prophecies to be opened in a time of national crisis in the presence of all 24 bishops of the Church of England. In 1927 the psychic investigator Harry Price had a box opened before one bishop; it contained oddments including a lottery ticket and a horse pistol. The Panacea Society of Bedford, founded in 1920, rejected this as the wrong box, ran newspaper campaigns urging the bishops to open the 'true' box, and said it kept that box at a secret location.",
+   "alternatives": [
+    {
+     "label": "Prophetess",
+     "text": "Southcottians believed her prophecies were divinely inspired, that Shiloh had been born spiritually and caught up to heaven, and that the unopened box holds instructions for saving Britain."
+    },
+    {
+     "label": "Illness and suggestion",
+     "text": "Doctors and historians explain the \"pregnancy\" as a symptom of the illness from which she died, possibly a tumour, or as pseudocyesis (phantom pregnancy)."
+    },
+    {
+     "label": "The real box?",
+     "text": "Whether Price's box was genuine, and what the Panacea Society's box (photographed in 2001 and X-rayed) contains, remain open questions to believers; most historians regard the matter as of mainly social-historical interest."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Joanna Southcott",
+     "url": "https://en.wikipedia.org/wiki/Joanna_Southcott",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Panacea Society",
+     "url": "https://en.wikipedia.org/wiki/Panacea_Society",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Harry_Price_with_Joanna_Southcott_box.png/500px-Harry_Price_with_Joanna_Southcott_box.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Harry_Price_with_Joanna_Southcott_box.png",
+     "author": "AnonymousUnknown author",
+     "license": "Public domain",
+     "title": "Harry Price with Joanna Southcott box.png"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "lost-treasures",
+    "returning-saviours",
+    "visionary-women",
+    "prophecies",
+    "doomsday-dates",
+    "prophets-and-awakenings"
+   ]
+  },
+  {
+   "id": "ann-lee-shakers-1774",
+   "title": "Mother Ann Lee and the Shakers (1774): a church that danced and gave up marriage",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1774,
+   "end": null,
+   "evidenceTypes": [
+    "textual",
+    "architectural and material culture"
+   ],
+   "mainstream": "Ann Lee (1736–1784), the illiterate daughter of a Manchester blacksmith, joined a small group of 'Shaking Quakers' known for ecstatic worship. After losing all four of her children in infancy and being imprisoned for disrupting Sabbath services, she reported visions that led her to teach that sexual relations were the root of sin and that believers must live celibate lives. In 1774 she sailed to New York with eight followers, and they settled at Niskayuna (Watervliet), near Albany. Lee was accused of being a British spy during the Revolution and was beaten by mobs on missionary journeys, and died in 1784. Her followers, many of whom regarded her as the female embodiment of Christ's second appearing, organised the United Society of Believers in Christ's Second Appearing into communal villages that at their peak in the mid-19th century held some 4,000–6,000 members. Shaker communities held property in common, practised equality of the sexes in leadership, adopted orphans, and became famous for dance-like worship, songs such as 'Simple Gifts' and plain, finely made furniture. Because they were celibate, they depended on converts; by the 2020s only a handful of Shakers remained, at Sabbathday Lake in Maine.",
+   "alternatives": [
+    {
+     "label": "Female Christ",
+     "text": "Shaker theology held that God is both male and female and that Christ's spirit appeared again in a woman; mainstream churches regarded this as heresy."
+    },
+    {
+     "label": "Mother Ann's Work",
+     "text": "From 1837 to the 1850s the Shakers went through a revival of visions and trance messages called \"Mother Ann's Work\", producing \"gift drawings\" said to be received from the spirit world – seen by believers as inspiration and by others as altered states or group suggestion."
+    },
+    {
+     "label": "An experiment in equality",
+     "text": "Historians often cite the Shakers as an early experiment in gender equality and communal living; others stress the strict hierarchy within the villages."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ann Lee",
+     "url": "https://en.wikipedia.org/wiki/Ann_Lee",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Shakers",
+     "url": "https://en.wikipedia.org/wiki/Shakers",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Shakers_near_Lebanon_state_of_N._York%2C_their_mode_of_worship_LCCN00650589_%28cropped%29.jpg/500px-Shakers_near_Lebanon_state_of_N._York%2C_their_mode_of_worship_LCCN00650589_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Shakers_near_Lebanon_state_of_N._York,_their_mode_of_worship_LCCN00650589_(cropped).jpg",
+     "author": "Popular Graphic Arts",
+     "license": "Public domain",
+     "title": "Shakers near Lebanon state of N. York, their mode of worship LCCN00650589 (cropped).jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "returning-saviours",
+    "altered-states",
+    "millenarian-movements",
+    "visionary-women",
+    "prophets-and-awakenings"
+   ]
+  },
+  {
+   "id": "tenskwatawa-eclipse-1806",
+   "title": "The Shawnee Prophet foretells an eclipse (16 June 1806)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1806,
+   "end": null,
+   "evidenceTypes": [
+    "textual (letters, newspapers, oral accounts)",
+    "astronomical"
+   ],
+   "mainstream": "Tenskwatawa (1775–1836), younger brother of the Shawnee leader Tecumseh, had been known as Lalawethika ('the Noise Maker') and was a heavy drinker until visions in 1805 transformed him into a prophet. He preached rejection of alcohol and American goods and customs and a return to Native ways, and his movement grew into a pan-Indian confederacy resisting the loss of land in the Old Northwest. William Henry Harrison, governor of Indiana Territory, derided him and wrote to the Delaware urging them to ask the Prophet to 'cause the sun to stand still' if he was sent by God. Tenskwatawa answered by announcing that the sun would be darkened – and on 16 June 1806 a total solar eclipse crossed the region. His prestige soared. In 1808 the brothers founded Prophetstown on the Tippecanoe River; on 7 November 1811, while Tecumseh was away, Tenskwatawa's warriors attacked Harrison's army and were defeated at the Battle of Tippecanoe, and Prophetstown was burned. Tecumseh was killed fighting with the British in 1813, and Tenskwatawa lived in exile in Canada before returning to the United States.",
+   "alternatives": [
+    {
+     "label": "Foreknowledge",
+     "text": "Some followers saw the eclipse as proof of his spiritual power."
+    },
+    {
+     "label": "Borrowed astronomy",
+     "text": "Many historians suggest he had heard of the coming eclipse from American astronomers' predictions, which had circulated, or from traders, and used it skilfully; there is no direct evidence of how he knew."
+    },
+    {
+     "label": "Tecumseh and the earthquakes",
+     "text": "A later legend says Tecumseh foretold that he would stamp his foot and shake the earth, and links this to the New Madrid earthquakes of December 1811 and the Great Comet of 1811; historians regard the story as legend that grew after the events."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Tenskwatawa",
+     "url": "https://en.wikipedia.org/wiki/Tenskwatawa",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Solar eclipse of June 16, 1806",
+     "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_June_16%2C_1806",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Battle of Tippecanoe",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Tippecanoe",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ten-sq%C3%BAat-a-way.jpg/500px-Ten-sq%C3%BAat-a-way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ten-sq%C3%BAat-a-way.jpg",
+     "author": "George Catlin",
+     "license": "Public domain",
+     "title": "Ten-sqúat-a-way.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "science-cosmos",
+    "religion"
+   ],
+   "threads": [
+    "sky-omens",
+    "millenarian-movements",
+    "native-north-america",
+    "resistance-to-empire",
+    "prophecies",
+    "eclipses-in-history",
+    "miracle-workers",
+    "prophets-and-awakenings"
+   ]
+  },
+  {
+   "id": "curse-of-tippecanoe",
+   "title": "The \"Curse of Tippecanoe\": a dead-president pattern blamed on Tecumseh (1840–1960)",
+   "lane": "myth",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1840,
+   "end": 1960,
+   "evidenceTypes": [
+    "statistical pattern",
+    "modern legend"
+   ],
+   "mainstream": "Between 1840 and 1960, every president of the United States elected in a year divisible by 20 died in office: William Henry Harrison (elected 1840, died of illness in 1841), Abraham Lincoln (1860, assassinated), James Garfield (1880, assassinated), William McKinley (1900, assassinated), Warren Harding (1920, died), Franklin D. Roosevelt (1940, died during his fourth term) and John F. Kennedy (1960, assassinated). Ripley's Believe It or Not! drew attention to the pattern in 1931 and named it the 'Curse of Tippecanoe', after the 1811 battle in which Harrison defeated Tenskwatawa's warriors. The story grew that Tecumseh or his brother the Prophet had cursed the 'Great White Fathers'. The run ended with Ronald Reagan (elected 1980), who survived being shot in 1981; George W. Bush (2000) and Joe Biden (2020) also completed their terms.",
+   "alternatives": [
+    {
+     "label": "A real curse",
+     "text": "Believers point to the long unbroken run and Reagan's near-death in 1981."
+    },
+    {
+     "label": "Chance and selection",
+     "text": "Statisticians note that among many possible patterns some will occur by chance, that presidents in that era faced high risks of disease and assassination, and that the curse was named only after the pattern had been noticed; there is no historical record of a curse by Tecumseh or Tenskwatawa."
+    },
+    {
+     "label": "Appropriated legend",
+     "text": "Some Native writers object that the story turns a real history of dispossession into a spooky anecdote."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Curse of Tippecanoe",
+     "url": "https://en.wikipedia.org/wiki/Curse_of_Tippecanoe",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Albert_Gallatin_Hoit_-_William_Henry_Harrison_-_Google_Art_Project_%28cropped%29.jpg/500px-Albert_Gallatin_Hoit_-_William_Henry_Harrison_-_Google_Art_Project_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Albert_Gallatin_Hoit_-_William_Henry_Harrison_-_Google_Art_Project_(cropped).jpg",
+     "author": "Albert Gallatin Hoit",
+     "license": "Public domain",
+     "title": "Albert_Gallatin_Hoit_-_William_Henry_Harrison_-_Google_Art_Project_(cropped).jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "anomalies"
+   ],
+   "threads": [
+    "seeing-what-we-expect",
+    "modern-legends",
+    "curses-and-hauntings",
+    "native-north-america",
+    "prophecies",
+    "strange-coincidences"
+   ]
+  },
+  {
+   "id": "handsome-lake-1799",
+   "title": "Handsome Lake (1799): the Seneca prophet whose visions became the Longhouse religion",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1799,
+   "end": 1815,
+   "evidenceTypes": [
+    "textual (Quaker journals, Code of Handsome Lake)",
+    "living tradition"
+   ],
+   "mainstream": "Handsome Lake (c. 1735–1815), a Seneca of the Haudenosaunee (Iroquois) and half-brother of the war chief Cornplanter, lived through the Haudenosaunee's loss of most of their lands in New York and Pennsylvania after the American Revolution, and suffered years of heavy drinking. In June 1799, seriously ill, he fell into a trance and reported that four spiritual messengers had shown him visions of heaven and hell and given him instructions from the Creator. He preached against alcohol, witchcraft, abortion and the abandonment of families, encouraged men to take up farming, and reaffirmed traditional ceremonies. His teaching, the Gaiwiio ('Good Word'), blended Haudenosaunee tradition with ideas he may have encountered through Quaker missionaries living among the Seneca. In 1802 he and Cornplanter visited Washington, and President Thomas Jefferson endorsed his efforts. His relatives wrote down the teachings, published as the Code of Handsome Lake, which remains the basis of the Longhouse religion practised by many Haudenosaunee today.",
+   "alternatives": [
+    {
+     "label": "Prophetic revelation",
+     "text": "Followers of the Longhouse religion regard his visions as genuine messages from the Creator."
+    },
+    {
+     "label": "Revitalisation movement",
+     "text": "Anthropologist Anthony F. C. Wallace (The Death and Rebirth of the Seneca, 1970) made Handsome Lake a classic example of a \"revitalisation movement\", in which a society in crisis reorganises itself around a prophet's vision; this model has also been applied to the Ghost Dance and cargo cults."
+    },
+    {
+     "label": "Dark side",
+     "text": "His campaigns against witchcraft led to accusations and some killings of alleged witches, a part of the story treated differently by believers and historians."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Handsome Lake",
+     "url": "https://en.wikipedia.org/wiki/Handsome_Lake",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Longhouse Religion",
+     "url": "https://en.wikipedia.org/wiki/Longhouse_Religion",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Handsome_Lake_Preaching_at_Tonawanda.tif/lossy-page1-500px-Handsome_Lake_Preaching_at_Tonawanda.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Handsome_Lake_Preaching_at_Tonawanda.tif",
+     "author": "Jesse Cornplanter\n\n(Life time: 1889 – 1957))",
+     "license": "Public domain",
+     "title": "Handsome_Lake_Preaching_at_Tonawanda.tif"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "altered-states",
+    "millenarian-movements",
+    "native-north-america",
+    "witch-hunts",
+    "prophets-and-awakenings"
+   ]
+  },
+  {
+   "id": "mahdi-of-sudan-1881",
+   "title": "The Mahdi of Sudan (1881–1885): a redeemer, the fall of Khartoum and a skull in a kerosene can",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1881,
+   "end": 1885,
+   "evidenceTypes": [
+    "textual (letters, chronicles, British reports)",
+    "photographs"
+   ],
+   "mainstream": "In June 1881 Muhammad Ahmad (1843–1885), a Sufi ascetic from a Nubian family of boat-builders, proclaimed himself the Mahdi, the redeemer whom many Muslims expect to appear before the end of time to restore justice. Calling for a return to pure Islam and an end to the heavy taxes of the Egyptian administration that ruled Sudan, he gathered followers called the Ansar and destroyed an Egyptian army led by the British officer William Hicks at Shaykan in 1883. The British general Charles Gordon, sent to evacuate Khartoum, was besieged there; on 26 January 1885, two days before a relief force arrived, the Ansar stormed the city and Gordon was killed. The Mahdi died of typhus five months later, and his successor the Khalifa Abdallahi ruled a Mahdist state until Anglo-Egyptian forces under Herbert Kitchener defeated it at Omdurman in 1898. Kitchener had the Mahdi's tomb destroyed and his bones thrown into the Nile; Winston Churchill wrote that he 'carried off the Mahdi's head in a kerosene can as a trophy', and the skull is said to have been buried later at Wadi Halfa. The tomb was later rebuilt in Omdurman.",
+   "alternatives": [
+    {
+     "label": "Redeemer",
+     "text": "His followers accepted him as the expected Mahdi, and the Mahdist movement remained a major religious and political force in Sudan into the 20th century; his descendant Sadiq al-Mahdi was twice prime minister."
+    },
+    {
+     "label": "Religious rebellion or anticolonial war?",
+     "text": "Historians debate how far the uprising was driven by religious expectation, by resentment of Egyptian taxation and the suppression of the slave trade, or by early anti-colonial feeling."
+    },
+    {
+     "label": "Gordon the martyr",
+     "text": "Victorian Britain turned Gordon's death into a myth of Christian martyrdom, epitomised in George William Joy's painting of him facing the spears on the palace stairs; historians note that eyewitness accounts of his death conflict."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Muhammad Ahmad",
+     "url": "https://en.wikipedia.org/wiki/Muhammad_Ahmad",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Siege of Khartoum",
+     "url": "https://en.wikipedia.org/wiki/Siege_of_Khartoum",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Mahdist State",
+     "url": "https://en.wikipedia.org/wiki/Mahdist_State",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Muhammad_Ahmad.jpg/500px-Muhammad_Ahmad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Muhammad_Ahmad.jpg",
+     "author": "Not identified",
+     "license": "Public domain",
+     "title": "Muhammad_Ahmad.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "lost-evidence",
+    "returning-saviours",
+    "millenarian-movements",
+    "holy-wars",
+    "sahel-kingdoms",
+    "horn-of-africa",
+    "resistance-to-empire",
+    "prophets-and-awakenings"
+   ]
+  },
+  {
+   "id": "pai-marire-1862",
+   "title": "Pai Mārire (1862): the Māori prophet of the wind and the chant to turn bullets aside",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1862,
+   "end": 1866,
+   "evidenceTypes": [
+    "textual (Te Ua's gospel, government and newspaper reports)",
+    "oral tradition"
+   ],
+   "mainstream": "Te Ua Haumēne (c. 1820s–1866), a Taranaki Māori who had been enslaved as a child, learned to read in captivity and was baptised by Wesleyan missionaries. In September 1862, after the steamer Lord Worsley ran aground on Māori King land and its cargo was plundered against his wishes, he reported a vision in which the archangel Gabriel told him that the last days were at hand and that he was chosen as a prophet to restore the land to Māori. He founded a faith he called Pai Mārire ('good and peaceful'), Christianity free of missionary teaching, with rituals around a niu pole whose flags and ropes carried messages on the wind (hau). He taught that faithful followers who raised their right hand and cried 'Hapa! Hapa! Pai Mārire, hau! Hau!' would be protected from bullets. On 30 April 1864 some 200 warriors attacked the Sentry Hill redoubt near New Plymouth relying on this protection and lost many dead. Settlers called the movement 'Hauhau'; the killing of the missionary Carl Völkner at Ōpōtiki in 1865 led Governor George Grey to suppress it, and hundreds of adherents were imprisoned on the Chatham Islands. Te Ua surrendered in 1866 and died that year; elements of his faith passed into Te Kooti's Ringatū church.",
+   "alternatives": [
+    {
+     "label": "Prophet and peacemaker",
+     "text": "Many Māori and historians stress Te Ua's message of peace and see the violence as the work of followers reacting to land confiscation and war."
+    },
+    {
+     "label": "Fanatics",
+     "text": "Colonial newspapers portrayed \"Hauhau\" as fanatics; historian B. J. Dalton noted that after 1865 almost any Māori in arms was called Hauhau regardless of belief."
+    },
+    {
+     "label": "Bulletproof faith",
+     "text": "Belief in ritual protection against bullets appears in many resistance movements facing industrial firearms, from the Maji Maji rising in East Africa to the Boxers in China and the Ghost Dance shirts of the Lakota."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Pai Mārire",
+     "url": "https://en.wikipedia.org/wiki/Pai_M%C4%81rire",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Te Ua Haumēne",
+     "url": "https://en.wikipedia.org/wiki/Te_Ua_Haum%C4%93ne",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Pai_Marire_flags.jpg/500px-Pai_Marire_flags.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pai_Marire_flags.jpg",
+     "author": "Wikifixer559",
+     "license": "CC0",
+     "title": "Pai_Marire_flags.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "ocean-voyagers",
+    "millenarian-movements",
+    "suppressed-beliefs",
+    "resistance-to-empire",
+    "shipwrecks",
+    "bulletproof-magic",
+    "prophets-and-awakenings"
+   ]
+  },
+  {
+   "id": "nat-turner-1831",
+   "title": "Nat Turner's rebellion (1831): signs in the sky and the deadliest slave revolt in the United States",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1831,
+   "end": null,
+   "evidenceTypes": [
+    "textual (court records, The Confessions of Nat Turner)",
+    "astronomical"
+   ],
+   "mainstream": "Nat Turner (1800–1831), an enslaved preacher and carpenter in Southampton County, Virginia, believed from youth that he had a prophetic calling and that God placed signs and omens in the natural world. He later said that a vision in 1828 told him to take up the struggle against the serpent. He read the annular solar eclipse of 12 February 1831 as a signal to prepare. On 13 August 1831 the sun appeared bluish-green over Virginia – possibly because of dust from the eruption that created Ferdinandea, a short-lived volcanic island off Sicily – and he took this as a further sign. On 21 August he and a small group began a four-day uprising, moving from farm to farm and killing about 55 white people, men, women and children. The revolt was crushed within days; militias and mobs killed as many as 120 Black people in revenge, Virginia executed 18 people, and Turner, after hiding for some ten weeks, was hanged on 11 November 1831. Southern states then passed harsher laws forbidding the education of enslaved people and restricting Black worship.",
+   "alternatives": [
+    {
+     "label": "Prophet and liberator",
+     "text": "Abolitionists and later Black writers presented Turner as a freedom fighter driven by faith; others emphasise the killing of children and debate the morality of his methods."
+    },
+    {
+     "label": "Whose confession?",
+     "text": "His story survives mainly in The Confessions of Nat Turner, published in November 1831 by the white lawyer Thomas R. Gray, who interviewed him in jail; historians debate how much of the text reflects Turner's own words and how much Gray's framing."
+    },
+    {
+     "label": "Contested memory",
+     "text": "William Styron's novel The Confessions of Nat Turner (1967) won the Pulitzer Prize and was sharply criticised by Black writers for its portrayal of Turner."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nat Turner",
+     "url": "https://en.wikipedia.org/wiki/Nat_Turner",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Nat Turner's Rebellion",
+     "url": "https://en.wikipedia.org/wiki/Nat_Turner's_Rebellion",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Graham Island (Mediterranean Sea)",
+     "url": "https://en.wikipedia.org/wiki/Graham_Island_(Mediterranean_Sea)",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Nat_Turner_captured.jpg/500px-Nat_Turner_captured.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Nat_Turner_captured.jpg",
+     "author": "William Henry Shelton (1840–1932)[1][4]",
+     "license": "Public domain",
+     "title": "Nat Turner captured.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion",
+    "science-cosmos"
+   ],
+   "threads": [
+    "sky-omens",
+    "volcanoes-and-memory",
+    "contested-texts",
+    "eclipses-in-history",
+    "slave-revolts-and-maroons",
+    "prophets-and-awakenings"
+   ]
+  },
+  {
+   "id": "birsa-munda-1899",
+   "title": "Birsa Munda and the Ulgulan, the \"Great Tumult\" (1895–1900)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1895,
+   "end": 1900,
+   "evidenceTypes": [
+    "textual (colonial records, missionary reports)",
+    "oral tradition (folk songs)"
+   ],
+   "mainstream": "Birsa Munda (1875–1900), from the Munda people of the Chota Nagpur plateau in present-day Jharkhand, India, attended a German Lutheran mission school and converted to Christianity before leaving it. Around 1895 he began preaching a new faith, often called Birsait, which called for monotheism, abstinence from alcohol and the abandonment of sacrifices and witchcraft, and he gained a reputation as a healer and prophet; followers came to call him Bhagwan (God). His movement fused religious renewal with anger at the loss of Munda communal land to landlords, moneylenders and colonial forest laws. He was jailed in 1895–97; around Christmas 1899 his followers launched the Ulgulan ('Great Tumult'), attacking missions, police stations and officials. The revolt was suppressed in early 1900; Birsa was captured on 3 February 1900 and died in Ranchi jail on 9 June 1900 (officially of cholera), along with five other prisoners who died during the trials. In 1908 the Chotanagpur Tenancy Act restricted the transfer of tribal land to outsiders. Birsa is honoured as a national hero in India, his portrait hangs in Parliament, and since 2021 his birthday, 15 November, has been observed nationally as Janjatiya Gaurav Divas (Tribal Pride Day).",
+   "alternatives": [
+    {
+     "label": "God and folk hero",
+     "text": "Many Munda revered Birsa as divine or semi-divine, and folk songs remember him with miraculous powers."
+    },
+    {
+     "label": "Death in custody",
+     "text": "His death in jail, officially from cholera, has long been suspected locally of being the result of poisoning or ill-treatment; there is no conclusive evidence either way."
+    },
+    {
+     "label": "Freedom fighter or millenarian?",
+     "text": "Indian nationalist history presents him as an early freedom fighter; anthropologists and historians also classify the Ulgulan among millenarian movements in which prophecy and land grievances combined."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Birsa Munda",
+     "url": "https://en.wikipedia.org/wiki/Birsa_Munda",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Birsa_Munda%2C_photograph_in_Roy_%281912-72%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Birsa_Munda,_photograph_in_Roy_(1912-72).JPG",
+     "author": "Unknown photographer",
+     "license": "Public domain",
+     "title": "Birsa Munda, photograph in Roy (1912-72).JPG"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "millenarian-movements",
+    "resistance-to-empire",
+    "miracle-workers",
+    "south-asian-worlds",
+    "prophets-and-awakenings"
    ]
   }
  ]
