@@ -105049,7 +105049,8 @@
     "water-engineering",
     "earthquake-lore",
     "silk-road",
-    "iranian-worlds"
+    "iranian-worlds",
+    "twenty-first-century"
    ]
   },
   {
@@ -105937,6 +105938,689 @@
     "miracle-workers",
     "south-asian-worlds",
     "prophets-and-awakenings"
+   ]
+  },
+  {
+   "id": "rosetta-philae-2014",
+   "title": "Rosetta and Philae (2014): the first landing on a comet, and a claim that it harboured life",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 2014,
+   "end": 2016,
+   "evidenceTypes": [
+    "spacecraft data",
+    "peer-reviewed analyses"
+   ],
+   "mainstream": "The European Space Agency's Rosetta spacecraft, launched on 2 March 2004 and named after the Rosetta Stone, reached comet 67P/Churyumov–Gerasimenko on 6 August 2014 after a ten-year journey and became the first spacecraft to orbit a comet. On 12 November 2014 its lander Philae, named after an obelisk from Philae in Egypt that helped decipher hieroglyphs, made the first landing on a comet's nucleus – but its harpoons failed to fire, it bounced twice and came to rest in shadow, and its batteries ran out after about 64 hours, though it sent back data and briefly contacted Earth again in 2015; Rosetta photographed it wedged in a crevice in September 2016. Rosetta studied the two-lobed, 'rubber duck'-shaped comet for over two years as it passed the Sun, then ended its mission by descending onto the surface on 30 September 2016. Among its findings: the ratio of heavy hydrogen (deuterium) in the comet's water was about three times that of Earth's oceans, suggesting that comets like 67P were not the main source of Earth's water, and the comet's coma contained the amino acid glycine and phosphorus, ingredients of life.",
+   "alternatives": [
+    {
+     "label": "Life on the comet?",
+     "text": "In July 2015 astrobiologists Max Wallis and Chandra Wickramasinghe, long-time supporters of the theory that life arrives from space (panspermia), argued at the UK National Astronomy Meeting that the comet's dark crust, organic molecules and icy features could be explained by micro-organisms; comet scientists such as Monica Grady replied that non-biological processes explain these features and that there is no evidence of life."
+    },
+    {
+     "label": "Where Earth's water came from",
+     "text": "The Rosetta result strengthened the view that asteroids rather than comets delivered most of Earth's water, but other comets have shown more Earth-like ratios and the question remains open."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Rosetta (spacecraft)",
+     "url": "https://en.wikipedia.org/wiki/Rosetta_(spacecraft)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Philae (spacecraft)",
+     "url": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "67P/Churyumov-Gerasimenko, a Jupiter family comet with a high D/H ratio",
+     "authors": "Altwegg, K. et al.",
+     "year": 2015,
+     "doi": "10.1126/science.1261952",
+     "type": "paper"
+    },
+    {
+     "title": "Prebiotic chemicals—amino acid and phosphorus—in the coma of comet 67P/Churyumov-Gerasimenko",
+     "authors": "Altwegg, K. et al.",
+     "year": 2016,
+     "doi": "10.1126/sciadv.1600285",
+     "type": "paper"
+    },
+    {
+     "title": "No alien life on Philae comet, by Stuart Clark (The Guardian, 6 July 2015)",
+     "url": "https://www.theguardian.com/science/across-the-universe/2015/jul/06/no-alien-life-on-philae-comet",
+     "type": "article"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Comet_67P_on_19_September_2014_NavCam_mosaic.jpg/500px-Comet_67P_on_19_September_2014_NavCam_mosaic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Comet_67P_on_19_September_2014_NavCam_mosaic.jpg",
+     "author": "ESA/Rosetta/NAVCAM, CC BY-SA IGO 3.0",
+     "license": "CC BY-SA 3.0 igo",
+     "title": "Comet 67P on 19 September 2014 NavCam mosaic.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "aliens-ufo"
+   ],
+   "threads": [
+    "changed-understanding",
+    "life-beyond-earth",
+    "how-life-began",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "notre-dame-fire-2019",
+   "title": "The Notre-Dame fire (15 April 2019) and the rebuilt cathedral",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 2019,
+   "end": 2024,
+   "evidenceTypes": [
+    "eyewitness and video",
+    "official investigation"
+   ],
+   "mainstream": "At about 18:18 on 15 April 2019, during Holy Week, a fire broke out in the roof space of Notre-Dame de Paris, the Gothic cathedral begun in the 12th century. Its roof frame, much of it 13th-century oak known as 'the forest', was covered with some 400 tonnes of lead, and the building was under scaffolding for restoration. A first alarm sent a guard to the wrong place, and by the time flames were seen the attic was ablaze. Millions watched live as the 19th-century spire designed by Eugène Viollet-le-Duc collapsed at 19:50; firefighters saved the two west towers and the stone vaults largely held, protecting most of the interior, the three medieval rose windows and relics including the Crown of Thorns. The fire spread lead dust over parts of Paris. Investigators found no evidence of a deliberate act and concluded that the most likely causes were a smouldering cigarette or an electrical fault, though no definitive cause was established. Donors pledged over €840 million, the spire was rebuilt to Viollet-le-Duc's design using oak, and the cathedral reopened on 7 December 2024. During the works, archaeologists found two lead sarcophagi and other remains beneath the crossing.",
+   "alternatives": [
+    {
+     "label": "Accident",
+     "text": "Official investigations point to an accidental cause in a building with dry, centuries-old timber and temporary electrical installations for the scaffolding."
+    },
+    {
+     "label": "Arson and conspiracy rumours",
+     "text": "Within hours, social media spread claims that the fire was a terrorist attack, deliberate arson, or linked to a supposed wave of attacks on French churches; fact-checkers found no evidence, and the prosecutor stated there was no sign of a criminal act."
+    },
+    {
+     "label": "Prophecy and omen",
+     "text": "Some viewers linked the fire to prophecies such as those attributed to Nostradamus or read it as a sign about the state of Europe or the Church; such readings are interpretive rather than evidential."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Notre-Dame fire",
+     "url": "https://en.wikipedia.org/wiki/Notre-Dame_fire",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Notre-Dame de Paris",
+     "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Incendie_Notre_Dame_de_Paris.jpg/500px-Incendie_Notre_Dame_de_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Incendie_Notre_Dame_de_Paris.jpg",
+     "author": "LeLaisserPasserA38",
+     "license": "CC BY-SA 4.0",
+     "title": "Incendie_Notre_Dame_de_Paris.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "catastrophes",
+    "religion"
+   ],
+   "threads": [
+    "sacred-relics",
+    "prophecies",
+    "rumour-and-disinformation",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "cheyava-falls-2024",
+   "title": "Cheyava Falls (2024): \"leopard spots\" on Mars and NASA's clearest possible sign of ancient life",
+   "lane": "history",
+   "status": "hypothesis",
+   "priority": 1,
+   "start": 2024,
+   "end": null,
+   "statusNote": "Rock and chemistry confirmed; biological origin unproven",
+   "evidenceTypes": [
+    "rover data (PIXL, SHERLOC instruments)",
+    "peer-reviewed analysis"
+   ],
+   "mainstream": "On 18 July 2024 NASA's Perseverance rover, exploring the Bright Angel formation on the edge of Neretva Vallis – an ancient river channel that once fed water into Jezero crater – found an arrowhead-shaped rock about 1 m long, nicknamed Cheyava Falls after a waterfall in the Grand Canyon. Its reddish mudstone contains organic compounds and millimetre-sized pale spots ringed by dark material ('leopard spots') rich in iron and phosphate minerals, identified as vivianite and greigite. On Earth such reaction fronts often form when microbes gain energy from chemical reactions involving iron and sulfur. Perseverance drilled a core, 'Sapphire Canyon', and sealed it for possible return to Earth. In September 2025 a paper in Nature by Joel Hurowitz and colleagues described the features as a 'potential biosignature', and NASA presented them as the clearest sign of possible ancient life yet found on Mars, while stressing that non-biological explanations have not been excluded. On NASA's seven-step Confidence of Life Detection scale the find sits at the lowest rungs. Confirmation would require analysis on Earth, but the Mars Sample Return programme that would bring the sample back has faced major cost problems and an uncertain future.",
+   "alternatives": [
+    {
+     "label": "Fossil microbial metabolism",
+     "text": "Supporters of a biological reading argue that the combination of organic matter, redox-driven minerals and low-temperature formation is exactly what microbial life would leave."
+    },
+    {
+     "label": "Abiotic chemistry",
+     "text": "Other scientists point out that similar minerals and patterns can form without life, for example through reactions of organic matter with sulfate under certain conditions, and that Mars has repeatedly produced false alarms – from the 1976 Viking experiments to the ALH84001 meteorite of 1996."
+    },
+    {
+     "label": "Bring it home",
+     "text": "Many researchers argue that only laboratory analysis of the returned core could settle the question, which turns a scientific debate into a budget debate."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Cheyava Falls",
+     "url": "https://en.wikipedia.org/wiki/Cheyava_Falls",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Redox-driven mineral and organic associations in Jezero Crater, Mars",
+     "authors": "Hurowitz, J. et al.",
+     "year": 2025,
+     "doi": "10.1038/s41586-025-09413-0",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots-annotated.png/500px-1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots-annotated.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots-annotated.png",
+     "author": "NASA",
+     "license": "Public domain",
+     "title": "1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots-annotated.png"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "aliens-ufo"
+   ],
+   "threads": [
+    "changed-understanding",
+    "life-beyond-earth",
+    "how-life-began",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "blc1-signal-2020",
+   "title": "BLC1: the \"signal from Proxima Centauri\" (2019–2021)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 2,
+   "start": 2019,
+   "end": 2021,
+   "evidenceTypes": [
+    "radio telescope data",
+    "peer-reviewed analyses"
+   ],
+   "mainstream": "During about 30 hours of observations of Proxima Centauri, the nearest star to the Sun, with the Parkes radio telescope in Australia in April and May 2019, the Breakthrough Listen search for extraterrestrial intelligence recorded a narrow-band signal at about 982.002 MHz that seemed to appear only when the telescope pointed at the star and that drifted slowly in frequency. The candidate, named BLC1 (Breakthrough Listen Candidate 1), leaked to the press in December 2020, causing worldwide headlines about a possible alien signal from the star that hosts the planet Proxima b. The signal was never detected again. In October 2021 two papers in Nature Astronomy by Shane Smith, Sofia Sheikh and colleagues concluded, using a new technosignature verification framework, that BLC1 was almost certainly radio-frequency interference from human technology: they found dozens of similar 'look-alike' signals at frequencies related to common oscillator frequencies in electronic equipment, also appearing when the telescope pointed elsewhere.",
+   "alternatives": [
+    {
+     "label": "Technosignature hopes",
+     "text": "At the time some commentators noted the extreme improbability of a civilisation on the very nearest star if civilisations are rare, while others argued it was worth a careful search; the team treated BLC1 as a test case."
+    },
+    {
+     "label": "A model of verification",
+     "text": "The BLC1 analysis is cited as an example of how SETI scientists try to rule out human interference, in contrast to the unresolved Wow! signal of 1977, which was never re-observed and could not be checked in the same way."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: BLC1",
+     "url": "https://en.wikipedia.org/wiki/BLC1",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "A radio technosignature search towards Proxima Centauri resulting in a signal of interest",
+     "authors": "Smith, S. et al.",
+     "year": 2021,
+     "doi": "10.1038/s41550-021-01479-w",
+     "type": "paper"
+    },
+    {
+     "title": "Analysis of the Breakthrough Listen signal of interest blc1 with a technosignature verification framework",
+     "authors": "Sheikh, S. et al.",
+     "year": 2021,
+     "doi": "10.1038/s41550-021-01508-8",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Parkes_Radio_Telescope_09.jpg/500px-Parkes_Radio_Telescope_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Parkes_Radio_Telescope_09.jpg",
+     "author": "Diceman Stephen West",
+     "license": "CC BY-SA 3.0",
+     "title": "Parkes_Radio_Telescope_09.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "aliens-ufo"
+   ],
+   "threads": [
+    "seeing-what-we-expect",
+    "life-beyond-earth",
+    "contact-attempts",
+    "anomalies-in-the-data",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "nineveh-under-jonahs-shrine-2017",
+   "title": "The shrine of Jonah, the palace beneath, and the destruction of Iraq's heritage (2014–2017)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 2014,
+   "end": 2017,
+   "evidenceTypes": [
+    "archaeological",
+    "video and satellite imagery",
+    "textual (cuneiform inscriptions)"
+   ],
+   "mainstream": "After the Islamic State group captured Mosul in June 2014 it set out to destroy monuments it considered idolatrous. On 24 July 2014 it blew up the Mosque of the Prophet Yunus (Jonah), a shrine on the Nebi Yunus mound of ancient Nineveh revered by Muslims and Christians as the tomb of the biblical prophet. On 26 February 2015 it released a video of militants smashing statues in the Mosul Museum (some of the objects were later reported to have been plaster copies, with originals held in Baghdad), and in March and April 2015 it bulldozed and blew up the Assyrian palaces of Nimrud, with their colossal winged-bull lamassu, and damaged the Parthian-era city of Hatra; UNESCO's director-general called the deliberate destruction a war crime. When Iraqi forces retook eastern Mosul in early 2017, they found that the militants had dug about a kilometre of looting tunnels beneath the ruined shrine. Inside, archaeologists recorded walls, reliefs and inscriptions of an unexcavated Assyrian palace built under Sennacherib and enlarged by Esarhaddon in the 7th century BCE. Excavations have continued there since, including the uncovering in 2025 of a lamassu about 6 m long, reported as the largest yet found.",
+   "alternatives": [
+    {
+     "label": "Ideology or business?",
+     "text": "Analysts debate how far the destruction was driven by the group's Salafi theology and how far it was propaganda for global media and cover for selling looted antiquities to finance the group; the evidence suggests all three played a part."
+    },
+    {
+     "label": "Jonah's tomb",
+     "text": "Believers have long honoured the site as the burial place of Jonah, whose story of being swallowed by a great fish appears in the Bible and the Qur'an; historians note there is no archaeological evidence for the tomb, and other places also claim it."
+    },
+    {
+     "label": "Destruction that revealed",
+     "text": "That a shrine's destruction exposed an Assyrian palace has been described as a grim irony; archaeologists warn that looting tunnels also destroyed much of the evidence."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Destruction of cultural heritage by the Islamic State",
+     "url": "https://en.wikipedia.org/wiki/Destruction_of_cultural_heritage_by_the_Islamic_State",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Al-Nabi Yunus Mosque",
+     "url": "https://en.wikipedia.org/wiki/Al-Nabi_Yunus_Mosque",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Nimrud",
+     "url": "https://en.wikipedia.org/wiki/Nimrud",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Mosul Museum",
+     "url": "https://en.wikipedia.org/wiki/Mosul_Museum",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Views_of_the_ruins_and_markets_at_the_mound_where_the_Shrine_of_Nebi_Yunis_was_built%2C_in_summer_of_2019_after_its_destruction_by_the_Islamic_State_19.jpg/500px-Views_of_the_ruins_and_markets_at_the_mound_where_the_Shrine_of_Nebi_Yunis_was_built%2C_in_summer_of_2019_after_its_destruction_by_the_Islamic_State_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Views_of_the_ruins_and_markets_at_the_mound_where_the_Shrine_of_Nebi_Yunis_was_built,_in_summer_of_2019_after_its_destruction_by_the_Islamic_State_19.jpg",
+     "author": "Levi Clancy",
+     "license": "CC0",
+     "title": "Views_of_the_ruins_and_markets_at_the_mound_where_the_Shrine_of_Nebi_Yunis_was_built,_in_summer_of_2019_after_its_destruction_by_the_Islamic_State_19.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "hidden-tombs",
+    "lost-evidence",
+    "accidental-discoveries",
+    "mesopotamia-and-anatolia",
+    "bible-and-archaeology",
+    "image-wars",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "stephenville-lights-2008",
+   "title": "The Stephenville lights (8 January 2008): a Texas town's UFO and the jets that were there",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 2008,
+   "end": null,
+   "evidenceTypes": [
+    "eyewitness",
+    "radar data",
+    "military statements"
+   ],
+   "mainstream": "On the evening of 8 January 2008, dozens of residents of Stephenville and nearby communities in Erath County, Texas, including a pilot and a local constable, reported seeing bright lights in the sky; some described a single huge, silent object, by some accounts a mile long, being followed by military jets. The story made worldwide news; Constable Lee Roy Gaitan gave more than 100 interviews, and T-shirts proclaimed Erath County 'the New Roswell'. The US Air Force Reserve at first said no aircraft from its local base had been flying, then corrected itself: ten F-16s of the 457th Fighter Squadron had been training in nearby military airspace that evening, and the lights were attributed to the jets and the flares they dropped. The Mutual UFO Network (MUFON) obtained radar records through freedom-of-information requests and released a report arguing that they showed an unidentified object moving towards the area of President George W. Bush's ranch at Crawford without a transponder.",
+   "alternatives": [
+    {
+     "label": "Training exercise",
+     "text": "The military and sceptical investigators attribute the sightings to F-16s, illumination flares and witnesses' estimates of size and distance, which are notoriously unreliable at night."
+    },
+    {
+     "label": "Unidentified craft",
+     "text": "MUFON investigators and many witnesses argue that the radar data and the reports of a huge silent object do not match the jets, and that the Air Force's changing statements undermine its explanation."
+    },
+    {
+     "label": "A media event",
+     "text": "Sociologists of ufology note how quickly the case became a town celebration and a media phenomenon, following a pattern seen in many UFO \"flaps\"."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Stephenville, Texas",
+     "url": "https://en.wikipedia.org/wiki/Stephenville%2C_Texas",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "UFOs? Nope. They were fighter jets, Air Force says (CNN, 23 January 2008)",
+     "url": "https://www.cnn.com/2008/US/01/23/airforce.ufo/index.html",
+     "type": "article"
+    },
+    {
+     "title": "Stephenville Lights: A Comprehensive Radar and Witness Report Study, by G. Schulze and R. Powell (MUFON, 2008; hosted by NICAP)",
+     "url": "https://nicap.org/reports/080108stephenville_report.pdf",
+     "type": "report"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/F-16_releases_four_flares.jpg/500px-F-16_releases_four_flares.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:F-16_releases_four_flares.jpg",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "F-16 releases four flares.jpg"
+    }
+   ],
+   "categories": [
+    "aliens-ufo"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "mysterious-lights",
+    "seeing-what-we-expect",
+    "radar-cases",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "trappist-1-2017",
+   "title": "TRAPPIST-1 (2017): seven Earth-sized worlds around a dim red star",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 2017,
+   "end": null,
+   "evidenceTypes": [
+    "astronomical observation (transits)",
+    "peer-reviewed papers"
+   ],
+   "mainstream": "TRAPPIST-1 is an ultra-cool red dwarf star about 40 light-years away in the constellation Aquarius, only slightly larger than Jupiter and about 9% of the Sun's mass. In 2016 Michaël Gillon and colleagues using the small TRAPPIST telescope at La Silla in Chile announced two planets passing in front of it; in February 2017 a Nature paper using the Spitzer Space Telescope and others reported seven roughly Earth-sized rocky planets, the most found around a single star outside the Solar System at the time. All orbit very close, in 1.5 to 19 days, are probably tidally locked with permanent day and night sides, and three or four lie in the zone where liquid water might be possible. The announcement became a NASA press event and inspired 'travel posters' and fiction. Observations with the James Webb Space Telescope since 2023 found that the innermost planet, TRAPPIST-1b, has no substantial atmosphere, and the search for atmospheres on the outer, potentially habitable planets continues.",
+   "alternatives": [
+    {
+     "label": "Habitable worlds?",
+     "text": "Optimists point to the number of temperate rocky planets in one system; sceptics note that red dwarfs emit strong flares and radiation that may strip planetary atmospheres."
+    },
+    {
+     "label": "Listening for neighbours",
+     "text": "Because the planets are aligned with our line of sight and close to one another, SETI groups have listened for signals between them, so far without result."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: TRAPPIST-1",
+     "url": "https://en.wikipedia.org/wiki/TRAPPIST-1",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1",
+     "authors": "Gillon, M. et al.",
+     "year": 2017,
+     "doi": "10.1038/nature21360",
+     "type": "paper"
+    },
+    {
+     "title": "Thermal emission from the Earth-sized exoplanet TRAPPIST-1 b using JWST",
+     "authors": "Greene, T. et al.",
+     "year": 2023,
+     "doi": "10.1038/s41586-023-05951-7",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Artist%27s_view_of_planets_transiting_red_dwarf_star_in_TRAPPIST-1_system.jpg/500px-Artist%27s_view_of_planets_transiting_red_dwarf_star_in_TRAPPIST-1_system.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Artist%27s_view_of_planets_transiting_red_dwarf_star_in_TRAPPIST-1_system.jpg",
+     "author": "NASA, ESA, and G. Bacon (STScI)",
+     "license": "CC BY 4.0",
+     "title": "Artist's view of planets transiting red dwarf star in TRAPPIST-1 system.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "aliens-ufo"
+   ],
+   "threads": [
+    "life-beyond-earth",
+    "contact-attempts",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "gobekli-vulture-stone-2017",
+   "title": "The Vulture Stone (2017): a comet date-stamp at Göbekli Tepe, or a scene of death?",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": -9600,
+   "end": null,
+   "dateNote": "Pillar carved c. 9600-8800 BCE; interpretation published 2017",
+   "statusNote": "Carving real; astronomical date-stamp reading disputed",
+   "evidenceTypes": [
+    "archaeological (carved pillar)",
+    "archaeoastronomical interpretation",
+    "speculative"
+   ],
+   "mainstream": "Pillar 43 of Enclosure D at Göbekli Tepe in south-eastern Türkiye, the monumental hunter-gatherer site built from about 9600 BCE, is carved with a vulture or eagle with outstretched wings holding a disc, a scorpion, other birds and animals and, near the bottom, a headless human figure. In 2017 Martin Sweatman and Dimitrios Tsikritsis of the University of Edinburgh's School of Engineering published a paper in Mediterranean Archaeology and Archaeometry interpreting the animals as constellations (the vulture as Sagittarius, the scorpion as Scorpius) and the disc as the sun, and concluding that the pillar is a 'date stamp' for about 10,950 BCE ± 250 years, matching the proposed date of a comet impact at the start of the Younger Dryas cold period; Sweatman has since extended the argument to calendar marks on other pillars, including at Karahan Tepe. The site's excavators at the German Archaeological Institute, led in the response by Jens Notroff, rejected the reading in the same journal later in 2017, arguing that the animal choices fit the site's wider imagery of death and danger, that matching animals to star patterns is arbitrary, and that the proposed date is still 700–1,000 years older than the oldest radiocarbon date for Enclosure D.",
+   "alternatives": [
+    {
+     "label": "Astronomical memory",
+     "text": "Supporters see the pillar as evidence that the Göbekli Tepe builders recorded a real cosmic catastrophe, which would support both the Younger Dryas impact hypothesis and the idea that myths of fire from the sky preserve ice-age memories."
+    },
+    {
+     "label": "Symbolic art",
+     "text": "Excavators and most archaeologists interpret the vulture, the headless man and the scorpion within the site's symbolism of death, excarnation and wild animals, and doubt that the builders shared modern constellation shapes."
+    },
+    {
+     "label": "A contested impact",
+     "text": "The Younger Dryas impact hypothesis itself remains disputed, so the date-stamp reading depends on an event many geologists doubt."
+    }
+   ],
+   "sources": [
+    {
+     "title": "More than a vulture: a response to Sweatman and Tsikritsis, by J. Notroff et al. (Mediterranean Archaeology and Archaeometry 17(2), 2017)",
+     "url": "https://jensnotroff.com/wp-content/uploads/2017/06/ii-17_37_maa-172_response-to-sweatman.pdf",
+     "type": "paper"
+    },
+    {
+     "title": "Representations of calendars and time at Göbekli Tepe and Karahan Tepe support an astronomical interpretation of their symbolism",
+     "authors": "Sweatman, M.",
+     "year": 2024,
+     "doi": "10.1080/1751696x.2024.2373876",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Göbekli Tepe",
+     "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Vulture_Stone%2C_Gobekli_Tepe%2C_Sanliurfa%2C_South-east_Anatolia%2C_Turkey_%28cropped%29.jpg/500px-Vulture_Stone%2C_Gobekli_Tepe%2C_Sanliurfa%2C_South-east_Anatolia%2C_Turkey_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Vulture_Stone,_Gobekli_Tepe,_Sanliurfa,_South-east_Anatolia,_Turkey_(cropped).jpg",
+     "author": "Sue Fleckney",
+     "license": "CC BY-SA 2.0",
+     "title": "Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey (cropped).jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "anomalies",
+    "catastrophes",
+    "lost-civilisations"
+   ],
+   "threads": [
+    "cosmic-impacts",
+    "ancient-astronomy",
+    "giant-birds",
+    "seeing-what-we-expect",
+    "hunter-gatherer-monuments",
+    "gobekli-cluster",
+    "mesopotamia-and-anatolia",
+    "younger-dryas-debate",
+    "star-lore",
+    "death-rites"
+   ]
+  },
+  {
+   "id": "aatip-revealed-2017",
+   "title": "The Pentagon's secret UFO programme revealed (16 December 2017)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 2017,
+   "end": null,
+   "evidenceTypes": [
+    "newspaper investigation",
+    "official statements",
+    "released military videos"
+   ],
+   "mainstream": "On 16 December 2017 The New York Times, in an article by Helene Cooper, Ralph Blumenthal and Leslie Kean, revealed that the US Defense Department had run an unpublicised programme to study unidentified flying objects. Funded at the urging of Senate leader Harry Reid with about $22 million from 2007 to 2012, it was initially called the Advanced Aerospace Weapon System Applications Program (AAWSAP) and run through the Defense Intelligence Agency, with much of the money going to a company of Reid's friend, the aerospace entrepreneur Robert Bigelow; it became known as AATIP (Advanced Aerospace Threat Identification Program). The article quoted Luis Elizondo, who said he had run AATIP and had resigned in protest at official secrecy, and was accompanied by Navy infrared videos, including the 2004 'Tic Tac' encounter off USS Nimitz, which the Pentagon formally released in April 2020. The revelations led to the UAP Task Force (2020), the creation of the All-domain Anomaly Resolution Office (AARO) in 2022, and congressional hearings from 2023.",
+   "alternatives": [
+    {
+     "label": "Disclosure begins",
+     "text": "Ufologists and some officials see the 2017 story as the start of a gradual official admission that some objects remain unexplained, and Elizondo and later whistleblowers have claimed that the government holds non-human technology."
+    },
+    {
+     "label": "Overstated story",
+     "text": "Sceptics and some officials note that the programme was small, that much of its work concerned speculative physics and paranormal topics, that the Pentagon has disputed Elizondo's role, and that analyses such as AARO's 2024 historical report found no evidence of extraterrestrial technology."
+    },
+    {
+     "label": "Media and money",
+     "text": "Critics also point to the close links between the programme, Bigelow's interests and the To The Stars Academy company that publicised the videos."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Advanced Aerospace Threat Identification Program",
+     "url": "https://en.wikipedia.org/wiki/Advanced_Aerospace_Threat_Identification_Program",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Luis Elizondo",
+     "url": "https://en.wikipedia.org/wiki/Luis_Elizondo",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm/500px-Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+     "page": "https://commons.wikimedia.org/wiki/File:Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+     "author": "United States Navy",
+     "license": "Public domain",
+     "title": "Gimbal The First Official UAP Footage from the USG for Public Release.webm"
+    }
+   ],
+   "categories": [
+    "aliens-ufo",
+    "history"
+   ],
+   "threads": [
+    "cold-war-secrets",
+    "official-ufo-investigations",
+    "secrets-kept-for-decades",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "bennu-sample-2023",
+   "title": "The dust of Bennu (2023–2025): an asteroid sample full of life's building blocks",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 2023,
+   "end": 2025,
+   "evidenceTypes": [
+    "returned sample analysis",
+    "peer-reviewed papers"
+   ],
+   "mainstream": "NASA's OSIRIS-REx spacecraft, launched in 2016, reached the dark, rubble-pile asteroid Bennu in December 2018. On 20 October 2020 it briefly touched the surface – sinking in as if the ground were a ball pit – and collected material, and on 24 September 2023 its capsule landed in the Utah desert with about 121 g of rock and dust, the largest asteroid sample ever returned (two stuck fasteners delayed full opening of the canister until January 2024). In January 2025 papers in Nature Astronomy and Nature reported that the sample contains 14 of the 20 amino acids used by life on Earth, all five nucleobases used in DNA and RNA, abundant ammonia, and a sequence of salt minerals, including sodium carbonates, that formed as briny water evaporated on Bennu's parent body. The material is uncontaminated by Earth's biosphere, so the results support the idea that the raw ingredients of life formed widely in the early Solar System and could have been delivered to the young Earth by asteroids. The spacecraft, renamed OSIRIS-APEX, is heading for the asteroid Apophis, which will pass close to Earth in 2029.",
+   "alternatives": [
+    {
+     "label": "Seeding Earth",
+     "text": "Many scientists see the results as support for the delivery of prebiotic molecules to early Earth by meteorites; whether such delivery was essential, or Earth made its own, is debated."
+    },
+    {
+     "label": "Not life itself",
+     "text": "The researchers stress that the molecules are chemistry, not biology; supporters of panspermia (the idea that life itself travels between worlds) cite such finds, but there is no evidence of organisms in the sample."
+    },
+    {
+     "label": "A future impact?",
+     "text": "Bennu is also among the most hazardous known asteroids, with a roughly 1-in-2,700 chance of hitting Earth in the late 22nd century according to NASA estimates from the mission."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: OSIRIS-REx",
+     "url": "https://en.wikipedia.org/wiki/OSIRIS-REx",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: 101955 Bennu",
+     "url": "https://en.wikipedia.org/wiki/101955_Bennu",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu",
+     "authors": "Glavin, D. et al.",
+     "year": 2025,
+     "doi": "10.1038/s41550-024-02472-9",
+     "type": "paper"
+    },
+    {
+     "title": "An evaporite sequence from ancient brine recorded in Bennu samples",
+     "authors": "McCoy, T. et al.",
+     "year": 2025,
+     "doi": "10.1038/s41586-024-08495-6",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/OSIRIS-REx_Sample_Return_%28NHQ202309240015%29.jpg/500px-OSIRIS-REx_Sample_Return_%28NHQ202309240015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Sample_Return_(NHQ202309240015).jpg",
+     "author": "NASA Headquarters / NASA/Keegan Barber",
+     "license": "Public domain",
+     "title": "OSIRIS-REx Sample Return (NHQ202309240015).jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos"
+   ],
+   "threads": [
+    "cosmic-impacts",
+    "life-beyond-earth",
+    "how-life-began",
+    "near-misses",
+    "twenty-first-century"
    ]
   }
  ]
