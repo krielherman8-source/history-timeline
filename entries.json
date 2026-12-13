@@ -107238,6 +107238,691 @@
     "who-got-there-first",
     "pathological-science"
    ]
+  },
+  {
+   "id": "pate-island-famao",
+   "title": "Pate Island's \"Chinese\" Swahili: descendants of Zheng He's shipwrecked sailors? (c. 1418)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1418,
+   "end": null,
+   "dateNote": "Zheng He's fleets reached East Africa in c. 1417–1419 and 1421–1422; the shipwreck tradition is undated",
+   "statusNote": "Ming voyages to East Africa confirmed; shipwreck-descent tradition unproven",
+   "evidenceTypes": [
+    "oral tradition",
+    "archaeological (Chinese porcelain, a Ming coin)",
+    "genetic (limited testing)"
+   ],
+   "mainstream": "Between 1405 and 1433 the Ming admiral Zheng He led seven great fleets into the Indian Ocean; the fourth to sixth voyages reached the Swahili coast of East Africa (Mogadishu, Barawa, Malindi), and envoys brought a giraffe back to the Yongle Emperor's court. On Pate Island in Kenya's Lamu archipelago, people of the Famao clan of Siyu and nearby villages have long said they descend from Chinese sailors whose ship ran aground on a reef nearby and who married local women. Journalists visiting from the late 1990s reported the tradition, and in the 2000s a young woman from the island said to have Chinese ancestry after DNA testing was given a scholarship to study in China, which was widely publicised there. Chinese porcelain is common in Swahili coastal sites, and in 2013 a team led by the Field Museum's Chapurukha Kusimba announced a Yongle-era copper coin (Yongle Tongbao), found in 2010 on nearby Manda Island.",
+   "alternatives": [
+    {
+     "label": "A real shipwreck colony",
+     "text": "Supporters see the oral tradition, local features and DNA results as evidence that survivors of a wrecked Ming vessel settled on Pate in the 15th century."
+    },
+    {
+     "label": "Trade, not shipwreck",
+     "text": "Many historians point out that Chinese goods reached the Swahili coast for centuries through Indian Ocean trade, so porcelain and coins do not prove a Chinese settlement, and that the DNA testing was limited and not published in full; any Asian ancestry could have other origins."
+    },
+    {
+     "label": "A tradition shaped by attention",
+     "text": "Some anthropologists suggest that publicity from China after 2000, linked to diplomatic interest in Zheng He as a symbol of peaceful contact, may have strengthened or reshaped the local story."
+    },
+    {
+     "label": "China discovered the world",
+     "text": "The fringe claim, popularised by Gavin Menzies' book 1421 (2002), that Zheng He's fleets also reached the Americas and beyond is rejected by historians; the Pate tradition is sometimes cited by its supporters but is a separate question (speculative)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Pate Island",
+     "url": "https://en.wikipedia.org/wiki/Pate_Island",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Siyu",
+     "url": "https://en.wikipedia.org/wiki/Siyu",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Zheng He",
+     "url": "https://en.wikipedia.org/wiki/Zheng_He",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Ming treasure voyages",
+     "url": "https://en.wikipedia.org/wiki/Ming_treasure_voyages",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Pate_town_narrow_streets.jpg/500px-Pate_town_narrow_streets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pate_town_narrow_streets.jpg",
+     "author": "Maina Kiarie, Enzi Museum",
+     "license": "CC BY-SA 3.0",
+     "title": "Pate_town_narrow_streets.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "ocean-voyagers",
+    "genetic-migrations",
+    "trade-networks",
+    "myths-about-history",
+    "who-got-there-first",
+    "shipwrecks",
+    "indian-ocean-world"
+   ]
+  },
+  {
+   "id": "socotra-hoq-cave",
+   "title": "Socotra and the Hoq Cave: sailors' graffiti from India, Greece and Palmyra on the \"island of Dioscorides\" (1st c. BCE – 6th c. CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -100,
+   "end": null,
+   "evidenceTypes": [
+    "archaeological (inscriptions, drawings)",
+    "textual (Periplus of the Erythraean Sea)",
+    "mythological"
+   ],
+   "mainstream": "Socotra, an island of Yemen lying between the Horn of Africa and Arabia, is a fragment of continental crust famous for its endemic plants such as the dragon's blood tree, whose red resin was traded since antiquity; about a third of its plant species occur nowhere else, and it became a UNESCO World Heritage Site in 2008. The first-century CE Greek Periplus of the Erythraean Sea calls it the 'island of Dioscurides' and describes merchants from Arabia, India and Greece living there. In 2000–2001 Belgian cave explorers found that the deep Hoq Cave on the north-east coast holds nearly 250 inscriptions and drawings left by visiting sailors between about the 1st century BCE and the 6th century CE, written in Indian Brahmi (the majority), South Arabian, Ethiopic, Greek, Palmyrene and Bactrian; they include a Palmyrene wooden tablet dated to 258 CE. Later tradition holds that the Apostle Thomas converted the islanders on his way to India, and a Christian community was reported there by medieval travellers including Marco Polo.",
+   "alternatives": [
+    {
+     "label": "Dragon's blood",
+     "text": "Roman writers such as Pliny described \"cinnabar\" or dragon's blood as the mingled blood of a dragon and an elephant that killed each other; the resin of Dracaena trees was one of the substances sold under that name."
+    },
+    {
+     "label": "Island of bliss?",
+     "text": "A suggested derivation of \"Dioscurides\" from Sanskrit dvipa sukhadara (\"island of bliss\") is popular but not established; other scholars derive Socotra's name from a South Arabian tribal name."
+    },
+    {
+     "label": "\"Most alien-looking place on Earth\"",
+     "text": "Socotra's strange trees attract travel-writing and online speculation about otherworldly or lost-world origins; biologists explain its flora by long isolation since the island separated from the African-Arabian mainland (speculative claims are untested)."
+    },
+    {
+     "label": "Apostle Thomas",
+     "text": "Christian tradition credits Thomas with founding Socotra's church; historians regard the existence of the church as documented but its apostolic origin as legend."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Socotra",
+     "url": "https://en.wikipedia.org/wiki/Socotra",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Hoq Cave",
+     "url": "https://en.wikipedia.org/wiki/Hoq_Cave",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Periplus of the Erythraean Sea",
+     "url": "https://en.wikipedia.org/wiki/Periplus_of_the_Erythraean_Sea",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Dracaena cinnabari",
+     "url": "https://en.wikipedia.org/wiki/Dracaena_cinnabari",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Hoq_Cave%2C_Socotra_Island_%2850934614243%29.jpg/500px-Hoq_Cave%2C_Socotra_Island_%2850934614243%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Hoq_Cave,_Socotra_Island_(50934614243).jpg",
+     "author": "Rod Waddington from Kergunyah, Australia",
+     "license": "CC BY-SA 2.0",
+     "title": "Hoq_Cave,_Socotra_Island_(50934614243).jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "dragons-and-fossils",
+    "ocean-voyagers",
+    "origins-of-writing",
+    "trade-networks",
+    "horn-of-africa",
+    "travellers-tales",
+    "indian-ocean-world"
+   ]
+  },
+  {
+   "id": "poompuhar-submerged",
+   "title": "Poompuhar (Kaveripattinam): the Chola port the sea swallowed (Manimekalai, c. 6th c.) and the 23-metre question",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": -300,
+   "end": null,
+   "evidenceTypes": [
+    "textual (Sangam literature, Manimekalai)",
+    "archaeological (marine survey)",
+    "geological (sea-level models)",
+    "speculative"
+   ],
+   "mainstream": "Kaveripattinam, also called Puhar or Poompuhar, at the mouth of the Kaveri river in Tamil Nadu, was a major port and early Chola capital described in Tamil Sangam literature and the epic Silappatikaram as a rich city of markets and foreign merchants; it is also mentioned in the Periplus of the Erythraean Sea. The Buddhist Tamil epic Manimekalai (usually dated c. 6th century CE) says the city was swallowed by the sea as a punishment after the annual festival of Indra was neglected; the sea goddess Manimekala, after whom the heroine is named, plays a central part in the story. Marine surveys by India's National Institute of Oceanography (Goa) since the 1980s have recorded submerged brick structures, wharf or pier walls, dressed stone and early historic pottery at depths of about 5–8 m, dated broadly between the 3rd century BCE and the 3rd century CE, and interpret them as remains of the old town lost to coastal erosion and flooding.",
+   "alternatives": [
+    {
+     "label": "Coastal erosion",
+     "text": "Most archaeologists see the Manimekalai story as a memory of real loss of parts of a historical port to storm surges and shoreline retreat over centuries."
+    },
+    {
+     "label": "An Ice Age city offshore",
+     "text": "The writer Graham Hancock, in Underworld (2002), described a U-shaped structure found by divers at about 23 m depth off Poompuhar and, using sea-level models, argued that land at that depth was last dry at the end of the last Ice Age, implying a much older lost civilisation (speculative; the structure has not been excavated or dated, and its age and even its artificial nature are disputed)."
+    },
+    {
+     "label": "Lost Tamil continent",
+     "text": "Some Tamil revivalists link Poompuhar's drowning to the Kumari Kandam legend of a sunken Tamil homeland; historians regard that as a 19th–20th-century reinterpretation of medieval commentary traditions."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Poombuhar",
+     "url": "https://en.wikipedia.org/wiki/Poombuhar",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Manimekalai",
+     "url": "https://en.wikipedia.org/wiki/Manimekalai",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Cilappatikaram",
+     "url": "https://en.wikipedia.org/wiki/Cilappatikaram",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Poompuhar-View-from-the-Lighthouse.jpg/500px-Poompuhar-View-from-the-Lighthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Poompuhar-View-from-the-Lighthouse.jpg",
+     "author": "Destination8infinity",
+     "license": "CC BY-SA 4.0",
+     "title": "Poompuhar-View-from-the-Lighthouse.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "myth-legend",
+    "lost-civilisations"
+   ],
+   "threads": [
+    "lost-continents",
+    "sunken-cities",
+    "vanished-landscapes",
+    "divine-punishment",
+    "trade-networks",
+    "fringe-theories",
+    "south-asian-worlds",
+    "indian-ocean-world"
+   ]
+  },
+  {
+   "id": "shwedagon-hair-relics",
+   "title": "Shwedagon Pagoda: eight hairs of the Buddha on Singuttara Hill (legend: 6th c. BCE)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": -588,
+   "end": null,
+   "dateNote": "Traditional date of the hair relics (Buddha's lifetime); archaeological estimates 6th–10th c. CE",
+   "evidenceTypes": [
+    "textual (Buddhist chronicles, inscriptions)",
+    "archaeological"
+   ],
+   "mainstream": "The Shwedagon in Yangon is the most sacred Buddhist stupa in Myanmar, believed to enshrine relics of the four Buddhas of the present age: the staff of Kakusandha, the water filter of Konagamana, a piece of the robe of Kassapa and eight hairs of Gautama. According to tradition, two merchant brothers, Tapussa and Bhallika, met the newly enlightened Buddha near Bodh Gaya, offered him honey cakes and received eight of his hairs, which they carried home and enshrined on Singuttara Hill with the help of the local King Okkalapa; this would make it more than 2,500 years old. Historians and archaeologists generally place the original stupa in the Mon period, between about the 6th and 10th centuries CE. It was rebuilt and enlarged many times, notably by the 15th-century Mon queen Shin Sawbu; an earthquake in 1768 brought down its top, and King Hsinbyushin raised it to about 99 m in 1775. It has also been a political rallying place, from student strikes in 1920 and 1936 to Aung San Suu Kyi's speech there in 1988.",
+   "alternatives": [
+    {
+     "label": "Tradition",
+     "text": "Many Burmese Buddhists accept that the hairs came directly from the Buddha and that the stupa dates from his lifetime, making it the oldest stupa in the world."
+    },
+    {
+     "label": "Historical dating",
+     "text": "Historians note that the merchants appear in the Pali canon as the first lay followers but are placed in India there; the link to Yangon is found in later Mon and Burmese chronicles and inscriptions such as the 1485 Shwedagon inscriptions of King Dhammazedi."
+    },
+    {
+     "label": "Relics and royal power",
+     "text": "Scholars observe that rulers repeatedly gilded and raised the stupa to strengthen their legitimacy, a pattern seen at relic shrines across Buddhist Asia."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Shwedagon Pagoda",
+     "url": "https://en.wikipedia.org/wiki/Shwedagon_Pagoda",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Trapusa and Bahalika",
+     "url": "https://en.wikipedia.org/wiki/Trapusa_and_Bahalika",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Shwedagon_Pagoda_2017.jpg/500px-Shwedagon_Pagoda_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Shwedagon_Pagoda_2017.jpg",
+     "author": "Bjørn Christian Tørrissen",
+     "license": "CC BY-SA 4.0",
+     "title": "Shwedagon_Pagoda_2017.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "sacred-relics",
+    "sacred-kingship",
+    "earthquake-lore",
+    "southeast-asian-kingdoms"
+   ]
+  },
+  {
+   "id": "mount-popa-nats",
+   "title": "Mount Popa and the 37 Nats: Burma's spirits of the violently dead",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1044,
+   "end": null,
+   "dateNote": "Anawrahta's reign, when the official pantheon was said to be fixed; the cult is older",
+   "evidenceTypes": [
+    "textual (Burmese chronicles)",
+    "living tradition (spirit festivals)"
+   ],
+   "mainstream": "Mount Popa is a dormant volcano about 1,518 m high some 50 km south-east of Bagan in central Myanmar and the chief pilgrimage centre of the nats, spirits venerated alongside Theravada Buddhism. According to tradition the cult began with Maung Tint De, a blacksmith of Tagaung so strong that the king feared him; the king lured him back through his sister and had him burned alive, and the sister threw herself into the flames. The two became nats living in a tree, and later King Thinligyaung of Pagan (traditionally 344–387 CE) gave them a home on Mount Popa, where Maung Tint De is worshipped as Min Mahagiri, 'Lord of the Great Mountain', the guardian of every household. Most of the official 37 Great Nats were human beings who met violent or untimely deaths. Chronicles credit King Anawrahta of Pagan (r. 1044–1077), founder of the first Burmese empire and promoter of Theravada Buddhism, with fixing the official list and placing Thagyamin (the Buddhist god Sakka/Indra) at its head. Annual festivals such as Taungbyone, with spirit mediums (nat kadaw), remain popular.",
+   "alternatives": [
+    {
+     "label": "Buddhist frame",
+     "text": "Chronicles portray Anawrahta as using the nats to draw people to Buddhism, subordinating local spirits to the Buddha; historians debate how much of this account reflects his reign and how much later royal policy."
+    },
+    {
+     "label": "Ancestors and violent death",
+     "text": "Anthropologists such as Melford Spiro interpreted nat worship as a separate religious system dealing with worldly fortune and misfortune, while others see it as part of a single Burmese Buddhist world."
+    },
+    {
+     "label": "Historical people behind the nats",
+     "text": "Several nats are linked with figures who appear in the chronicles (princes, queens, officials executed by kings); whether the earliest, like Mahagiri, were real people is unknown."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nat (deity)",
+     "url": "https://en.wikipedia.org/wiki/Nat_(deity)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Mount Popa",
+     "url": "https://en.wikipedia.org/wiki/Mount_Popa",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Mahagiri",
+     "url": "https://en.wikipedia.org/wiki/Mahagiri",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Mount_Popa.JPG/500px-Mount_Popa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mount_Popa.JPG",
+     "author": "Wagaung (talk)",
+     "license": "CC BY-SA 3.0",
+     "title": "Mount_Popa.JPG"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "volcanoes-and-memory",
+    "sacred-kingship",
+    "southeast-asian-kingdoms",
+    "sacred-rocks-and-mountains",
+    "spirits-of-house-and-forest",
+    "vengeful-spirits",
+    "spirit-possession"
+   ]
+  },
+  {
+   "id": "hoan-kiem-turtle-sword",
+   "title": "The Lake of the Returned Sword: Lê Lợi, the golden turtle and Hanoi's last giant turtle (1428 / 2016)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1428,
+   "end": null,
+   "statusNote": "Lê Lợi and the giant turtles historical; the sword legend is myth",
+   "evidenceTypes": [
+    "oral tradition",
+    "textual",
+    "zoological"
+   ],
+   "mainstream": "Lê Lợi led a ten-year uprising (1418–1427) that ended twenty years of Ming Chinese rule over Vietnam and founded the Later Lê dynasty in 1428. According to legend he received a magic sword called Thuận Thiên ('Heaven's Will') from the Dragon King; after his victory, while boating on a lake in the capital, a giant golden turtle, the god Kim Quy, rose up and took the sword back to its divine owner, and the lake was renamed Hồ Hoàn Kiếm, 'Lake of the Returned Sword'. The little Turtle Tower on an islet commemorates the story. Real giant softshell turtles did live in the lake: one that died in 1967 is preserved in the Ngọc Sơn temple, and the last known individual, called Cụ Rùa ('great-grandfather turtle'), was found dead on 26 January 2016. Its death was widely taken in Vietnam as an omen. Biologists debate whether the Hoan Kiem turtles were a separate species (Rafetus leloii) or belonged to the critically endangered Yangtze giant softshell turtle (Rafetus swinhoei).",
+   "alternatives": [
+    {
+     "label": "Sacred animal",
+     "text": "Many Hanoians regard the turtles as sacred embodiments of the legend, and the turtle's appearances and death have been read as signs for the nation."
+    },
+    {
+     "label": "Legend as legitimacy",
+     "text": "Historians note that sword-from-the-gods stories helped present Lê Lợi's new dynasty as chosen by Heaven, a pattern also seen with Excalibur and the Japanese regalia."
+    },
+    {
+     "label": "One species or two",
+     "text": "Most taxonomists treat R. leloii as a synonym of R. swinhoei, while some Vietnamese scientists argue for a distinct species; with only a few individuals left in the world, the question may never be settled."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Hoàn Kiếm Lake",
+     "url": "https://en.wikipedia.org/wiki/Ho%C3%A0n_Ki%E1%BA%BFm_Lake",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Hoan Kiem turtle",
+     "url": "https://en.wikipedia.org/wiki/Hoan_Kiem_turtle",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Lê Lợi",
+     "url": "https://en.wikipedia.org/wiki/L%C3%AA_L%E1%BB%A3i",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/R%C3%B9a_H%E1%BB%93_G%C6%B0%C6%A1m.jpg/500px-R%C3%B9a_H%E1%BB%93_G%C6%B0%C6%A1m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:R%C3%B9a_H%E1%BB%93_G%C6%B0%C6%A1m.jpg",
+     "author": "haithanh",
+     "license": "CC BY 2.0",
+     "title": "Rùa_Hồ_Gươm.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "sky-omens",
+    "sacred-relics",
+    "sacred-kingship",
+    "vanished-species",
+    "water-spirits",
+    "southeast-asian-kingdoms",
+    "resistance-to-empire"
+   ]
+  },
+  {
+   "id": "kathmandu-lake-manjushri",
+   "title": "Manjushri drains the Kathmandu lake: a myth that matches the geology?",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": -10000,
+   "end": null,
+   "dateNote": "Lake drainage: Late Pleistocene (geology); text known from 1558 manuscripts",
+   "evidenceTypes": [
+    "textual (Swayambhu Purana)",
+    "geological (lake sediments)"
+   ],
+   "mainstream": "The Swayambhu Purana, a Sanskrit Buddhist text whose oldest surviving manuscript dates to 1558, says the Kathmandu Valley was once a lake called Nagahrada inhabited by serpent beings (nagas). A former Buddha planted a lotus there, which bloomed as a self-arisen light (Svayambhu), now venerated at the Swayambhunath stupa. The bodhisattva Manjushri came to worship it and cut a gorge through the southern hills at Chobhar with his sword, draining the lake so that people could settle; the nagas were allowed to stay in the valley's ponds. A Hindu version credits Krishna, cutting the hills with his discus. Geologists have shown that a large lake really did fill the Kathmandu basin for much of the Pleistocene: its clays, sands and peat (including the dark 'kalimati' clay) underlie the city, and the lake shrank and drained in stages during the Late Pleistocene as rivers cut through the basin's southern rim. The Chobhar gorge is still the valley's outlet.",
+   "alternatives": [
+    {
+     "label": "Memory of a real lake",
+     "text": "Some writers suggest the legend preserves a memory of the ancient lake; most geologists think the lake had largely drained long before people lived in the valley, so the story more likely reflects inference from the landscape – lake clays, fossil shells and a narrow gorge – than eyewitness memory."
+    },
+    {
+     "label": "Founding myth",
+     "text": "Historians of religion read the story as a charter for the valley's Buddhist (and Hindu) sacred geography, explaining Swayambhunath and the many naga shrines."
+    },
+    {
+     "label": "Geomyth parallels",
+     "text": "Similar \"drained valley\" legends exist for Kashmir (the sage Kashyapa drains the lake Satisar) and elsewhere, which geomythologists study as possible landscape-based reasoning."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Swayambhu Purana",
+     "url": "https://en.wikipedia.org/wiki/Swayambhu_Purana",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Kathmandu Valley",
+     "url": "https://en.wikipedia.org/wiki/Kathmandu_Valley",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Soft sediments deformation structures: Implication for draining of Paleo-Kathmandu Lake",
+     "authors": "Paudel, M.",
+     "year": 2015,
+     "doi": "10.3126/jngs.v49i1.23140",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Swayambhu_Purana%2C_Sanskrit_language%2C_Newar_script%2C_1884_CE.jpg/500px-Swayambhu_Purana%2C_Sanskrit_language%2C_Newar_script%2C_1884_CE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Swayambhu_Purana,_Sanskrit_language,_Newar_script,_1884_CE.jpg",
+     "author": "Unknown author",
+     "license": "CC0",
+     "title": "Swayambhu_Purana,_Sanskrit_language,_Newar_script,_1884_CE.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion",
+    "science-cosmos"
+   ],
+   "threads": [
+    "deep-oral-memory",
+    "serpent-beings",
+    "vanished-landscapes",
+    "water-spirits",
+    "himalayan-kingdoms"
+   ]
+  },
+  {
+   "id": "calcutta-cyclone-1737",
+   "title": "The Calcutta cyclone of 1737 and the 300,000 deaths that probably never happened",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1737,
+   "end": null,
+   "statusNote": "Cyclone confirmed; 300,000 toll and earthquake doubted",
+   "evidenceTypes": [
+    "textual (East India Company records, newspapers)",
+    "meteorological reconstruction"
+   ],
+   "mainstream": "On 11–12 October 1737 a severe cyclone struck the Hooghly delta near Calcutta (Kolkata), then a small East India Company trading town. Contemporary records describe a storm surge, the destruction of many houses, and many ships wrecked or driven ashore in the river; Company reports estimated about 3,000 deaths in the town. In London, however, the Gentleman's Magazine reported that an 'earthquake' had destroyed 20,000 ships and killed 300,000 people, and that figure was repeated for centuries in lists of the deadliest disasters. Given that Calcutta then had perhaps 20,000 inhabitants and the river held nowhere near 20,000 ships, historians and meteorologists regard the number as an error or exaggeration; there is also little evidence of any earthquake. Modern reconstructions treat it as one of the first recorded super cyclones in the north Indian Ocean.",
+   "alternatives": [
+    {
+     "label": "Regional death toll",
+     "text": "Some writers suggest 300,000 may have been an estimate for all of lower Bengal, including drowned villages and boats; there is no surviving count to confirm or refute this."
+    },
+    {
+     "label": "A storm plus a quake",
+     "text": "Older accounts kept the earthquake; modern scholars find no reliable evidence for it and think \"earthquake\" described the violence of the storm."
+    },
+    {
+     "label": "How myths enter the record",
+     "text": "The case is often cited as an example of how a dramatic figure, once printed, is copied from reference book to reference book."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1737 Calcutta cyclone",
+     "url": "https://en.wikipedia.org/wiki/1737_Calcutta_cyclone",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Fort_William%2C_Calcutta%2C_1735.jpg/500px-Fort_William%2C_Calcutta%2C_1735.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Fort_William,_Calcutta,_1735.jpg",
+     "author": "Elisha Kirkall (c. 1682–1742)",
+     "license": "Public domain",
+     "title": "Fort_William,_Calcutta,_1735.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history"
+   ],
+   "threads": [
+    "earthquake-lore",
+    "storms-that-changed-history",
+    "myths-about-history",
+    "south-asian-worlds",
+    "indian-ocean-world"
+   ]
+  },
+  {
+   "id": "bonbibi-sundarbans",
+   "title": "Bonbibi, Lady of the Forest: a Muslim-Hindu protector against the tiger demon of the Sundarbans",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1800,
+   "end": null,
+   "dateNote": "Earliest printed texts 19th century; tradition older",
+   "evidenceTypes": [
+    "oral tradition",
+    "textual (Bonbibi Johuranama)",
+    "living tradition"
+   ],
+   "mainstream": "In the Sundarbans mangrove forest of the Ganges delta, shared by India and Bangladesh, honey collectors, woodcutters and fishers – both Hindu and Muslim – pray to Bonbibi, 'the lady of the forest', before entering tiger country. Her story is told in verse texts known as the Bonbibi Johuranama, printed in Bengali from the 19th century. Bonbibi, sent from Mecca with her brother Shah Jangali, wins the forest from the demon king Dakshin Rai, who stalks people in the form of a tiger, and agrees that half the forest belongs to humans. In the best-known episode a poor boy, Dukhe, is left on an island as an offering to Dakshin Rai by his greedy uncle and is saved when he calls on Bonbibi. Her shrines show her with a tiger and her brother, and worship involves shared rituals across religious lines. The Sundarbans tiger attacks behind the cult are real: the forest has one of the highest rates of tiger attacks on people in the world.",
+   "alternatives": [
+    {
+     "label": "Syncretic faith",
+     "text": "Scholars describe Bonbibi as a folk Islamic figure who absorbed earlier forest-goddess traditions, an example of shared Hindu-Muslim practice in Bengal."
+    },
+    {
+     "label": "Ecological ethics",
+     "text": "Some anthropologists and writers, such as Amitav Ghosh in The Hungry Tide (2004), read the legend as a code of restraint: take only what you need from the forest."
+    },
+    {
+     "label": "Shapeshifting tigers",
+     "text": "Belief that a tiger may be a demon or a sorcerer in disguise is widespread in South and Southeast Asia; folklorists compare it to were-animal traditions elsewhere."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bonbibi",
+     "url": "https://en.wikipedia.org/wiki/Bonbibi",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Sundarbans",
+     "url": "https://en.wikipedia.org/wiki/Sundarbans",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Banbibi_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Banbibi_(cropped).jpg",
+     "author": "V Malik from New Delhi & Pune, India",
+     "license": "CC BY-SA 2.0",
+     "title": "Banbibi_(cropped).jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "shapeshifters",
+    "suppressed-beliefs",
+    "spirits-of-house-and-forest",
+    "south-asian-worlds"
+   ]
+  },
+  {
+   "id": "chandraketugarh",
+   "title": "Chandraketugarh: a lost delta city of terracotta, and was it the Gangaridai who frightened Alexander? (c. 3rd c. BCE)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": -300,
+   "end": null,
+   "statusNote": "Site confirmed; identification with Gangaridai disputed",
+   "evidenceTypes": [
+    "archaeological",
+    "textual (Greek and Roman geographers)"
+   ],
+   "mainstream": "Chandraketugarh is a group of mounds and villages about 35 km north-east of Kolkata, named after a legendary medieval king Chandraketu. Excavations by the Asutosh Museum of the University of Calcutta between 1957 and 1968 revealed a fortified settlement occupied from roughly the Maurya period to the Pala era, once linked to the Ganges by the Bidyadhari river. It is best known for very fine moulded terracotta plaques and figurines (goddesses, couples, animals, boats), seals and beads, which suggest a wealthy trading centre. Many scholars think it may have belonged to the Gangaridai, a powerful people of the Ganges delta named by Greek and Roman writers: Diodorus and Plutarch say reports of the Gangaridai's armies and war elephants helped persuade Alexander's army to refuse to march beyond the Indus region in 326 BCE, and Ptolemy (c. 150 CE) placed them in the delta. The site has suffered from looting, and many 'Chandraketugarh' terracottas in collections have uncertain origins.",
+   "alternatives": [
+    {
+     "label": "Gangaridai capital",
+     "text": "Some Indian historians identify Chandraketugarh, or the neighbouring site of Wari-Bateshwar in Bangladesh, as the capital of the Gangaridai; others note that no inscription confirms the name."
+    },
+    {
+     "label": "Looting and fakes",
+     "text": "Art historians warn that the market for Chandraketugarh-style terracottas has attracted forgeries, so some objects published as from the site may be modern; only excavated finds are secure."
+    },
+    {
+     "label": "Khana's mound",
+     "text": "Local legend connects a mound at Berachampa with Khana, a medieval Bengali woman poet-astrologer whose sayings on weather and farming are still quoted; her historical existence is uncertain."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Chandraketugarh",
+     "url": "https://en.wikipedia.org/wiki/Chandraketugarh",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Gangaridai",
+     "url": "https://en.wikipedia.org/wiki/Gangaridai",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Khana-Mihir_Mound_-_Berachampa_2012-02-24_2346.JPG/500px-Khana-Mihir_Mound_-_Berachampa_2012-02-24_2346.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Khana-Mihir_Mound_-_Berachampa_2012-02-24_2346.JPG",
+     "author": "Biswarup Ganguly",
+     "license": "CC BY 3.0",
+     "title": "Khana-Mihir_Mound_-_Berachampa_2012-02-24_2346.JPG"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "lost-treasures",
+    "forged-documents",
+    "trade-networks",
+    "rediscovered-civilisations",
+    "classical-world",
+    "south-asian-worlds",
+    "indian-ocean-world"
+   ]
   }
  ]
 }
