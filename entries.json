@@ -109146,6 +109146,543 @@
     "prophets-and-awakenings",
     "aotearoa"
    ]
+  },
+  {
+   "id": "sikhote-alin-1947",
+   "title": "The Sikhote-Alin iron rain (12 February 1947): the largest observed iron meteorite fall",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1947,
+   "end": null,
+   "evidenceTypes": [
+    "physical (meteorite fragments, craters)",
+    "eyewitness",
+    "scientific expedition reports"
+   ],
+   "mainstream": "At about 10:30 on 12 February 1947 people in the Sikhote-Alin mountains of the Soviet Far East, some 440 km north-east of Vladivostok, saw a fireball brighter than the Sun cross the sky, followed by thunderous explosions heard 300 km away and a smoke trail that hung for hours. An iron meteoroid entering the atmosphere at about 14 km/s had broken apart, and an air burst at about 5.6 km altitude showered a forested area with thousands of fragments. Expeditions led by the Soviet Academy of Sciences' Committee on Meteorites, notably by Evgeny Krinov, mapped more than 100 craters and pits, the largest about 26 m across, and recovered an estimated 23 tonnes of iron, the biggest single piece weighing about 1.7 tonnes. It remains the largest iron meteorite fall in recorded history. The Soviet Union issued a stamp for its tenth anniversary in 1957, based on a painting by an eyewitness artist, P. I. Medvedev.",
+   "alternatives": [
+    {
+     "label": "Fall from the sky as omen",
+     "text": "In many cultures such fireballs and iron stones were read as divine signs; the fall came in the early Cold War and, being studied openly, became a showcase of Soviet science."
+    },
+    {
+     "label": "Shower versus single body",
+     "text": "Researchers have debated how much of the mass broke up high in the atmosphere and how much fell as a few large bodies; the scattered regmaglypted fragments and shrapnel-like pieces show both processes."
+    },
+    {
+     "label": "Meteorite trade",
+     "text": "Sikhote-Alin pieces are among the most widely sold meteorites; collectors and dealers warn that fakes and mislabelled iron are common on the market."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sikhote-Alin meteorite",
+     "url": "https://en.wikipedia.org/wiki/Sikhote-Alin_meteorite",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "NEW STUDIES OF THE SIKHOTE—ALIN IRON METEORITE SHOWER",
+     "authors": "Krinov, E.",
+     "year": 1971,
+     "doi": "10.1111/j.1945-5100.1971.tb00104.x",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/SikhoteAlinMeteorite.jpg/500px-SikhoteAlinMeteorite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:SikhoteAlinMeteorite.jpg",
+     "author": "H. Raab (User:Vesta)",
+     "license": "CC BY-SA 3.0",
+     "title": "SikhoteAlinMeteorite.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "catastrophes"
+   ],
+   "threads": [
+    "cosmic-impacts",
+    "sky-stones",
+    "falls-from-the-sky",
+    "near-misses"
+   ]
+  },
+  {
+   "id": "carancas-2007",
+   "title": "The Carancas meteorite (15 September 2007): a crater, a \"poison\" cloud and a sick village",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 2007,
+   "end": null,
+   "statusNote": "Impact confirmed; cause of illnesses debated",
+   "evidenceTypes": [
+    "physical (meteorite, crater)",
+    "eyewitness",
+    "medical reports",
+    "scientific modelling"
+   ],
+   "mainstream": "At 11:40 local time on 15 September 2007 a bright fireball was seen over the Altiplano near Lake Titicaca, and a stony meteorite struck near the village of Carancas in Peru's Puno region, close to the Bolivian border, at about 3,800 m altitude. It blasted a crater about 13 m wide and 4.5 m deep in wet ground, which filled with groundwater that was seen to boil, and witnesses reported foul-smelling fumes. In the following days dozens of villagers who visited the crater reported headaches, nausea and vomiting, and media around the world speculated about toxic gases, radiation or unknown substances. Scientists confirmed it was an ordinary chondrite. They were surprised, however, that a small stony meteoroid had reached the ground fast enough to dig a true impact crater, since such objects usually break up and slow down; studies suggested an unusually solid, monolithic body.",
+   "alternatives": [
+    {
+     "label": "Arsenic vapour",
+     "text": "Peruvian officials and many scientists attributed the illnesses to arsenic compounds in local groundwater, vaporised by the heat of impact and inhaled."
+    },
+    {
+     "label": "Mass psychogenic illness",
+     "text": "Others noted that many symptoms were mild and non-specific, appeared after alarming media reports, and could be partly due to anxiety and suggestion; possibly both factors were involved."
+    },
+    {
+     "label": "Speculation at the time",
+     "text": "Early reports raised possibilities of radioactivity, toxic minerals from space or even a fallen satellite; testing found no radiation, and the meteorite itself was not toxic."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 2007 Carancas impact event",
+     "url": "https://en.wikipedia.org/wiki/2007_Carancas_impact_event",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Carancas meteorite impact – Encounter with a monolithic meteoroid",
+     "authors": "Borovička, J. et al.",
+     "year": 2008,
+     "doi": "10.1051/0004-6361:200809905",
+     "type": "paper"
+    },
+    {
+     "title": "A meteorite crater on Earth formed on September 15, 2007: The Carancas hypervelocity impact",
+     "authors": "Tancredi, G. et al.",
+     "year": 2009,
+     "doi": "10.1111/j.1945-5100.2009.tb02006.x",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Carancas_meteorite%2C_Peru_-_University_of_Arizona_Mineral_Museum_-_University_of_Arizona_-_Tucson%2C_AZ_-_DSC08480.jpg/500px-Carancas_meteorite%2C_Peru_-_University_of_Arizona_Mineral_Museum_-_University_of_Arizona_-_Tucson%2C_AZ_-_DSC08480.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Carancas_meteorite,_Peru_-_University_of_Arizona_Mineral_Museum_-_University_of_Arizona_-_Tucson,_AZ_-_DSC08480.jpg",
+     "author": "Daderot",
+     "license": "CC0",
+     "title": "Carancas_meteorite,_Peru_-_University_of_Arizona_Mineral_Museum_-_University_of_Arizona_-_Tucson,_AZ_-_DSC08480.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "cosmic-impacts",
+    "collective-experiences",
+    "andean-empires",
+    "sky-stones",
+    "falls-from-the-sky",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "anjikuni-vanishing-village-1930",
+   "title": "The vanishing Inuit village of Lake Anjikuni (1930): a disappearance that never happened?",
+   "lane": "myth",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1930,
+   "end": null,
+   "statusNote": "No evidence the event occurred; RCMP found no foundation",
+   "evidenceTypes": [
+    "textual (newspaper article, police report)",
+    "testimony"
+   ],
+   "mainstream": "In November 1930 a story by the journalist Emmett E. Kelleher of The Pas, Manitoba, reported that the fur trapper Joe Labelle had found an Inuit village on Lake Angikuni (Anjikuni), in what is now Nunavut, completely deserted: food still in pots, a half-mended garment with the needle still in it, rifles left behind, sled dogs dead of starvation and a grave opened and emptied. The story was reprinted in newspapers, and in 1959 Frank Edwards' popular book Stranger than Science presented it as an unexplained mass disappearance, and later retellings added glowing lights in the sky; it became a staple of UFO and paranormal literature and inspired episodes in novels such as Dean Koontz's Phantoms. The Royal Canadian Mounted Police investigated the inquiries it generated. In January 1931 a sergeant at The Pas reported finding 'no foundation for this story': no such village or missing population was known, Labelle had only taken out his first trapping licence that season, one photograph used with the story dated from 1909, and Kelleher was known for 'colourful stories'.",
+   "alternatives": [
+    {
+     "label": "Mass abduction or mystery",
+     "text": "Paranormal writers have proposed alien abduction or other unexplained causes for the disappearance of an entire community (speculative; there is no independent evidence the community existed in that form)."
+    },
+    {
+     "label": "Newspaper invention",
+     "text": "Researchers who have studied the RCMP files consider the story a fabrication or gross exaggeration by a journalist, amplified by later authors who added details."
+    },
+    {
+     "label": "Real background",
+     "text": "Some note that Inuit camps in the region were seasonal and that people moved with caribou, so an abandoned camp itself would not be mysterious; the famines of the Kivalliq region in later decades were real tragedies."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Angikuni Lake",
+     "url": "https://en.wikipedia.org/wiki/Angikuni_Lake",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Angikuni_Lake.JPG/500px-Angikuni_Lake.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Angikuni_Lake.JPG",
+     "author": "N. Perrault, auteur du guide complet du canotage",
+     "license": "CC0",
+     "title": "Angikuni_Lake.JPG"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "hoaxes",
+    "aliens-ufo"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "collective-experiences",
+    "disappearances",
+    "arctic-peoples",
+    "alien-abductions",
+    "media-hoaxes",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "makandal-1758",
+   "title": "François Makandal (executed 1758): the maroon prophet of Saint-Domingue, poison panic and the man who became a fly",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1758,
+   "end": null,
+   "statusNote": "Life and execution documented; poisoning conspiracy disputed; escape as a fly is legend",
+   "evidenceTypes": [
+    "textual (colonial trial records, reports)",
+    "oral tradition"
+   ],
+   "mainstream": "François Makandal (c. 1730–1758) was an enslaved African in the French colony of Saint-Domingue (now Haiti) who escaped to live as a maroon in the mountains for some years. He became famous as a healer and spiritual leader who made protective packets (makandals) and was accused by colonial authorities of leading a network that poisoned slaveholders, their families, livestock and enslaved people. His origins are debated: early sources and his reported recitation of the Muslim profession of faith during interrogation suggest a West African Muslim background, while others connect his name and practices with West-Central Africa (Kongo). Captured in 1758, he was condemned and publicly burned at the stake on 20 January 1758. According to accounts, he broke loose from the stake as the fire rose and was dragged back; many enslaved onlookers believed he had escaped, transforming into a fly or mosquito as he had said he would, and would return. He became a hero of Haitian memory, appears on Haitian currency and is a central figure in Alejo Carpentier's novel The Kingdom of This World (1949).",
+   "alternatives": [
+    {
+     "label": "Revolutionary precursor",
+     "text": "Many historians see Makandal as a forerunner of the Haitian Revolution of 1791, organising resistance across plantations."
+    },
+    {
+     "label": "Poison panic?",
+     "text": "Some recent historians argue that colonists exaggerated or invented a poisoning conspiracy, attributing deaths from disease to \"poison\" and using torture to extract confessions; whether Makandal ever poisoned anyone is now disputed."
+    },
+    {
+     "label": "Spiritual power",
+     "text": "In Haitian popular tradition Makandal's survival in another form is a matter of faith, and his name came to mean a magical charm; outsiders often framed this as \"sorcery\" in ways historians now treat critically."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: François Mackandal",
+     "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Mackandal",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Saint-Domingue",
+     "url": "https://en.wikipedia.org/wiki/Saint-Domingue",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Mackandal_coin_haiti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Mackandal_coin_haiti.jpg",
+     "author": "Uncredited",
+     "license": "Public domain",
+     "title": "Mackandal_coin_haiti.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion",
+    "myth-legend"
+   ],
+   "threads": [
+    "shapeshifters",
+    "returning-saviours",
+    "caribbean-worlds",
+    "resistance-to-empire",
+    "disasters-and-scapegoats",
+    "slave-revolts-and-maroons"
+   ]
+  },
+  {
+   "id": "shibam-hadhramaut",
+   "title": "Shibam, \"Manhattan of the Desert\": mud-brick skyscrapers of Hadhramaut",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 300,
+   "end": null,
+   "dateNote": "Capital of Hadhramaut c. 300 CE; present towers mostly 16th c. onward",
+   "evidenceTypes": [
+    "architectural",
+    "textual (inscriptions, Arab geographers)",
+    "mythological"
+   ],
+   "mainstream": "Shibam in Wadi Hadhramaut, eastern Yemen, is a walled town of about 500 tower houses of sun-dried mud brick, many five to eleven storeys high, packed closely on a raised mound to protect residents from raids and floods. First mentioned in a 3rd-century CE inscription, it became capital of the ancient Kingdom of Hadhramaut around 300 CE after the destruction of the earlier capital Shabwa, and lay on the incense trade routes. Most of the present towers date from the 16th century onward, after destructive floods, and are continually re-plastered to survive the rains. It has been called the 'Manhattan' or 'Chicago' of the desert and is among the oldest examples of vertical urban planning. UNESCO listed it in 1982; a 2008 tropical storm caused flooding that undermined some buildings, and since 2015 it has been on the List of World Heritage in Danger because of Yemen's war. Hadhramaut itself appears in Genesis 10 as Hazarmaveth, and Islamic tradition places the tomb of the prophet Hud, sent to the people of ʿĀd, in the region.",
+   "alternatives": [
+    {
+     "label": "Ancient city or medieval rebuild",
+     "text": "Archaeologists debate how much of the mound represents accumulated layers of earlier towns and how far the present city stands on the site of ancient Shibam."
+    },
+    {
+     "label": "ʿĀd and Iram",
+     "text": "Islamic tradition associates Hadhramaut and its \"sand dunes\" (al-Ahqaf) with the vanished people of ʿĀd, destroyed for their arrogance; historians treat ʿĀd as a tradition with possible roots in ancient Arabian peoples, without firm archaeological identification."
+    },
+    {
+     "label": "Sustainable building",
+     "text": "Architects cite Shibam as an example of climate-adapted, low-carbon urban building; others stress the constant maintenance it demands and its vulnerability to floods and neglect."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Shibam",
+     "url": "https://en.wikipedia.org/wiki/Shibam",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Hadhramaut",
+     "url": "https://en.wikipedia.org/wiki/Hadhramaut",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Old Walled City of Shibam",
+     "url": "https://whc.unesco.org/en/list/192/",
+     "type": "heritage"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%B4%D8%A8%D8%A7%D9%85_%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA.jpg/500px-%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%B4%D8%A8%D8%A7%D9%85_%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%B4%D8%A8%D8%A7%D9%85_%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA.jpg",
+     "author": "Bkar6190",
+     "license": "CC BY-SA 4.0",
+     "title": "مدينة_شبام_حضرموت.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "giant-monuments",
+    "divine-punishment",
+    "water-engineering",
+    "trade-networks",
+    "indian-ocean-world"
+   ]
+  },
+  {
+   "id": "aral-sea-kerderi",
+   "title": "The death of the Aral Sea (1960s–) – a secret bioweapons island and a medieval town rising from the seabed",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1960,
+   "end": null,
+   "statusNote": "Shrinking, bioweapons site and Kerderi ruins documented",
+   "evidenceTypes": [
+    "satellite and hydrological data",
+    "archaeological (Kerderi)",
+    "documentary (Soviet military records)"
+   ],
+   "mainstream": "The Aral Sea between Kazakhstan and Uzbekistan was the world's fourth-largest lake, about 68,000 km². From the early 1960s Soviet planners diverted the Amu Darya and Syr Darya rivers to irrigate cotton fields, and by 2007 the sea had shrunk to about a tenth of its former area, splitting into separate lakes. Fishing ports such as Moynaq and Aralsk were left far inland, salt and pesticide-laden dust storms spread over the region, and the local climate became harsher. On Vozrozhdeniya Island the Soviet military ran a secret biological-weapons test site, Aralsk-7; a 1971 smallpox outbreak in the port of Aralsk, which killed three people, was linked to a field test there and became public only in 2002, and the island has since joined the mainland. The retreating water also exposed the ruins of Kerderi, a group of medieval settlements with two mausoleums, rediscovered in 2001; at 1960 levels they lay under about 19 m of water. Since 2005 a Kazakh dam has partly restored the North Aral Sea.",
+   "alternatives": [
+    {
+     "label": "Man-made catastrophe",
+     "text": "Most scientists and historians describe the Aral's destruction as one of the worst human-caused environmental disasters, a result of central planning that ignored ecological costs."
+    },
+    {
+     "label": "Natural fluctuations",
+     "text": "Kerderi shows that the sea also shrank in the medieval period (14th–16th centuries), probably when the Amu Darya temporarily flowed towards the Caspian; some writers use this to argue that the lake has always risen and fallen, while scientists stress that the modern decline is overwhelmingly due to irrigation."
+    },
+    {
+     "label": "Bioweapons legacy",
+     "text": "Concern that anthrax spores buried on Vozrozhdeniya could survive and spread led to a US–Uzbek clean-up in 2002; how much hazard remains is debated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Aral Sea",
+     "url": "https://en.wikipedia.org/wiki/Aral_Sea",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Kerderi",
+     "url": "https://en.wikipedia.org/wiki/Kerderi",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: 1971 Aral smallpox incident",
+     "url": "https://en.wikipedia.org/wiki/1971_Aral_smallpox_incident",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Vozrozhdeniye Island",
+     "url": "https://en.wikipedia.org/wiki/Vozrozhdeniye_Island",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Aral_Sea_1964_vs._August_25%2C_2026.png/500px-Aral_Sea_1964_vs._August_25%2C_2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Aral_Sea_1964_vs._August_25,_2026.png",
+     "author": "National Aeronautics and Space Administration (NASA), collage by Dylan240.",
+     "license": "Public domain",
+     "title": "Aral_Sea_1964_vs._August_25,_2026.png"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "sunken-cities",
+    "vanished-landscapes",
+    "plagues-and-epidemics",
+    "water-engineering",
+    "rediscovered-civilisations",
+    "silk-road",
+    "cold-war-secrets",
+    "science-gone-wrong",
+    "secrets-kept-for-decades"
+   ]
+  },
+  {
+   "id": "sverdlovsk-anthrax-1979",
+   "title": "The Sverdlovsk anthrax leak (1979): \"tainted meat\" or a secret weapons plant?",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1979,
+   "end": null,
+   "statusNote": "Leak from military facility now the accepted explanation",
+   "evidenceTypes": [
+    "epidemiological",
+    "documentary",
+    "testimony"
+   ],
+   "mainstream": "In April 1979 an outbreak of anthrax struck the closed Soviet city of Sverdlovsk (now Yekaterinburg) in the Urals, killing at least 68 people and also animals in villages to the south-east. Soviet authorities said the cause was meat from infected cattle sold on the black market, and doctors were told to record intestinal anthrax. Western intelligence suspected an accident at Military Compound 19, a biological-weapons facility in the city, which would violate the 1972 Biological Weapons Convention; the Harvard biologist Matthew Meselson, after interviews in Moscow in 1986, initially found the meat explanation plausible. After the fall of the USSR, a team led by Meselson studied victims' records and wind data and concluded in Science (1994) that the victims had lived and worked in a narrow zone downwind of the military compound on 2 April 1979, consistent with an airborne release of spores. Russian officials acknowledged military involvement in the early 1990s (a widely quoted admission by Boris Yeltsin, Sverdlovsk's former party chief, is itself debated as possibly a translator's note), and later research showed that tissue samples secretly kept by local pathologists contained several anthrax strains, as expected from a weapons programme.",
+   "alternatives": [
+    {
+     "label": "Official Soviet view",
+     "text": "For years Soviet scientists maintained the contaminated-meat explanation, citing cases among butchers and livestock; some Russian sources still dispute the details."
+    },
+    {
+     "label": "Airborne release",
+     "text": "The pattern of cases along the wind plume, the inhalational nature of the disease found at autopsy and later admissions are regarded by most researchers as conclusive evidence of a leak."
+    },
+    {
+     "label": "A cover-up revealed",
+     "text": "The case is often cited as a secret that took over a decade to come out, and as a lesson in how official explanations of outbreaks can be shaped by state secrecy."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sverdlovsk anthrax leak",
+     "url": "https://en.wikipedia.org/wiki/Sverdlovsk_anthrax_leak",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Sverdlovsk Anthrax Outbreak of 1979",
+     "authors": "Meselson, M. et al.",
+     "year": 1994,
+     "doi": "10.1126/science.7973702",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Bacillus_anthracis.png/500px-Bacillus_anthracis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bacillus_anthracis.png",
+     "author": "CDC, uploaded by en:User:MarcoTolo",
+     "license": "Public domain",
+     "title": "Bacillus_anthracis.png"
+    }
+   ],
+   "categories": [
+    "history",
+    "catastrophes",
+    "science-cosmos"
+   ],
+   "threads": [
+    "stories-proven-true",
+    "plagues-and-epidemics",
+    "cold-war-secrets",
+    "science-gone-wrong",
+    "secrets-kept-for-decades",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "eastern-queendom-mosuo",
+   "title": "The Kingdom of Women: China's Eastern Queendom and the Mosuo of Lugu Lake (c. 6th c. – today)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 590,
+   "end": null,
+   "statusNote": "Chinese records and Mosuo customs documented; the link between them disputed",
+   "evidenceTypes": [
+    "textual (Sui and Tang dynastic histories, Xuanzang)",
+    "ethnographic",
+    "living tradition"
+   ],
+   "mainstream": "Chinese dynastic histories of the Sui and Tang periods describe a 'Women's Kingdom' (Nüguo), later called the Eastern Queendom (Dongnüguo), on the eastern Tibetan plateau, ruled by a queen and a deputy queen who lived in a nine-storey tower, with men serving as soldiers and labourers; it sent embassies to the Chinese court in the late 6th and 7th centuries before being absorbed by the rising Tibetan empire. The Buddhist pilgrim Xuanzang also mentions a land of women in the Himalaya. Many scholars link it with the Sumpa (Supi) people known from Tibetan sources. Today the Mosuo (Na) of Lugu Lake on the Yunnan–Sichuan border, about 40,000 people, are often called China's 'last matrilineal society': households are headed by a senior woman, descent and property pass through the female line, and couples traditionally practise 'walking marriage' (tisese), in which partners live in their mothers' homes and the man visits at night. Their mountain goddess Gemu is honoured at the Lion Mountain above the lake.",
+   "alternatives": [
+    {
+     "label": "Descendants of the queendom",
+     "text": "Some Chinese scholars regard the Mosuo and the Zhaba of western Sichuan as cultural heirs of the Eastern Queendom; others say the link rests on similarity of customs and cannot be demonstrated historically."
+    },
+    {
+     "label": "Matriarchy or not",
+     "text": "Anthropologists generally avoid calling the Mosuo a matriarchy, since political leadership has often been male; Peggy Reeves Sanday and others propose other models, while Mosuo themselves sometimes use the word \"matriarchal\"."
+    },
+    {
+     "label": "A \"kingdom of women\" in the imagination",
+     "text": "Tourism and media have sometimes portrayed the Mosuo as a sexually free \"kingdom of women\", which many Mosuo resent as a distortion; the Chinese classic Journey to the West also features a fantastical Women's Kingdom."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Eastern Queendom",
+     "url": "https://en.wikipedia.org/wiki/Eastern_Queendom",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Mosuo",
+     "url": "https://en.wikipedia.org/wiki/Mosuo",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Mosuo_girl_weaver_in_Old_town_Lijiang.JPG/500px-Mosuo_girl_weaver_in_Old_town_Lijiang.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mosuo_girl_weaver_in_Old_town_Lijiang.JPG",
+     "author": "Gisling",
+     "license": "CC BY-SA 3.0",
+     "title": "Mosuo_girl_weaver_in_Old_town_Lijiang.JPG"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "hidden-kingdoms",
+    "warrior-women",
+    "himalayan-kingdoms",
+    "travellers-tales",
+    "chinese-worlds"
+   ]
   }
  ]
 }
