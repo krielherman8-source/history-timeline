@@ -5270,7 +5270,8 @@
    "threads": [
     "ocean-voyagers",
     "ancestral-homelands",
-    "pacific-wayfinding"
+    "pacific-wayfinding",
+    "aotearoa"
    ]
   },
   {
@@ -12399,7 +12400,8 @@
    "threads": [
     "lost-civilisations",
     "hoaxes-exposed",
-    "outsider-builder-claims"
+    "outsider-builder-claims",
+    "aotearoa"
    ]
   },
   {
@@ -15147,7 +15149,8 @@
     "ocean-voyagers",
     "ancestral-homelands",
     "founding-ancestors",
-    "pacific-wayfinding"
+    "pacific-wayfinding",
+    "aotearoa"
    ]
   },
   {
@@ -38258,7 +38261,8 @@
    ],
    "threads": [
     "serpent-beings",
-    "water-spirits"
+    "water-spirits",
+    "aotearoa"
    ]
   },
   {
@@ -38398,7 +38402,8 @@
    ],
    "threads": [
     "changed-understanding",
-    "erased-from-history"
+    "erased-from-history",
+    "aotearoa"
    ]
   },
   {
@@ -38578,7 +38583,8 @@
    ],
    "threads": [
     "giant-birds",
-    "vanished-species"
+    "vanished-species",
+    "aotearoa"
    ]
   },
   {
@@ -66213,7 +66219,8 @@
    "threads": [
     "changed-understanding",
     "resistance-to-empire",
-    "contested-texts"
+    "contested-texts",
+    "aotearoa"
    ]
   },
   {
@@ -93709,7 +93716,8 @@
     "outsider-builder-claims",
     "civilising-teachers",
     "hidden-peoples",
-    "myths-about-history"
+    "myths-about-history",
+    "aotearoa"
    ]
   },
   {
@@ -105825,7 +105833,8 @@
     "resistance-to-empire",
     "shipwrecks",
     "bulletproof-magic",
-    "prophets-and-awakenings"
+    "prophets-and-awakenings",
+    "aotearoa"
    ]
   },
   {
@@ -108473,6 +108482,669 @@
     "prehistoric-violence",
     "norse-worlds",
     "baltic-worlds"
+   ]
+  },
+  {
+   "id": "uritorco-erks",
+   "title": "Cerro Uritorco and Erks: Argentina's UFO mountain and its hidden city of light",
+   "lane": "myth",
+   "status": "hypothesis",
+   "priority": 3,
+   "start": 1986,
+   "end": null,
+   "statusNote": "Sightings reported; extraterrestrial explanation and Erks unverified",
+   "evidenceTypes": [
+    "testimony (sighting reports)",
+    "folklore (New Age)",
+    "speculative"
+   ],
+   "mainstream": "Cerro Uritorco (1,949 m), above the town of Capilla del Monte in Córdoba province, is the highest peak of the Sierras Chicas. Since the 1980s it has become Argentina's best-known centre of UFO lore and spiritual tourism. Many residents and visitors report lights and craft over the mountain; in January 1986 a large oval patch of scorched ground on the nearby hill El Pajarillo was widely attributed by locals and the press to a landing UFO. Popular belief holds that beneath the mountains lies Erks, an invisible or subterranean 'city of light' inhabited by advanced beings, and some esoteric writers claim the Knights Templar hid the Holy Grail in the area. The mountain is privately administered and charges an entry fee; it was closed on 21 December 2012 after a mass gathering, rumoured to involve a planned suicide, was proposed online for the predicted 'end of the world'. The town hosts UFO festivals and a museum.",
+   "alternatives": [
+    {
+     "label": "Contact zone",
+     "text": "Many visitors and local guides believe the region is a genuine focus of extraterrestrial or interdimensional activity and that Erks is a spiritual reality."
+    },
+    {
+     "label": "Natural and human explanations",
+     "text": "Sceptics explain the lights as aircraft, satellites, stars, lanterns or misidentified meteorological effects, and the 1986 burn mark as a ground fire; no physical evidence of craft or of Erks has been verified."
+    },
+    {
+     "label": "Tourism and belief",
+     "text": "Anthropologists studying Capilla del Monte describe how UFO and New Age narratives developed alongside a tourist economy, each reinforcing the other."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Uritorco",
+     "url": "https://en.wikipedia.org/wiki/Uritorco",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Capilla del Monte",
+     "url": "https://en.wikipedia.org/wiki/Capilla_del_Monte",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Cerro_Uritorco_1.jpg/500px-Cerro_Uritorco_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cerro_Uritorco_1.jpg",
+     "author": "Pablo D. Flores",
+     "license": "CC BY-SA 2.5",
+     "title": "Cerro_Uritorco_1.jpg"
+    }
+   ],
+   "categories": [
+    "aliens-ufo",
+    "anomalies",
+    "myth-legend"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "hidden-kingdoms",
+    "underground-worlds",
+    "modern-legends",
+    "southern-cone",
+    "sacred-rocks-and-mountains",
+    "doomsday-dates"
+   ]
+  },
+  {
+   "id": "hitler-argentina-escape-myth",
+   "title": "Did Hitler escape to Argentina? The 1945 rumour that would not die",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 2,
+   "start": 1945,
+   "end": null,
+   "statusNote": "Death in Berlin, 30 April 1945, is the historical consensus; survival claims unsupported",
+   "evidenceTypes": [
+    "documentary (Soviet and Allied records, FBI files)",
+    "forensic (dental remains)",
+    "testimony"
+   ],
+   "mainstream": "The historical consensus is that Adolf Hitler shot himself in the Führerbunker in Berlin on 30 April 1945, alongside Eva Braun, who took poison, and that their bodies were burned outside. Soviet investigators recovered and secretly kept dental remains, which Hitler's dentist's assistant and dental technician identified. Yet on Stalin's orders Marshal Zhukov told the press in June 1945 that Hitler might have escaped, and at Potsdam in July Stalin suggested he was living 'in Spain or Argentina'. The surrender of two German submarines, U-530 and U-977, at Mar del Plata in July and August 1945, and the real escape of Nazis such as Adolf Eichmann and Josef Mengele to Argentina, fed rumours that Hitler had reached Patagonia, and the FBI logged many sightings. Later books, notably Grey Wolf (2011), claimed he lived near Bariloche until the 1960s. In 2009 DNA tests showed that a skull fragment in Moscow labelled as Hitler's came from a woman, but a French team that examined the teeth in Moscow concluded in 2018 that they were Hitler's and consistent with his death in 1945.",
+   "alternatives": [
+    {
+     "label": "Escape theory",
+     "text": "Supporters cite the Soviet statements, declassified FBI reports of sightings, the U-boat surrenders and the female skull as evidence that the death was faked and Hitler fled to South America."
+    },
+    {
+     "label": "Historians' view",
+     "text": "Historians point to multiple eyewitnesses from the bunker, the dental identification and the 2018 study, and explain the rumours as Soviet disinformation, wartime anxiety and later commercial sensationalism; no verified document or physical trace of Hitler after 1945 exists."
+    },
+    {
+     "label": "Why the myth persists",
+     "text": "Scholars of conspiracy theories note that real Nazi escape routes (\"ratlines\") through Italy and Spain to Argentina make the myth seem plausible, and that the absence of a body in the West left room for doubt."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Conspiracy theories about Adolf Hitler's death",
+     "url": "https://en.wikipedia.org/wiki/Conspiracy_theories_about_Adolf_Hitler's_death",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Death of Adolf Hitler",
+     "url": "https://en.wikipedia.org/wiki/Death_of_Adolf_Hitler",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The remains of Adolf Hitler: A biomedical analysis and definitive identification",
+     "authors": "Charlier, P. et al.",
+     "year": 2018,
+     "doi": "10.1016/j.ejim.2018.05.014",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/HitlersManyFaces.jpg/500px-HitlersManyFaces.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:HitlersManyFaces.jpg",
+     "author": "Hitlerwithoumoustache0002.jpg: United States Secret Service (posted up as wanted poster in Germany in 1945)\nHitlerwithou",
+     "license": "Public domain",
+     "title": "HitlersManyFaces.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "hoaxes"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "impostors-and-lost-heirs",
+    "modern-legends",
+    "sleeping-heroes",
+    "cold-war-secrets",
+    "southern-cone",
+    "patagonia-and-fuegia",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "difunta-correa",
+   "title": "La Difunta Correa: the dead mother whose baby kept nursing (c. 1840)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1840,
+   "end": null,
+   "dateNote": "Traditional date of her death",
+   "evidenceTypes": [
+    "oral tradition",
+    "living tradition (pilgrimage)"
+   ],
+   "mainstream": "According to popular legend in Argentina, during the civil wars around 1840 the husband of Deolinda Correa was forcibly conscripted by a passing militia and fell ill. Carrying her baby, she followed the troops on foot across the desert of San Juan province, ran out of water and died. Days later cattle drivers found her body with the baby still alive, feeding at her breast. They buried her at what is now Vallecito, in the Caucete department, and took the child. Her grave became a shrine where people asked for miracles. Today the Difunta Correa sanctuary at Vallecito draws hundreds of thousands of visitors a year, and roadside shrines across Argentina and Chile are surrounded by plastic bottles of water left for her by travellers, especially lorry drivers. She is not a saint recognised by the Catholic Church, which has long regarded the cult with caution.",
+   "alternatives": [
+    {
+     "label": "Miraculous intercession",
+     "text": "Devotees believe Deolinda intercedes for travellers, mothers and the poor, and offer thanks with models of houses, cars, wedding dresses and photographs left at Vallecito."
+    },
+    {
+     "label": "A historical woman?",
+     "text": "There are no contemporary records of Deolinda Correa; historians consider her a legendary figure whose story may preserve memories of the suffering of women during the civil wars, and some researchers have searched local archives for her."
+    },
+    {
+     "label": "Folk Catholicism",
+     "text": "Anthropologists see the Difunta Correa as part of a wider Latin American pattern of popular \"saints\" who died tragic deaths, venerated outside official church structures."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Difunta Correa",
+     "url": "https://en.wikipedia.org/wiki/Difunta_Correa",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Difunta_Correa_statue.jpg/500px-Difunta_Correa_statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Difunta_Correa_statue.jpg",
+     "author": "Murgatroyd49",
+     "license": "CC BY-SA 4.0",
+     "title": "Difunta_Correa_statue.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "suppressed-beliefs",
+    "southern-cone",
+    "miracle-workers"
+   ]
+  },
+  {
+   "id": "gauchito-gil",
+   "title": "The Gauchito Gil: a deserter gaucho who became Argentina's most popular folk saint (executed 8 January 1878, by tradition)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1878,
+   "end": null,
+   "dateNote": "Traditional date of execution; historicity uncertain",
+   "evidenceTypes": [
+    "oral tradition",
+    "living tradition (shrines)"
+   ],
+   "mainstream": "The Gauchito Gil is venerated at red-flagged roadside shrines throughout Argentina and neighbouring countries. Tradition identifies him as Antonio Mamerto Gil Núñez, a gaucho born in the 1840s near Mercedes in Corrientes province, but his existence is not reliably documented. In different versions he fled after a duel over a woman, deserted from the army rather than kill fellow countrymen in the War of the Triple Alliance or the civil wars, or refused to fight for the Unitarian side; he then lived as an outlaw who stole from the rich and gave to the poor. Captured, he was executed on 8 January 1878 by having his throat cut while hung upside down from a tree. Before dying he told his executioner that the man's son was gravely ill and would recover only if the father prayed to Gil; when this came true, the executioner gave him a proper burial, and the cult began. Every 8 January hundreds of thousands of pilgrims visit his shrine near Mercedes.",
+   "alternatives": [
+    {
+     "label": "Miracle worker",
+     "text": "Devotees credit the Gauchito Gil with healing and protection, especially on the roads, and repay him with red ribbons, candles and offerings."
+    },
+    {
+     "label": "Social bandit",
+     "text": "Historians and anthropologists compare him with other \"social bandits\" (in Eric Hobsbawm's term) whose legends express resentment of authority and the forced conscription of the poor."
+    },
+    {
+     "label": "Church and state",
+     "text": "The Catholic Church does not recognise him as a saint but has increasingly accommodated devotion to him; some municipalities have removed roadside shrines as unauthorised."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gauchito Gil",
+     "url": "https://en.wikipedia.org/wiki/Gauchito_Gil",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Gauchito_Gil_figura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Gauchito_Gil_figura.jpg",
+     "author": "Sergio Serrano from Chía, Colombia",
+     "license": "CC BY-SA 2.0",
+     "title": "Gauchito_Gil_figura.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "suppressed-beliefs",
+    "southern-cone",
+    "resistance-to-empire",
+    "miracle-workers"
+   ]
+  },
+  {
+   "id": "nahuelito-1922",
+   "title": "Nahuelito and the 1922 plesiosaur hunt in Patagonia",
+   "lane": "myth",
+   "status": "hypothesis",
+   "priority": 3,
+   "start": 1922,
+   "end": null,
+   "evidenceTypes": [
+    "testimony (sightings, photographs)",
+    "oral tradition"
+   ],
+   "mainstream": "Nahuelito is a lake monster said to live in Nahuel Huapi Lake, near Bariloche in Argentine Patagonia, described as a giant serpent, a hump or a plesiosaur-like animal. Settlers reported that Indigenous people told stories of water creatures in the lakes. In 1922 a letter from the American settler Martin Sheffield, who said he had seen a strange animal in a lake near Epuyén, persuaded Clemente Onelli, director of the Buenos Aires Zoo, to organise an expedition to capture a living plesiosaur. The expedition caused an international press sensation but found nothing. An earlier account by George Garret, a manager on the lake, describing a 5–7 m creature seen in 1910, was made public in 1922. Sightings and photographs have continued sporadically, and Nahuelito has become a local tourist emblem much like Scotland's Nessie.",
+   "alternatives": [
+    {
+     "label": "Unknown animal",
+     "text": "Believers suggest a surviving prehistoric reptile or an unknown large animal lives in the deep glacial lake (speculative)."
+    },
+    {
+     "label": "Misidentification",
+     "text": "Sceptics explain sightings as waves, wakes, floating logs, swimming deer or large fish, and note that a cold, nutrient-poor lake could not support a breeding population of large animals; photos have often proved inconclusive or hoaxed."
+    },
+    {
+     "label": "Folklore and the Nessie model",
+     "text": "Folklorists note that the modern Nahuelito image, like that of other lake monsters, was shaped by early 20th-century press interest in \"living dinosaurs\" and later by the Loch Ness legend."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nahuelito",
+     "url": "https://en.wikipedia.org/wiki/Nahuelito",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Nahuel Huapi Lake",
+     "url": "https://en.wikipedia.org/wiki/Nahuel_Huapi_Lake",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/View_from_the_Golf_course_at_Llao_Llao.jpg/500px-View_from_the_Golf_course_at_Llao_Llao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:View_from_the_Golf_course_at_Llao_Llao.jpg",
+     "author": "David",
+     "license": "CC BY 2.0",
+     "title": "View_from_the_Golf_course_at_Llao_Llao.jpg"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "myth-legend"
+   ],
+   "threads": [
+    "dragons-and-fossils",
+    "cryptids",
+    "modern-legends",
+    "water-spirits",
+    "southern-cone",
+    "patagonia-and-fuegia"
+   ]
+  },
+  {
+   "id": "tarawera-phantom-canoe-1886",
+   "title": "The phantom canoe of Lake Tarawera and the eruption of 10 June 1886",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1886,
+   "end": null,
+   "statusNote": "Eruption confirmed; phantom canoe sighting reported, its nature unexplained",
+   "evidenceTypes": [
+    "testimony (contemporary accounts)",
+    "geological",
+    "oral tradition"
+   ],
+   "mainstream": "Early on 10 June 1886 Mount Tarawera, near Rotorua in New Zealand's North Island, erupted violently for about six hours along a 17 km rift, sending an ash column about 10 km high and burying several Māori villages, including the tourist village of Te Wairoa. About 120 people were killed, making it the deadliest eruption in New Zealand in the last 500 years. Eleven days earlier, on 31 May, a boatload of tourists and their Māori guides returning from the famous Pink and White Terraces reported seeing a large war canoe approach them across Lake Tarawera and vanish into the mist; witnesses described paddlers in flax cloaks with heads bowed and hair plumed with feathers as for death. No such canoe belonged to the lake's villages. The aged tohunga (priest) Tūhoto Ariki of Te Wairoa declared it a waka wairua, a spirit canoe, foretelling destruction. After the eruption Tūhoto was dug alive from his buried house after four days, though he died soon afterwards; some blamed the disaster on him or on the effects of tourism.",
+   "alternatives": [
+    {
+     "label": "Spiritual warning",
+     "text": "In Māori tradition the waka wairua was a genuine portent, and many accounts of Te Arawa people treat it as such."
+    },
+    {
+     "label": "Natural explanations",
+     "text": "Others suggest the witnesses saw a real canoe from elsewhere, a mirage or mist effect, or that unusual lake movements before the eruption (the lake rose and fell abnormally that day) created confusing sights; accounts were partly written down after the eruption, when memory could be shaped by hindsight."
+    },
+    {
+     "label": "Collective memory",
+     "text": "Historians note that the story became part of Rotorua's tourism narrative and that its details grew in later retellings."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1886 eruption of Mount Tarawera",
+     "url": "https://en.wikipedia.org/wiki/1886_eruption_of_Mount_Tarawera",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Mount Tarawera",
+     "url": "https://en.wikipedia.org/wiki/Mount_Tarawera",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Tarawera eruption, Lake Rotomahana, and the origin of the Pink and White Terraces",
+     "authors": "Keam, R.",
+     "year": 2016,
+     "doi": "10.1016/j.jvolgeores.2015.11.009",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Charles-Blomfield-Mount-Tarawera-in-eruption-June-10-1886.jpg/500px-Charles-Blomfield-Mount-Tarawera-in-eruption-June-10-1886.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Charles-Blomfield-Mount-Tarawera-in-eruption-June-10-1886.jpg",
+     "author": "Charles Blomfield",
+     "license": "Public domain",
+     "title": "Charles-Blomfield-Mount-Tarawera-in-eruption-June-10-1886.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "anomalies",
+    "myth-legend"
+   ],
+   "threads": [
+    "sky-omens",
+    "volcanoes-and-memory",
+    "ocean-voyagers",
+    "prophecies",
+    "ghost-ships",
+    "aotearoa"
+   ]
+  },
+  {
+   "id": "pink-white-terraces-search",
+   "title": "The Pink and White Terraces: a lost wonder of the world – destroyed, drowned or buried? (1886 / 2011–)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1886,
+   "end": null,
+   "statusNote": "Loss in 1886 confirmed; whether and where remains survive is disputed",
+   "evidenceTypes": [
+    "geological (lake-floor mapping)",
+    "cartographic (historic surveys)",
+    "historical photographs and paintings"
+   ],
+   "mainstream": "The Pink and White Terraces (Te Otukapuarangi and Te Tarata) on Lake Rotomahana were huge staircases of silica sinter formed by geothermal springs, reputedly the largest on Earth and New Zealand's most famous tourist attraction in the 19th century, sometimes called the eighth wonder of the world. They vanished in the 1886 Tarawera eruption, when the lake was blasted into a much larger crater and refilled. For over a century they were thought destroyed. In 2011 a team from GNS Science, Woods Hole and other institutions, mapping the lake floor with an autonomous underwater vehicle, reported remnants of the lower Pink Terraces at about 60 m depth and possible parts of the White Terraces. In 2016–2017 the independent researchers Rex Bunn and Sascha Nolden, using the geologist Ferdinand von Hochstetter's newly rediscovered 1859 survey data, argued instead that the terraces lie buried on land near the old shoreline, under eruption deposits, and a 'battle of the maps' followed in scientific journals.",
+   "alternatives": [
+    {
+     "label": "Drowned remnants",
+     "text": "GNS scientists maintain that their sonar and camera images show eroded terraces in their original positions on the lake floor."
+    },
+    {
+     "label": "Buried on land",
+     "text": "Bunn, Nolden and others argue that Hochstetter's compass data place the terraces on the present land surface, where they may be largely intact beneath 10–15 m of ash and mud."
+    },
+    {
+     "label": "Mostly destroyed",
+     "text": "Some geologists consider that most of the terraces were destroyed by the explosion and that only fragments, if any, survive; resolving the question would require drilling or excavation."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Pink and White Terraces",
+     "url": "https://en.wikipedia.org/wiki/Pink_and_White_Terraces",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Tarawera eruption, Lake Rotomahana, and the origin of the Pink and White Terraces",
+     "authors": "Keam, R.",
+     "year": 2016,
+     "doi": "10.1016/j.jvolgeores.2015.11.009",
+     "type": "paper"
+    },
+    {
+     "title": "The location of the Pink and White Terraces of Lake Rotomahana, New Zealand",
+     "authors": "Keir, B.",
+     "year": 2017,
+     "doi": "10.1080/03036758.2017.1404479",
+     "type": "paper"
+    },
+    {
+     "title": "Relocating the Pink and White Terraces of Lake Rotomahana, New Zealand: resolving the ‘battle of the maps’",
+     "authors": "Hook, G. et al.",
+     "year": 2019,
+     "doi": "10.3897/tuhinga.30.e34252",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/White_Terraces_-_Blomfield.jpg/500px-White_Terraces_-_Blomfield.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:White_Terraces_-_Blomfield.jpg",
+     "author": "Charles Blomfield",
+     "license": "Public domain",
+     "title": "White_Terraces_-_Blomfield.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "volcanoes-and-memory",
+    "vanished-landscapes",
+    "lost-treasures",
+    "map-mysteries",
+    "wonders-of-the-world",
+    "aotearoa"
+   ]
+  },
+  {
+   "id": "ka-mate-te-rauparaha",
+   "title": "Ka Mate: the haka Te Rauparaha composed after hiding in a kūmara pit (c. 1820)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1820,
+   "end": null,
+   "evidenceTypes": [
+    "oral tradition",
+    "textual (19th-c. records)",
+    "living tradition"
+   ],
+   "mainstream": "Te Rauparaha (c. 1760s–1849) was a war leader of Ngāti Toa during the Musket Wars, the inter-tribal wars of the 1810s–1830s in which muskets transformed Māori warfare; he later led his people south to the Kāpiti coast and dominated the region around Cook Strait. According to Ngāti Toa tradition, around 1820 he was pursued by Ngāti Maniapoto and Waikato enemies and took refuge with the chief Te Wharerangi at Lake Rotoaira, who hid him in a kūmara (sweet potato) storage pit while Te Wharerangi's wife Rangikoaea sat over its entrance; her tapu as a woman of rank was said to protect him. When the danger passed he climbed out into the sunlight chanting 'Ka mate, ka mate! Ka ora, ka ora!' ('It is death, it is death! It is life, it is life!'). The haka became world-famous through the All Blacks rugby team, who have performed it since the early 20th century. New Zealand's Haka Ka Mate Attribution Act 2014 recognised Ngāti Toa as its guardians and required attribution to Te Rauparaha.",
+   "alternatives": [
+    {
+     "label": "The \"hairy man\"",
+     "text": "The line about the \"tangata pūhuruhuru\" (hairy man) who made the sun shine is usually taken to mean Te Wharerangi; other interpretations exist, and Ngāti Toa's own reading is authoritative for the iwi."
+    },
+    {
+     "label": "Older chant?",
+     "text": "Some researchers argue that Te Rauparaha adapted existing chant forms rather than composing from nothing, as was common in Māori composition."
+    },
+    {
+     "label": "Cultural property",
+     "text": "Ka Mate became a test case for Indigenous control over cultural heritage after its use in advertising; supporters of the 2014 Act saw it as protecting taonga, while some commentators questioned how attribution laws can apply to living traditions."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ka Mate",
+     "url": "https://en.wikipedia.org/wiki/Ka_Mate",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Te Rauparaha",
+     "url": "https://en.wikipedia.org/wiki/Te_Rauparaha",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Musket Wars",
+     "url": "https://en.wikipedia.org/wiki/Musket_Wars",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Te_Raparaha%2C_chief_of_the_Kawias%2C_watercolour_by_R._Hall%2C_c._1840s.jpg/500px-Te_Raparaha%2C_chief_of_the_Kawias%2C_watercolour_by_R._Hall%2C_c._1840s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Te_Raparaha,_chief_of_the_Kawias,_watercolour_by_R._Hall,_c._1840s.jpg",
+     "author": "Hall, R, fl 1840s",
+     "license": "Public domain",
+     "title": "Te_Raparaha,_chief_of_the_Kawias,_watercolour_by_R._Hall,_c._1840s.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "warrior-women",
+    "repatriation-debates",
+    "aotearoa"
+   ]
+  },
+  {
+   "id": "parihaka-1881",
+   "title": "Parihaka (1881): ploughs, white feathers and a village that resisted without weapons",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1881,
+   "end": null,
+   "evidenceTypes": [
+    "textual (government records, newspapers)",
+    "oral tradition",
+    "photographs"
+   ],
+   "mainstream": "Parihaka in Taranaki was founded about 1866 by the prophets Te Whiti o Rongomai and Tohu Kākahi on land the colonial government had confiscated after the New Zealand Wars. It grew into perhaps the largest Māori village of its time, with over 2,000 people, impressing visitors with its order and farming. When the government began surveying and selling confiscated land in 1878, Te Whiti and Tohu responded with non-violent resistance: followers ploughed settlers' land, pulled out survey pegs and rebuilt fences across roads, accepting arrest without resistance, and hundreds were imprisoned without trial in the South Island. On 5 November 1881 about 1,600 troops and Armed Constabulary under Native Minister John Bryce marched on Parihaka; they were met by children singing and offering food, and by residents sitting quietly. Te Whiti and Tohu were arrested and held without trial for 16 months, the village was largely destroyed and many people were expelled. White albatross feathers (raukura) worn by followers remain a symbol of peace. The Crown formally apologised to Parihaka in 2017.",
+   "alternatives": [
+    {
+     "label": "A model for Gandhi?",
+     "text": "It is often said that Mahatma Gandhi learned of Parihaka, perhaps through Irish visitors or newspapers; historians have found no direct evidence of this, though the parallels in non-violent tactics are striking."
+    },
+    {
+     "label": "Prophetic movement",
+     "text": "Te Whiti and Tohu drew on the Bible and Māori tradition and were seen by followers as prophets; colonial officials saw them as dangerous fanatics, a view historians now generally reject."
+    },
+    {
+     "label": "Suppressed history",
+     "text": "Many New Zealanders learned little about Parihaka at school until recently; writers and activists describe this as a deliberate silence, while others attribute it to general neglect of colonial conflict in older curricula."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Parihaka",
+     "url": "https://en.wikipedia.org/wiki/Parihaka",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Te Whiti o Rongomai",
+     "url": "https://en.wikipedia.org/wiki/Te_Whiti_o_Rongomai",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Tohu Kākahi",
+     "url": "https://en.wikipedia.org/wiki/Tohu_K%C4%81kahi",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Parihaka-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Parihaka-1.jpg",
+     "author": "User:Pixeltransfer",
+     "license": "CC BY-SA 3.0",
+     "title": "Parihaka-1.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "erased-from-history",
+    "myths-about-history",
+    "resistance-to-empire",
+    "prophets-and-awakenings",
+    "aotearoa"
+   ]
+  },
+  {
+   "id": "rua-kenana-new-jerusalem",
+   "title": "Rua Kēnana, the \"New Messiah\" of Maungapōhatu (1907–1916)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1907,
+   "end": null,
+   "evidenceTypes": [
+    "textual (newspapers, court records)",
+    "oral tradition",
+    "photographs"
+   ],
+   "mainstream": "Rua Kēnana Hepetipa (1869–1937), a Tūhoe man of the Urewera, declared himself Te Mihaia Hou, the New Messiah, and the successor foretold by the prophet Te Kooti, splitting Te Kooti's Ringatū church. In 1906 he led followers to Gisborne expecting to meet King Edward VII, who he said would come to return Māori land; the king did not appear. In 1907 he founded a community at Maungapōhatu, the sacred mountain of Tūhoe, called the New Jerusalem, with a circular meeting house (Hiona), a farming co-operative and a savings bank, and for a time hundreds lived there. Authorities distrusted him, and in April 1916 an armed police expedition arrived to arrest him, nominally over alcohol offences, sedition and his opposition to wartime enlistment; in a gun battle two Māori, including his son Toko, were killed. Rua was acquitted of sedition but jailed for resisting arrest, and the community declined after his release in 1918. In 2019 Parliament passed the Rua Kēnana Pardon Act, declaring him innocent of the charge.",
+   "alternatives": [
+    {
+     "label": "Prophet and messiah",
+     "text": "Followers regarded Rua as a divinely chosen leader with healing powers, and his predictions as spiritual teachings rather than literal promises."
+    },
+    {
+     "label": "Unfulfilled prophecies",
+     "text": "Critics at the time cited the failed royal meeting and other predictions as evidence that he was a charlatan; historians note that disappointed expectations are common in millenarian movements and did not end his following."
+    },
+    {
+     "label": "A state attack on autonomy",
+     "text": "Many historians and Tūhoe see the 1916 raid as a disproportionate attack on Māori self-government in the Urewera, a view reflected in the Crown's apology and pardon."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Rua Kēnana Hepetipa",
+     "url": "https://en.wikipedia.org/wiki/Rua_K%C4%93nana_Hepetipa",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Maungapōhatu",
+     "url": "https://en.wikipedia.org/wiki/Maungap%C5%8Dhatu",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Rua_Kenana_Mihaia_1908.jpg/500px-Rua_Kenana_Mihaia_1908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Rua_Kenana_Mihaia_1908.jpg",
+     "author": "McDonald, James Ingram, 1865-1935. Rua Kenana. Ref: 1/2-019618-F. Alexander Turnbull Library, Wellington, New Zealand. h",
+     "license": "Public domain",
+     "title": "Rua_Kenana_Mihaia_1908.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "returning-saviours",
+    "millenarian-movements",
+    "resistance-to-empire",
+    "prophecies",
+    "sacred-rocks-and-mountains",
+    "miracle-workers",
+    "prophets-and-awakenings",
+    "aotearoa"
    ]
   }
  ]
