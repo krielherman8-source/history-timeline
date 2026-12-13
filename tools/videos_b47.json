@@ -1,0 +1,58 @@
+{
+ "socotra-hoq-cave": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=Chkro9-ITYM",
+   "title": "Socotra - The treasure island between Yemen and Somalia | DW Documentary",
+   "channel": "DW Documentary"
+  }
+ ],
+ "aral-sea-kerderi": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=FzvEW1FHc60",
+   "title": "Aral Sea: Man-made environmental disaster - BBC News",
+   "channel": "BBC News"
+  }
+ ],
+ "hoan-kiem-turtle-sword": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=l_IGoPBXUH8",
+   "title": "Eternal shell: Sacred turtle embalmed in Hanoi",
+   "channel": "AFP News Agency"
+  }
+ ],
+ "gauchito-gil": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=7Gz7a6CHR-g",
+   "title": "The cult of Gauchito Gil, the Robin Hood of Argentina's Pampa",
+   "channel": "AFP News Agency"
+  }
+ ],
+ "parihaka-1881": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=0BnZA5YhaUw",
+   "title": "Crown apologies for the sacking of Parihaka",
+   "channel": "RNZ"
+  }
+ ],
+ "rua-kenana-new-jerusalem": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=xCDsGbhRUUU",
+   "title": "Rua Kenana officially pardoned by Crown",
+   "channel": "RNZ"
+  }
+ ],
+ "shibam-hadhramaut": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=zm8OGIZ7tag",
+   "title": "Old Walled City of Shibam (UNESCO/NHK)",
+   "channel": "UNESCO"
+  }
+ ]
+}
