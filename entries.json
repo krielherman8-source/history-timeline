@@ -107923,6 +107923,557 @@
     "south-asian-worlds",
     "indian-ocean-world"
    ]
+  },
+  {
+   "id": "romuva-prussian-sanctuary",
+   "title": "Romuva and the Kriwe: the pagan \"pope\" of the Prussians – real sanctuary or crusaders' fiction? (1326)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1326,
+   "end": null,
+   "statusNote": "Dusburg's report documented; existence of the sanctuary uncertain",
+   "evidenceTypes": [
+    "textual (Teutonic Order chronicle, 16th-c. histories)"
+   ],
+   "mainstream": "In his Chronicle of the Prussian Land, completed in 1326, Peter of Dusburg, a priest of the Teutonic Order that had conquered the pagan Prussians, wrote that in the middle of their land, at a place called Romow (Romuva), lived a priest called the Kriwe, whom the Prussians, Lithuanians and Livonian peoples revered 'like a pope'. His messengers carried a staff as a sign of authority, he kept a sacred fire, and he received a third of all war booty. This is the only medieval mention of Romuva. In the 16th century the Dominican chronicler Simon Grunau greatly elaborated it, describing an eternal flame and an evergreen oak at a place he called Rickoyoto, with idols of a triad of gods – Patrimpas, Perkunas and Patollus – served by priests and virgins; romantic historians and artists made this image famous. Since the 20th century the name has been adopted by the Baltic neo-pagan movement Romuva, active especially in Lithuania.",
+   "alternatives": [
+    {
+     "label": "A real central shrine",
+     "text": "Some historians accept that the Prussians had an important sacred grove and priestly hierarchy that Dusburg heard about, even if he described it in Christian church terms."
+    },
+    {
+     "label": "A constructed image",
+     "text": "Many scholars think Dusburg modelled the Kriwe on the papacy to make the pagans look like an organised \"anti-church\" justifying crusade, and that Grunau's details are largely invented; his writings are regarded as unreliable."
+    },
+    {
+     "label": "Living tradition",
+     "text": "Members of the modern Romuva movement see themselves as reviving the old Baltic religion, drawing on folklore, songs (dainos) and the medieval reports; critics note how much of the \"tradition\" goes back to Grunau and the romantic era."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Romuva (temple)",
+     "url": "https://en.wikipedia.org/wiki/Romuva_(temple)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Peter of Dusburg",
+     "url": "https://en.wikipedia.org/wiki/Peter_of_Dusburg",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Simon Grunau",
+     "url": "https://en.wikipedia.org/wiki/Simon_Grunau",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Romuva (religion)",
+     "url": "https://en.wikipedia.org/wiki/Romuva_(religion)",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Romuva_sanctuary.jpg/500px-Romuva_sanctuary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Romuva_sanctuary.jpg",
+     "author": "Prussian historian Christophorus Hartknoch (1644-1687)",
+     "license": "Public domain",
+     "title": "Romuva_sanctuary.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "forged-documents",
+    "suppressed-beliefs",
+    "holy-wars",
+    "myths-about-history",
+    "last-pagan-sanctuaries",
+    "christianising-the-north",
+    "baltic-worlds"
+   ]
+  },
+  {
+   "id": "perkunas-thunder-god",
+   "title": "Perkūnas: the Baltic thunder god of the oak, and the reconstructed thunderer of the Indo-Europeans",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1261,
+   "end": null,
+   "dateNote": "First written attestation (1261); the cult is much older",
+   "evidenceTypes": [
+    "textual (medieval chronicles)",
+    "folklore (songs, tales)",
+    "linguistic (comparative)"
+   ],
+   "mainstream": "Perkūnas (Latvian Pērkons, Old Prussian Perkūns) was the god of thunder, lightning, rain, oaks and justice in Baltic religion, second only to the sky god Dievas. He is first attested in a 1261 Ruthenian (East Slavic) translation of the Chronicle of John Malalas and in the Livonian Rhymed Chronicle of about 1290; in Christian writings, such as those of the 15th-century Polish chronicler Jan Długosz, he appears as a demon. In Lithuanian and Latvian folk songs he rides a chariot across the sky, strikes devils hiding in trees and rocks with his lightning, and punishes oath-breakers; sacred fires of oak were said to burn for him. His name also means simply 'thunder' in the Baltic languages, and Lithuanian Christians long continued to invoke him during storms. Comparative linguists link Perkūnas with the Slavic Perun, the Norse Fjörgyn (mother of Thor) and possibly the Vedic rain god Parjanya, reconstructing a Proto-Indo-European thunder god *Perkʷunos associated with oaks.",
+   "alternatives": [
+    {
+     "label": "An inherited god",
+     "text": "Many Indo-Europeanists see Perkūnas as one of the best-preserved descendants of a prehistoric thunder god, kept in the Baltic lands because Christianisation came so late (Lithuania 1387)."
+    },
+    {
+     "label": "Uncertain etymology",
+     "text": "Some linguists argue the word has no secure etymology and that links with Perun, Fjörgyn and Parjanya are partly or wholly coincidental; the reconstructed god remains a hypothesis."
+    },
+    {
+     "label": "Myth of storms and the devil",
+     "text": "Folklorists note that the Baltic tale of the thunderer chasing a hiding enemy closely matches a widespread Indo-European \"storm-god vs serpent/devil\" pattern, but it also absorbed Christian ideas of the devil."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Perkūnas",
+     "url": "https://en.wikipedia.org/wiki/Perk%C5%ABnas",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Proto-Indo-European mythology",
+     "url": "https://en.wikipedia.org/wiki/Proto-Indo-European_mythology",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Perun",
+     "url": "https://en.wikipedia.org/wiki/Perun",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Perkunas_of_Kernav%C4%97s.jpg/500px-Perkunas_of_Kernav%C4%97s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Perkunas_of_Kernav%C4%97s.jpg",
+     "author": "Society for the Protection of Monuments and Local History of the Lithuanian SSR\n\n(Lietuvos TSR paminklų apsaugos ir kraš",
+     "license": "Public domain",
+     "title": "Perkunas_of_Kernavės.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "thunder-gods",
+    "storm-raisers",
+    "world-trees",
+    "last-pagan-sanctuaries",
+    "baltic-worlds"
+   ]
+  },
+  {
+   "id": "mari-basque-goddess",
+   "title": "Mari, Lady of Anboto: the Basque storm goddess in the mountain cave",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1571,
+   "end": null,
+   "dateNote": "Earliest written mention (Garibay, 16th c.); the tradition is older",
+   "evidenceTypes": [
+    "folklore (collected 16th–20th c.)",
+    "textual"
+   ],
+   "mainstream": "Mari is the central figure of Basque mythology, a female spirit or goddess said to live in caves on mountains such as Anboto in Biscay, moving between them through the sky as a ball or sickle of fire. She controls the weather: storms come when she meets her consort Sugaar (or Maju), a serpent or dragon, and hail when she is angry. Those who visit her cave must address her with the familiar form, never sit, and leave walking backwards; she punishes lying, theft, pride and broken promises. The first written mention of the 'Lady of Anboto' is by Esteban de Garibay, chronicler of Emperor Charles V, in the 16th century. Most of what is known about her was collected in the 20th century from rural storytellers by the priest and anthropologist José Miguel de Barandiarán and others. Basque is a language isolate, unrelated to any other living language, which has encouraged ideas that Basque beliefs also preserve very old traditions.",
+   "alternatives": [
+    {
+     "label": "A Stone Age goddess",
+     "text": "Some writers, influenced by Marija Gimbutas, see Mari as a survival of a pre-Indo-European earth-mother goddess of Neolithic Europe; this is speculative and much criticised by archaeologists."
+    },
+    {
+     "label": "Folklore shaped by Christianity",
+     "text": "Other folklorists stress that the recorded Mari stories contain Christian moral rules and witchcraft ideas (she is linked with akelarres, witches' gatherings) and cannot be projected back unchanged into prehistory."
+    },
+    {
+     "label": "Mari and Mary",
+     "text": "The similarity of her name to the Virgin Mary has been explained as coincidence, as a sign that a pagan goddess was absorbed into Marian devotion, or as a later adaptation of the name; there is no agreement."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Mari (goddess)",
+     "url": "https://en.wikipedia.org/wiki/Mari_(goddess)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Basque mythology",
+     "url": "https://en.wikipedia.org/wiki/Basque_mythology",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Jose Miguel Barandiaran",
+     "url": "https://en.wikipedia.org/wiki/Jose_Miguel_Barandiaran",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Mari_euskal_jainkosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Mari_euskal_jainkosa.jpg",
+     "author": "Josu Goñi Etxabe",
+     "license": "CC BY-SA 2.5",
+     "title": "Mari_euskal_jainkosa.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "serpent-beings",
+    "underground-worlds",
+    "suppressed-beliefs",
+    "witch-hunts",
+    "storm-raisers",
+    "sacred-rocks-and-mountains"
+   ]
+  },
+  {
+   "id": "red-bay-basque-whalers",
+   "title": "Red Bay and the San Juan (1565): Basque whalers in Labrador – and the claim they reached America before Columbus",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1565,
+   "end": null,
+   "statusNote": "16th-century whaling confirmed; pre-Columbian Basque voyages unproven",
+   "evidenceTypes": [
+    "archaeological (shipwreck, shore stations)",
+    "archival (Spanish records)",
+    "linguistic (pidgin)"
+   ],
+   "mainstream": "From the 1530s to the early 17th century, Basque crews from northern Spain and south-west France sailed every summer to the Strait of Belle Isle between Labrador and Newfoundland to hunt right and bowhead whales, rendering the blubber into oil on shore; one of their main harbours was Red Bay, which they called Butus. In the 1970s the historian Selma Huxley Barkham found records in Spanish archives of the galleon San Juan, lost in 1565 at a Labrador harbour while loaded with whale oil, and in 1978 Parks Canada underwater archaeologists found the wreck at Red Bay. Excavations revealed one of the best-preserved 16th-century ships known, plus whaleboats (chalupas), try-works and a cemetery of whalers. Red Bay became a UNESCO World Heritage Site in 2013. The long contact produced a Basque–Algonquian pidgin used with the Mi'kmaq and other peoples.",
+   "alternatives": [
+    {
+     "label": "Before Columbus?",
+     "text": "In 1647 the Bordeaux jurist Étienne Cleirac claimed that French Basques pursuing whales had discovered North America a century before Columbus, and some writers suggest Basque fishers kept secret cod and whale grounds in the 15th century (speculative)."
+    },
+    {
+     "label": "No evidence of earlier voyages",
+     "text": "Historians and archaeologists note that no Basque site in North America has been dated before the 16th century and the documentary record begins in the 1510s–1530s, after John Cabot's 1497 voyage; the claim is unproven."
+    },
+    {
+     "label": "Whales and the first oil industry",
+     "text": "Historians describe the Labrador whale fishery as one of the first industrial-scale resource booms in the Americas; ancient DNA from whale bones at Red Bay has been used to assess its impact on whale populations."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Red Bay, Newfoundland and Labrador",
+     "url": "https://en.wikipedia.org/wiki/Red_Bay%2C_Newfoundland_and_Labrador",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: History of Basque whaling",
+     "url": "https://en.wikipedia.org/wiki/History_of_Basque_whaling",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Algonquian–Basque pidgin",
+     "url": "https://en.wikipedia.org/wiki/Algonquian%E2%80%93Basque_pidgin",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Red Bay Basque Whaling Station",
+     "url": "https://whc.unesco.org/en/list/1412/",
+     "type": "heritage"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Basques_Newfoundland.gif/500px-Basques_Newfoundland.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Basques_Newfoundland.gif",
+     "author": "This image has been made by Zorion (User:Zorion) and released under the licenses stated above. You are free to use this ",
+     "license": "CC BY-SA 4.0",
+     "title": "Basques Newfoundland.gif"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "stories-proven-true",
+    "ocean-voyagers",
+    "trade-networks",
+    "vanished-species",
+    "native-north-america",
+    "who-got-there-first",
+    "shipwrecks"
+   ]
+  },
+  {
+   "id": "gutasaga-tjelvar",
+   "title": "The Gutasaga: Gotland sank under the sea by day until Tjelvar brought fire (13th c.)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1220,
+   "end": null,
+   "dateNote": "Written down in the 13th century; surviving manuscript c. 1350",
+   "evidenceTypes": [
+    "textual (Gutasaga, Codex Holm. B 64, c. 1350)",
+    "oral tradition"
+   ],
+   "mainstream": "The Gutasaga is a short history of the Baltic island of Gotland before its conversion to Christianity, written in Old Gutnish in the 13th century and surviving in a single manuscript of about 1350, bound with the island's law code. It begins with a myth: Gotland was enchanted, sinking beneath the sea by day and rising only at night, until a man named Tjelvar (Þieluar) landed and lit a fire, after which it never sank again. Tjelvar's son Hafþi married Hwitastierna ('White Star'), who dreamed of three snakes coiled in her lap; the three sons she bore, Guti, Graipr and Gunfiaun, divided the island into thirds. When the population grew too large, a third of the people were made to emigrate; they travelled via the Estonian island of Dagö and up the Dvina to 'Greece' (the Byzantine world). The saga then tells how Gotland voluntarily allied itself with the Swedish king and how Saint Olaf of Norway and missionaries brought Christianity.",
+   "alternatives": [
+    {
+     "label": "Memory of the Goths",
+     "text": "Many historians link the emigration story with the Goths, whose early homeland is often placed in or near southern Scandinavia, and with Viking-age Gotlandic trade along the Dvina–Dnieper rivers to Byzantium; how far the saga preserves real migration memory is debated."
+    },
+    {
+     "label": "Fire and land",
+     "text": "Folklorists read the sinking-island motif as a land-taking ritual: lighting a fire was a legal way to claim new land in Norse tradition, so Tjelvar's fire makes the island humanly owned."
+    },
+    {
+     "label": "A rising island",
+     "text": "Some writers connect the motif with Gotland's real post-glacial land uplift, by which the island has slowly risen from the Baltic since the Ice Age; most scholars see this as an interesting parallel rather than a memory (speculative)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gutasaga",
+     "url": "https://en.wikipedia.org/wiki/Gutasaga",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Gotland",
+     "url": "https://en.wikipedia.org/wiki/Gotland",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Snake-witch.JPG/500px-Snake-witch.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Snake-witch.JPG",
+     "author": "Berig",
+     "license": "CC BY-SA 3.0",
+     "title": "Snake-witch.JPG"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "deep-oral-memory",
+    "serpent-beings",
+    "ancestral-homelands",
+    "founding-ancestors",
+    "mastering-fire",
+    "norse-worlds",
+    "christianising-the-north",
+    "baltic-worlds"
+   ]
+  },
+  {
+   "id": "hekla-gateway-to-hell",
+   "title": "Hekla, the \"mouth of Hell\": how an Icelandic volcano became Europe's entrance to the underworld (1104 onward)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1104,
+   "end": null,
+   "dateNote": "Eruption of 1104 and the \"Gate of Hell\" legend that followed",
+   "evidenceTypes": [
+    "geological (tephra layers)",
+    "textual (medieval monastic writings)"
+   ],
+   "mainstream": "Hekla in southern Iceland is one of the country's most active volcanoes, with more than 20 eruptions since 1210; its widespread ash layers are used across northern Europe to date other deposits. After a huge explosive eruption in 1104 that buried farms in the Þjórsárdalur valley, stories spread across Europe – apparently helped by Cistercian monks – that Hekla was an entrance to Hell. Herbert of Clairvaux, in his Book of Miracles (c. 1180), described an Icelandic inferno beside which Etna was 'a small furnace'; the Anglo-Norman Voyage of St Brendan by the monk Benedeit (c. 1120) places the prison of Judas there; and in the 16th century the German scholar Caspar Peucer wrote that the gates of Hell lay in 'the bottomless abyss of Hekla Fell'. Into the 19th century some believed the cries of the damned could be heard there, and Icelandic folklore says witches gather on Hekla at Easter. Its modern eruptions include 1947–48, 1970, 1980–81, 1991 and 2000.",
+   "alternatives": [
+    {
+     "label": "A natural hell",
+     "text": "Medieval writers took the fiery mountain as physical proof of Hell and purgatory, a view rooted in older beliefs about Etna and Vesuvius."
+    },
+    {
+     "label": "Why the monks spread it",
+     "text": "Historians suggest the story served preaching and the growing doctrine of purgatory, making the afterlife vivid; others see simple wonder-literature about the far North."
+    },
+    {
+     "label": "Hekla 3 and the Bronze Age",
+     "text": "A much older eruption, Hekla 3 (c. 1000 BCE), has been linked by some researchers, using tree rings, to a climatic downturn and the abandonment of upland settlements in Scotland; others find little evidence for such widespread effects – the question remains disputed."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Hekla",
+     "url": "https://en.wikipedia.org/wiki/Hekla",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2006-05-21-153901_Iceland_St%C3%B3rin%C3%BApur.jpg/500px-2006-05-21-153901_Iceland_St%C3%B3rin%C3%BApur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:2006-05-21-153901_Iceland_St%C3%B3rin%C3%BApur.jpg",
+     "author": "Hansueli Krapf",
+     "license": "CC BY-SA 3.0",
+     "title": "2006-05-21-153901_Iceland_Stórinúpur.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "catastrophes",
+    "religion",
+    "science-cosmos"
+   ],
+   "threads": [
+    "volcanoes-and-memory",
+    "knowledge-and-power",
+    "underground-worlds",
+    "witch-hunts",
+    "dating-the-past",
+    "abrupt-climate-shocks",
+    "sacred-rocks-and-mountains",
+    "descents-to-the-underworld",
+    "norse-worlds"
+   ]
+  },
+  {
+   "id": "gediminas-iron-wolf",
+   "title": "The iron wolf of Vilnius: Grand Duke Gediminas' dream and the founding of a capital (legend c. 1322; first record 1323)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1323,
+   "end": null,
+   "statusNote": "Gediminas and the 1323 letters historical; the iron wolf dream is legend",
+   "evidenceTypes": [
+    "textual (Lithuanian Chronicles, Gediminas' letters)",
+    "archaeological"
+   ],
+   "mainstream": "Gediminas (c. 1275–1341), Grand Duke of Lithuania from about 1316, expanded the last pagan state in Europe from the Baltic towards the Black Sea and founded the Gediminid dynasty, whose descendants later ruled Poland, Hungary and Bohemia. In letters dated 25 January 1323, inviting merchants, craftsmen and monks to his lands, he wrote from 'our city of Vilnius' – the first securely dated mention of the city, which Lithuania treats as its founding date. According to a legend recorded in the 16th-century Lithuanian Chronicles, Gediminas, after a hunt, fell asleep on a hill where the Vilnia meets the Neris and dreamed of a huge wolf clad in iron howling as loudly as a hundred wolves. The pagan priest Lizdeika explained that a castle and a city must be built there, whose fame would spread like the howl. Archaeology shows that the hill and the area of Vilnius were settled long before the 14th century.",
+   "alternatives": [
+    {
+     "label": "Founding legend",
+     "text": "The story is read as a dynastic legend giving Vilnius a divinely sanctioned origin, similar to founding omens for Rome and other capitals."
+    },
+    {
+     "label": "Older city",
+     "text": "Archaeologists and historians note that there were wooden castles and settlements at Vilnius well before Gediminas, so he more likely made an existing town his capital than founded it."
+    },
+    {
+     "label": "Lizdeika, pagan high priest",
+     "text": "Lizdeika is sometimes described as the last Lithuanian high priest and linked to the Kriwe tradition; historians regard him as a largely legendary figure."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gediminas",
+     "url": "https://en.wikipedia.org/wiki/Gediminas",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Vilnius",
+     "url": "https://en.wikipedia.org/wiki/Vilnius",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Lizdeika",
+     "url": "https://en.wikipedia.org/wiki/Lizdeika",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Giedzimin._%D0%93%D0%B5%D0%B4%D0%B7%D1%96%D0%BC%D1%96%D0%BD_%28A._Guagnini%2C_1578%29.jpg/500px-Giedzimin._%D0%93%D0%B5%D0%B4%D0%B7%D1%96%D0%BC%D1%96%D0%BD_%28A._Guagnini%2C_1578%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Giedzimin._%D0%93%D0%B5%D0%B4%D0%B7%D1%96%D0%BC%D1%96%D0%BD_(A._Guagnini,_1578).jpg",
+     "author": "Alessandro Guagnini",
+     "license": "Public domain",
+     "title": "Giedzimin._Гедзімін_(A._Guagnini,_1578).jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "sky-omens",
+    "sacred-kingship",
+    "shapeshifters",
+    "founding-ancestors",
+    "royal-propaganda",
+    "last-pagan-sanctuaries",
+    "baltic-worlds"
+   ]
+  },
+  {
+   "id": "visby-1361-mass-graves",
+   "title": "The battle of Visby (1361): farmers buried in their armour, and the legend of the barrels of silver",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1361,
+   "end": null,
+   "statusNote": "Battle and graves confirmed; ransom, treasure ship and traitor-maiden stories are legend",
+   "evidenceTypes": [
+    "archaeological (mass graves, armour)",
+    "textual (chronicles, memorial cross)",
+    "legend"
+   ],
+   "mainstream": "In July 1361 King Valdemar IV of Denmark (Valdemar Atterdag) invaded the Baltic island of Gotland. On 27 July the island's farmer levy fought his army of Danish and German soldiers outside the walls of the Hanseatic town of Visby and was destroyed, with an estimated 1,800 Gotlanders killed; a stone cross outside the walls records that they fell before the gates while the townspeople, by most accounts, kept the gates shut. Excavations at Korsbetningen in 1905, 1912–14 and 1928–30 uncovered mass graves with the remains of more than a thousand people. Many were buried still wearing mail shirts and coats of plates – unusual, probably because of summer heat and the sheer number of dead – which made the finds a key source for medieval armour. Study of the bones showed many young, elderly and physically impaired men and severe wounds, especially to the legs and skulls. Legend says Valdemar set out three large beer barrels and demanded that Visby fill them with silver and gold or be plundered, and that the treasure ship later sank off the Karlsö islands.",
+   "alternatives": [
+    {
+     "label": "Town against countryside",
+     "text": "Historians see the battle as part of a long feud between the German-speaking merchants of Visby and the Gutnish farmers; the burghers negotiated a surrender and confirmed their privileges."
+    },
+    {
+     "label": "The ransom and the sunken treasure",
+     "text": "The barrel-ransom story and the lost treasure ship appear in later tradition; no contemporary record confirms them, and treasure hunters have found nothing (legend)."
+    },
+    {
+     "label": "The traitor maiden",
+     "text": "A further legend says a goldsmith's daughter who opened the gates to Valdemar was walled up alive in the \"Maiden's Tower\" of Visby's wall; it is generally regarded as folklore."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Battle of Visby",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Visby",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Visby",
+     "url": "https://en.wikipedia.org/wiki/Visby",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Battle of Visby 1361 and Its Contemporary Heritage",
+     "authors": "Neijman, T.",
+     "year": 2025,
+     "doi": "10.1353/book.135336",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Valdemar_Atterdag_indtager_Visby_%289291726976%29.jpg/500px-Valdemar_Atterdag_indtager_Visby_%289291726976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Valdemar_Atterdag_indtager_Visby_(9291726976).jpg",
+     "author": "Statens Arkiver - Danish State Archives",
+     "license": "CC BY-SA 2.0",
+     "title": "Valdemar_Atterdag_indtager_Visby_(9291726976).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "lost-treasures",
+    "myths-about-history",
+    "prehistoric-violence",
+    "norse-worlds",
+    "baltic-worlds"
+   ]
   }
  ]
 }
