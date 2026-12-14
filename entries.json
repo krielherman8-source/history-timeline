@@ -2072,7 +2072,8 @@
     "returning-saviours",
     "sleeping-heroes",
     "scythia-to-camelot",
-    "father-son-combat"
+    "father-son-combat",
+    "arthurian-britain"
    ]
   },
   {
@@ -17448,7 +17449,8 @@
     "sky-beings",
     "collective-experiences",
     "returning-saviours",
-    "millenarian-movements"
+    "millenarian-movements",
+    "colonial-pacific"
    ]
   },
   {
@@ -29327,7 +29329,8 @@
     "secret-societies",
     "forged-documents",
     "sacred-vessels",
-    "elixirs-of-immortality"
+    "elixirs-of-immortality",
+    "arthurian-britain"
    ]
   },
   {
@@ -64950,7 +64953,8 @@
     "hidden-tombs",
     "returning-saviours",
     "sleeping-heroes",
-    "scythia-to-camelot"
+    "scythia-to-camelot",
+    "arthurian-britain"
    ]
   },
   {
@@ -97999,7 +98003,8 @@
     "sacred-kingship",
     "returning-saviours",
     "millenarian-movements",
-    "kings-who-became-gods"
+    "kings-who-became-gods",
+    "colonial-pacific"
    ]
   },
   {
@@ -111051,6 +111056,606 @@
     "classical-world",
     "tsunami-memory",
     "mediterranean-islands"
+   ]
+  },
+  {
+   "id": "naghol-land-diving",
+   "title": "The land divers of Pentecost Island: a betrayed husband, a clever wife and the yam harvest leap (tradition; filmed 1950s)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1950,
+   "end": null,
+   "dateNote": "Ancient tradition of unknown age; first filmed and studied in the 1950s",
+   "statusNote": "Living ritual; origin story is legend",
+   "evidenceTypes": [
+    "oral tradition",
+    "ethnographic (Attenborough 1966, National Geographic 1970)",
+    "living ritual"
+   ],
+   "mainstream": "Each year in April–June, men of southern Pentecost Island in Vanuatu perform the gol or naghol (Bislama nanggol): they build wooden towers 20–30 m high and leap head first with two forest vines tied to their ankles, the vines stopping them just as their heads brush the softened earth. The ritual is tied to the yam harvest – a good dive is said to bring a good crop and to drive out the sicknesses of the wet season – and to proofs of male courage. The tower is understood as a body, with head, shoulders and other parts. Missionaries discouraged the practice in the 19th century, but it continued in villages such as Bunlap and became a symbol of kastom (traditional culture) around Vanuatu's independence in 1980; it is now also a tourist spectacle.",
+   "alternatives": [
+    {
+     "label": "The origin legend",
+     "text": "As a chief told David Attenborough in 1959, a wife fled her husband (in some versions named Tamalie) up a banyan tree; she challenged him to jump after her, having secretly tied vines to her ankles. She survived and he died, so the men took up the jump themselves so that they would never be tricked again."
+    },
+    {
+     "label": "Ritual of fertility and status",
+     "text": "Anthropologists describe the dive as a rite linking male bodies, the land and the yam harvest, comparable to other Melanesian rituals of growth; Kal Müller, who was allowed to dive after months in Bunlap, described it for National Geographic in 1970."
+    },
+    {
+     "label": "From ritual to bungee",
+     "text": "The jump is often compared to modern bungee jumping, and debates in Vanuatu since the 2000s have concerned filming rights, tourism and who controls the ritual."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Land diving",
+     "url": "https://en.wikipedia.org/wiki/Land_diving",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Pentecost (island)",
+     "url": "https://en.wikipedia.org/wiki/Pentecost_(island)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The land-diving ceremony in Pentecost, New Hebrides",
+     "authors": "Attenborough, D.",
+     "year": 1966,
+     "doi": "10.1098/rstb.1966.0044",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Landdiving1.jpg/500px-Landdiving1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Landdiving1.jpg",
+     "author": "Paul Stein from New Jersey, USA",
+     "license": "CC BY-SA 2.0",
+     "title": "Landdiving1.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "origin-of-death",
+    "trickster-tales",
+    "colonial-pacific"
+   ]
+  },
+  {
+   "id": "thomas-baker-fiji-1867",
+   "title": "The Reverend Thomas Baker: the missionary who touched a chief's head, and an apology 136 years later (1867)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1867,
+   "end": null,
+   "evidenceTypes": [
+    "textual (mission records)",
+    "oral tradition",
+    "material (sandal soles in the Fiji Museum)"
+   ],
+   "mainstream": "Thomas Baker (1832–1867) was a Methodist missionary in Fiji. In July 1867 he led a party into the highlands of western Viti Levu, at a time when parts of the interior still practised ritual cannibalism. According to the accounts, he gave a comb to a chief of Navatusila and, when the chief refused to convert, took it back – touching the chief's head, a grave offence. A tabua (whale's tooth) was sent to seal a plot, and on 21 July 1867 Baker and seven Fijian Christian workers were killed; Baker's body was cooked and eaten. He is the only missionary known to have been killed and eaten in Fiji. The soles of his leather sandals, which survived cooking, are displayed in the Fiji Museum in Suva, and an axe said to be the weapon is kept in the village of Nabutautau. In November 2003 the villagers held an elaborate reconciliation ceremony, presenting tabua and apologising to about ten of Baker's descendants from Australia; Prime Minister Laisenia Qarase attended.",
+   "alternatives": [
+    {
+     "label": "A curse lifted?",
+     "text": "Villagers told reporters they believed the killing had brought a curse and generations of bad luck on the village, and that the 2003 apology would lift it; this is a local religious belief."
+    },
+    {
+     "label": "Taboo or politics?",
+     "text": "The touching-the-head story is the popular explanation; historians quoted in 2003 said the killing more likely reflected resistance to the spread of Christianity and a power struggle between chiefs. Fijian cannibalism was real but ritual and political, and European \"Cannibal Isles\" imagery often exaggerated it."
+    },
+    {
+     "label": "A story retold",
+     "text": "The killing inspired Jack London's short story \"The Whale Tooth\"."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Thomas Baker (missionary)",
+     "url": "https://en.wikipedia.org/wiki/Thomas_Baker_(missionary)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Cannibalism in Oceania",
+     "url": "https://en.wikipedia.org/wiki/Cannibalism_in_Oceania",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Fiji Museum",
+     "url": "https://en.wikipedia.org/wiki/Fiji_Museum",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "ABC News (Australia), 13 Nov 2003: Fijians apologise to missionary's descendants",
+     "url": "https://www.abc.net.au/news/2003-11-13/fijians-apologise-to-missionarys-descendants/1508580",
+     "type": "news"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Reverend_Thomas_Baker_%281832-1867%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Reverend_Thomas_Baker_(1832-1867).png",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Reverend_Thomas_Baker_(1832-1867).png"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "curses-and-hauntings",
+    "repatriation-debates",
+    "cannibalism-real-and-imagined",
+    "colonial-pacific"
+   ]
+  },
+  {
+   "id": "michael-rockefeller-1961",
+   "title": "Michael Rockefeller's disappearance in Asmat: drowned, or killed in revenge? (1961)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1961,
+   "end": null,
+   "evidenceTypes": [
+    "testimony (Dutch missionaries, patrol reports)",
+    "journalistic investigation",
+    "absence of physical remains"
+   ],
+   "mainstream": "Michael Rockefeller (born 1938), son of New York governor Nelson Rockefeller, was collecting Asmat wood carvings in southern Dutch New Guinea after working as sound recordist on the Harvard Peabody Museum expedition that made the film Dead Birds. On 17 November 1961 his catamaran canoe was swamped and overturned miles off the coast; two local guides swam for help. Early on 19 November Rockefeller told his companion, the Dutch anthropologist René Wassing, 'I think I can make it', tied two empty fuel cans to himself and swam for shore. Wassing was rescued the next day; Rockefeller was never seen again despite a large search by Dutch and Australian forces and Asmat villagers. He was declared legally dead in 1964, and no remains have been found.",
+   "alternatives": [
+    {
+     "label": "Drowned at sea",
+     "text": "The family's long-held view, and the official one at the time, was that he drowned, died of exhaustion or was taken by a shark or crocodile, given the distance (perhaps 20 km) and currents; his twin sister Mary wrote in 2012 that she believed he drowned."
+    },
+    {
+     "label": "Killed in revenge",
+     "text": "In 1961–62 two Dutch missionaries fluent in Asmat languages, and later a Dutch patrol officer, gathered testimony that men of the village of Otsjanep found him on shore and killed him, in revenge for five villagers shot by a Dutch colonial patrol in 1958, and that his remains were divided. Journalist Carl Hoffman argued this case in Savage Harvest (2014), drawing on Dutch and church records."
+    },
+    {
+     "label": "Myths of survival",
+     "text": "Rumours that he survived as a captive or a \"white chief\" in the jungle circulated for years; investigators such as Milt Machlin (1969) dismissed them."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Michael Rockefeller",
+     "url": "https://en.wikipedia.org/wiki/Michael_Rockefeller",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Asmat people",
+     "url": "https://en.wikipedia.org/wiki/Asmat_people",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Dead Birds",
+     "url": "https://en.wikipedia.org/wiki/Dead_Birds",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Orang_Asmat.jpg/500px-Orang_Asmat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Orang_Asmat.jpg",
+     "author": "Edi Wibowo",
+     "license": "CC BY-SA 3.0",
+     "title": "Orang_Asmat.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "anomalies"
+   ],
+   "threads": [
+    "disappearances",
+    "secrets-kept-for-decades",
+    "cannibalism-real-and-imagined",
+    "colonial-pacific"
+   ]
+  },
+  {
+   "id": "funafuti-darwins-drill",
+   "title": "\"Darwin's drill\" on Funafuti: boring into an atoll to test how coral islands form (1896–1898)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1896,
+   "end": 1898,
+   "evidenceTypes": [
+    "experimental (core drilling)",
+    "geological"
+   ],
+   "mainstream": "In The Structure and Distribution of Coral Reefs (1842), Charles Darwin proposed that atolls form when a volcanic island slowly sinks: its fringing reef becomes a barrier reef and finally a ring of coral around a lagoon, with the old volcano buried far below. If he was right, drilling into an atoll should find a deep pile of shallow-water coral. The Royal Society of London sent expeditions to Funafuti (now in Tuvalu) in 1896, 1897 and 1898 to test this, led first by William Sollas and then by Edgeworth David of the University of Sydney. The final bore reached about 340 m (1,114 ft) – still in coral rock, consistent with subsidence but without reaching the volcanic base. Proof came in 1952, when US drilling on Enewetak atoll went through more than 1,400 m of coral before hitting volcanic rock. In 2022 the International Union of Geological Sciences listed Funafuti among its first 100 geological heritage sites.",
+   "alternatives": [
+    {
+     "label": "A rival theory",
+     "text": "In the late 19th century many scientists, including John Murray of the Challenger expedition, argued that atolls grew on shallow submarine platforms without subsidence; the Funafuti results were read by both sides, and the debate was only settled by the 1950s."
+    },
+    {
+     "label": "Islands on borrowed time",
+     "text": "Today Funafuti is a focus of a different debate: whether low coral atolls can keep pace with sea-level rise, which makes the record of how they formed newly relevant."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Funafuti",
+     "url": "https://en.wikipedia.org/wiki/Funafuti",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: The Structure and Distribution of Coral Reefs",
+     "url": "https://en.wikipedia.org/wiki/The_Structure_and_Distribution_of_Coral_Reefs",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Edgeworth David",
+     "url": "https://en.wikipedia.org/wiki/Edgeworth_David",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "General account of the Atoll of Funafuti. I. General account",
+     "authors": "Hedley, C.",
+     "year": 1896,
+     "doi": "10.3853/j.0067-1967.3.1896.487",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Funafuti_airport_-_Fiji_Airways.jpg/500px-Funafuti_airport_-_Fiji_Airways.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Funafuti_airport_-_Fiji_Airways.jpg",
+     "author": "Michael Coghlan",
+     "license": "CC BY-SA 2.0",
+     "title": "Funafuti_airport_-_Fiji_Airways.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "tested-by-experiment",
+    "deep-time-earth",
+    "colonial-pacific"
+   ]
+  },
+  {
+   "id": "nauru-phosphate",
+   "title": "Nauru and Banaba: the doorstop that was worth an island (1900 – c. 2000)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1900,
+   "end": 2000,
+   "evidenceTypes": [
+    "documentary (company and government records)",
+    "environmental",
+    "legal (ICJ case)"
+   ],
+   "mainstream": "In 1896 a cargo officer, Henry Denson, picked up a strange rock on Nauru, thinking it petrified wood; it ended up as a doorstop in the Pacific Islands Company's Sydney office. In 1899–1900 the company's Albert Ellis tested it and found it was phosphate of the richest quality, formed over ages on the raised coral islands. Mining began on Banaba (Ocean Island) in 1900 and on Nauru in 1906–07 and, after 1919, was run by the British Phosphate Commissioners for Britain, Australia and New Zealand, shipping fertiliser to farms in Australia and New Zealand. By the end, about 80% of the islands' surfaces had been strip-mined into fields of coral pinnacles. Banaba's people were largely moved to Rabi Island in Fiji after the Second World War, and mining there ended in 1979. Nauru became independent in 1968, bought the industry in 1970 and briefly had one of the world's highest per-capita incomes before the deposits ran out around 2000.",
+   "alternatives": [
+    {
+     "label": "Compensation and blame",
+     "text": "In 1989 Nauru sued Australia at the International Court of Justice over the environmental damage done during the trusteeship; in 1993 Australia settled out of court. Banabans continue to seek redress."
+    },
+    {
+     "label": "A parable of resource curse",
+     "text": "Economists and environmentalists often cite Nauru as an example of how quickly a resource boom can turn into collapse, with lost trust funds, an uninhabitable interior and dependence on outside income."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Phosphate mining in Banaba and Nauru",
+     "url": "https://en.wikipedia.org/wiki/Phosphate_mining_in_Banaba_and_Nauru",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: History of Nauru",
+     "url": "https://en.wikipedia.org/wiki/History_of_Nauru",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Banaba",
+     "url": "https://en.wikipedia.org/wiki/Banaba",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/The_site_of_secondary_mining_of_Phosphate_rock_in_Nauru%2C_2007._Photo-_Lorrie_Graham_%2810729889683%29.jpg/500px-The_site_of_secondary_mining_of_Phosphate_rock_in_Nauru%2C_2007._Photo-_Lorrie_Graham_%2810729889683%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_site_of_secondary_mining_of_Phosphate_rock_in_Nauru,_2007._Photo-_Lorrie_Graham_(10729889683).jpg",
+     "author": "Lorrie Graham/AusAID",
+     "license": "CC BY 2.0",
+     "title": "The_site_of_secondary_mining_of_Phosphate_rock_in_Nauru,_2007._Photo-_Lorrie_Graham_(10729889683).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "catastrophes"
+   ],
+   "threads": [
+    "vanished-landscapes",
+    "science-gone-wrong",
+    "colonial-pacific"
+   ]
+  },
+  {
+   "id": "mabo-1992",
+   "title": "Mer Island and the Mabo case: the end of terra nullius (1982–1992)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1992,
+   "end": null,
+   "dateNote": "Case filed 1982; decided 3 June 1992",
+   "evidenceTypes": [
+    "legal (High Court judgment)",
+    "oral tradition (Meriam land law)",
+    "ethnographic"
+   ],
+   "mainstream": "On Mer (Murray Island) in the Torres Strait, Meriam people have long held land under Malo's Law, a religiously sanctioned system of customary ownership. In 1982 Eddie Koiki Mabo (1936–1992), with other Meriam plaintiffs, asked the High Court of Australia to declare that they held their land by native title. Queensland passed a 1985 act to extinguish any such title, but it was successfully challenged. On 3 June 1992 – five months after Mabo died of cancer – the court ruled in Mabo v Queensland (No 2) that the common law recognised native title and rejected the doctrine that Australia had been terra nullius (land belonging to no one) at British settlement. The Native Title Act 1993 followed.",
+   "alternatives": [
+    {
+     "label": "A fundamental truth",
+     "text": "Prime Minister Paul Keating said the decision \"establishes a fundamental truth, and lays the basis for justice\"; historians see it as a turning point in how Australia understands its own past."
+    },
+    {
+     "label": "Fears and limits",
+     "text": "The government of Western Australia and mining and pastoral groups criticised the ruling and warned of threats to land titles; Indigenous critics later argued that native title, which requires proof of continuing connection and can be extinguished, delivers less than the ruling seemed to promise."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Mabo v Queensland (No 2)",
+     "url": "https://en.wikipedia.org/wiki/Mabo_v_Queensland_(No_2)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Eddie Mabo",
+     "url": "https://en.wikipedia.org/wiki/Eddie_Mabo",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Mer Island, Queensland",
+     "url": "https://en.wikipedia.org/wiki/Mer_Island%2C_Queensland",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Murray_Islands_%28Landsat%29.png/500px-Murray_Islands_%28Landsat%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Murray_Islands_(Landsat).png",
+     "author": "NASA",
+     "license": "Public domain",
+     "title": "Murray_Islands_(Landsat).png"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "deep-oral-memory",
+    "erased-from-history",
+    "resistance-to-empire",
+    "repatriation-debates",
+    "colonial-pacific"
+   ]
+  },
+  {
+   "id": "tintagel-artognou",
+   "title": "Tintagel and the \"Arthur stone\": a real 6th-century royal site and a king conceived by magic (1998 find)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 500,
+   "end": null,
+   "dateNote": "Settlement 5th–6th c.; stone found 1998; Geoffrey's legend c. 1136",
+   "statusNote": "Early medieval elite site confirmed; Arthurian connection is legend",
+   "evidenceTypes": [
+    "archaeological (excavations, imported Mediterranean pottery, inscribed slate)",
+    "textual (Geoffrey of Monmouth, c. 1136)"
+   ],
+   "mainstream": "Tintagel, on a near-island headland in north Cornwall, was a high-status settlement in the 5th–6th centuries CE, probably a seat of the rulers of Dumnonia, trading with the Mediterranean: excavations since the 1930s have found more imported Byzantine and North African amphorae and fine wares than at any other site of the period in Britain, and digs in 2016–17 revealed the outline of a palace-like complex. In 1998 a broken slate re-used in a drain, from a securely dated 6th-century context, was found bearing Latin words including the name ARTOGNOU; it shows that Latin literacy survived there. Geoffrey of Monmouth, writing around 1136, made Tintagel the place where Arthur was conceived, when Merlin disguised Uther Pendragon as Gorlois, Duke of Cornwall, to enter the castle and sleep with Gorlois's wife Igerna. Richard, Earl of Cornwall, built the present castle ruins around 1233, apparently to associate himself with the legend.",
+   "alternatives": [
+    {
+     "label": "Proof of Arthur?",
+     "text": "When found, the \"Arthur stone\" made headlines as possible evidence of a historical Arthur. Scholars such as John Koch note that Artognou is a different name, not Arthur, and the excavators did not claim a link."
+    },
+    {
+     "label": "Legend shaped the site",
+     "text": "Historians point out that Geoffrey never says Arthur was born at Tintagel or lived there; the castle, \"Merlin's Cave\" (named after Tennyson) and modern sculptures grew from the legend rather than evidence for it."
+    },
+    {
+     "label": "A real Dark Age kingdom",
+     "text": "For archaeologists the remarkable story is the genuine one: a sub-Roman British elite with long-distance trade links to the Byzantine world."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Tintagel Castle",
+     "url": "https://en.wikipedia.org/wiki/Tintagel_Castle",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Artognou stone",
+     "url": "https://en.wikipedia.org/wiki/Artognou_stone",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Historia Regum Britanniae",
+     "url": "https://en.wikipedia.org/wiki/Historia_Regum_Britanniae",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_Artognou_stone.jpg/500px-The_Artognou_stone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Artognou_stone.jpg",
+     "author": "Eucsgmrc",
+     "license": "CC BY-SA 4.0",
+     "title": "The_Artognou_stone.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "trade-networks",
+    "celtic-worlds",
+    "royal-propaganda",
+    "myths-about-history",
+    "medieval-legends-and-chronicles",
+    "arthurian-britain"
+   ]
+  },
+  {
+   "id": "merlin",
+   "title": "Merlin: from a mad prophet of the northern woods to Arthur's wizard (Myrddin, 6th c. legend; Geoffrey of Monmouth, 1130s)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1136,
+   "end": null,
+   "evidenceTypes": [
+    "textual (Welsh poetry, Historia Brittonum, Geoffrey of Monmouth, French romances)"
+   ],
+   "mainstream": "Merlin as known today was largely created by Geoffrey of Monmouth in the 1130s–1150s. He seems to have combined two figures from older British tradition: Myrddin Wyllt, a bard in Welsh poems who went mad after a 6th-century battle and lived as a wild man in the Caledonian forest, prophesying; and Ambrosius (Emrys), the fatherless boy prophet of the 9th-century Historia Brittonum, who revealed two dragons, one red and one white, fighting beneath King Vortigern's collapsing tower. Geoffrey's Merlinus Ambrosius is born of a mortal woman and an incubus, issues prophecies (the Prophetiae Merlini), moves the stones of Stonehenge from Ireland by his art, and arranges Arthur's conception at Tintagel. In the Vita Merlini (c. 1150) Geoffrey returned to the wild prophet of the woods. French writers such as Robert de Boron then made him Arthur's mentor and linked him to the Grail; in later romances he is imprisoned or killed by the Lady of the Lake.",
+   "alternatives": [
+    {
+     "label": "A historical druid?",
+     "text": "Some writers, such as Nikolai Tolstoy, have argued that Merlin goes back to a real 6th-century bard or druid in southern Scotland; most scholars think the evidence is too thin to identify a historical person."
+    },
+    {
+     "label": "A political prophet",
+     "text": "Merlin's prophecies were widely read in medieval Europe and used as propaganda by English, Welsh and continental rulers, who claimed they foretold their victories."
+    },
+    {
+     "label": "Wild-man parallels",
+     "text": "The mad prophet of the woods has close parallels in the Irish Suibhne (Sweeney) and the Scottish Lailoken, suggesting a shared Celtic legend of a man driven mad by battle."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Merlin",
+     "url": "https://en.wikipedia.org/wiki/Merlin",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Geoffrey of Monmouth",
+     "url": "https://en.wikipedia.org/wiki/Geoffrey_of_Monmouth",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Myrddin Wyllt",
+     "url": "https://en.wikipedia.org/wiki/Myrddin_Wyllt",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Historia Brittonum",
+     "url": "https://en.wikipedia.org/wiki/Historia_Brittonum",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Arthur-Pyle_The_Enchanter_Merlin.JPG/500px-Arthur-Pyle_The_Enchanter_Merlin.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Arthur-Pyle_The_Enchanter_Merlin.JPG",
+     "author": "Howard Pyle",
+     "license": "Public domain",
+     "title": "Arthur-Pyle_The_Enchanter_Merlin.JPG"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "altered-states",
+    "stone-circles",
+    "celtic-worlds",
+    "royal-propaganda",
+    "prophecies",
+    "dragon-slayers",
+    "wild-people-of-the-woods",
+    "medieval-legends-and-chronicles",
+    "arthurian-britain"
+   ]
+  },
+  {
+   "id": "khirokitia",
+   "title": "Khirokitia: a walled Neolithic village of round houses on Cyprus, suddenly abandoned (c. 7000–6000 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -7000,
+   "end": -6000,
+   "dateNote": "c. 7000–6000 BCE (occupation of the area into the 4th millennium BCE)",
+   "evidenceTypes": [
+    "archaeological (excavations, burials)",
+    "radiocarbon"
+   ],
+   "mainstream": "Khirokitia (Choirokoitia), on a hillside above the Maroni river in southern Cyprus, is one of the best-preserved prehistoric villages in the eastern Mediterranean. Founded around 7000 BCE by aceramic (pre-pottery) Neolithic farmers, it consisted of round stone-and-mudbrick houses (tholoi) grouped around courtyards and enclosed by a stone wall up to 2.5 m thick. Its 300–600 inhabitants grew wheat, barley and lentils, herded sheep, goats and pigs, and hunted deer – animals that had to be brought to the island by boat. The dead were buried in crouched positions under the floors of the houses, sometimes with offerings. Average life expectancy was short (about 35 for men, 33 for women). Discovered in 1934 by Porphyrios Dikaios, it was dated by radiocarbon to around 7000 BCE rather than the 4000 BCE he first assumed. It became a UNESCO World Heritage Site in 1998.",
+   "alternatives": [
+    {
+     "label": "A sudden abandonment",
+     "text": "The village was abandoned around 6000 BCE for unknown reasons, and for decades archaeologists thought Cyprus was then empty for some 1,500 years until the Sotira culture."
+    },
+    {
+     "label": "A gap that closed",
+     "text": "Newer finds, including sites near Amathus, suggest the island was probably occupied continuously from at least the 9th millennium BCE, so the \"empty island\" picture has changed; the reasons for Khirokitia's end remain debated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Khirokitia",
+     "url": "https://en.wikipedia.org/wiki/Khirokitia",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Choirokoitia",
+     "url": "https://whc.unesco.org/en/list/848/",
+     "type": "heritage listing"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Khirokitia1.jpg/500px-Khirokitia1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Khirokitia1.jpg",
+     "author": "Ophelia2",
+     "license": "CC BY-SA 3.0",
+     "title": "Khirokitia1.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "civilisation-collapses",
+    "origins-of-farming",
+    "mediterranean-islands",
+    "death-rites"
    ]
   }
  ]
