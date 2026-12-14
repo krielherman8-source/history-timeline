@@ -33889,7 +33889,8 @@
    "threads": [
     "sacred-relics",
     "mysterious-lights",
-    "holy-wars"
+    "holy-wars",
+    "iberia-and-the-maghreb"
    ]
   },
   {
@@ -33946,7 +33947,8 @@
    ],
    "threads": [
     "ancient-flight",
-    "islamic-golden-age"
+    "islamic-golden-age",
+    "iberia-and-the-maghreb"
    ]
   },
   {
@@ -34089,7 +34091,8 @@
    "threads": [
     "warrior-women",
     "visionary-women",
-    "holy-wars"
+    "holy-wars",
+    "iberia-and-the-maghreb"
    ]
   },
   {
@@ -78373,7 +78376,8 @@
     "knowledge-and-power",
     "holy-wars",
     "myths-about-history",
-    "islamic-golden-age"
+    "islamic-golden-age",
+    "iberia-and-the-maghreb"
    ]
   },
   {
@@ -100212,7 +100216,8 @@
     "holy-wars",
     "founding-ancestors",
     "myths-about-history",
-    "medieval-legends-and-chronicles"
+    "medieval-legends-and-chronicles",
+    "iberia-and-the-maghreb"
    ]
   },
   {
@@ -109724,6 +109729,697 @@
     "himalayan-kingdoms",
     "travellers-tales",
     "chinese-worlds"
+   ]
+  },
+  {
+   "id": "madinat-al-zahra",
+   "title": "Madinat al-Zahra: the caliph's \"radiant city\" and the legend of his favourite wife (936–1010)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 936,
+   "end": 1013,
+   "statusNote": "City and its destruction confirmed; the wife-and-statue naming story is legend",
+   "evidenceTypes": [
+    "archaeological (excavated palace-city)",
+    "textual (Arabic chronicles)",
+    "legend"
+   ],
+   "mainstream": "Madinat al-Zahra (Medina Azahara) was a fortified palace-city built just west of Córdoba by Abd al-Rahman III, who had declared himself caliph in 929. Construction began in 936–940 and continued under his son al-Hakam II (r. 961–976). It held reception halls, a mosque, government offices, residences, gardens, a mint, workshops and baths, supplied by aqueducts, and served as the seat of the Caliphate of Córdoba. Under the chamberlain al-Mansur (Almanzor) government moved to a new palace-city, Madinat al-Zahira (from 978–79), and between 1010 and 1013 Madinat al-Zahra was sacked during the civil war that broke up the caliphate, then abandoned and quarried for building stone. Excavation began in 1911; only about 10 of its 112 hectares have been dug. It became a UNESCO World Heritage Site in 2018.",
+   "alternatives": [
+    {
+     "label": "Named for a beloved wife",
+     "text": "A popular legend recorded by later writers such as al-Maqqari (17th century) says the city was named after the caliph's favourite, al-Zahra, and that her statue stood over the gate."
+    },
+    {
+     "label": "A political name",
+     "text": "Historians such as Felix Arnold and Jonathan Bloom argue the name, meaning \"the radiant\" or \"flowering\" city, followed the pattern of other caliphal capitals (Baghdad's Madinat al-Salam, Fatimid Cairo's al-Qahira) and may have been a pointed reply to the Fatimid rivals, who claimed descent from the Prophet's daughter Fatima \"al-Zahra\"; the art historian Marianne Barrucand thinks the statue unlikely."
+    },
+    {
+     "label": "A lost wonder",
+     "text": "The city's brief life (about 75 years) and violent end have made it a symbol, in Spanish and Arabic memory, of the splendour and fragility of al-Andalus."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Madinat al-Zahra",
+     "url": "https://en.wikipedia.org/wiki/Madinat_al-Zahra",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Abd al-Rahman III",
+     "url": "https://en.wikipedia.org/wiki/Abd_al-Rahman_III",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Umayyad state of Córdoba",
+     "url": "https://en.wikipedia.org/wiki/Umayyad_state_of_C%C3%B3rdoba",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Caliphate City of Medina Azahara",
+     "url": "https://whc.unesco.org/en/list/1560/",
+     "type": "heritage listing"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salon_Rico_1.jpg/500px-Salon_Rico_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Salon_Rico_1.jpg",
+     "author": "Justojosemm",
+     "license": "GFDL",
+     "title": "Salon_Rico_1.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "civilisation-collapses",
+    "rediscovered-civilisations",
+    "royal-propaganda",
+    "myths-about-history",
+    "islamic-golden-age",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "ziryab-blackbird",
+   "title": "Ziryab, the \"Blackbird\" of Córdoba: musician, trendsetter and the man credited with the three-course meal (822)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 822,
+   "end": null,
+   "dateNote": "Arrived in Córdoba 822; died c. 857",
+   "statusNote": "Court musician confirmed; many attributed innovations are later tradition",
+   "evidenceTypes": [
+    "textual (Ibn Hayyan, al-Maqqari)"
+   ],
+   "mainstream": "Abu al-Hasan Ali ibn Nafi, nicknamed Ziryab ('blackbird'), was a singer, oud player and teacher (c. 789–c. 857), probably born in Baghdad and trained under the court musician Ibrahim al-Mawsili. After leaving Baghdad some time after 813 and staying at the Aghlabid court in Kairouan, he was invited to al-Andalus and in 822 joined the court of Abd al-Rahman II in Córdoba on a large salary. The main source, the 11th-century historian Ibn Hayyan, describes his music school, his eight sons and two daughters (most of them musicians), and his methods of training singers. He is credited with adding a fifth pair of strings to the oud and with founding the Andalusi musical tradition from which, according to many musicologists, later North African styles descend.",
+   "alternatives": [
+    {
+     "label": "Founder of courtly manners",
+     "text": "Later writers, above all al-Maqqari in the 17th century, credit Ziryab with a long list of innovations: seasonal clothing, new short hairstyles, shaving, a deodorant and toothpaste, asparagus, and serving meals in courses (soup, main dish, dessert) on leather tablecloths. These claims are widely repeated today."
+    },
+    {
+     "label": "A symbol of a wider change",
+     "text": "Historians such as Henri Terrasse argued that \"a lone man could not achieve this transformation\": the spread of Baghdad fashions to Córdoba was a broad cultural shift, and the attributions to Ziryab may be legend gathering around a famous name, written down centuries later."
+    },
+    {
+     "label": "Contested origins",
+     "text": "His ethnic origin is unclear; sources variously describe him as Persian, Kurdish, Sindi, African or of mixed descent, and modern communities claim him accordingly."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ziryab",
+     "url": "https://en.wikipedia.org/wiki/Ziryab",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Abd al-Rahman II",
+     "url": "https://en.wikipedia.org/wiki/Abd_al-Rahman_II",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Andalusi classical music",
+     "url": "https://en.wikipedia.org/wiki/Andalusi_classical_music",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Monumento_a_Ziryab_002.JPG/500px-Monumento_a_Ziryab_002.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Monumento_a_Ziryab_002.JPG",
+     "author": "Américo Toledano",
+     "license": "CC BY-SA 3.0",
+     "title": "Monumento_a_Ziryab_002.JPG"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "myths-about-history",
+    "islamic-golden-age",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "roderic-la-cava-locked-house",
+   "title": "King Roderic, La Cava and the forbidden house of Toledo: legends of how Spain was \"lost\" (711)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 711,
+   "end": null,
+   "statusNote": "Roderic and the 711 conquest confirmed; La Cava and the locked house are legend",
+   "evidenceTypes": [
+    "textual (Chronicle of 754, Ibn Abd al-Hakam, ballads)",
+    "legend"
+   ],
+   "mainstream": "Roderic (Rodrigo) was the last Visigothic king of Hispania. He took the throne amid civil conflict around 710 and was defeated and killed (or disappeared) when an Umayyad army under Tariq ibn Ziyad crossed from North Africa in 711, landing at Gibraltar (Jebel Tariq). The near-contemporary Chronicle of 754 speaks of a violent seizure of power and 'internal fury' in the kingdom; many historians see the conquest as helped by a Visigothic civil war, with the sons and partisans of the previous king, Wittiza, sheltering with Count Julian at Ceuta. Two legends grew up to explain the catastrophe. In the first, recorded by the Egyptian historian Ibn Abd al-Hakam in the 9th century, Julian's daughter, sent to the court at Toledo, was seduced or raped by Roderic, and her father avenged her by helping the invaders; later Spanish ballads called her Florinda 'la Cava'. In the second, a sealed house or tower in Toledo, locked by each successive king, was forced open by Roderic, who found paintings of Arab horsemen and a warning that whoever opened it would see the land conquered by them; a version appears in the Thousand and One Nights.",
+   "alternatives": [
+    {
+     "label": "Moral explanation of defeat",
+     "text": "Medieval chroniclers, Christian and Muslim, used the stories to explain a sudden collapse as punishment for a king's lust or curiosity. Muslim versions made the daughter an innocent victim; Christian ones often blamed her as a seductress."
+    },
+    {
+     "label": "Politics, not passion",
+     "text": "Most modern historians regard Julian's motive as likely legend and point to factional war among the Visigothic nobility and the Umayyad expansion across North Africa as the real causes."
+    },
+    {
+     "label": "The Cave of Hercules",
+     "text": "In Toledo the forbidden-house story became attached to the \"Cave of Hercules\", a Roman-era water reservoir under the former church of San Ginés, said in local legend to hold Hercules' enchanted palace or treasure; the vault itself is a 1st-century hydraulic structure (myth-legend)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Roderic",
+     "url": "https://en.wikipedia.org/wiki/Roderic",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Julian, Count of Ceuta",
+     "url": "https://en.wikipedia.org/wiki/Julian%2C_Count_of_Ceuta",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Muslim conquest of the Iberian Peninsula",
+     "url": "https://en.wikipedia.org/wiki/Muslim_conquest_of_the_Iberian_Peninsula",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Cave of Hercules",
+     "url": "https://en.wikipedia.org/wiki/Cave_of_Hercules",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Amra5.jpg/500px-Amra5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Amra5.jpg",
+     "author": "Unknown Umayyad artist from 8th century.",
+     "license": "Public domain",
+     "title": "Amra5.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "divine-punishment",
+    "myths-about-history",
+    "prophecies",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "covadonga-722",
+   "title": "Covadonga: a skirmish in a cave valley that became the founding miracle of Christian Spain (722)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 722,
+   "end": null,
+   "dateNote": "Traditionally 722; some historians prefer 718",
+   "statusNote": "Asturian revolt confirmed; scale and miracles of the battle legendary",
+   "evidenceTypes": [
+    "textual (Asturian chronicles, late 9th c.)",
+    "oral tradition",
+    "religious tradition"
+   ],
+   "mainstream": "According to Asturian chronicles written in the late 9th century, the nobleman Pelagius (Pelayo, c. 685–737) was chosen as leader around 718 by refugees and mountain peoples in Asturias, stopped paying tribute and expelled the Umayyad governor Munuza. In 722 a force under the commander Alqama was sent against him; Pelagius's men, sheltering in a narrow valley below Mount Auseva at Covadonga, attacked from the slopes and from a cave, Alqama was killed and his troops retreated, many reportedly dying when a mountainside collapsed on them near Cosgaya. The Kingdom of Asturias that grew from this revolt is traditionally counted as the starting point of the 'Reconquista'. Pelagius's remains were later moved to the Holy Cave (Santa Cueva) at Covadonga, which houses a shrine to the Virgin of Covadonga.",
+   "alternatives": [
+    {
+     "label": "A miraculous victory",
+     "text": "The Christian chronicles present the battle as a miracle won with the help of the Virgin Mary, with enormous enemy losses; the cave shrine has been a pilgrimage site for centuries and the Virgin of Covadonga is patroness of Asturias."
+    },
+    {
+     "label": "A minor skirmish",
+     "text": "Arabic accounts treat the encounter as a small affair against a band of mountaineers, and historians note that the Christian numbers are impossible; the date (718 or 722) and details are uncertain."
+    },
+    {
+     "label": "A founding myth",
+     "text": "Historians of nationalism describe how Covadonga was turned, especially from the 19th century, into a symbol of Spanish national origins and of the idea of a continuous 700-year Reconquista, a framing many medievalists now question."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Battle of Covadonga",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Covadonga",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Pelagius of Asturias",
+     "url": "https://en.wikipedia.org/wiki/Pelagius_of_Asturias",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Kingdom of Asturias",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Asturias",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Reconquista",
+     "url": "https://en.wikipedia.org/wiki/Reconquista",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Covandoga01.jpg/500px-Covandoga01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Covandoga01.jpg",
+     "author": "Markus Braun",
+     "license": "Public domain",
+     "title": "Covandoga01.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion",
+    "myth-legend"
+   ],
+   "threads": [
+    "sacred-relics",
+    "holy-wars",
+    "founding-ancestors",
+    "royal-propaganda",
+    "myths-about-history",
+    "resistance-to-empire",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "martyrs-of-cordoba",
+   "title": "The Martyrs of Córdoba: forty-eight Christians who sought execution (850–859)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 850,
+   "end": 859,
+   "evidenceTypes": [
+    "textual (Eulogius, Paulus Alvarus)"
+   ],
+   "mainstream": "Between 850 and 859 forty-eight Christians were executed in Córdoba, capital of the Umayyad emirate of al-Andalus, for blasphemy or apostasy under Islamic law. Many deliberately appeared before the qadi and denounced the Prophet Muhammad, knowing the penalty was death; others were children of mixed marriages, legally Muslim, who declared themselves Christian. The first, the priest Perfectus, was beheaded in April 850. Almost all that is known comes from the priest Eulogius, who encouraged the martyrs and wrote their acts (the Memoriale sanctorum), and his friend Paulus Alvarus. Eulogius was himself executed in March 859 for sheltering Leocritia, a convert from Islam. The bishop of Córdoba, Reccafred, urged compromise with the authorities, and many local Christians opposed the movement.",
+   "alternatives": [
+    {
+     "label": "Protest against assimilation",
+     "text": "Historians such as Jessica Coope see the martyrdoms as a protest by a minority of Christians against the Arabisation and conversion of their community, in a society where Christians were still numerous but losing ground."
+    },
+    {
+     "label": "Penitential spirituality",
+     "text": "Kenneth Baxter Wolf emphasises the religious outlook of the martyrs themselves: martyrdom as the perfect act of self-denial that left no chance to sin again."
+    },
+    {
+     "label": "A one-sided record",
+     "text": "Because nearly all evidence comes from Eulogius and Alvarus, who were advocates, scholars caution that the number and motives of the martyrs, and the emir's response, are seen through their eyes; Arabic sources say little."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Martyrs of Córdoba",
+     "url": "https://en.wikipedia.org/wiki/Martyrs_of_C%C3%B3rdoba",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Eulogius of Córdoba",
+     "url": "https://en.wikipedia.org/wiki/Eulogius_of_C%C3%B3rdoba",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Paul Albar",
+     "url": "https://en.wikipedia.org/wiki/Paul_Albar",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/EulogioCordovamart.JPG/500px-EulogioCordovamart.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:EulogioCordovamart.JPG",
+     "author": "Anonymous, Andalusian",
+     "license": "Public domain",
+     "title": "EulogioCordovamart.JPG"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "suppressed-beliefs",
+    "holy-wars",
+    "resistance-to-empire",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "fatima-al-fihri-qarawiyyin",
+   "title": "Fatima al-Fihri and al-Qarawiyyin: the woman who founded the \"world's oldest university\"? (859)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 859,
+   "end": null,
+   "statusNote": "Mosque and its long teaching tradition confirmed; founder story and \"oldest university\" label disputed",
+   "evidenceTypes": [
+    "textual (Ibn Abi Zar', 14th c.)",
+    "architectural",
+    "foundation inscription (disputed reading)"
+   ],
+   "mainstream": "The al-Qarawiyyin mosque in Fez, Morocco, became one of the great centres of learning of the Islamic world, with a library enlarged by the Marinid sultan Abu Inan Faris in 1349; it was reorganised into the modern University of al-Qarawiyyin in 1963. According to Ibn Abi Zar', writing in the early 14th century, it was founded in 859 (245 AH) by Fatima al-Fihri, daughter of a wealthy merchant from Kairouan who had settled in Idrisid Fez, using her inheritance; she is said to have fasted until it was complete, while her sister Maryam founded the Mosque of the Andalusians across the river. UNESCO has described al-Qarawiyyin as the 'oldest university in the world', and it is widely promoted as the oldest continuously operating educational institution.",
+   "alternatives": [
+    {
+     "label": "A pioneering woman founder",
+     "text": "Fatima is celebrated in Morocco and worldwide as a model of women's patronage of learning in early Islam."
+    },
+    {
+     "label": "A convenient legend",
+     "text": "Historians such as Roger Le Tourneau note that she is first mentioned centuries after her death by a source considered unreliable, and that the symmetry of two sisters founding the two great mosques of Fez looks like legend; some doubt she existed. The mosque's early history is also debated."
+    },
+    {
+     "label": "Mosque school, not university",
+     "text": "Many scholars argue that al-Qarawiyyin functioned as a mosque and madrasa until the 20th century and that \"university\" is a European institutional form, so the \"oldest university\" title is anachronistic; others count it by continuity of teaching."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of al-Qarawiyyin",
+     "url": "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Fatima al-Fihriya",
+     "url": "https://en.wikipedia.org/wiki/Fatima_al-Fihriya",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Mosque of the Andalusians",
+     "url": "https://en.wikipedia.org/wiki/Mosque_of_the_Andalusians",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/University_of_Al_Qaraouiyine.jpg/500px-University_of_Al_Qaraouiyine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:University_of_Al_Qaraouiyine.jpg",
+     "author": "Abdel Hassouni",
+     "license": "CC BY-SA 4.0",
+     "title": "University of Al Qaraouiyine.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "visionary-women",
+    "lost-libraries",
+    "myths-about-history",
+    "islamic-golden-age",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "ibn-tumart-mahdi",
+   "title": "Ibn Tumart, the Berber Mahdi of the Atlas and the Almohad revolution (1121)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1121,
+   "end": 1130,
+   "evidenceTypes": [
+    "textual (al-Baydhaq, Almohad sources, Ibn Khaldun)",
+    "archaeological (Tinmel mosque)"
+   ],
+   "mainstream": "Ibn Tumart (c. 1080–1130) was a religious scholar from the Sous region of southern Morocco, of the Masmuda Berbers. After studying in the east he returned preaching a rigorist reform and the absolute unity of God (tawhid), clashing with the ruling Almoravids. Towards the end of Ramadan 1121, after a sermon in the Atlas mountains, he proclaimed himself the Mahdi, the divinely guided redeemer expected at the end of time, and claimed descent from the Prophet. He set up a base at Tinmel in the High Atlas (c. 1124) – a move his followers compared to Muhammad's hijra – organised his followers into a hierarchy headed by a Council of Ten, and launched a revolt. His lieutenant al-Bashir carried out a purge (tamyiz) of doubtful partisans in 1129–30. Ibn Tumart died in 1130; his successor Abd al-Mu'min built the Almohad empire, which conquered North Africa and al-Andalus. The 12th-century mosque at Tinmel survives.",
+   "alternatives": [
+    {
+     "label": "Messianic leader",
+     "text": "For the Almohads Ibn Tumart was the infallible Mahdi; hagiographers shaped his life to echo the Prophet's, and his cave at Igiliz and the road to Tinmel became pilgrimage sites."
+    },
+    {
+     "label": "Political reformer",
+     "text": "Historians emphasise how he fused Berber tribal loyalties with a reforming theology mixing Sunni and Shi'i ideas, creating one of the most successful millenarian state-building movements in Islamic history."
+    },
+    {
+     "label": "A disputed lineage",
+     "text": "His claimed descent from the Prophet (via Idris I) is widely doubted by modern scholars, as many Berber leaders of the time made similar claims."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ibn Tumart",
+     "url": "https://en.wikipedia.org/wiki/Ibn_Tumart",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Almohad Caliphate",
+     "url": "https://en.wikipedia.org/wiki/Almohad_Caliphate",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Tinmal Mosque",
+     "url": "https://en.wikipedia.org/wiki/Tinmal_Mosque",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Spanish_engraving_depicting_Ibn_Tumart.jpg/500px-Spanish_engraving_depicting_Ibn_Tumart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Spanish_engraving_depicting_Ibn_Tumart.jpg",
+     "author": "Joan Serra y Pausas",
+     "license": "Public domain",
+     "title": "Spanish_engraving_depicting_Ibn_Tumart.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "returning-saviours",
+    "millenarian-movements",
+    "holy-wars",
+    "prophets-and-awakenings",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "volubilis-idris",
+   "title": "Volubilis: a Roman frontier city that sheltered a fugitive descendant of the Prophet and the birth of Morocco (788)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 788,
+   "end": null,
+   "dateNote": "City from 3rd c. BCE; Idris I arrived 788–789",
+   "evidenceTypes": [
+    "archaeological (excavations, mosaics, inscriptions)",
+    "textual"
+   ],
+   "mainstream": "Volubilis, near Meknes, grew from the 3rd century BCE as a Berber (Amazigh) and Punic-influenced settlement, probably became a capital of the Kingdom of Mauretania, and flourished under Rome from the 1st century CE on olive oil, with a basilica, Capitoline temple, triumphal arch of Caracalla and grand mosaic houses. Rome lost control around 285, but the city stayed inhabited. In 788–789 Idris ibn Abd Allah, a great-grandson of the Prophet's grandson Hasan who had escaped after the failed Alid revolt at Fakhkh (786), arrived there and was accepted as leader by the local Awraba Berbers, founding the Idrisid dynasty; excavations by University College London and Morocco's INSAP from 2000 identified what is probably his headquarters outside the Roman walls. Idris died in 791, reportedly poisoned by an agent of the Abbasid caliph Harun al-Rashid. The seat of power moved to Fez, the ruins were wrecked by the 1755 earthquake and quarried for Meknes, and the site was listed by UNESCO in 1997.",
+   "alternatives": [
+    {
+     "label": "Sacred memory",
+     "text": "Idris I is buried at nearby Moulay Idriss Zerhoun, one of Morocco's holiest towns, and the dynasty he founded is remembered as the beginning of the Moroccan state."
+    },
+    {
+     "label": "Abbasid assassination?",
+     "text": "The poisoning story comes from later chronicles; it is plausible given Abbasid hostility to Alid rivals but cannot be independently confirmed."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Volubilis",
+     "url": "https://en.wikipedia.org/wiki/Volubilis",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Idris I of Morocco",
+     "url": "https://en.wikipedia.org/wiki/Idris_I_of_Morocco",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Moulay Idriss Zerhoun",
+     "url": "https://en.wikipedia.org/wiki/Moulay_Idriss_Zerhoun",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Archaeological Site of Volubilis",
+     "url": "https://whc.unesco.org/en/list/836/",
+     "type": "heritage listing"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Volubilis_basilica_exterior.jpg/500px-Volubilis_basilica_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Volubilis_basilica_exterior.jpg",
+     "author": "Prioryman",
+     "license": "CC BY-SA 3.0",
+     "title": "Volubilis basilica exterior.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "earthquake-lore",
+    "rediscovered-civilisations",
+    "founding-ancestors",
+    "classical-world",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "moors-last-sigh-1492",
+   "title": "The fall of Granada and \"the Moor's last sigh\" (1492)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1492,
+   "end": null,
+   "statusNote": "Fall of Granada confirmed; the \"last sigh\" words are legend",
+   "evidenceTypes": [
+    "textual (chronicles, treaty)",
+    "legend"
+   ],
+   "mainstream": "The Nasrid emirate of Granada, the last Muslim state in Iberia, fell after a ten-year war (1482–1492) waged by the Catholic Monarchs, Isabella of Castile and Ferdinand of Aragon, while Granada was torn by civil war between Boabdil (Muhammad XI or XII in different numberings), his father and his uncle al-Zagal. After an eight-month siege Boabdil surrendered the city on 2 January 1492 under generous terms guaranteeing Muslims their religion and property. The terms were soon broken: Jews were expelled or forced to convert in 1492, Granada's Muslims were forced to convert or leave by 1501–02, and the converted Moriscos were finally expelled from Spain in 1609–14. The Alhambra palace, built by the Nasrids from 1238, passed to the Christian monarchs.",
+   "alternatives": [
+    {
+     "label": "The Moor's sigh",
+     "text": "A legend says that as Boabdil went into exile he looked back at Granada from a mountain pass – still called the Puerto del Suspiro del Moro – and wept, and that his mother Aisha told him: \"Weep like a woman for what you could not defend like a man.\" The story survives only as later tradition and is usually treated as legend."
+    },
+    {
+     "label": "The Abencerrages",
+     "text": "Another Alhambra legend says Boabdil's father massacred the leaders of the Abencerrage family at a banquet in the hall now named after them; popularised by 16th-century Spanish romances and by Washington Irving's Tales of the Alhambra (1832), it mixes real factional killings with romance."
+    },
+    {
+     "label": "End of convivencia?",
+     "text": "Historians debate how far Granada's fall marked the end of a medieval coexistence of faiths; the broken treaty and the expulsions are seen by many as a turning point towards religious uniformity in Spain."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Granada War",
+     "url": "https://en.wikipedia.org/wiki/Granada_War",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Muhammad XI of Granada",
+     "url": "https://en.wikipedia.org/wiki/Muhammad_XI_of_Granada",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Puerto del Suspiro del Moro",
+     "url": "https://en.wikipedia.org/wiki/Puerto_del_Suspiro_del_Moro",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Alhambra",
+     "url": "https://en.wikipedia.org/wiki/Alhambra",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/El_suspiro_del_moro%2C_de_Benito_Soriano_%28Museo_del_Prado%29.jpg/500px-El_suspiro_del_moro%2C_de_Benito_Soriano_%28Museo_del_Prado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:El_suspiro_del_moro,_de_Benito_Soriano_(Museo_del_Prado).jpg",
+     "author": "Benito Soriano Murillo",
+     "license": "Public domain",
+     "title": "El suspiro del moro, de Benito Soriano (Museo del Prado).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "erased-from-history",
+    "holy-wars",
+    "myths-about-history",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "sacromonte-lead-books",
+   "title": "The Lead Books of Sacromonte: Arabic \"gospels\" found in the caves of Granada (1595)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 2,
+   "start": 1595,
+   "end": 1682,
+   "dateNote": "Found 1595–1606; condemned 1682",
+   "evidenceTypes": [
+    "textual (lead tablets)",
+    "archaeological (finds, later judged planted)"
+   ],
+   "mainstream": "Between 1595 and 1606, 22 'books' of circular lead leaves, written in a strange mix of Arabic and Latin in so-called 'Solomonic' characters, were found in caves on the Sacromonte hill outside Granada, along with burnt bones identified by lead plaques as those of St Caecilius, first bishop of Granada, and his companions, supposedly martyred under Nero. They followed the 1588 discovery of a parchment and relics in the minaret of Granada's former great mosque. The texts, translated by the Morisco scholars Miguel de Luna and Alonso del Castillo, presented teachings of the Virgin Mary to St James, declared Arabic an ancient Christian language of Spain and used formulas close to Islamic ones ('There is no god but God, and Jesus is the Spirit of God'). Archbishop Pedro de Castro championed them; Rome was sceptical, took the books in 1642, and in 1682 the Holy Office declared them heretical forgeries. They were returned to the Abbey of Sacromonte in 2000.",
+   "alternatives": [
+    {
+     "label": "A Morisco forgery for tolerance",
+     "text": "Most scholars think Luna and Castillo forged the texts to persuade Spaniards that Arabic-speaking Moriscos were heirs of the first Christians of Spain and to defend their language and customs from the Inquisition; if so it failed, as the Moriscos were expelled in 1609–14."
+    },
+    {
+     "label": "Genuine relics",
+     "text": "Some Spanish scholars defended the books into the 19th century, and the bones of the martyrs, never officially rejected, are still venerated in the abbey built over the caves; one book, the \"Libro Mudo\", has never been deciphered."
+    },
+    {
+     "label": "Surprising afterlife",
+     "text": "Exiled Moriscos carried copies to Tunisia, where they circulated until suppressed by Islamic authorities, showing how the same text could be read as Christian or near-Islamic."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lead Books of Sacromonte",
+     "url": "https://en.wikipedia.org/wiki/Lead_Books_of_Sacromonte",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Morisco",
+     "url": "https://en.wikipedia.org/wiki/Morisco",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Francisco_heylan-libros_pl%C3%BAmbeos-01.jpg/500px-Francisco_heylan-libros_pl%C3%BAmbeos-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Francisco_heylan-libros_pl%C3%BAmbeos-01.jpg",
+     "author": "Francisco Heylan",
+     "license": "Public domain",
+     "title": "Francisco_heylan-libros_plúmbeos-01.jpg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "sacred-relics",
+    "forged-documents",
+    "erased-from-history",
+    "suppressed-beliefs",
+    "decipherments",
+    "contested-texts",
+    "iberia-and-the-maghreb"
    ]
   }
  ]
