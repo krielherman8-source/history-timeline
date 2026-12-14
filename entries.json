@@ -33759,7 +33759,8 @@
     "trade-networks",
     "rediscovered-civilisations",
     "decipherments",
-    "bronze-age-world"
+    "bronze-age-world",
+    "iberia-and-the-maghreb"
    ]
   },
   {
@@ -33813,7 +33814,8 @@
     "hoaxes"
    ],
    "threads": [
-    "forged-documents"
+    "forged-documents",
+    "iberia-and-the-maghreb"
    ]
   },
   {
@@ -34030,7 +34032,8 @@
     "lost-continents",
     "mummies",
     "outsider-builder-claims",
-    "genetic-migrations"
+    "genetic-migrations",
+    "iberia-and-the-maghreb"
    ]
   },
   {
@@ -110420,6 +110423,634 @@
     "decipherments",
     "contested-texts",
     "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "spanish-inquisition-black-legend",
+   "title": "The Spanish Inquisition: real terror, exaggerated numbers and the \"Black Legend\" (1478–1834)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 1,
+   "start": 1478,
+   "end": 1834,
+   "evidenceTypes": [
+    "textual (tribunal archives, trial records)",
+    "historiographical"
+   ],
+   "mainstream": "The Tribunal of the Holy Office of the Inquisition was authorised by Pope Sixtus IV in 1478 at the request of Ferdinand and Isabella, and the first inquisitors were appointed in 1480. Unlike the medieval inquisition, it was controlled by the Spanish crown. Its first targets were conversos – Jews who had converted to Christianity, often under pressure – suspected of secretly practising Judaism; Tomás de Torquemada drew up its procedures in 1484. After the 1492 expulsion of Jews and the forced conversions of Muslims from 1502, it also pursued Moriscos, and later Protestants, 'witches', blasphemers and others. Modern estimates, based on the tribunals' own records, are that it tried about 150,000 people, of whom about 3,000–5,000 were executed, mostly burned at the stake, with the most intense killing in its first 50 years. Torture was used under set rules, and property was confiscated. It was finally abolished in 1834.",
+   "alternatives": [
+    {
+     "label": "The Black Legend",
+     "text": "From the 16th century, Protestant and other rivals of Spain spread an image of the Inquisition, and of Spain in general, as uniquely cruel and fanatical, with death tolls in the hundreds of thousands or millions. The term \"Black Legend\" was coined by Emilia Pardo Bazán in 1899 and developed by Julián Juderías (1914) to describe this propaganda."
+    },
+    {
+     "label": "Revisionist history",
+     "text": "Historians such as Henry Kamen and Edward Peters, working from the archives from the 1960s on, argued that the Inquisition was smaller, more bureaucratic and less lethal than its legend, and in some respects (for example on witchcraft) more cautious than secular courts elsewhere in Europe."
+    },
+    {
+     "label": "Against a \"white legend\"",
+     "text": "Other historians warn that correcting exaggerations should not become minimising: the Inquisition enforced purity-of-blood discrimination, destroyed communities, and worked alongside expulsions that drove out an estimated 40,000–100,000 Jews (1492) and about 300,000 Moriscos (1609–14)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Spanish Inquisition",
+     "url": "https://en.wikipedia.org/wiki/Spanish_Inquisition",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Black Legend",
+     "url": "https://en.wikipedia.org/wiki/Black_Legend",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Tomás de Torquemada",
+     "url": "https://en.wikipedia.org/wiki/Tom%C3%A1s_de_Torquemada",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Pedro_Berruguete_Saint_Dominic_Presiding_over_an_Auto-da-fe_1495.jpg/500px-Pedro_Berruguete_Saint_Dominic_Presiding_over_an_Auto-da-fe_1495.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pedro_Berruguete_Saint_Dominic_Presiding_over_an_Auto-da-fe_1495.jpg",
+     "author": "Pedro Berruguete",
+     "license": "Public domain",
+     "title": "Pedro Berruguete - Saint Dominic Presiding over an Auto-da-fe (1475).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "changed-understanding",
+    "knowledge-and-power",
+    "suppressed-beliefs",
+    "myths-about-history",
+    "witch-hunts",
+    "rumour-and-disinformation",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "sebastianism",
+   "title": "King Sebastian, \"the Hidden One\": the vanished king who would return from the fog (1578)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1578,
+   "end": null,
+   "statusNote": "Death at Alcácer Quibir 1578 near-certain; the return is legend",
+   "evidenceTypes": [
+    "textual (chronicles, prophecies of Bandarra, Vieira)",
+    "folklore"
+   ],
+   "mainstream": "King Sebastian of Portugal (1554–1578), raised by Jesuits and devoted to crusading, invaded Morocco and was routed by the Saadian army at Alcácer Quibir (Ksar el-Kebir) on 4 August 1578, where he almost certainly died. He left no heir; after the brief reign of his elderly great-uncle Henry, Philip II of Spain took the Portuguese crown in 1580. A body said to be Sebastian's was ransomed and buried, but it was too decayed to identify and many Portuguese refused to accept it. Impostors claiming to be the king appeared in 1584, 1585, 1595 and 1598 – including Gabriel de Espinosa, a baker coached by a friar at Madrigal, who was hanged – and a belief grew that Sebastian was hidden and would return to save Portugal.",
+   "alternatives": [
+    {
+     "label": "Messianic king",
+     "text": "Sebastianism fused the king with the prophetic verses of the shoemaker Bandarra and, later, the Jesuit António Vieira's vision of a Portuguese \"Fifth Empire\"; the \"Hidden One\" (o Encoberto) was said to wait on a shrouded island (the Ilha Encoberta, sometimes identified with Antilia), and popular tradition has him returning on a foggy morning. When Portugal regained independence in 1640, John IV reportedly had to promise to yield the throne if Sebastian came back."
+    },
+    {
+     "label": "A sleeping-king motif",
+     "text": "Folklorists class Sebastian with King Arthur, Frederick Barbarossa and other \"king asleep in the mountain\" figures who will awaken in a national crisis."
+    },
+    {
+     "label": "Long afterlife",
+     "text": "The belief survived Inquisition bans; a Sebastianist was said to have predicted the 1755 Lisbon earthquake, and in Brazil the 1890s community of Canudos sang of Dom Sebastião returning. The poet Fernando Pessoa reworked the myth in Mensagem (1934)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sebastianism",
+     "url": "https://en.wikipedia.org/wiki/Sebastianism",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Sebastian, King of Portugal",
+     "url": "https://en.wikipedia.org/wiki/Sebastian%2C_King_of_Portugal",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Battle of Alcácer Quibir",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Alc%C3%A1cer_Quibir",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Don_Sebastian_de_Portugal.JPG/500px-Don_Sebastian_de_Portugal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Don_Sebastian_de_Portugal.JPG",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "Don_Sebastian_de_Portugal.JPG"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "returning-saviours",
+    "millenarian-movements",
+    "impostors-and-lost-heirs",
+    "phantom-islands",
+    "suppressed-beliefs",
+    "sleeping-heroes",
+    "prophecies",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "antillia-seven-cities",
+   "title": "Antillia, the Isle of Seven Cities: a phantom island founded by fleeing bishops (legend c. 714; maps 1424–1492)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1424,
+   "end": null,
+   "dateNote": "Legend set c. 714; island on charts from 1424 to c. 1500",
+   "evidenceTypes": [
+    "cartographic (portolan charts, Behaim globe)",
+    "legend"
+   ],
+   "mainstream": "Antillia was a phantom island shown in the 15th century far to the west of Portugal in the Atlantic. Its legend, written on Martin Behaim's 1492 Nuremberg globe and retold by Ferdinand Columbus (1539), says that around 714, during the Muslim conquest of Hispania, seven Visigothic bishops led by the Bishop of Porto sailed west with their people, landed on an island and founded seven cities; later versions say they burned their ships so no one could return, and that Portuguese sailors in the time of Henry the Navigator had glimpsed it. The island first appears unambiguously, as a large rectangle with seven bays, on the 1424 portolan chart of the Venetian Zuane Pizzigano, and then on most 15th-century charts. After 1492, as the Atlantic was mapped, it faded from maps, but its name survives in the Antilles of the Caribbean.",
+   "alternatives": [
+    {
+     "label": "A memory of America?",
+     "text": "The regular appearance of a large Atlantic island on charts before Columbus has led to speculation that sailors had sighted the Americas (or Caribbean islands) before 1492; most historians consider this unproven (speculative)."
+    },
+    {
+     "label": "Myth meets geography",
+     "text": "Historians see Antillia as one of many legendary Atlantic islands – with St Brendan's Island, Hy-Brasil and others – built from classical \"Fortunate Isles\" tales, Christian refuge legends and real discoveries of the Canaries, Madeira and Azores."
+    },
+    {
+     "label": "Seven cities in the New World",
+     "text": "The quest for the Seven Cities later moved to North America as the Spanish search for the \"Seven Cities of Cíbola\" (1539–42)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Antillia",
+     "url": "https://en.wikipedia.org/wiki/Antillia",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Phantom island",
+     "url": "https://en.wikipedia.org/wiki/Phantom_island",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Martin Behaim",
+     "url": "https://en.wikipedia.org/wiki/Martin_Behaim",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Albino_de_Canepa_1489_Antillia_Roillo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Albino_de_Canepa_1489_Antillia_Roillo.jpg",
+     "author": "Albino de Canepa",
+     "license": "Public domain",
+     "title": "Albino_de_Canepa_1489_Antillia_Roillo.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history",
+    "anomalies"
+   ],
+   "threads": [
+    "phantom-islands",
+    "map-mysteries",
+    "earthly-paradises",
+    "cities-of-gold",
+    "who-got-there-first",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "zohar-authorship",
+   "title": "The Zohar: a 2nd-century sage's secret teachings, or a 13th-century Castilian masterpiece? (c. 1280–1286)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1280,
+   "end": null,
+   "statusNote": "Medieval Castilian origin is the scholarly consensus; traditional attribution to Shimon bar Yochai held by many believers",
+   "evidenceTypes": [
+    "textual (manuscripts, linguistic analysis)",
+    "testimony (Isaac of Acre)"
+   ],
+   "mainstream": "The Zohar ('Radiance') is the foundational work of Kabbalah, a vast commentary on the Torah in Aramaic covering the nature of God, the sefirot, creation, the soul and redemption, framed as the teachings of the 2nd-century rabbi Shimon bar Yochai and his circle. It was first circulated in Castile in the 1280s–1290s by the Kabbalist Moses de León (c. 1240–1305), who said he was copying an ancient manuscript. Later additions (the Tikkunei Zohar and Ra'aya Meheimna) were written by a 14th-century imitator. The Zohar became one of Judaism's most revered texts and is still studied and used in prayer.",
+   "alternatives": [
+    {
+     "label": "Ancient revelation",
+     "text": "Traditional Jewish belief holds that the Zohar preserves the teachings of Shimon bar Yochai, transmitted secretly and written down or rediscovered in Spain; prominent rabbis into the 20th and 21st centuries have defended its antiquity."
+    },
+    {
+     "label": "Written by Moses de León",
+     "text": "From Adolf Jellinek (1851) to Gershom Scholem (1938), scholars concluded that de León was the main author, writing in an artificial Aramaic with medieval Spanish loanwords and anachronisms (such as references to the Crusades). A chronicle by Isaac of Acre, quoted by Abraham Zacuto in 1504, reports that after de León's death his widow said he had written it himself."
+    },
+    {
+     "label": "A circle, not one man",
+     "text": "More recent scholars, such as Yehuda Liebes and Ronit Meroz, see the Zohar as the product of a group of Castilian Kabbalists over decades, possibly incorporating some older material."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Zohar",
+     "url": "https://en.wikipedia.org/wiki/Zohar",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Moses de León",
+     "url": "https://en.wikipedia.org/wiki/Moses_de_Le%C3%B3n",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Gershom Scholem",
+     "url": "https://en.wikipedia.org/wiki/Gershom_Scholem",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Zohar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Zohar.png",
+     "author": "Possibly Simeon bar Yochai",
+     "license": "Public domain",
+     "title": "Zohar.png"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "hidden-scriptures",
+    "literary-forgeries",
+    "contested-texts",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "numantia-133-bce",
+   "title": "Numantia: the Celtiberian town that chose fire over surrender (133 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -153,
+   "end": -133,
+   "dateNote": "Wars from 153 BCE; siege 134–133 BCE",
+   "evidenceTypes": [
+    "archaeological (hillfort, Scipio's siege camps)",
+    "textual (Appian, Polybius tradition)"
+   ],
+   "mainstream": "Numantia was an Iron Age hillfort of the Celtiberian Arevaci on the Cerro de la Muela at Garray (Soria), controlling a crossing of the Duero. From 153 BCE it resisted Rome in the Celtiberian Wars, defeating several Roman armies; in 137 BCE a Roman army of about 20,000 surrendered to the Numantines, and the young Tiberius Gracchus negotiated its release. In 134 BCE Scipio Aemilianus, destroyer of Carthage, besieged the town with about 30,000 men behind a 9 km ring of walls, towers and camps. After months of famine, many inhabitants killed themselves rather than become slaves, and the survivors surrendered and burned the town in 133 BCE. Its location was forgotten until Eduardo Saavedra identified it in 1860; Adolf Schulten excavated the Roman siege camps from 1905.",
+   "alternatives": [
+    {
+     "label": "A symbol of freedom",
+     "text": "Roman historians admired the Numantines' courage, and from Cervantes' play El cerco de Numancia (c. 1585) to Spanish nationalism, \"Numantine resistance\" became a byword for fighting to the last."
+    },
+    {
+     "label": "How total was the suicide?",
+     "text": "Ancient accounts differ on whether the whole population died or many surrendered; archaeologists find evidence of the destruction and of later Roman reoccupation, and caution against taking the heroic version literally."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Numantia",
+     "url": "https://en.wikipedia.org/wiki/Numantia",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Numantine War",
+     "url": "https://en.wikipedia.org/wiki/Numantine_War",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Scipio Aemilianus",
+     "url": "https://en.wikipedia.org/wiki/Scipio_Aemilianus",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Numancia_%282%29.jpg/500px-Numancia_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Numancia_(2).jpg",
+     "author": "dr_zoidberg",
+     "license": "CC BY-SA 2.0",
+     "title": "Numancia_(2).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "celtic-worlds",
+    "myths-about-history",
+    "classical-world",
+    "resistance-to-empire",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "viriathus",
+   "title": "Viriathus, the shepherd who defied Rome – and \"Rome does not pay traitors\" (147–139 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -147,
+   "end": -139,
+   "evidenceTypes": [
+    "textual (Appian, Diodorus, Livy epitomes, Eutropius)"
+   ],
+   "mainstream": "Viriathus led the Lusitanians (in what is now Portugal and western Spain) against Roman expansion from 147 BCE, after surviving a Roman massacre of surrendered Lusitanians in 150 BCE. Using mobile mountain warfare and alliances with Celtiberian and other tribes, he defeated a series of Roman commanders. In 139 BCE the consul Quintus Servilius Caepio bribed three of his envoys, Audax, Ditalcus and Minurus, who killed him in his sleep. The historian Mommsen wrote that it was 'as if one of the Homeric heroes had reappeared'.",
+   "alternatives": [
+    {
+     "label": "The famous rebuff",
+     "text": "Later writers say that when the assassins asked for payment Caepio replied that Rome did not approve of generals killed by their own men – remembered in Portugal and Spain as \"Rome does not pay traitors\". The wording is a later paraphrase of Eutropius' account."
+    },
+    {
+     "label": "Shepherd hero",
+     "text": "Livy's tradition that he was a shepherd turned hunter and warrior made him a popular hero; Portuguese nationalism adopted him as a founding figure, though his exact homeland is unknown."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Viriathus",
+     "url": "https://en.wikipedia.org/wiki/Viriathus",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Lusitanian Wars",
+     "url": "https://en.wikipedia.org/wiki/Lusitanian_Wars",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Lusitanians",
+     "url": "https://en.wikipedia.org/wiki/Lusitanians",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Nt-Viriato_Viseu.jpg/500px-Nt-Viriato_Viseu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Nt-Viriato_Viseu.jpg",
+     "author": "Nuno Tavares",
+     "license": "CC BY-SA 2.5",
+     "title": "Nt-Viriato_Viseu.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "celtic-worlds",
+    "myths-about-history",
+    "classical-world",
+    "resistance-to-empire",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "gadir-temple-of-melqart",
+   "title": "The temple of Melqart-Hercules at Gadir: the \"true Pillars of Hercules\" at the edge of the known world (c. 8th c. BCE – Roman era)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -800,
+   "end": null,
+   "dateNote": "Foundation traditionally c. 1100 BCE; archaeology from 9th–8th c. BCE",
+   "evidenceTypes": [
+    "textual (Strabo, Livy, Silius Italicus, Suetonius)",
+    "archaeological (bronze statuettes, site still debated)"
+   ],
+   "mainstream": "Gadir (Roman Gades, modern Cádiz) was founded by Phoenicians from Tyre to trade in silver, tin and gold; tradition dated its foundation to about 1100 BCE, but the earliest archaeological layers are from the 9th–8th centuries BCE. On the island south of the city stood a famous temple of the Tyrian god Melqart, identified by Greeks and Romans with Heracles/Hercules. Ancient writers describe it as having no image of the god, a perpetual flame tended by priests, two bronze pillars eight cubits high and two freshwater wells that rose and fell against the tides. Livy says Hannibal sacrificed there before marching on Italy (218 BCE); Roman writers say Julius Caesar, as a young official, wept before a statue of Alexander the Great there, and later dreamed of world rule.",
+   "alternatives": [
+    {
+     "label": "The real Pillars of Hercules",
+     "text": "Many ancient visitors claimed the temple's bronze pillars were the true Pillars of Hercules. Strabo was sceptical, noting that their inscriptions spoke only of the cost of making them."
+    },
+    {
+     "label": "Where was it?",
+     "text": "The exact site is still contested: LiDAR studies have pointed either to an underwater location in the Sancti Petri marshes or to the Cerro de los Mártires, dividing research groups from different Andalusian universities."
+    },
+    {
+     "label": "Hercules the founder",
+     "text": "Greek myth credited Hercules himself with founding Gadeira after his tenth labour, the cattle of Geryon, and Pomponius Mela reported that his remains were kept in the temple."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Temple of Hercules Gaditanus",
+     "url": "https://en.wikipedia.org/wiki/Temple_of_Hercules_Gaditanus",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Melqart",
+     "url": "https://en.wikipedia.org/wiki/Melqart",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Cádiz",
+     "url": "https://en.wikipedia.org/wiki/C%C3%A1diz",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Pillars of Hercules",
+     "url": "https://en.wikipedia.org/wiki/Pillars_of_Hercules",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Visit_by_emperor_Julius_Caesar_to_the_famous_temple_of_Hercules_Gaditano.jpg/500px-Visit_by_emperor_Julius_Caesar_to_the_famous_temple_of_Hercules_Gaditano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Visit_by_emperor_Julius_Caesar_to_the_famous_temple_of_Hercules_Gaditano.jpg",
+     "author": "Federico Godoy Castro",
+     "license": "Public domain",
+     "title": "Visit_by_emperor_Julius_Caesar_to_the_famous_temple_of_Hercules_Gaditano.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion",
+    "archaeology",
+    "myth-legend"
+   ],
+   "threads": [
+    "trade-networks",
+    "levant-crossroads",
+    "classical-world",
+    "prophecies",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "aphrodite-paphos",
+   "title": "Aphrodite's Rock and the sanctuary of Paphos: the foam-born goddess and a sacred black stone (c. 1200 BCE – 4th c. CE)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": -1200,
+   "end": 391,
+   "dateNote": "Sanctuary c. 1200 BCE to late 4th c. CE",
+   "statusNote": "Sanctuary confirmed; birth story is myth",
+   "evidenceTypes": [
+    "archaeological (sanctuary, cult stone)",
+    "textual (Hesiod, Strabo, Tacitus, Pausanias)",
+    "oral tradition"
+   ],
+   "mainstream": "Hesiod's Theogony tells that when Cronus castrated his father Uranus and threw the genitals into the sea, Aphrodite was born from the foam and came ashore on Cyprus. Local tradition places her birth at Petra tou Romiou, a sea stack near Kouklia, the site of ancient Palaepaphos. There a monumental sanctuary of Aphrodite Paphia was built around 1200 BCE, after the Late Bronze Age collapse, and functioned for some fifteen centuries as one of the most famous shrines of the Mediterranean, until its decline in the late 4th century CE. Tacitus described its altar, on which no blood was shed and which rain never wet, and its image of the goddess – not a statue but a conical stone. A dark conical stone thought to be this cult object is displayed in the local museum. The site is a UNESCO World Heritage Site (1980).",
+   "alternatives": [
+    {
+     "label": "A Near Eastern goddess",
+     "text": "Many historians link the Paphian cult and its aniconic stone to older Cypriot fertility goddesses and to Near Eastern deities such as Astarte, suggesting Aphrodite's cult reached Greece by way of Cyprus."
+    },
+    {
+     "label": "A rock with two legends",
+     "text": "The rock's modern name, \"Rock of the Greek\", comes from Byzantine legends of the hero Digenes Akritas, said to have hurled it to keep away Saracen raiders – a second, medieval story layered over the ancient one."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Petra tou Romiou",
+     "url": "https://en.wikipedia.org/wiki/Petra_tou_Romiou",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Sanctuary of Aphrodite Paphia",
+     "url": "https://en.wikipedia.org/wiki/Sanctuary_of_Aphrodite_Paphia",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Aphrodite",
+     "url": "https://en.wikipedia.org/wiki/Aphrodite",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Paphos",
+     "url": "https://whc.unesco.org/en/list/79/",
+     "type": "heritage listing"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Roca_de_Afrodita%2C_Chipre%2C_2021-12-10%2C_DD_65.jpg/500px-Roca_de_Afrodita%2C_Chipre%2C_2021-12-10%2C_DD_65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Roca_de_Afrodita,_Chipre,_2021-12-10,_DD_65.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "title": "Roca_de_Afrodita,_Chipre,_2021-12-10,_DD_65.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion",
+    "archaeology"
+   ],
+   "threads": [
+    "creation-myths",
+    "bronze-age-world",
+    "classical-world",
+    "mediterranean-islands",
+    "sacred-rocks-and-mountains"
+   ]
+  },
+  {
+   "id": "crete-365-tsunami",
+   "title": "The 365 Crete earthquake and tsunami: Alexandria's \"day of horror\" (21 July 365)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 365,
+   "end": null,
+   "evidenceTypes": [
+    "geological (uplifted shorelines, radiocarbon-dated corals)",
+    "textual (Ammianus Marcellinus, Libanius, Sozomen)",
+    "archaeological (Kourion and other destroyed sites)"
+   ],
+   "mainstream": "At about sunrise on 21 July 365 a huge undersea earthquake, estimated at magnitude 8 or more, struck near western Crete, lifting parts of the island by up to about 9 metres – a shift still visible in raised ancient shorelines and dated by corals. Towns across Crete were wrecked and damage was reported across Greece, Libya, Egypt, Cyprus and Sicily. The historian Ammianus Marcellinus described how the sea drew back, exposing the seabed, then returned as a great wave that threw ships onto rooftops and killed thousands in Alexandria and elsewhere; centuries later Alexandria still marked the anniversary as a 'day of horror'. In Cyprus the city of Kourion was hit by a series of strong earthquakes between about 365 and 370 and largely destroyed.",
+   "alternatives": [
+    {
+     "label": "Omen of the gods",
+     "text": "Contemporary writers used the disaster in religious argument: the pagan orator Libanius presented the earth as mourning the emperor Julian (died 363), while Christian historians read divine anger at paganism."
+    },
+    {
+     "label": "One quake or many?",
+     "text": "Historians debate whether ancient sources describe a single catastrophe or merge several earthquakes of the 4th–6th centuries; geologists such as Stathis Stiros have linked it to a cluster of regional quakes and in 2020 questioned how badly Alexandria itself was damaged."
+    },
+    {
+     "label": "Future risk",
+     "text": "Geologists estimate that so large an uplift on that fault happens about once in 5,000 years, but neighbouring segments of the Hellenic arc could produce large tsunamis more often, a concern for modern Mediterranean coasts."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 365 Crete earthquake",
+     "url": "https://en.wikipedia.org/wiki/365_Crete_earthquake",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Kourion",
+     "url": "https://en.wikipedia.org/wiki/Kourion",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Ammianus and the Great Tsunami",
+     "authors": "Kelly, G.",
+     "year": 2004,
+     "doi": "10.2307/4135013",
+     "type": "paper"
+    },
+    {
+     "title": "The AD 365 Crete earthquake and possible seismic clustering during the fourth to sixth centuries AD in the Eastern Mediterranean: a review of historical and archaeological data",
+     "authors": "Stiros, S.",
+     "year": 2001,
+     "doi": "10.1016/S0191-8141(00)00118-8",
+     "type": "paper"
+    },
+    {
+     "title": "Was Alexandria (Egypt) Destroyed in A.D. 365? A Famous Historical Tsunami Revisited",
+     "authors": "Stiros, S.",
+     "year": 2020,
+     "doi": "10.1785/0220200045",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Raised_beach_western_Crete.jpg/500px-Raised_beach_western_Crete.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Raised_beach_western_Crete.jpg",
+     "author": "Mikenorton",
+     "license": "CC BY-SA 3.0",
+     "title": "Raised_beach_western_Crete.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history",
+    "science-cosmos"
+   ],
+   "threads": [
+    "sky-omens",
+    "divine-punishment",
+    "earthquake-lore",
+    "classical-world",
+    "tsunami-memory",
+    "mediterranean-islands"
    ]
   }
  ]
