@@ -111657,6 +111657,674 @@
     "mediterranean-islands",
     "death-rites"
    ]
+  },
+  {
+   "id": "boxgrove-man",
+   "title": "Boxgrove: half a million years ago, hunters butcher a horse on a Sussex beach (c. 480,000 years ago)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -480000,
+   "end": null,
+   "dateNote": "c. 480,000 years ago (MIS 13)",
+   "evidenceTypes": [
+    "archaeological (in situ flint scatters, butchered bones)",
+    "palaeontological",
+    "biostratigraphic dating"
+   ],
+   "mainstream": "At the former Eartham Quarry near Boxgrove in West Sussex, sediments laid down about 480,000 years ago (the end of Marine Isotope Stage 13) preserve an ancient coastline: a beach and mudflats below a 60 m chalk cliff, with a freshwater waterhole, when Britain was still joined to Europe. Excavations led by Mark Roberts of University College London (1982–1996) found hundreds of finely made Acheulean flint handaxes, knapping scatters so undisturbed that toolmaking can be reconstructed blow by blow, and animal bones with cut marks. At one spot a large wild horse was butchered very shortly after death with tools made from nearby flint nodules. Fragments of a robust human shinbone (found 1993) and two lower incisors (1994), provisionally attributed to Homo heidelbergensis, are the oldest human fossils in Britain. In 2020 researchers reported the earliest known bone tools in Europe from the site.",
+   "alternatives": [
+    {
+     "label": "The oldest spear wound?",
+     "text": "A curved fracture in the horse's shoulder blade has often been interpreted as a spear wound, which would make it among the earliest evidence of hunting with spears; others regard the interpretation as uncertain."
+    },
+    {
+     "label": "Hunters or scavengers?",
+     "text": "Boxgrove was important in the debate over whether early humans hunted big game or scavenged carcasses; the speed and completeness of butchery led many researchers to favour active hunting, though the question remains open for other sites."
+    },
+    {
+     "label": "Who were they?",
+     "text": "Whether the Boxgrove people were Homo heidelbergensis or early members of the Neanderthal lineage is debated; the fossils are too fragmentary to decide."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Boxgrove Palaeolithic site",
+     "url": "https://en.wikipedia.org/wiki/Boxgrove_Palaeolithic_site",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Homo heidelbergensis",
+     "url": "https://en.wikipedia.org/wiki/Homo_heidelbergensis",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Acheulean",
+     "url": "https://en.wikipedia.org/wiki/Acheulean",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Boxgrove_context.png/500px-Boxgrove_context.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Boxgrove_context.png",
+     "author": "Laura Sánchez-Romero, Alfonso Benito-Calvo, Dimitri De Loecker & Matthew Pope (paper) UK Government (LIDAR)",
+     "license": "CC BY 4.0",
+     "title": "Boxgrove context.png"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "human-origins",
+    "dating-the-past",
+    "prehistoric-violence"
+   ]
+  },
+  {
+   "id": "nesher-ramla-homo",
+   "title": "Nesher Ramla Homo: a late archaic human in the Levant that may rewrite the Neanderthal story (c. 140,000–120,000 years ago)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": -130000,
+   "end": null,
+   "evidenceTypes": [
+    "palaeoanthropological (skull fragments, jaw)",
+    "archaeological (stone tools)",
+    "geochronological dating"
+   ],
+   "mainstream": "In a karst sinkhole exposed by quarrying at Nesher Ramla, near Ramla in Israel, archaeologists excavating in 2010–2011 found a Middle Palaeolithic site with more than 6,000 stone tools, including Levallois cores and flakes – a technique also used by Neanderthals and early Homo sapiens. Among the finds were parts of a braincase and a nearly complete lower jaw, published in 2021 by a team led by Israel Hershkovitz (Tel Aviv University) and Yossi Zaidner (Hebrew University), and dated to about 140,000–120,000 years ago. The fossils combine archaic and Neanderthal-like features.",
+   "alternatives": [
+    {
+     "label": "A source population for Neanderthals",
+     "text": "Hershkovitz's team proposed that the Nesher Ramla people were among the last of a Middle Pleistocene population that contributed to the Neanderthals of Europe and to archaic East Asian humans, challenging the idea that Neanderthals originated solely in Europe."
+    },
+    {
+     "label": "Just early Neanderthals",
+     "text": "Other researchers, such as Philip Rightmire and Yoel Rak, argue that the fossils fall within early Neanderthal variation, perhaps representing Neanderthals who moved into the Levant from Europe."
+    },
+    {
+     "label": "Cultural contact",
+     "text": "The shared toolmaking techniques have been read as a sign of contact and exchange between the Nesher Ramla population and nearby Homo sapiens, known from Misliya and Skhul–Qafzeh."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nesher Ramla Homo",
+     "url": "https://en.wikipedia.org/wiki/Nesher_Ramla_Homo",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "A Middle Pleistocene Homo from Nesher Ramla, Israel",
+     "authors": "Hershkovitz, I. et al.",
+     "year": 2021,
+     "doi": "10.1126/science.abh3169",
+     "type": "paper"
+    },
+    {
+     "title": "The complex landscape of recent human evolution",
+     "authors": "Lahr, M.",
+     "year": 2021,
+     "doi": "10.1126/science.abj3077",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nesher_Ramla_Homo_fossils-_reconstruction_of_their_location_in_the_head.png/500px-Nesher_Ramla_Homo_fossils-_reconstruction_of_their_location_in_the_head.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Nesher_Ramla_Homo_fossils-_reconstruction_of_their_location_in_the_head.png",
+     "author": "ד\"ר יוסי זיידנר  -  Yossi Zaidner",
+     "license": "CC BY-SA 4.0",
+     "title": "Nesher_Ramla_Homo_fossils-_reconstruction_of_their_location_in_the_head.png"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "levant-crossroads",
+    "ghost-lineages",
+    "neanderthal-encounters"
+   ]
+  },
+  {
+   "id": "solo-man-ngandong",
+   "title": "Solo Man of Ngandong: the last Homo erectus, dying out on Java 117,000–108,000 years ago",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -117000,
+   "end": -108000,
+   "dateNote": "Bone bed dated 117,000–108,000 years ago",
+   "evidenceTypes": [
+    "palaeoanthropological (skullcaps, tibiae)",
+    "geochronological dating (multiple methods)"
+   ],
+   "mainstream": "Between 1931 and 1933, Dutch Geological Survey teams under Willem Oppenoorth, Carel ter Haar and Ralph von Koenigswald excavated a river terrace of the Solo River at Ngandong, Java, recovering a dozen human skullcaps and two shinbones, mixed with thousands of animal bones. Named Homo erectus soloensis, Solo Man had heavy brows and a large brain (about 1,013–1,251 cm³). Study was disrupted by the Depression, the Second World War and Indonesia's war of independence, and the site's poor documentation made dating contentious for decades, with published estimates ranging from several hundred thousand to a few tens of thousands of years. In 2019–2020 a study led by Yan Rizal and Kira Westaway re-dated the bone bed to 117,000–108,000 years ago, making it the last known record of Homo erectus, shortly before modern humans reached the region.",
+   "alternatives": [
+    {
+     "label": "Ancestors of Aboriginal Australians?",
+     "text": "Under early 20th-century race concepts, the Ngandong people were claimed as direct ancestors of Aboriginal Australians; this idea is rejected today, as the fossils long predate the arrival of modern humans around 55,000–50,000 years ago."
+    },
+    {
+     "label": "Victims of violence or cannibalism?",
+     "text": "Because only skullcaps and few other bones were found, and many skulls are damaged at the base, some researchers suggested headhunting or cannibalism; others attribute the damage to river transport, a volcanic mudflow or fossilisation."
+    },
+    {
+     "label": "Why they vanished",
+     "text": "The 2019 study linked the disappearance to a shift from open woodland to tropical rainforest, which removed the habitat Homo erectus had used for more than a million years."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Solo Man",
+     "url": "https://en.wikipedia.org/wiki/Solo_Man",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Homo erectus",
+     "url": "https://en.wikipedia.org/wiki/Homo_erectus",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Last appearance of Homo erectus at Ngandong, Java, 117,000–108,000 years ago",
+     "authors": "Rizal, Y. et al.",
+     "year": 2019,
+     "doi": "10.1038/s41586-019-1863-2",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ngandong_13_NMNH.jpg/500px-Ngandong_13_NMNH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ngandong_13_NMNH.jpg",
+     "author": "Jonathan Chen",
+     "license": "CC BY-SA 4.0",
+     "title": "Ngandong_13_NMNH.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "island-southeast-asia",
+    "dating-the-past",
+    "prehistoric-violence",
+    "cannibalism-real-and-imagined"
+   ]
+  },
+  {
+   "id": "denny-hybrid",
+   "title": "Denny: the daughter of a Neanderthal mother and a Denisovan father (c. 90,000 years ago; identified 2018)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -90000,
+   "end": null,
+   "dateNote": "Died c. 90,000 years ago; identified 2016–2018",
+   "evidenceTypes": [
+    "genetic (whole genome)",
+    "proteomic (ZooMS)",
+    "radiocarbon/stratigraphic dating"
+   ],
+   "mainstream": "Among more than 2,000 unidentifiable bone scraps from Denisova Cave in the Altai mountains of Siberia, a team led by Tom Higham and Katerina Douka at Oxford used collagen fingerprinting (ZooMS) in 2015–16 to pick out a 2 cm fragment of human long bone, Denisova 11, excavated in 2012. Genome sequencing by Viviane Slon, Svante Pääbo and colleagues at the Max Planck Institute for Evolutionary Anthropology, published in Nature in 2018, showed that she was a girl at least 13 years old, who died about 90,000 years ago, and that her mother was a Neanderthal and her father a Denisovan – the first first-generation hybrid between two archaic human groups ever found. Her father's genome also carried traces of older Neanderthal ancestry.",
+   "alternatives": [
+    {
+     "label": "Interbreeding was common",
+     "text": "Researchers argue that finding a first-generation hybrid among so few sequenced ancient genomes suggests that Neanderthals and Denisovans mixed often when they met, and that such mixing may help explain how both groups were partly absorbed into later populations."
+    },
+    {
+     "label": "Species or populations?",
+     "text": "The find feeds a wider debate over whether Neanderthals, Denisovans and modern humans should be called separate species at all, given that they repeatedly interbred and had fertile offspring (whether Denny herself was fertile is unknown)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Denny (hybrid hominin)",
+     "url": "https://en.wikipedia.org/wiki/Denny_(hybrid_hominin)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Denisova Cave",
+     "url": "https://en.wikipedia.org/wiki/Denisova_Cave",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The genome of the offspring of a Neanderthal mother and a Denisovan father",
+     "authors": "Slon, V. et al.",
+     "year": 2018,
+     "doi": "10.1038/s41586-018-0455-x",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Denisova-11.jpg/500px-Denisova-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Denisova-11.jpg",
+     "author": "Buckley, Michael; Derevianko, Anatoly; Shunkov, Michael; Procopio, Noemi; Comeskey, Daniel; Fiona Brock; Douka, Katerina",
+     "license": "CC BY-SA 4.0",
+     "title": "Denisova-11.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "archaeology"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "genetic-migrations",
+    "denisovan-world",
+    "mongolia-and-siberia",
+    "neanderthal-encounters"
+   ]
+  },
+  {
+   "id": "ust-ishim-man",
+   "title": "Ust'-Ishim man: a 45,000-year-old thighbone from a Siberian riverbank and the oldest dated modern human genome",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -45000,
+   "end": null,
+   "dateNote": "c. 45,000 years ago; found 2008; genome 2014",
+   "evidenceTypes": [
+    "genetic (complete genome)",
+    "radiocarbon"
+   ],
+   "mainstream": "In 2008 the ivory carver Nikolai Peristov noticed a bone sticking out of the bank of the Irtysh River near Ust'-Ishim in western Siberia. It proved to be the left femur of a modern human man. Radiocarbon dating gave an age of about 45,000 years, and in 2014 Qiaomei Fu, Svante Pääbo and colleagues at the Max Planck Institute for Evolutionary Anthropology sequenced his complete genome to high quality – then the oldest modern human genome. He belonged to a population that split off around the time early modern humans spread across Eurasia, before the separation of the ancestors of present-day Europeans and East Asians, and left no known direct descendants.",
+   "alternatives": [
+    {
+     "label": "Dating the Neanderthal encounter",
+     "text": "Ust'-Ishim man's Neanderthal DNA lies in longer, unbroken stretches than in people today, because less time had passed since the mixing. From the length of these segments the team estimated that the interbreeding happened about 52,000–58,000 years ago, narrowing the window for the main encounter."
+    },
+    {
+     "label": "A molecular clock check",
+     "text": "His precisely dated genome let geneticists count the mutations missing compared with living people and recalibrate the human mutation rate used to date events in prehistory."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ust'-Ishim man",
+     "url": "https://en.wikipedia.org/wiki/Ust'-Ishim_man",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Genome sequence of a 45,000-year-old modern human from western Siberia",
+     "authors": "Fu, Q. et al.",
+     "year": 2014,
+     "doi": "10.1038/nature13810",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Femur_ust-ishim_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Femur_ust-ishim_2.jpg",
+     "author": "CRamosAcosta",
+     "license": "CC BY-SA 4.0",
+     "title": "Femur_ust-ishim_2.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "archaeology"
+   ],
+   "threads": [
+    "human-origins",
+    "genetic-migrations",
+    "mongolia-and-siberia",
+    "dating-the-past",
+    "out-of-africa-waves",
+    "ghost-lineages",
+    "neanderthal-encounters"
+   ]
+  },
+  {
+   "id": "berwyn-1974",
+   "title": "The Berwyn Mountain incident: the \"Roswelsh\" UFO crash that was an earthquake and a meteor (23 January 1974)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1974,
+   "end": null,
+   "evidenceTypes": [
+    "seismic records",
+    "eyewitness testimony",
+    "declassified Ministry of Defence files"
+   ],
+   "mainstream": "On the evening of 23 January 1974, people around the Berwyn Mountains near Llandrillo in north Wales heard a loud bang, felt the ground shake and saw lights in the sky and on the hillside of Cadair Berwyn. Police and others went up to look for a crashed aircraft. The Institute of Geological Sciences (now the British Geological Survey) recorded a magnitude 3.5 earthquake at 8:38 pm, felt across north Wales and as far as Formby near Liverpool, and a bright meteor (fireball) was widely seen over Wales and northern England the same evening. Declassified Ministry of Defence documents attribute the event to the earthquake and meteor together.",
+   "alternatives": [
+    {
+     "label": "A crashed UFO and a cover-up",
+     "text": "Some ufologists later claimed that a UFO had crashed and that the government covered up a military recovery of the craft, with wreckage supposedly taken to Rudloe Manor; tabloids dubbed it the \"Roswelsh incident\". No physical or documentary evidence supports this (speculative)."
+    },
+    {
+     "label": "Coincidence explained",
+     "text": "Investigators note that an earthquake of that size would have left a large, obvious crater had it been an impact, and that the coincidence of quake and fireball explains the reports; some of the lights may also have been earthquake lights."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Berwyn Mountain UFO incident",
+     "url": "https://en.wikipedia.org/wiki/Berwyn_Mountain_UFO_incident",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: UFO sightings in the United Kingdom",
+     "url": "https://en.wikipedia.org/wiki/UFO_sightings_in_the_United_Kingdom",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Earthquake light",
+     "url": "https://en.wikipedia.org/wiki/Earthquake_light",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cadair_Berwyn.jpg/500px-Cadair_Berwyn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cadair_Berwyn.jpg",
+     "author": "Stemonitis at English Wikipedia",
+     "license": "Public domain",
+     "title": "Cadair Berwyn.jpg"
+    }
+   ],
+   "categories": [
+    "aliens-ufo",
+    "anomalies",
+    "hoaxes"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "seeing-what-we-expect",
+    "earthquake-lore",
+    "official-ufo-investigations",
+    "sky-stones",
+    "earth-lights",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "paul-is-dead-1969",
+   "title": "\"Paul is dead\": the rumour that a Beatle was secretly replaced (1966–1969)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 2,
+   "start": 1969,
+   "end": null,
+   "dateNote": "Rumours from 1966; mass phenomenon September–November 1969",
+   "evidenceTypes": [
+    "media reports",
+    "album artwork and lyrics (interpreted)",
+    "sociological studies"
+   ],
+   "mainstream": "Rumours that Paul McCartney had died circulated briefly in 1966 and early 1967 (one claimed he had been killed in a car crash on the M1 on 7 January 1967) and were denied. The story exploded in the autumn of 1969: on 17 September a student newspaper at Drake University in Iowa asked 'Is Beatle Paul McCartney Dead?', and on 12 October a caller to Detroit radio station WKNR-FM described 'clues' to disc jockey Russ Gibb, who discussed them on air for an hour. Within weeks fans worldwide were playing records backwards and scanning album covers – above all Abbey Road (released September 1969), in which a barefoot McCartney seemed to walk in a funeral procession. The rumour said he had died in 1966 and been replaced by a look-alike ('William Campbell' or 'Billy Shears'). It faded after Life magazine published an interview with McCartney at his Scottish farm in November 1969.",
+   "alternatives": [
+    {
+     "label": "A secret replacement",
+     "text": "Believers still assemble lists of supposed clues and argue that changes in McCartney's appearance prove a substitution (speculative; McCartney has lived and performed publicly ever since)."
+    },
+    {
+     "label": "A study in rumour",
+     "text": "Sociologists and psychologists in the 1970s used the episode to study how rumours spread through campus networks and radio, and how people find patterns in ambiguous material; McCartney mocked it with his 1993 live album Paul Is Live."
+    },
+    {
+     "label": "Context of a break-up",
+     "text": "Historians note that the 1969 rumour coincided with the Beatles' private disintegration and McCartney's withdrawal from public view after his daughter's birth, which made his absence easy to misread."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Paul is dead",
+     "url": "https://en.wikipedia.org/wiki/Paul_is_dead",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Abbey Road",
+     "url": "https://en.wikipedia.org/wiki/Abbey_Road",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Paul McCartney",
+     "url": "https://en.wikipedia.org/wiki/Paul_McCartney",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Paul_McCartney_in_1966_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Paul_McCartney_in_1966_(cropped).jpg",
+     "author": "WCFL/Chicago Federation of Labor",
+     "license": "Public domain",
+     "title": "Paul McCartney in 1966 (cropped).jpg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "history"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "impostors-and-lost-heirs",
+    "seeing-what-we-expect",
+    "pareidolia",
+    "modern-legends",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "rosicrucian-manifestos-1614",
+   "title": "The Rosicrucian manifestos: a secret brotherhood announces itself – or a learned joke? (1614–1616)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1614,
+   "end": 1616,
+   "evidenceTypes": [
+    "textual (printed manifestos, Andreae's autobiography)"
+   ],
+   "mainstream": "In 1614 an anonymous pamphlet, the Fama Fraternitatis, was printed at Kassel after circulating in manuscript from about 1610. It told of 'Father C.R.C.' (later named Christian Rosenkreutz), who travelled to the East, learned secret wisdom and founded a hidden brotherhood; his tomb, it said, had recently been opened and found intact with an ever-burning lamp. It called on Europe's learned to join a 'universal reformation' combining Christianity, alchemy, Hermeticism and Kabbalah. A second manifesto, the Confessio Fraternitatis, followed in 1615 and an allegorical romance, The Chymical Wedding of Christian Rosenkreutz, in 1616. Hundreds of pamphlets appeared in reply, from scholars hoping to join and critics denouncing the brotherhood. No member ever came forward, and the first organised groups calling themselves Rosicrucian appeared only in the 18th century.",
+   "alternatives": [
+    {
+     "label": "A real secret order",
+     "text": "Many later esoteric societies – the Order of the Golden and Rosy Cross (1750s), the Societas Rosicruciana in Anglia (1865), the Hermetic Order of the Golden Dawn (1887) and modern orders such as AMORC – claimed descent from an ancient Rosicrucian brotherhood; historians find no evidence of an organisation before the manifestos (speculative)."
+    },
+    {
+     "label": "A Lutheran utopian circle",
+     "text": "Most historians link the texts to a circle of Lutheran scholars in Tübingen around Johann Valentin Andreae, who later admitted writing the Chymical Wedding as a youthful fantasy and called it a ludibrium (a jest or play); whether the manifestos were a hoax, a utopian programme or both is debated."
+    },
+    {
+     "label": "Politics and science",
+     "text": "The historian Frances Yates argued that the movement was tied to the hopes surrounding Frederick V of the Palatinate before the Thirty Years' War, and that its ideal of a society of learned men fed into the \"Invisible College\" that preceded the Royal Society; others think she overstated these links."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Rosicrucianism",
+     "url": "https://en.wikipedia.org/wiki/Rosicrucianism",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Johannes Valentinus Andreae",
+     "url": "https://en.wikipedia.org/wiki/Johannes_Valentinus_Andreae",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Christian Rosenkreuz",
+     "url": "https://en.wikipedia.org/wiki/Christian_Rosenkreuz",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rose_Cross.png/500px-Rose_Cross.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Rose_Cross.png",
+     "author": "PapaRappa97",
+     "license": "Public domain",
+     "title": "Rose_Cross.png"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion",
+    "hoaxes"
+   ],
+   "threads": [
+    "secret-societies",
+    "hidden-scriptures",
+    "elixirs-of-immortality",
+    "scientific-revolution",
+    "literary-forgeries",
+    "scientists-and-the-occult"
+   ]
+  },
+  {
+   "id": "ireland-shakespeare-forgeries",
+   "title": "The Ireland Shakespeare forgeries: a teenager's \"lost plays\" and the one-night fiasco of Vortigern (1794–1796)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 2,
+   "start": 1794,
+   "end": 1796,
+   "evidenceTypes": [
+    "documentary (forged manuscripts, now in libraries)",
+    "textual criticism (Malone 1796)"
+   ],
+   "mainstream": "From December 1794, William Henry Ireland, the teenage son of the London engraver and collector Samuel Ireland, began 'discovering' Shakespeare documents in a chest supposedly belonging to a mysterious gentleman: a lease with Shakespeare's signature, a 'Profession of Faith' proving him a Protestant, a letter from Queen Elizabeth, love letters, a manuscript of King Lear and an unknown play, Vortigern and Rowena. He used old paper and a special ink darkened by heat. James Boswell and the poet laureate Henry James Pye were among those who declared them genuine; Samuel Ireland exhibited and published them (1795), and Richard Brinsley Sheridan staged Vortigern at Drury Lane with John Philip Kemble. On 31 March 1796 the scholar Edmond Malone published a 400-page exposure showing that the spelling, handwriting, vocabulary and history were all wrong. Two days later, on 2 April, Vortigern opened amid laughter and uproar and was never performed again. William Henry confessed, though his father refused to believe it.",
+   "alternatives": [
+    {
+     "label": "Father or son?",
+     "text": "Because Samuel Ireland defended the papers even after the confession, contemporaries such as George Steevens suspected collusion; most historians now accept that William Henry acted alone, seeking his father's approval."
+    },
+    {
+     "label": "Taste versus evidence",
+     "text": "Samuel Ireland's allies attacked Malone for settling a literary question by handwriting comparison and documentary analysis rather than by taste – an early clash between connoisseurship and forensic method in authenticating texts."
+    },
+    {
+     "label": "A hunger for Shakespeare",
+     "text": "The affair succeeded as long as it did because so few personal documents of Shakespeare survive; the same gap continues to fuel authorship theories and later forgeries."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ireland Shakespeare forgeries",
+     "url": "https://en.wikipedia.org/wiki/Ireland_Shakespeare_forgeries",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: William Henry Ireland",
+     "url": "https://en.wikipedia.org/wiki/William_Henry_Ireland",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Edmond Malone",
+     "url": "https://en.wikipedia.org/wiki/Edmond_Malone",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Houghton_MS_Hyde_60_%284%29_-_William_Henry_Ireland_-_Copy.jpg/500px-Houghton_MS_Hyde_60_%284%29_-_William_Henry_Ireland_-_Copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Houghton_MS_Hyde_60_(4)_-_William_Henry_Ireland_-_Copy.jpg",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "Houghton_MS_Hyde_60_(4)_-_William_Henry_Ireland_-_Copy.jpg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "history"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "forged-documents",
+    "literary-forgeries",
+    "showmen-and-spectacle"
+   ]
+  },
+  {
+   "id": "entombed-toads",
+   "title": "Toads in stone: living animals sealed inside solid rock for ages? (medieval reports – 20th century)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1200,
+   "end": null,
+   "dateNote": "Reports from the 12th century to the 1980s",
+   "evidenceTypes": [
+    "anecdotal reports",
+    "experiment (Buckland, 1820s)",
+    "one exhibited specimen (Brighton \"toad in the hole\")"
+   ],
+   "mainstream": "For centuries people reported toads or frogs found alive inside solid rock, coal or tree trunks when they were split open. Accounts appear in the writings of the medieval chronicler William of Newburgh, the surgeon Ambroise Paré, Robert Plot, John Wesley and others; Benjamin Franklin described four live toads said to have been found in quarried limestone, and the Fortean Times has counted some 210 cases since the 15th century. In the 1820s the geologist William Buckland sealed toads in chambers cut in limestone and sandstone blocks and buried them in his garden: after a year most were dead, and after two years all were. In 1901 Charles Dawson – later the likely perpetrator of the Piltdown Man hoax – presented the 'Brighton toad in the hole', a toad inside a split flint nodule, now in the Booth Museum, Brighton; it has since shrunk, suggesting it was not ancient.",
+   "alternatives": [
+    {
+     "label": "Suspended animation",
+     "text": "Supporters of the reports argued that toads, which can hibernate for long periods, might survive in sealed cavities for years or even geological ages; no specimen has ever been confirmed by scientists (speculative)."
+    },
+    {
+     "label": "Misobservation and fraud",
+     "text": "A writer in Nature in 1910 suggested the true explanation: a toad hopping about while stone is broken is assumed to have come out of it, and noted that no geologist or fossil collector had ever found one. Some cases, like Dawson's, appear to be outright fabrications."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Living entombed animal",
+     "url": "https://en.wikipedia.org/wiki/Living_entombed_animal",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: William Buckland",
+     "url": "https://en.wikipedia.org/wiki/William_Buckland",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Piltdown Man",
+     "url": "https://en.wikipedia.org/wiki/Piltdown_Man",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Toad_in_a_hole_-_Booth_Museum_Brighton.jpg/500px-Toad_in_a_hole_-_Booth_Museum_Brighton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Toad_in_a_hole_-_Booth_Museum_Brighton.jpg",
+     "author": "Hzh",
+     "license": "CC BY-SA 4.0",
+     "title": "Toad in a hole - Booth Museum Brighton.jpg"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "hoaxes",
+    "science-cosmos"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "seeing-what-we-expect",
+    "tested-by-experiment",
+    "fortean-phenomena",
+    "pathological-science"
+   ]
   }
  ]
 }
