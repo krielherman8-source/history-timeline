@@ -113038,6 +113038,596 @@
     "caucasus-crossroads",
     "death-rites"
    ]
+  },
+  {
+   "id": "gwanggaeto-stele",
+   "title": "The Gwanggaeto Stele (414) and the \"sinmyo passage\": was a 1,600-year-old inscription doctored to justify an empire?",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 414,
+   "end": null,
+   "statusNote": "The stele is genuine; the reading of the 391 passage and the alteration accusation are disputed",
+   "evidenceTypes": [
+    "epigraphic",
+    "textual (rubbings and tracings 1881–1889)"
+   ],
+   "mainstream": "The Gwanggaeto Stele, a 6.39 m granite monument erected in 414 by King Jangsu of Goguryeo for his father Gwanggaeto the Great, stands near Ji'an on the Yalu River in China. Written in Classical Chinese, it retells Goguryeo's foundation legend and lists Gwanggaeto's campaigns, including wars against the Wa (people from Japan) and help for Silla against Wa invaders. Forgotten for centuries in a closed region of Manchuria, it was rediscovered in the late 1870s–1880s. In 1883 the Japanese army officer Sakō Kageaki, travelling in disguise as a herbalist, took a copy to Japan; it was published in 1889. One damaged passage on the year 391 (the 'sinmyo passage') was read by most Japanese scholars as saying the Wa crossed the sea and made Baekje and Silla their subjects – later cited in support of the idea of early Japanese rule in southern Korea. In the 1910s–20s Japanese scholars noticed the stone had been repaired with clay and lime, and in 1959 Teijirō Mizutani showed Sakō's copy was a tracing, not a rubbing.",
+   "alternatives": [
+    {
+     "label": "Deliberately altered (Lee Jin-hui)",
+     "text": "In 1972 the Zainichi Korean scholar Lee Jin-hui argued that the Japanese army had falsified the copy and later sent teams to alter the stone itself with lime to support Japan's colonisation of Korea; Lee Hyung-gu (1981) argued that several characters had been changed."
+    },
+    {
+     "label": "No tampering",
+     "text": "Chinese researchers investigated from the 1980s: Wang Jianqun concluded the lime had been applied by local rubbing-makers to make the characters clearer, and Xu Jianxin found a rubbing made before 1881 that shows no evidence of Japanese alteration. Most Chinese scholars now reject the alteration theory."
+    },
+    {
+     "label": "A text read through nationalism",
+     "text": "Korean scholars read the same damaged lines as saying that Goguryeo crossed the sea or that Baekje allied with the Wa; with characters missing and no punctuation, the passage remains a focus of national rivalry in East Asia."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gwanggaeto Stele",
+     "url": "https://en.wikipedia.org/wiki/Gwanggaeto_Stele",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Gwanggaeto the Great",
+     "url": "https://en.wikipedia.org/wiki/Gwanggaeto_the_Great",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Gwanggaeto_Stele_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Gwanggaeto_Stele_1903.jpg",
+     "author": "최현진",
+     "license": "Public domain",
+     "title": "Gwanggaeto Stele 1903.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology",
+    "hoaxes"
+   ],
+   "threads": [
+    "lost-evidence",
+    "forged-documents",
+    "korean-kingdoms",
+    "royal-propaganda",
+    "contested-texts",
+    "image-wars"
+   ]
+  },
+  {
+   "id": "hwarang-segi",
+   "title": "The Hwarang Segi: a lost chronicle of Silla's \"flower boys\" reappears in 1989 – genuine copy or colonial-era novel?",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1989,
+   "end": null,
+   "dateNote": "Original said to date from the early 8th century; manuscripts revealed 1989 and 1995",
+   "evidenceTypes": [
+    "textual (two handwritten manuscripts)",
+    "historiography"
+   ],
+   "mainstream": "The Hwarang segi ('Annals of the Hwarang') was a history of the leaders of the hwarang, the elite youth corps of the Korean kingdom of Silla, said to have been written by Kim Taemun in the early 8th century. It was used by Kim Pusik when compiling the Samguk sagi (1145), but no reference to it appears after about 1215 and it was thought lost. In 1989 a 32-page manuscript of the work was revealed to the media by the wife of Kim Jong-jin, a student of Park Chang-hwa (1889–1962), who had worked at the Imperial Household Library in Tokyo during the Japanese colonial period. A fuller 162-page 'mother text' was revealed by Park's son in 1995. Both are in Park's own handwriting and describe 32 successive hwarang leaders in a style that differs from the later Confucian histories.",
+   "alternatives": [
+    {
+     "label": "A fiction by Park Chang-hwa",
+     "text": "Most scholars, including Richard McBride in a series of studies (2005–2008), consider the manuscripts to be Park's own historical fiction, written during the colonial period."
+    },
+    {
+     "label": "A copy of the original",
+     "text": "A minority, such as Lee Do-heum of Hanyang University, argue that the text could be a copy of the real Hwarang segi; if so, it would be a rare Silla source free of later Confucian editing."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Hwarang Segi",
+     "url": "https://en.wikipedia.org/wiki/Hwarang_Segi",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Hwarang",
+     "url": "https://en.wikipedia.org/wiki/Hwarang",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Statue_of_Hwarang%2C_Hamyang_Middle_School.JPG/500px-Statue_of_Hwarang%2C_Hamyang_Middle_School.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Hwarang,_Hamyang_Middle_School.JPG",
+     "author": "HappyMidnight",
+     "license": "CC BY-SA 3.0",
+     "title": "Statue_of_Hwarang,_Hamyang_Middle_School.JPG"
+    }
+   ],
+   "categories": [
+    "history",
+    "hoaxes"
+   ],
+   "threads": [
+    "forged-documents",
+    "lost-libraries",
+    "korean-kingdoms",
+    "literary-forgeries",
+    "contested-texts"
+   ]
+  },
+  {
+   "id": "haenyeo-jeju",
+   "title": "The haenyeo of Jeju: Korea's sea women, a semi-matriarchal island and the genes of cold-water divers",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1600,
+   "end": null,
+   "dateNote": "Female divers recorded from the 17th century; diving on Jeju is much older",
+   "evidenceTypes": [
+    "ethnographic",
+    "textual (17th-century geography)",
+    "genetic and physiological (2025 studies)"
+   ],
+   "mainstream": "The haenyeo ('sea women') of Jeju Island, South Korea, free-dive to depths of up to about 20 metres, holding their breath for 1–3 minutes and surfacing with a whistling breath called sumbisori, to gather abalone, conch, octopus, sea urchins and seaweed. Diving on Jeju is recorded from early times, originally mainly by men; female divers are first mentioned in a 17th-century geography of Jeju, and by the 18th century they outnumbered men – possibly because many men died at sea, and an 18th-century document records heavy abalone taxes that forced women to dive even while pregnant. Their earnings made many Jeju households semi-matriarchal, though Confucian norms persisted outside the home. Their numbers are now falling and most are over 60. UNESCO added the culture of the Jeju haenyeo to its intangible heritage list in 2016. A 2025 study in Cell Reports found strong slowing of the heart during dives and genetic variants under natural selection that may lower diastolic blood pressure (possibly protecting pregnancies) and may help with cold tolerance.",
+   "alternatives": [
+    {
+     "label": "Training or genes?",
+     "text": "The 2025 researchers attribute the haenyeo's marked diving bradycardia mainly to training, while proposing that some genetic variants reflect adaptation; as with other proposed human adaptations to diving, these findings are recent and need confirmation."
+    },
+    {
+     "label": "Why women?",
+     "text": "Explanations for the shift from male to female divers include male deaths at sea, tax pressures, and women's greater subcutaneous fat and cold tolerance; historians weigh these differently."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Haenyeo",
+     "url": "https://en.wikipedia.org/wiki/Haenyeo",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Genetic and training adaptations in the Haenyeo divers of Jeju, Korea",
+     "authors": "Aguilar-Gómez, D. et al.",
+     "year": 2025,
+     "doi": "10.1016/j.celrep.2025.115577",
+     "type": "paper"
+    },
+    {
+     "title": "Diving behaviour and physiology of the Korean Haenyeo",
+     "authors": "McKnight, J. et al.",
+     "year": 2025,
+     "doi": "10.1016/j.cub.2025.06.066",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Haenyo_8101.jpg/500px-Haenyo_8101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Haenyo_8101.jpg",
+     "author": "Own work",
+     "license": "CC BY-SA 3.0",
+     "title": "Haenyo_8101.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "science-cosmos"
+   ],
+   "threads": [
+    "warrior-women",
+    "genetic-migrations",
+    "korean-kingdoms",
+    "ordinary-lives"
+   ]
+  },
+  {
+   "id": "korean-dolmens",
+   "title": "The dolmens of Gochang, Hwasun and Ganghwa: Korea holds some 40% of the world's dolmens (c. 7th–3rd c. BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -700,
+   "end": -300,
+   "evidenceTypes": [
+    "archaeological (excavations since 1965)"
+   ],
+   "mainstream": "The Korean Peninsula has more than 35,000 dolmens – stone tombs made of a capstone on upright supports – about 40% of all the dolmens in the world. The sites at Gochang, Hwasun and Ganghwa together hold more than 1,000, and became a UNESCO World Heritage Site in 2000. They marked the graves of elites and were used for rituals; pottery, comma-shaped jewels (gogok), bronzes and stone tools have been found with them, and the quarries show how the stones were cut and moved. Korean dolmens are dated from about the 7th century BCE (for example at Gochang) until around the 3rd century BCE. Excavation began only in 1965; many dolmens around Seoul are thought to have been lost to rapid urban development.",
+   "alternatives": [
+    {
+     "label": "From the south seas",
+     "text": "One theory holds that dolmen building reached Korea by sea from Southeast Asia together with rice farming."
+    },
+    {
+     "label": "From the north",
+     "text": "Another derives it from Neolithic peoples north of the peninsula."
+    },
+    {
+     "label": "Made in Korea",
+     "text": "A third holds that dolmens arose independently on the peninsula, pointing to their unmatched density and their distinctive forms. Similar capstone tombs in Western Europe and elsewhere raise the wider question of whether such tombs spread from one source or were invented several times (speculative)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gochang, Hwasun and Ganghwa Dolmen Sites",
+     "url": "https://en.wikipedia.org/wiki/Gochang%2C_Hwasun_and_Ganghwa_Dolmen_Sites",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Dolmen",
+     "url": "https://en.wikipedia.org/wiki/Dolmen",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Gochang, Hwasun and Ganghwa Dolmen Sites",
+     "url": "https://whc.unesco.org/en/list/977/",
+     "type": "heritage listing"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dolmen_at_Ganghwa_Island.jpg/500px-Dolmen_at_Ganghwa_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dolmen_at_Ganghwa_Island.jpg",
+     "author": "Taewangkorea",
+     "license": "CC BY-SA 4.0",
+     "title": "Dolmen_at_Ganghwa_Island.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology"
+   ],
+   "threads": [
+    "giant-monuments",
+    "stone-circles",
+    "korean-kingdoms",
+    "megalithic-europe"
+   ]
+  },
+  {
+   "id": "munmu-sea-dragon",
+   "title": "King Munmu's underwater tomb: the king who became a sea dragon to guard Korea, and the flute that calmed ten thousand waves (681)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 681,
+   "end": null,
+   "statusNote": "Munmu and his sea burial are historical; the dragon and the magic flute are legend",
+   "evidenceTypes": [
+    "textual (Samguk sagi, Samguk yusa)",
+    "archaeological (Daewangam rock, tombstone fragments)"
+   ],
+   "mainstream": "Munmu (626–681), 30th king of Silla, completed the unification of the Korean peninsula's Three Kingdoms. On his deathbed he asked to be cremated and his ashes scattered in the East Sea, saying: 'I will become a dragon and thwart foreign invasion.' His son Sinmun obeyed, and a rocky islet off Bonggil-ri near Gyeongju is identified as his tomb – one of the few intentionally made sea tombs in the world; a pool in the central rock fills and empties with the tides. Sinmun completed the nearby Gameunsa temple in 682. According to legend, Munmu and the general Kim Yu-sin later appeared to Sinmun in a dream, and Sinmun received from the sea a bamboo flute, Manpasikjeok ('the flute that calms ten thousand waves'), which could drive back enemies, cure disease and bring or stop rain. The tomb site was rediscovered in 1760; pieces of Munmu's tombstone were found in 1961 and in 2009, when a gas inspector noticed one being used as a laundry stone.",
+   "alternatives": [
+    {
+     "label": "A royal dragon",
+     "text": "The story fits a wider East Asian association between kings, dragons and the sea; whether the ashes were actually placed inside the rock or scattered nearby is not certain."
+    },
+    {
+     "label": "A real defensive worry",
+     "text": "Munmu had built coastal defences against Japan; the dragon-guardian may express real fears of invasion in religious form."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Tomb of Munmu of Silla",
+     "url": "https://en.wikipedia.org/wiki/Tomb_of_Munmu_of_Silla",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Munmu of Silla",
+     "url": "https://en.wikipedia.org/wiki/Munmu_of_Silla",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tomb_of_King_Munmu%28%EB%AC%B8%EB%AC%B4%EB%8C%80%EC%99%95%EB%A6%89%29.jpg/500px-Tomb_of_King_Munmu%28%EB%AC%B8%EB%AC%B4%EB%8C%80%EC%99%95%EB%A6%89%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_King_Munmu(%EB%AC%B8%EB%AC%B4%EB%8C%80%EC%99%95%EB%A6%89).jpg",
+     "author": "Lee Geonju",
+     "license": "CC BY-SA 4.0",
+     "title": "Tomb_of_King_Munmu(문무대왕릉).jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "serpent-beings",
+    "hidden-tombs",
+    "sacred-kingship",
+    "korean-kingdoms",
+    "kings-who-became-gods"
+   ]
+  },
+  {
+   "id": "princess-bari",
+   "title": "Princess Bari: the abandoned seventh daughter who journeyed to the underworld and became the first shaman",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1700,
+   "end": null,
+   "dateNote": "Oral shamanic tradition, recorded from the 20th century; date of origin unknown",
+   "evidenceTypes": [
+    "oral tradition (shamanic funeral songs)"
+   ],
+   "mainstream": "In Korean shamanism (Muism) Princess Bari (Bari-gongju, 'the abandoned princess') is the first shaman (mudang) and patron goddess of shamans, and her story is sung in gut rituals for the dead. A king and queen who married against advice have six daughters; the queen dreams of a dragon, promising a son, but the seventh child is another girl, and they cast her away in a river. Raised by an elderly couple, at fifteen Bari learns her parents are dying and journeys to the west and into the underworld, where she must marry the guardian Mujangseung and bear his children before obtaining the water of immortality and magic flowers. She returns during her parents' funeral and revives them in their coffins. The flowers (jihwa) and bells (bangul) of the story are still used in shamanic funeral rites.",
+   "alternatives": [
+    {
+     "label": "A daughter's answer to patriarchy",
+     "text": "Scholars note that the myth makes a rejected daughter the one who saves her parents, a striking reversal in a society that valued sons."
+    },
+    {
+     "label": "A shared pattern",
+     "text": "A hero who descends to the land of the dead to fetch the water of life appears in many traditions, from Inanna to Slavic and Central Asian tales; whether these stories are related or independent is unknown (speculative)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Princess Bari",
+     "url": "https://en.wikipedia.org/wiki/Princess_Bari",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Korean shamanism",
+     "url": "https://en.wikipedia.org/wiki/Korean_shamanism",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Princess_Bari_holding_the_flower_of_resurrection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Princess_Bari_holding_the_flower_of_resurrection.jpg",
+     "author": "Unknown, either a Korean shaman or a painter requisitioned by a shaman. Probably eighteenth century according to museum ",
+     "license": "Public domain",
+     "title": "Princess_Bari_holding_the_flower_of_resurrection.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "visionary-women",
+    "abandoned-babies",
+    "elixirs-of-immortality",
+    "korean-kingdoms",
+    "descents-to-the-underworld",
+    "death-rites"
+   ]
+  },
+  {
+   "id": "bernardo-carpio",
+   "title": "Bernardo Carpio: the giant trapped between the mountains of Montalban who causes earthquakes – and will one day free the Philippines",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1600,
+   "end": null,
+   "dateNote": "Pre-colonial roots; the Hispanised legend is attested from the Spanish period",
+   "evidenceTypes": [
+    "oral tradition",
+    "textual (Spanish missionary accounts)"
+   ],
+   "mainstream": "In Tagalog legend, Bernardo Carpio is a figure of enormous strength trapped between two great rocks in the mountains of Montalban (Rodriguez, Rizal); when he moves or shrugs, the earth shakes. Some versions make him a giant who left huge footprints, others a man; some say he holds the mountains apart, like Atlas. The name comes from the Spanish hero Bernardo del Carpio, but the story has pre-colonial roots: the Jesuit Pedro Chirino recorded that Tagalogs believed earthquakes were caused by a huge animal, sometimes a crocodile, moving inside the earth. In a version that grew under colonial rule, the Spanish hired a shaman whose talisman trapped Bernardo in a cave; when the last link of his chains breaks, the oppression of the Filipino people will end. José Rizal is said to have made a pilgrimage to Montalban, and Andrés Bonifacio's Katipunan is said to have used its caves for secret meetings.",
+   "alternatives": [
+    {
+     "label": "A sleeping liberator",
+     "text": "Folklorists place Bernardo Carpio in the worldwide 'king in the mountain' pattern – a hero who is not dead but waits to rescue his people, like Arthur or Frederick Barbarossa – even though the pre-colonial Tagalogs had no single king."
+    },
+    {
+     "label": "An earthquake god in disguise",
+     "text": "Some writers see him as the Hispanised form of an older earthquake deity, comparable to the giant animals or dragons that shake the earth in other Asian traditions."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bernardo Carpio",
+     "url": "https://en.wikipedia.org/wiki/Bernardo_Carpio",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: King asleep in the mountain",
+     "url": "https://en.wikipedia.org/wiki/King_asleep_in_the_mountain",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Mounts_Pamitinan_and_Binacayan.jpg/500px-Mounts_Pamitinan_and_Binacayan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mounts_Pamitinan_and_Binacayan.jpg",
+     "author": "Arius1998",
+     "license": "CC BY-SA 4.0",
+     "title": "Mounts Pamitinan and Binacayan.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "catastrophes"
+   ],
+   "threads": [
+    "giants-and-little-people",
+    "returning-saviours",
+    "earthquake-lore",
+    "sleeping-heroes",
+    "island-southeast-asia",
+    "resistance-to-empire",
+    "sacred-rocks-and-mountains"
+   ]
+  },
+  {
+   "id": "maria-makiling",
+   "title": "Maria Makiling: the lady of the mountain who turns ginger into gold and takes lost men as husbands",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1600,
+   "end": null,
+   "dateNote": "Pre-colonial roots; stories recorded from the Spanish period onward",
+   "evidenceTypes": [
+    "oral tradition",
+    "literary (José Rizal's retelling)"
+   ],
+   "mainstream": "Maria (Mariang) Makiling is the best-known diwata (spirit or deity) of Philippine folklore, guardian of Mount Makiling in Laguna, whose profile is said to look like a reclining woman. She was venerated before colonisation as Dayang (Lady) Makiling, perhaps linked to the goddess Dian Masalanta, invoked against floods, storms and earthquakes; the Spanish added 'Maria' after the Virgin Mary. In the most common story she gives a poor villager ginger that turns to gold; a man who throws some away because it is heavy loses that part of the gift. Other tales make her a spurned lover who withdrew from humans after a hunter or farmer married a mortal woman – José Rizal wrote one version. When men vanish on the mountain, it is said she has taken them as husbands; people who get lost there are still said to be led astray by her or her spirits.",
+   "alternatives": [
+    {
+     "label": "A mountain goddess pattern",
+     "text": "Maria Makiling is one of several Philippine mountain goddesses (Maria Sinukuan of Mount Arayat, Maria Cacao of Mount Lantoy); folklorists compare her with guardian spirits of mountains and forests elsewhere who reward the needy and punish greed."
+    },
+    {
+     "label": "Lady of the lake",
+     "text": "Grace Odal of the University of the Philippines suggests a link with the legendary woman (Ba'i) after whom the town of Bay and Laguna de Bay are named."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Maria Makiling",
+     "url": "https://en.wikipedia.org/wiki/Maria_Makiling",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mariang_Makiling_statue_at_the_University_of_the_Philippines_in_Los_Ba%C3%B1os.jpg/500px-Mariang_Makiling_statue_at_the_University_of_the_Philippines_in_Los_Ba%C3%B1os.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mariang_Makiling_statue_at_the_University_of_the_Philippines_in_Los_Ba%C3%B1os.jpg",
+     "author": "Alternativity",
+     "license": "CC BY 3.0",
+     "title": "Mariang_Makiling_statue_at_the_University_of_the_Philippines_in_Los_Baños.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "disappearances",
+    "otherworld-visits",
+    "island-southeast-asia",
+    "sacred-rocks-and-mountains",
+    "spirits-of-house-and-forest"
+   ]
+  },
+  {
+   "id": "butuan-balangay",
+   "title": "The Butuan boats: Southeast Asia's oldest excavated wooden ships and the word that became \"barangay\" (689–988 CE; found 1976)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 689,
+   "end": 988,
+   "dateNote": "Boats dated 689–988 CE; discovered from 1976",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon",
+    "textual (Pigafetta 1521; Spanish dictionaries)"
+   ],
+   "mainstream": "In the late 1970s people digging for alluvial gold near the Masao River in Butuan, Mindanao, found wooden boats in an old river channel. Eleven balangay have now been identified, carbon-dated between 689 and 988 CE – the first wooden watercraft excavated in Southeast Asia and the largest group of Austronesian 'lashed-lug' boats, whose planks are joined edge to edge with dowels and fibre lashings. Butuan Boat 1 (excavated from 1976) was about 10 m long; Boat 2, the oldest (689–940 CE), about 11 m. They were found with trade goods from China, Cambodia, Thailand, Vietnam and as far as Persia. Antonio Pigafetta, with Magellan in 1521, recorded the word balangai; the same word, as barangay, came to mean a village community and is now the smallest political unit of the Philippines. In 2009–2011 replica balangay built with Sama-Bajau boatbuilders sailed around the Philippines and Southeast Asia.",
+   "alternatives": [
+    {
+     "label": "A boat that became a society",
+     "text": "The pre-colonial barangay meant the people serving under a particular chief rather than an area of land, and the word is derived from the boat; it is often suggested that early communities grew from the people of one boat, though how literally to take this is uncertain."
+    },
+    {
+     "label": "Ocean traders",
+     "text": "The boats and their cargo support the view that the Philippines was part of a long-distance maritime trade network well before European contact."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Balangay",
+     "url": "https://en.wikipedia.org/wiki/Balangay",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Barangay",
+     "url": "https://en.wikipedia.org/wiki/Barangay",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Planks_of_a_Butuan_balangay_in_the_Butuan_National_Museum.jpg/500px-Planks_of_a_Butuan_balangay_in_the_Butuan_National_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Planks_of_a_Butuan_balangay_in_the_Butuan_National_Museum.jpg",
+     "author": "Lee",
+     "license": "CC BY 2.0",
+     "title": "Planks of a Butuan balangay in the Butuan National Museum.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "ocean-voyagers",
+    "trade-networks",
+    "accidental-discoveries",
+    "island-southeast-asia",
+    "shipwrecks"
+   ]
+  },
+  {
+   "id": "darangen-bembaran",
+   "title": "The Darangen: the Maranao epic of 72,000 lines and Bembaran, the city of the sunrise that sank beneath the sea",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1300,
+   "end": null,
+   "dateNote": "Oral epic of uncertain age with pre-14th-century elements; transcribed from 1930",
+   "evidenceTypes": [
+    "oral tradition (sung epic, transcribed from 1930)"
+   ],
+   "mainstream": "The Darangen is the epic of the Maranao people of Lake Lanao, Mindanao: 17 cycles and some 72,000 lines, sung at weddings and celebrations with kulintang gongs and dances, sometimes over several nights. It preserves Maranao customary law and values from before their conversion to Islam in the 14th century. Its main setting is Bembaran, 'the place of the sunrise', a great city by a river founded by Diwata Ndaw Gibon and ruled by the hero Prince Bantugan; its enemy is Kadaraan, 'the place of the sunset', which raids by sea. Bembaran is said no longer to exist because it was enchanted and sank to the bottom of the sea. The American missionary Frank Laubach heard it sung on a boat journey in 1930 and began transcribing it with the help of the nobleman Panggaga Mohammad. UNESCO proclaimed it a Masterpiece of the Oral and Intangible Heritage of Humanity in 2005.",
+   "alternatives": [
+    {
+     "label": "Memory of a real place?",
+     "text": "Whether Bembaran preserves the memory of an actual coastal or lakeside polity is unknown; the theme of an enchanted city that sinks beneath the water appears in many traditions, from Ys in Brittany to Kitezh in Russia (speculative)."
+    },
+    {
+     "label": "A pre-Islamic world",
+     "text": "Scholars value the Darangen as a window on Maranao society before Islam, with diwata, twin-spirits and sea warfare between city-states."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Darangen",
+     "url": "https://en.wikipedia.org/wiki/Darangen",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Maranao_Musical_Instruments.jpg/500px-Maranao_Musical_Instruments.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Maranao_Musical_Instruments.jpg",
+     "author": "ShiminUfesoj",
+     "license": "CC BY-SA 4.0",
+     "title": "Maranao_Musical_Instruments.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "lost-civilisations"
+   ],
+   "threads": [
+    "deep-oral-memory",
+    "sunken-cities",
+    "island-southeast-asia",
+    "south-asian-epics"
+   ]
   }
  ]
 }
