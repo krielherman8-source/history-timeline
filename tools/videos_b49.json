@@ -1,0 +1,32 @@
+{
+ "yasawi-mausoleum": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=3g6sDCPVqjI",
+   "title": "Mausoleum of Khoja Ahmed Yasawi (UNESCO/NHK)",
+   "channel": "UNESCO"
+  }
+ ],
+ "haenyeo-jeju": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=lk7DQLMKBTE",
+   "title": "Culture of Jeju Haenyeo (women divers)",
+   "channel": "UNESCO"
+  },
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=1ukb19NOOzQ",
+   "title": "The Last Mermaids of Jeju",
+   "channel": "Great Big Story"
+  }
+ ],
+ "darangen-bembaran": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=4VzzhNkbjgg",
+   "title": "The Darangen Epic of the Maranao People of Lake Lanao",
+   "channel": "UNESCO"
+  }
+ ]
+}
