@@ -86198,7 +86198,8 @@
     "hoaxes-exposed",
     "human-sacrifice",
     "tested-by-experiment",
-    "korean-kingdoms"
+    "korean-kingdoms",
+    "foundation-sacrifices"
    ]
   },
   {
@@ -111646,7 +111647,8 @@
     "dragon-slayers",
     "wild-people-of-the-woods",
     "medieval-legends-and-chronicles",
-    "arthurian-britain"
+    "arthurian-britain",
+    "foundation-sacrifices"
    ]
   },
   {
@@ -113627,6 +113629,665 @@
     "sunken-cities",
     "island-southeast-asia",
     "south-asian-epics"
+   ]
+  },
+  {
+   "id": "rozafa-walled-wife",
+   "title": "Rozafa: the wife walled into Shkodër castle who asked to keep one breast free to feed her son (legend attested 1505)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1505,
+   "end": null,
+   "dateNote": "Legend first attested in 1505; castle site fortified from the 4th–3rd centuries BCE",
+   "evidenceTypes": [
+    "oral tradition",
+    "textual (Marin Barleti, 1505; Vuk Karadžić, 1815)",
+    "archaeological (castle site)"
+   ],
+   "mainstream": "Rozafa Castle stands on a rocky hill above Shkodër in northern Albania, a site settled since the Early Bronze Age and fortified as the citadel of the Illyrian city of Skodra in the 4th–3rd centuries BCE; most visible walls are Venetian. A famous legend, attested by the Albanian humanist Marin Barleti in 1505, tells how three brothers building the castle found its walls collapsing every night until a wise old man told them that the wife who brought their food the next day must be buried alive in the wall. The two elder brothers secretly warned their wives; the youngest kept his oath (besa), so his wife Rozafa came. She accepted her fate but asked that her right eye, hand, foot and breast be left uncovered so she could watch, caress, rock and nurse her baby son. Local people say her milk still flows from the walls, and women scrape limestone deposits from the old gateway as a remedy for nursing. A Serbian version, 'The Building of Skadar', published by Vuk Karadžić in 1815, makes the brothers the Mrnjavčević nobles.",
+   "alternatives": [
+    {
+     "label": "An echo of real sacrifice?",
+     "text": "Foundation sacrifices – burying a person or animal under a new building – are attested archaeologically in various cultures, and some scholars see the immurement ballads as distant memories of such rites; others regard them as purely symbolic stories about the price of lasting work."
+    },
+    {
+     "label": "A mother goddess",
+     "text": "Albanian folklorists link the cult of Rozafa's breast and milk with the worship of an earth mother goddess; scholars have also connected the name Rozafa with Resafa, where Saint Sergius died."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Rozafa Castle",
+     "url": "https://en.wikipedia.org/wiki/Rozafa_Castle",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Immurement",
+     "url": "https://en.wikipedia.org/wiki/Immurement",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: The Building of Skadar",
+     "url": "https://en.wikipedia.org/wiki/The_Building_of_Skadar",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Rozafa_Castle_in_July_2013_%285%29.JPG/500px-Rozafa_Castle_in_July_2013_%285%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Rozafa_Castle_in_July_2013_(5).JPG",
+     "author": "Bdx",
+     "license": "CC BY-SA 3.0",
+     "title": "Rozafa_Castle_in_July_2013_(5).JPG"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "archaeology"
+   ],
+   "threads": [
+    "human-sacrifice",
+    "visionary-women",
+    "balkan-crossroads",
+    "foundation-sacrifices"
+   ]
+  },
+  {
+   "id": "master-manole-arta",
+   "title": "Master Manole and the Bridge of Arta: the builders who walled up their wives so the work would stand",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1512,
+   "end": null,
+   "dateNote": "Church built 1512–1526; Arta bridge probably early 17th century; ballads recorded in the 19th century",
+   "evidenceTypes": [
+    "oral tradition (folk ballads)",
+    "textual (Alecsandri 1852)",
+    "architectural (Curtea de Argeș monastery; Arta bridge)"
+   ],
+   "mainstream": "In the Romanian ballad 'The Monastery on the Argeș', Prince Negru Vodă orders the master builder Manole to build the most beautiful monastery in the land, but the walls fall down every night. Manole dreams that someone he loves must be built into the walls; the masons agree to wall up the first wife who brings them lunch, and it is Manole's pregnant wife Ana. When the church is finished, the prince strands the builders on the roof so they can never build anything greater; they make wooden wings and fall to their deaths, and a spring marks where Manole fell. The real Curtea de Argeș church was founded by Prince Neagoe Basarab (r. 1512–1521) and completed in 1526; the ballad was published by Vasile Alecsandri in 1852. The Greek ballad of the Bridge of Arta tells of 45 masons and 60 apprentices whose bridge collapses every night until a bird with a human voice says the master builder must sacrifice his wife; buried in the foundations, she curses the bridge and then softens the curse because her brother may cross it. The present Arta bridge is probably Ottoman, from the early 17th century.",
+   "alternatives": [
+    {
+     "label": "One story across the Balkans",
+     "text": "Variants are found among Romanians, Greeks, Albanians, Serbs and Bulgarians, and in the Hungarian ballad of Kelemen the Stonemason and the fort of Déva; similar motifs appear further afield, such as Vortigern's collapsing tower in the Merlin story, the Emille bell in Korea, and East and Southeast Asian traditions of human sacrifice for large buildings."
+    },
+    {
+     "label": "Wings and the master builder",
+     "text": "The ending, in which the builders try to fly with home-made wings, recalls Daedalus and Icarus; the motif of a ruler making sure a master builder can never repeat his masterpiece is attached to several famous buildings and is generally regarded as legend."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Meșterul Manole",
+     "url": "https://en.wikipedia.org/wiki/Me%C8%99terul_Manole",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Bridge of Arta",
+     "url": "https://en.wikipedia.org/wiki/Bridge_of_Arta",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Curtea de Argeș Cathedral",
+     "url": "https://en.wikipedia.org/wiki/Curtea_de_Arge%C8%99_Cathedral",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/%CE%A4%CE%BF_%CE%93%CE%B5%CF%86%CF%8D%CF%81%CE%B9_%CF%84%CE%B7%CF%82_%CE%86%CF%81%CF%84%CE%B1%CF%82.JPG/500px-%CE%A4%CE%BF_%CE%93%CE%B5%CF%86%CF%8D%CF%81%CE%B9_%CF%84%CE%B7%CF%82_%CE%86%CF%81%CF%84%CE%B1%CF%82.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:%CE%A4%CE%BF_%CE%93%CE%B5%CF%86%CF%8D%CF%81%CE%B9_%CF%84%CE%B7%CF%82_%CE%86%CF%81%CF%84%CE%B1%CF%82.JPG",
+     "author": ".\n\nThe original uploader was Harrygouvas at Greek Wikipedia.",
+     "license": "CC BY-SA 3.0",
+     "title": "Το_Γεφύρι_της_Άρτας.JPG"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "human-sacrifice",
+    "ancient-flight",
+    "balkan-crossroads",
+    "foundation-sacrifices"
+   ]
+  },
+  {
+   "id": "marko-kraljevic",
+   "title": "Prince Marko: a minor Serbian king and Ottoman vassal who became the Balkans' sleeping super-hero (d. 1395)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1371,
+   "end": 1395,
+   "statusNote": "Historical ruler; his epic deeds and survival are legend",
+   "evidenceTypes": [
+    "textual (charters, inscriptions)",
+    "oral tradition (South Slavic epic poetry)"
+   ],
+   "mainstream": "Marko Mrnjavčević (c. 1335–1395) was crowned 'young king' by his father Vukašin, who was killed at the Battle of Maritsa in 1371; he became nominal king of Serbia but in practice a regional lord around Prilep in today's North Macedonia, and an Ottoman vassal. He died on 17 May 1395 fighting for the Ottomans against the Wallachians at the Battle of Rovine. Yet as Kraljević Marko (Prince Marko) he became the greatest hero of South Slavic epic poetry, revered by Serbs, Macedonians and Bulgarians: a giant of strength who lived 300 years, rode the talking piebald horse Šarac, had a vila (fairy) as blood-sister, and served the sultan while defying him. Boulders across the Balkans are said to have been thrown by him and hollows in rock to be his or Šarac's footprints. In one ending he learns from a vila that he must die, kills Šarac, breaks his weapons and lies down to die.",
+   "alternatives": [
+    {
+     "label": "Not dead but sleeping",
+     "text": "Another tradition says Marko never died: God carried him and Šarac to a cave, where he thrust his sabre into the rock and fell asleep; when the sabre works its way out and Šarac has eaten the moss, he will return. Macedonian tradition says he drank \"eagle's water\" and is immortal, with Elijah in heaven."
+    },
+    {
+     "label": "Why him?",
+     "text": "Historians note the paradox that an Ottoman vassal of modest importance became the symbol of resistance under Ottoman rule; folklorists suggest his long remembered presence in the region and the needs of a conquered people shaped the legend more than his deeds."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Prince Marko",
+     "url": "https://en.wikipedia.org/wiki/Prince_Marko",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Battle of Rovine",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Rovine",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Marko_Mrnjavcevic.JPG/500px-Marko_Mrnjavcevic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Marko_Mrnjavcevic.JPG",
+     "author": "AnonymousUnknown author",
+     "license": "Public domain",
+     "title": "Marko_Mrnjavcevic.JPG"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "giants-and-little-people",
+    "returning-saviours",
+    "sleeping-heroes",
+    "balkan-crossroads",
+    "ottoman-and-safavid",
+    "myths-about-history"
+   ]
+  },
+  {
+   "id": "kosem-sultan",
+   "title": "Kösem Sultan: the slave girl who ruled the Ottoman Empire from behind a curtain and was strangled with her own braids (1589–1651)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1605,
+   "end": 1651,
+   "evidenceTypes": [
+    "textual (Ottoman chronicles, Evliya Çelebi, Venetian and English reports)"
+   ],
+   "mainstream": "Kösem (c. 1589–1651), probably of Greek or Bosnian origin, was captured as a girl around 1604 and sent to the harem of Sultan Ahmed I, becoming his favourite (haseki) in 1605. She bore several sultans and became one of the most powerful women of the 'Sultanate of Women'. She helped shift the succession from father-to-son, with its custom of royal fratricide, towards seniority, which kept princes alive but confined in the Kafes ('cage') of the harem. She acted as regent for her sons Murad IV (1623–32) and Ibrahim (1640–48), attending council meetings from behind a curtain, and agreed to Ibrahim's deposition in 1648 (he was then strangled). Regent again for her grandson Mehmed IV, she fell out with his mother Turhan; accused of plotting to poison the boy sultan, she was killed in the palace on 2 September 1651. Evliya Çelebi wrote that the chief black eunuch strangled her with her own braids, and that Istanbul closed its mosques and bazaars for three days.",
+   "alternatives": [
+    {
+     "label": "Saviour or destroyer of the dynasty",
+     "text": "Some historians blame Kösem for weakening the Ottoman state through harem politics; others see her actions as desperate efforts to avert succession crises and keep the dynasty alive. After her death she was called the \"murdered mother\" and the \"martyred mother\"."
+    },
+    {
+     "label": "Orientalist lens",
+     "text": "Much of the colourful detail comes from European observers such as Paul Rycaut and Wojciech Bobowski, whose accounts of harem intrigue may reflect Western expectations as well as fact."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kösem Sultan",
+     "url": "https://en.wikipedia.org/wiki/K%C3%B6sem_Sultan",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Sultanate of Women",
+     "url": "https://en.wikipedia.org/wiki/Sultanate_of_Women",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Kafes",
+     "url": "https://en.wikipedia.org/wiki/Kafes",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/K%C3%B6sem_Sultana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6sem_Sultana.jpg",
+     "author": "Unknown artist, CIRCLE OF FRANZ HERRMANN AND HANS GEMMINGER, AUSTRIAN SCHOOL, SECOND QUARTER 17TH CENTURY",
+     "license": "CC BY-SA 4.0",
+     "title": "Kösem_Sultana.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "knowledge-and-power",
+    "warrior-women",
+    "ottoman-and-safavid",
+    "unsolved-crimes"
+   ]
+  },
+  {
+   "id": "debre-damo-serpent",
+   "title": "Debre Damo: Ethiopia's clifftop monastery, reached by rope – and, legend says, first by a serpent's tail (6th c.)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 550,
+   "end": null,
+   "statusNote": "The monastery and church are real; the serpent is legend; the founding date rests on tradition",
+   "evidenceTypes": [
+    "architectural (Aksumite-style church)",
+    "textual (hagiography)",
+    "legend"
+   ],
+   "mainstream": "Debre Damo (Debre Dammo) is a flat-topped mountain (amba) in Tigray, northern Ethiopia, about 1,000 by 400 m, whose monastery can be reached only by climbing a rope up a sheer 15-metre cliff; only men may visit. Tradition says it was founded in the 6th century by Abuna Aregawi, one of the Nine Saints – missionaries who spread monasticism in the Kingdom of Aksum – under King Gebre Meskel. Its church is the oldest in Ethiopia still standing in its original style, built of alternating courses of stone and wood with projecting 'monkey heads' and reusing Aksumite elements; it was restored in the late 1940s. The monastery is known for its manuscripts, and the historian Thomas Pakenham recorded a tradition that it once served as a royal prison for heirs to the throne. According to legend, when Aregawi reached the foot of the cliff God sent a great serpent which, directed by the Archangel Michael, wrapped its tail round him and lifted him to the top. During the Tigray War the Ethiopian patriarch said the monastery had been damaged; this was not independently verified.",
+   "alternatives": [
+    {
+     "label": "Symbol of a sacred ascent",
+     "text": "The serpent story, painted in Ethiopian churches, presents the holy man's climb as a miracle; similar tales of saints helped by animals to reach remote retreats are common in Christian hagiography."
+    },
+    {
+     "label": "Why so inaccessible?",
+     "text": "Historians link clifftop ambas such as Debre Damo to defence and to Ethiopian royal practice of confining potential heirs on mountains, though the prison tradition for Debre Damo is not securely documented."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Debre Dammo",
+     "url": "https://en.wikipedia.org/wiki/Debre_Dammo",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Abuna Aregawi",
+     "url": "https://en.wikipedia.org/wiki/Abuna_Aregawi",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Nine Saints",
+     "url": "https://en.wikipedia.org/wiki/Nine_Saints",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Addis_abeba%2C_cattedrale_di_san_giorgio%2C_interno%2C_dipinto_di_abuna_aregawi_e_il_serpente.jpg/500px-Addis_abeba%2C_cattedrale_di_san_giorgio%2C_interno%2C_dipinto_di_abuna_aregawi_e_il_serpente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Addis_abeba,_cattedrale_di_san_giorgio,_interno,_dipinto_di_abuna_aregawi_e_il_serpente.jpg",
+     "author": "Sailko",
+     "license": "CC BY 3.0",
+     "title": "Addis_abeba,_cattedrale_di_san_giorgio,_interno,_dipinto_di_abuna_aregawi_e_il_serpente.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "serpent-beings",
+    "horn-of-africa",
+    "sacred-rocks-and-mountains",
+    "miracle-workers"
+   ]
+  },
+  {
+   "id": "ranavalona-i",
+   "title": "Ranavalona I: Madagascar's \"mad queen\", the poison-nut ordeal and the persecution of Christians – or a defender of sovereignty? (1828–1861)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1828,
+   "end": 1861,
+   "statusNote": "Her policies and the ordeal are documented; the scale of deaths and the judgement of her reign are debated",
+   "evidenceTypes": [
+    "textual (missionary reports, Malagasy historians such as Raombana)",
+    "demographic estimates"
+   ],
+   "mainstream": "Ranavalona I ruled the Merina Kingdom of Madagascar from 1828, after the death of her husband Radama I, until her death in 1861 aged 83. She cut most trade ties with Europe, relied on fanompoana (forced labour in place of taxes) for public works and a standing army of 20,000–30,000, and continued wars to conquer the whole island, and about a million slaves entered the highlands of Imerina between 1820 and 1853. In 1835 she outlawed Christianity among her subjects (while allowing foreigners freedom of religion); Malagasy Christians were fined, imprisoned, subjected to ordeal or executed. The tangena ordeal – swallowing poison from the nut of the Cerbera manghas tree with three pieces of chicken skin, and being judged innocent only if all three were vomited up – was used for accusations of witchcraft, theft and Christianity; an estimated 20–50% of those tested died, about 3,000 a year during her reign. War, disease, forced labour and the ordeal may have reduced the population by as much as half, according to some estimates.",
+   "alternatives": [
+    {
+     "label": "A bloodthirsty tyrant",
+     "text": "Her European contemporaries and missionary writers described her as a tyrant or insane, the \"Mad Monarch of Madagascar\", a view that dominated Western writing until the mid-1970s."
+    },
+    {
+     "label": "A defender of independence",
+     "text": "Later historians recast her as a ruler trying to expand her state and protect Malagasy sovereignty and traditions against European political and cultural encroachment; they also note that missionary accounts emphasised atrocities, and that population estimates are uncertain."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ranavalona I",
+     "url": "https://en.wikipedia.org/wiki/Ranavalona_I",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Imerina",
+     "url": "https://en.wikipedia.org/wiki/Imerina",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Cerbera manghas",
+     "url": "https://en.wikipedia.org/wiki/Cerbera_manghas",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ranavalona_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Ranavalona_I.jpg",
+     "author": "Philippe-Auguste Ramanankirahina (1860-1915)",
+     "license": "Public domain",
+     "title": "Ranavalona_I.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "changed-understanding",
+    "warrior-women",
+    "suppressed-beliefs",
+    "tested-by-experiment",
+    "madagascar-worlds",
+    "witch-hunts",
+    "image-wars"
+   ]
+  },
+  {
+   "id": "duppy-jamaica",
+   "title": "Duppies: the restless spirits of Jamaica and the Caribbean, from the Rolling Calf to Ol' Higue",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1700,
+   "end": null,
+   "dateNote": "Beliefs brought from West Africa from the 17th–18th centuries; still current",
+   "evidenceTypes": [
+    "oral tradition",
+    "ethnographic (Beckwith 1929 and later)"
+   ],
+   "mainstream": "In Jamaica, Barbados, the Bahamas and other Caribbean islands a duppy is a ghost or spirit, usually malevolent, that comes out at night to bring misfortune; in much of the Lesser Antilles similar beings are called jumbies. Notorious malicious spirits include the Rolling Calf, a creature with chains around its body, the Three-footed Horse, and Ol' Higue. The word is usually traced to West Africa, from the Ga or Akan languages of Ghana, and the beliefs reflect the Akan heritage of many enslaved people brought to Jamaica. In Jamaican tradition a person has two souls: at death the good soul goes to God, while the earthly spirit stays in the coffin with the body for three days and may escape as a duppy if precautions are not taken. Jamaicans keep 'nine nights' after a death, which has been linked with the Akan belief that it takes nine days for the spirit to return to the ancestral land.",
+   "alternatives": [
+    {
+     "label": "African memory in the Caribbean",
+     "text": "Folklorists see duppy beliefs as one of the clearest survivals of West African, especially Akan, religion among the descendants of enslaved Africans, mixed with Christian and European ghost lore."
+    },
+    {
+     "label": "Explaining fear and misfortune",
+     "text": "Anthropologists note that such beliefs gave communities a language for sudden death, illness and night-time dangers; believers report encounters, which have not been scientifically tested."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Duppy",
+     "url": "https://en.wikipedia.org/wiki/Duppy",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Obeah",
+     "url": "https://en.wikipedia.org/wiki/Obeah",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "curses-and-hauntings",
+    "caribbean-worlds",
+    "myths-that-travelled",
+    "death-rites"
+   ]
+  },
+  {
+   "id": "olokun-chained-sea",
+   "title": "Olokun, the deep sea who tried to drown the world – and the glass-bead grove of Ife that led Frobenius astray",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1100,
+   "end": null,
+   "dateNote": "Ife glass-bead industry 11th–15th centuries; myths of uncertain age",
+   "evidenceTypes": [
+    "oral tradition (Ifá verses)",
+    "archaeological (glass-bead workshops, 11th–15th c.)",
+    "ethnographic"
+   ],
+   "mainstream": "Olokun is the Yoruba orisha of the deep sea, owner of all waters and parent of Ajé, the spirit of wealth; worshipped in Ife, Ilesha, Lagos, Badagry and other coastal towns and among the neighbouring Edo of Benin, Olokun is male on the coast and female inland, and androgynous in the diaspora. In one Ife account Olokun was a wife of Oduduwa, the first ruler of Ife, who left him when he took another wife and became the Atlantic Ocean, while her rival became the Lagos lagoon. In Cuban Santería, verses of the Ifá oracle tell how Olokun rose in anger to drown humanity; Orunmila advised that Ogun forge the longest chain he could, and Obatala used it to bind Olokun to the depths. In 1908 at Timbuktu the German explorer Leo Frobenius heard of an ancient site with glass-bead treasures, which led him to the Olokun grove at Ile-Ife; excavations there have since revealed a large glass-bead industry dating mainly from the 11th to the 15th centuries.",
+   "alternatives": [
+    {
+     "label": "A flood held back by chains",
+     "text": "The Ifá story belongs to the world-wide family of flood and sea-monster myths in which an angry ocean is bound by the gods; its age is unknown."
+    },
+    {
+     "label": "Atlantis in Africa?",
+     "text": "Frobenius, impressed by the Ife finds, argued that they were the work of a lost Mediterranean colony, even Atlantis; this view is rejected today, and the bead workshops show a local West African industry."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Olokun",
+     "url": "https://en.wikipedia.org/wiki/Olokun",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Ifẹ",
+     "url": "https://en.wikipedia.org/wiki/If%E1%BA%B9",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/COLLECTIE_TROPENMUSEUM_Aardewerken_pot_gewijd_aan_Ologun_TMnr_5012-1.jpg/500px-COLLECTIE_TROPENMUSEUM_Aardewerken_pot_gewijd_aan_Ologun_TMnr_5012-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Aardewerken_pot_gewijd_aan_Ologun_TMnr_5012-1.jpg",
+     "author": "Unknown",
+     "license": "CC BY-SA 3.0",
+     "title": "COLLECTIE_TROPENMUSEUM_Aardewerken_pot_gewijd_aan_Ologun_TMnr_5012-1.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion",
+    "archaeology"
+   ],
+   "threads": [
+    "flood-myths",
+    "serpent-beings",
+    "lost-continents",
+    "water-spirits",
+    "yoruba-worlds",
+    "myths-that-travelled"
+   ]
+  },
+  {
+   "id": "impundulu-lightning-bird",
+   "title": "Impundulu, the lightning bird: a giant bird that strikes as lightning and drinks blood (Zulu folklore)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1800,
+   "end": null,
+   "dateNote": "Recorded in the 19th–20th centuries; age unknown",
+   "evidenceTypes": [
+    "oral tradition",
+    "ethnographic"
+   ],
+   "mainstream": "In the folklore of the Zulu and other southern African peoples, the impundulu or lightning bird is a black-and-white bird as large as a person that summons thunder and lightning with its wings and talons. Some identify it with the hammerkop; others say it shows itself only as lightning, except to women, to whom it appears as a bird. It is said to lay a large egg underground where lightning strikes, which may have to be dug up, and its fat is sought for powerful medicine. It is also a vampire-like familiar of witches, passed down from mother to daughter, which attacks enemies, craves blood, can take the form of a handsome young man to seduce women, and can be killed only by fire.",
+   "alternatives": [
+    {
+     "label": "Lightning and healers",
+     "text": "Because the bird is a witch's familiar, a lightning strike may be understood as an attack sent by a witch rather than an accident; traditional healers play the main role in dealing with it, digging for its supposed egg or fat."
+    },
+    {
+     "label": "Thunderbirds around the world",
+     "text": "The giant bird of lightning has parallels in the North American thunderbird and the Garuda of South and Southeast Asia; whether such images arise independently from the experience of storms is unknown (speculative)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lightning bird",
+     "url": "https://en.wikipedia.org/wiki/Lightning_bird",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Hamerkop",
+     "url": "https://en.wikipedia.org/wiki/Hamerkop",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Hammerkop_Scopus_umbretta_National_Aviary_2000px.jpg/500px-Hammerkop_Scopus_umbretta_National_Aviary_2000px.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Hammerkop_Scopus_umbretta_National_Aviary_2000px.jpg",
+     "author": "Photo by and (C)2007 Derek Ramsey (Ram-Man)",
+     "license": "CC BY-SA 2.5",
+     "title": "Hammerkop_Scopus_umbretta_National_Aviary_2000px.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "shapeshifters",
+    "giant-birds",
+    "witch-hunts",
+    "southern-africa",
+    "thunder-gods",
+    "night-demons"
+   ]
+  },
+  {
+   "id": "nandi-bear",
+   "title": "The Nandi bear (kerit): East Africa's phantom killer – surviving chalicothere, giant hyena or misidentification?",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1905,
+   "end": null,
+   "dateNote": "Reports from the 19th and early 20th centuries",
+   "evidenceTypes": [
+    "eyewitness reports",
+    "footprint drawing (Hobley 1914)",
+    "folklore"
+   ],
+   "mainstream": "The Nandi bear, named after the Nandi people of western Kenya, who call it kerit, is a reported animal described as a powerful, sloping-backed carnivore over 1.2 m tall at the shoulder, red-haired, nocturnal and able to rear on its hind legs; legends say it scalps people. Other names include chemosit, ngoloko and duba. Sightings were reported through the 19th and early 20th centuries and decreased over time; in 1914 Charles William Hobley published a drawing of a footprint attributed to it. Africa has no native bears today.",
+   "alternatives": [
+    {
+     "label": "A living fossil (speculative)",
+     "text": "Richard Meinertzhagen in 1905 wondered if it was an extinct ape; Charles William Andrews (1923) and Louis Leakey (1930s) suggested a surviving chalicothere, an extinct clawed mammal – though chalicotheres were herbivores."
+    },
+    {
+     "label": "Known animals",
+     "text": "In 1932 the Natural History Museum in London said many reports were of spotted hyenas; George Gaylord Simpson pointed to the ratel (honey badger), and Louis Jacobs suggested travelling descriptions of gorillas, noting that a large animal like the giant forest hog was found once people looked. There is no scientific evidence for an unknown species."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nandi bear",
+     "url": "https://en.wikipedia.org/wiki/Nandi_bear",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Chalicotheriidae",
+     "url": "https://en.wikipedia.org/wiki/Chalicotheriidae",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Nandi_bear_1961.png/500px-Nandi_bear_1961.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Nandi_bear_1961.png",
+     "author": "A. McWilliams",
+     "license": "Public domain",
+     "title": "Nandi_bear_1961.png"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "myth-legend"
+   ],
+   "threads": [
+    "cryptids",
+    "seeing-what-we-expect",
+    "vanished-species",
+    "mistaken-animals"
+   ]
+  },
+  {
+   "id": "yeren-wild-man",
+   "title": "The yeren, China's \"wild man\" of Shennongjia: from ancient mountain spirits to the 1977 Academy of Sciences expedition",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1977,
+   "end": null,
+   "dateNote": "Texts from c. 340 BCE; modern expeditions 1977–1980s",
+   "statusNote": "No physical evidence for an unknown primate; the folklore is real",
+   "evidenceTypes": [
+    "textual (from c. 340 BCE)",
+    "eyewitness reports",
+    "physical samples (hairs, footprints) identified as known animals"
+   ],
+   "mainstream": "The yeren ('wild man') is a large, hairy, ape-like humanoid said to live in the mountains of China, especially the Shennongjia Forestry District of Hubei. Hairy wild people appear in texts from the Warring States period (Qu Yuan's 'mountain spirit', the man-eating feifei of the Erya) and more often from the Tang dynasty; in 1555 a Fang County gazetteer described yeren in caves stealing dogs and chickens. Interest was suppressed in the Mao era as superstition, then revived after 1976: in 1977 Zhou Guoxing led a large Chinese Academy of Sciences expedition to Shennongjia, and later teams of scientists and villagers gathered footprints, hairs and sightings. Every sample examined came from known animals or people – bears, macaques, goral, serow and humans; supposed 'monkey boy' skulls were those of children with a genetic disease. Scientific interest faded by the late 1980s, though amateur research continues.",
+   "alternatives": [
+    {
+     "label": "An unknown ape (speculative)",
+     "text": "During the \"yeren fever\" many researchers proposed a surviving Gigantopithecus – a giant ape known from fossil teeth and jaws in southern China – or a Paranthropus-like hominin."
+    },
+    {
+     "label": "A symbol of wildness",
+     "text": "Since the 1980s the yeren has been used in Chinese literature and art to explore nature, sexuality and deforestation; like the yeti, almas and sasquatch it reflects a widespread image of the wild man on the edge of settled land."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Yeren",
+     "url": "https://en.wikipedia.org/wiki/Yeren",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Gigantopithecus",
+     "url": "https://en.wikipedia.org/wiki/Gigantopithecus",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Yerencave.jpg/500px-Yerencave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Yerencave.jpg",
+     "author": "Rolf Müller",
+     "license": "CC BY-SA 3.0",
+     "title": "Yerencave.jpg"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "myth-legend",
+    "hoaxes"
+   ],
+   "threads": [
+    "cryptids",
+    "seeing-what-we-expect",
+    "vanished-species",
+    "chinese-worlds",
+    "wild-people-of-the-woods",
+    "mistaken-animals"
    ]
   }
  ]
