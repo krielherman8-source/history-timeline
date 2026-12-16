@@ -7566,7 +7566,8 @@
     "stories-proven-true",
     "deep-oral-memory",
     "creation-myths",
-    "volcanoes-and-memory"
+    "volcanoes-and-memory",
+    "hawaiian-worlds"
    ]
   },
   {
@@ -12350,7 +12351,8 @@
     "deep-oral-memory",
     "giants-and-little-people",
     "outsider-builder-claims",
-    "spirits-of-house-and-forest"
+    "spirits-of-house-and-forest",
+    "hawaiian-worlds"
    ]
   },
   {
@@ -17268,7 +17270,8 @@
     "deep-oral-memory",
     "sacred-kingship",
     "strange-sounds",
-    "hidden-peoples"
+    "hidden-peoples",
+    "hawaiian-worlds"
    ]
   },
   {
@@ -26442,7 +26445,8 @@
     "creation-myths",
     "ancient-astronomy",
     "knowledge-and-power",
-    "lost-treasures"
+    "lost-treasures",
+    "uralic-worlds"
    ]
   },
   {
@@ -26578,7 +26582,8 @@
     "sacred-relics",
     "altered-states",
     "suppressed-beliefs",
-    "arctic-peoples"
+    "arctic-peoples",
+    "uralic-worlds"
    ]
   },
   {
@@ -38243,7 +38248,8 @@
     "religion"
    ],
    "threads": [
-    "creation-myths"
+    "creation-myths",
+    "hawaiian-worlds"
    ]
   },
   {
@@ -45700,7 +45706,8 @@
    ],
    "threads": [
     "knowledge-and-power",
-    "lost-treasures"
+    "lost-treasures",
+    "uralic-worlds"
    ]
   },
   {
@@ -50025,7 +50032,8 @@
    ],
    "threads": [
     "suppressed-beliefs",
-    "arctic-peoples"
+    "arctic-peoples",
+    "uralic-worlds"
    ]
   },
   {
@@ -66122,7 +66130,8 @@
     "royal-propaganda",
     "myths-about-history",
     "prophecies",
-    "sacred-rocks-and-mountains"
+    "sacred-rocks-and-mountains",
+    "hawaiian-worlds"
    ]
   },
   {
@@ -78943,7 +78952,8 @@
     "phantom-islands",
     "pacific-wayfinding",
     "myths-about-history",
-    "kings-who-became-gods"
+    "kings-who-became-gods",
+    "hawaiian-worlds"
    ]
   },
   {
@@ -83878,7 +83888,8 @@
     "founding-ancestors",
     "steppe-empires",
     "balkan-crossroads",
-    "royal-propaganda"
+    "royal-propaganda",
+    "uralic-worlds"
    ]
   },
   {
@@ -115357,6 +115368,509 @@
     "vanished-landscapes",
     "hunter-gatherer-monuments",
     "arabian-worlds"
+   ]
+  },
+  {
+   "id": "holy-crown-hungary",
+   "title": "The Holy Crown of Hungary: a \"papal gift\" that was partly Byzantine, a crooked cross, a crown that was a legal person – buried, hidden, and kept at Fort Knox (c. 1075–1978)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1075,
+   "end": null,
+   "dateNote": "Byzantine enamels c. 1074–1077; present form c. late 12th century; buried 1849; in US custody 1945–1978",
+   "statusNote": "The crown and its travels are well documented; its origin and the papal-gift story are debated",
+   "evidenceTypes": [
+    "the object itself (enamels, inscriptions)",
+    "textual (Hartvik legend, Thietmar)",
+    "archival"
+   ],
+   "mainstream": "The Holy Crown (Szent Korona) was used to crown more than 50 Hungarian kings, from the 12th century to Charles IV in 1916. Tradition, from the bishop Hartvik's legend of about 1100–1110, holds that it was the crown sent by Pope Sylvester II to St Stephen, crowned in 1000/1001: in a dream the pope was told by an angel to give it to the envoy of 'an unknown folk' rather than to the Polish envoy who arrived first. The crown itself shows a more complex history: its lower band carries Byzantine enamels naming Emperor Michael VII Doukas and the Hungarian King Géza I (1070s), and its present form is usually dated to around the late 12th century. The cross on top was knocked crooked in the 17th century, probably when the iron chest was closed on it, and has been left tilted. By the 14th century it was the unique symbol of royal power; under the 'Doctrine of the Holy Crown' the crown itself was a legal person identical to the state, superior to the king. After the failed revolution of 1848–49, Lajos Kossuth buried it in a willow forest near Orşova; in 1945 the Hungarian Crown Guard handed it to the US Army, it was kept at the Fort Knox bullion depository during the Cold War, and the US returned it to Hungary on 6 January 1978. Since 2000 it has been displayed in the Hungarian Parliament.",
+   "alternatives": [
+    {
+     "label": "Stephen's crown?",
+     "text": "Popular tradition long held that the crown, or at least its upper part, was St Stephen's papal crown; the question remained open until the crown was examined after its return in 1978."
+    },
+    {
+     "label": "A single planned object",
+     "text": "Peer-reviewed studies in 2024–2025 using 'archaeoengineering' methods argued that the crown was planned and assembled as one structure built around its cross-straps, rather than pieced together from two older crowns."
+    },
+    {
+     "label": "A composite crown",
+     "text": "The most accepted theory, in publications of the Hungarian Academy of Sciences, is that it combines a Byzantine lower crown (corona graeca) and later cross-straps (corona latina), assembled perhaps under Béla III (1172–1196), who was raised at the Byzantine court; Vatican archives contain no record of a papal crown being sent."
+    },
+    {
+     "label": "A relic of the True Cross?",
+     "text": "The art historian Éva Kovács suggested the present plain cross replaced an original double-barred reliquary cross containing pieces of the True Cross, and that this relic is what made the crown \"holy\"."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Holy Crown of Hungary",
+     "url": "https://en.wikipedia.org/wiki/Holy_Crown_of_Hungary",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Crown%2C_Sword_and_Globus_Cruciger_of_Hungary2.jpg/500px-Crown%2C_Sword_and_Globus_Cruciger_of_Hungary2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Crown,_Sword_and_Globus_Cruciger_of_Hungary2.jpg",
+     "author": "User:CSvBibra",
+     "license": "CC BY-SA 3.0",
+     "title": "Crown, Sword and Globus Cruciger of Hungary2.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "sacred-relics",
+    "sacred-kingship",
+    "lost-treasures",
+    "cold-war-secrets",
+    "balkan-crossroads",
+    "royal-propaganda",
+    "myths-about-history",
+    "uralic-worlds"
+   ]
+  },
+  {
+   "id": "friar-julian-1235",
+   "title": "Friar Julian finds the Hungarians left behind in the east – and brings back the first warning of the Mongols (1235–1237)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1235,
+   "end": null,
+   "dateNote": "First journey 1235–1236; second 1237",
+   "evidenceTypes": [
+    "textual (Julian's reports, Epistola de vita Tartarorum)",
+    "archaeological (Bolshie Tigany cemetery)",
+    "linguistic"
+   ],
+   "mainstream": "Hungarian chronicles told that when the Magyars migrated west to the Carpathian Basin in the 9th century, part of the people stayed behind in an eastern homeland. In 1235 a group of Hungarian Dominican friars set out to find them. Only Friar Julian reached the goal: at the capital of Volga Bulgaria he was told that Hungarians lived two days away, and he found them 'near the great Etil river' (the Volga or the Kama), in today's Bashkortostan. Despite three to four centuries of separation, they could understand each other. Julian called the land Magna Hungaria. He also heard of the Tatars (Mongols), returned home, and in 1237 travelled east again, only to find Magna Hungaria devastated by the Mongols; he brought back a Mongol ultimatum to King Béla IV. His report, Epistola de vita Tartarorum (1237), is among the earliest Western European accounts of the Mongols and Russia. Four years later the Mongols crushed the Hungarian army at Mohi (1241). A 9th–10th-century cemetery at Bolshie Tigany, at the confluence of the Volga and Kama, with death masks and horse burials, is attributed by most researchers to Magyars of this eastern region.",
+   "alternatives": [
+    {
+     "label": "Where was the original homeland?",
+     "text": "Mainstream historiography places Magna Hungaria in the forest-steppe of the southern Urals (Bashkortostan); scholars still debate whether it was the original homeland of the Hungarians or a stopping place on a longer migration from western Siberia, home of the related Khanty and Mansi."
+    },
+    {
+     "label": "Other \"eastern Hungarians\"",
+     "text": "Later reports and theories place other remnant groups in the Caucasus (\"Kummagyaria\") and Persia; the Madjars, a Turkic group in Kazakhstan, have been linked to Hungarians through genetic studies."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Friar Julian",
+     "url": "https://en.wikipedia.org/wiki/Friar_Julian",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Magna Hungaria",
+     "url": "https://en.wikipedia.org/wiki/Magna_Hungaria",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Eastern Hungarians",
+     "url": "https://en.wikipedia.org/wiki/Eastern_Hungarians",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Budavar-Julianusbarat.jpg/500px-Budavar-Julianusbarat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Budavar-Julianusbarat.jpg",
+     "author": "Gyurika (talk · contribs)",
+     "license": "CC BY-SA 3.0",
+     "title": "Budavar-Julianusbarat.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "ancestral-homelands",
+    "genetic-migrations",
+    "steppe-empires",
+    "balkan-crossroads",
+    "travellers-tales",
+    "uralic-worlds"
+   ]
+  },
+  {
+   "id": "mari-sacred-groves",
+   "title": "The Mari of the Volga: the sacred groves of an ethnic religion that outlasted baptism and Soviet repression (16th century–present)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1552,
+   "end": null,
+   "dateNote": "Russian conquest of the region 1550s; Kugu Sorta from the 1870s; revival from the 1990s",
+   "evidenceTypes": [
+    "ethnography",
+    "historical records",
+    "living tradition"
+   ],
+   "mainstream": "The Mari, a Volga Finnic people living mainly in the Republic of Mari El in Russia, have kept an ethnic religion (Čimarii jüla) more archaic than those of their neighbours, though influenced by Islam and Orthodox Christianity. It is henotheistic: most deities are seen as aspects of the supreme god Kugu Yumo, the 'Great White Good God', opposed by the ambiguous earth and water god Keremet. Rites take place in sacred groves or at home, with prayers, consecrated trees and sacrifices – for example geese in autumn as thanks for the harvest. After the Russian conquest of the Kazan Khanate in the 16th century, the Mari were nominally baptised; missionaries in the 17th–18th centuries used coercion and tax and military exemptions to convert them, some Mari fled to Bashkiria, and many kept praying in groves at night. A reform movement, Kugu Sorta ('Great Candle'), began in the 1870s. Under Soviet rule the religion and language were repressed, but public rituals returned in the 1990s. Mari traditional religion is now one of three recognised traditional religions in Mari El, with Orthodoxy and Islam.",
+   "alternatives": [
+    {
+     "label": "Survival or revival?",
+     "text": "Mari believers comprise the unbaptised Chimari, the baptised Marla vera who combine Christian and traditional practices, and the Kugu Sorta revivalists; the historian Victor Schnirelmann describes the modern institutions as \"an attempt to build a national religion\", closely linked to Mari national movements."
+    },
+    {
+     "label": "Still widely practised",
+     "text": "Although most Mari today belong to the Russian Orthodox Church, around a quarter follow the traditional religion, about 60% of them in the syncretic Marla vera form; because it changed over time and varied by region, \"unbroken\" and \"revived\" elements coexist."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Mari religion",
+     "url": "https://en.wikipedia.org/wiki/Mari_religion",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Mari people",
+     "url": "https://en.wikipedia.org/wiki/Mari_people",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Suomalais-ugrilainen_uhrilehto_vuonna_2002._Jumalalle_pyhitetty_puu_uhrilahjoineen_Marin_tasavallassa.jpg/500px-Suomalais-ugrilainen_uhrilehto_vuonna_2002._Jumalalle_pyhitetty_puu_uhrilahjoineen_Marin_tasavallassa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Suomalais-ugrilainen_uhrilehto_vuonna_2002._Jumalalle_pyhitetty_puu_uhrilahjoineen_Marin_tasavallassa.jpg",
+     "author": "Ildikó Lehtinen",
+     "license": "CC BY 4.0",
+     "title": "Suomalais-ugrilainen uhrilehto vuonna 2002. Jumalalle pyhitetty puu uhrilahjoineen Marin tasavallassa.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "suppressed-beliefs",
+    "world-trees",
+    "last-pagan-sanctuaries",
+    "uralic-worlds"
+   ]
+  },
+  {
+   "id": "keoua-kilauea-1790",
+   "title": "Keōua's army and Pele's anger: the 1790 Kīlauea explosion and the footprints in the Kaʻū Desert",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1790,
+   "end": null,
+   "dateNote": "Eruption November 1790; Keōua killed 1791; footprints found 1919–1920",
+   "statusNote": "The 1790 disaster is confirmed; who made the footprints is debated",
+   "evidenceTypes": [
+    "oral tradition (recorded 1823, 1857)",
+    "geological (ash layers)",
+    "archaeological survey",
+    "footprints"
+   ],
+   "mainstream": "In 1790 Keōua Kūʻahuʻula, a chief of Kaʻū fighting his cousin Kamehameha for control of Hawaiʻi Island, marched home from Hilo past Kīlauea, which was then active. According to accounts recorded by the missionary William Ellis in 1823 and others, his army camped near a heiau of the fire goddess Pele and stayed several days making offerings, fearing they had angered her; it then left in three companies. An explosive eruption – remembered as Keonehelelei, 'the falling sands', one of the events of 1790 on a list of dates compiled in 1857 – rained ash, sand and rocks over the area; the middle company was killed, apparently by searing gas surges, while the others survived (one tradition says only a pig survived in the middle group). In 1791 Keōua was killed when he landed at Kamehameha's new temple at Puʻukoholā, and his body was offered there as a sacrifice. In 1919–20 geologists found human footprints preserved in hardened ash in the Kaʻū Desert, and Thomas Jaggar attributed them to Keōua's warriors.",
+   "alternatives": [
+    {
+     "label": "The warriors' footprints",
+     "text": "The traditional interpretation, used when the area was listed on the National Register of Historic Places in 1974, is that the prints were left by Keōua's army in 1790."
+    },
+    {
+     "label": "Older prints, and ordinary people",
+     "text": "National Park Service archaeologists found trails, shelters and volcanic-glass quarries showing the desert was regularly used, and prints going in many directions in two separate ash layers. USGS volcanologists showed the lower layer predates 1790; measuring 405 footprints, they estimated an average height of about 1.5 m and concluded most were made by women and children – probably families chipping glass – caught in the 1790 eruption, not warriors."
+    },
+    {
+     "label": "Appeasing Pele",
+     "text": "Keōua's days of offerings show that his army itself read the volcano's activity as Pele's anger; the story remains part of the living tradition of Pele at Kīlauea, and the loss weakened Keōua against Kamehameha."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Keōua Kūʻahuʻula",
+     "url": "https://en.wikipedia.org/wiki/Ke%C5%8Dua_K%C5%AB%CA%BBahu%CA%BBula",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Keonehelelei – The Story of the Footprints Area (Hawaiʻi Volcanoes National Park, US NPS)",
+     "url": "https://www.nps.gov/havo/learn/historyculture/footprints.htm",
+     "type": "institution"
+    },
+    {
+     "title": "Volcano Watch: Footprints in Kaʻū were probably made in 1790 – but not by Keoua's party (USGS Hawaiian Volcano Observatory, 2008)",
+     "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-footprints-kau-were-probably-made-1790-not-keouas-party",
+     "type": "institution"
+    },
+    {
+     "title": "Volcano Watch: At least some footprints in the Kaʻū Desert are older than 1790 (USGS, 2002)",
+     "url": "https://www.usgs.gov/news/volcano-watch-least-some-footprints-kau-desert-are-older-1790",
+     "type": "institution"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Footprints_in_Ash_from_1790_Kilauea_Volcano_Eruption.jpg/500px-Footprints_in_Ash_from_1790_Kilauea_Volcano_Eruption.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Footprints_in_Ash_from_1790_Kilauea_Volcano_Eruption.jpg",
+     "author": "Donald A. Swanson of U.S. Geological Survey Hawaiian Volcano Observatory",
+     "license": "Public domain",
+     "title": "Footprints in Ash from 1790 Kilauea Volcano Eruption.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "catastrophes",
+    "archaeology"
+   ],
+   "threads": [
+    "changed-understanding",
+    "volcanoes-and-memory",
+    "human-sacrifice",
+    "divine-punishment",
+    "myths-about-history",
+    "hawaiian-worlds"
+   ]
+  },
+  {
+   "id": "ai-noa-1819",
+   "title": "The ʻAi Noa (1819): Hawaiʻi's queens and high priest overthrow the kapu and the old gods – before the missionaries arrived",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1819,
+   "end": null,
+   "dateNote": "Kapu broken in late 1819 (October–November); Battle of Kuamoʻo December 1819",
+   "evidenceTypes": [
+    "textual (Kamakau, missionary and visitor accounts)",
+    "historical records"
+   ],
+   "mainstream": "Hawaiian society was governed by the kapu system of sacred laws, including the ʻai kapu, which forbade men and women to eat together and barred women from foods such as pork and bananas; breaking kapu could be punished by death. When Kamehameha I died in May 1819, kapu were suspended during the customary period of mourning. His heir Liholiho (Kamehameha II) tried to restore them, but his mother Keōpūolani, Kamehameha's powerful widow Kaʻahumanu – who declared she would share the government – and the high priest Hewahewa opposed him. After sailing about for two days, Liholiho came ashore and ate at the same table as the chiefesses, publicly breaking the eating kapu in late 1819. Messengers announced that eating was free (ʻai noa); temples and images were ordered destroyed and human sacrifice ended. Traditionalists led by Kamehameha's nephew Kekuaokalani rebelled and were defeated at the Battle of Kuamoʻo in December 1819. The first American Protestant missionaries arrived a few months later, in 1820, and many chiefs, eventually including Hewahewa, became Christians.",
+   "alternatives": [
+    {
+     "label": "A revolution from within",
+     "text": "Historians stress that Hawaiian leaders themselves dismantled their state religion before any missionary arrived; the role of women such as Kaʻahumanu and Keōpūolani was decisive."
+    },
+    {
+     "label": "Loss and resistance",
+     "text": "For traditionalists the ʻAi Noa was sacrilege; Kekuaokalani's armed revolt shows the change was fiercely contested, and Christianity is often described as filling the spiritual gap left behind."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: ʻAi Noa",
+     "url": "https://en.wikipedia.org/wiki/%CA%BBAi_Noa",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Kapu (Hawaiian culture)",
+     "url": "https://en.wikipedia.org/wiki/Kapu_(Hawaiian_culture)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Kaʻahumanu",
+     "url": "https://en.wikipedia.org/wiki/Ka%CA%BBahumanu",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Hewahewa",
+     "url": "https://en.wikipedia.org/wiki/Hewahewa",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Tamehameha_2d%2C_His_Majesty_the_King_of_the_Sandwich_Islands%2C_drawn_on_stone_from_life_by_John_Hayter.jpg/500px-Tamehameha_2d%2C_His_Majesty_the_King_of_the_Sandwich_Islands%2C_drawn_on_stone_from_life_by_John_Hayter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Tamehameha_2d,_His_Majesty_the_King_of_the_Sandwich_Islands,_drawn_on_stone_from_life_by_John_Hayter.jpg",
+     "author": "John Hayter",
+     "license": "Public domain",
+     "title": "Tamehameha_2d,_His_Majesty_the_King_of_the_Sandwich_Islands,_drawn_on_stone_from_life_by_John_Hayter.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "human-sacrifice",
+    "suppressed-beliefs",
+    "visionary-women",
+    "hawaiian-worlds"
+   ]
+  },
+  {
+   "id": "puuhonua-honaunau",
+   "title": "Puʻuhonua o Hōnaunau: the place of refuge where kapu-breakers could escape death (c. 1475?–1819)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1475,
+   "end": null,
+   "dateNote": "Complex possibly from c. 1475; Hale o Keawe c. 1650; destroyed 1829",
+   "evidenceTypes": [
+    "archaeological",
+    "oral tradition (Barrère)",
+    "historical accounts (Ellis 1823)"
+   ],
+   "mainstream": "On the Kona coast of Hawaiʻi Island, behind a great stone wall, lies a puʻuhonua, a place of refuge. Under the kapu system, a person who broke a sacred law faced death, but if they reached the puʻuhonua, a priest could absolve them and they could leave freely; defeated warriors and non-combatants could also shelter there in wartime. Next to it the Hale o Keawe temple, built about 1650 by the chief Kanuha as the burial place of his father, the ruler Keaweʻīkekahialiʻiokamoku, held the bones of 23 chiefs, whose mana was believed to protect the refuge; the complex may date back to about 1475. Chiefs were buried there until the kapu system ended; the last was a son of Kamehameha I in 1818. The temple survived the destruction of other heiau after 1819 for several years; it was looted by Lord George Byron (the poet's cousin) in 1825, and in 1829 the high chiefess Kapiʻolani removed the bones and had it torn down. The site became a national park in 1955, and the temple was reconstructed in the 1960s.",
+   "alternatives": [
+    {
+     "label": "Dating by tradition",
+     "text": "Little radiocarbon dating has been done; oral traditions compiled by Dorothy Barrère remain the main basis for the site's chronology."
+    },
+    {
+     "label": "Sanctuary across cultures",
+     "text": "Places of refuge for those under sentence of death also appear in the Hebrew Bible's \"cities of refuge\" and in the right of sanctuary in medieval churches; these are separate traditions, but they show similar ways societies limited vengeance."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Puʻuhonua o Hōnaunau National Historical Park",
+     "url": "https://en.wikipedia.org/wiki/Pu%CA%BBuhonua_o_H%C5%8Dnaunau_National_Historical_Park",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Puʻuhonua o Hōnaunau National Historical Park (US NPS)",
+     "url": "https://www.nps.gov/puho/index.htm",
+     "type": "institution"
+    },
+    {
+     "title": "Wikipedia: Cities of Refuge",
+     "url": "https://en.wikipedia.org/wiki/Cities_of_Refuge",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Pu%CA%BBuhonua_o_H%C5%8Dnaunau.jpg/500px-Pu%CA%BBuhonua_o_H%C5%8Dnaunau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pu%CA%BBuhonua_o_H%C5%8Dnaunau.jpg",
+     "author": "Carol M. Highsmith",
+     "license": "Public domain",
+     "title": "Puʻuhonua o Hōnaunau.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology",
+    "religion"
+   ],
+   "threads": [
+    "hidden-tombs",
+    "sacred-kingship",
+    "death-rites",
+    "hawaiian-worlds"
+   ]
+  },
+  {
+   "id": "nafanua",
+   "title": "Nafanua: the Samoan warrior woman who became a war goddess, and her prophecy of a \"kingdom from heaven\" (tradition; prophecy linked to 1830)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1790,
+   "end": null,
+   "dateNote": "Undated tradition; her prophecy was given to Malietoa Fitisemanu, father of the chief who received the missionaries in 1830",
+   "evidenceTypes": [
+    "oral tradition",
+    "historical records (1830 mission)"
+   ],
+   "mainstream": "In Samoan tradition Nafanua, of the Sā Tonumaipeʻa clan of Savaiʻi, was the daughter of Saveasiʻuleo, lord of Pulotu, the underworld home of warriors. When the eastern and western sides of Savaiʻi were at war, the chief Lilomaiava punished captives, including Nafanua's uncle Taʻiʻi, by forcing them to climb coconut trees feet first. Hearing his groans, Nafanua made four weapons from the toa tree and led her people to victory; her enemies did not know she was a woman until the wind lifted her garment; the humiliated enemy ended the war. She won the four highest pāpā titles of Samoa, becoming the first Tafaʻifa, and after death was worshipped as a goddess of war. When the chief Malietoa Fitisemanu asked her for a share of power, she told him to 'wait upon heaven, a crown for your kingdom'. In 1830 the missionary John Williams landed at Sapapaliʻi and gave the Bible to his son Malietoa Vainuʻupo, who accepted Christianity and became a leading king; many Samoans saw this as the fulfilment of Nafanua's prophecy.",
+   "alternatives": [
+    {
+     "label": "A historical chief",
+     "text": "Samoan traditions treat Nafanua as a real high chief and warrior whose victories shaped the titles and politics of Samoa; her four weapons became traditional Samoan weapon forms."
+    },
+    {
+     "label": "Prophecy or hindsight",
+     "text": "Believers see the saying as genuine foresight of Christianity's arrival; sceptics note that, as with many prophecies, it is known from tradition remembered and interpreted after the event."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nafanua",
+     "url": "https://en.wikipedia.org/wiki/Nafanua",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: John Williams (missionary)",
+     "url": "https://en.wikipedia.org/wiki/John_Williams_(missionary)",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Tiputa_%28Traditional_Polynesian_Shirt%29.jpg/500px-Tiputa_%28Traditional_Polynesian_Shirt%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Tiputa_(Traditional_Polynesian_Shirt).jpg",
+     "author": "Alexander Ihle",
+     "license": "Public domain",
+     "title": "Tiputa (Traditional Polynesian Shirt).jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "warrior-women",
+    "visionary-women",
+    "prophecies",
+    "kings-who-became-gods"
+   ]
+  },
+  {
+   "id": "taotao-mona",
+   "title": "The Taotao Mo'na: the spirits of the \"people before\" in the banyan trees of Guam and the Marianas (from Spanish colonial times)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1700,
+   "end": null,
+   "dateNote": "Belief probably took its modern form during Spanish rule (from the late 17th century)",
+   "evidenceTypes": [
+    "oral tradition",
+    "folklore studies"
+   ],
+   "mainstream": "Taotao Mo'na – roughly 'people of before' in the Chamorro language – are the spirits of the ancient inhabitants of the Mariana Islands (Guam, Saipan, Tinian and Rota), often imagined as giants, who guard the jungles and wild places and are said to live in banyan trees. People ask their permission before entering the jungle or taking fruit or wood; if offended, they may pinch, bruise, imitate voices, make people ill or briefly carry off children, and only a traditional healer (suruhana or suruhanu) can drive them away. Some are said to be headless and malicious, others gentle helpers of healers, and pregnant women are warned to mask their scent. Early Spanish accounts of the Chamorro, written after Spain's 17th-century conquest of Guam, do not mention them. Scholars therefore suggest the belief took its modern form under Spanish rule, when ancestor veneration was suppressed and Chamorros 'turned to the memory of their Before Time Ancestors for pride and comfort'.",
+   "alternatives": [
+    {
+     "label": "Ancestor veneration in disguise",
+     "text": "In this view, the Taotao Mo'na preserve, in folklore form, the pre-colonial Chamorro respect for ancestors that Spanish rule suppressed, though modern stories are simpler than the old Chamorro myths of the gods Puntan and Fu'una."
+    },
+    {
+     "label": "Pacific parallels",
+     "text": "Similar spirit-beings appear across the Pacific and Island Southeast Asia – the anito of the Philippines, the Hawaiian menehune, the Māori patupaiarehe – though whether they share a common origin is unclear."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Taotao Mona",
+     "url": "https://en.wikipedia.org/wiki/Taotao_Mona",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Anito",
+     "url": "https://en.wikipedia.org/wiki/Anito",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "deep-oral-memory",
+    "giants-and-little-people",
+    "suppressed-beliefs",
+    "island-southeast-asia",
+    "spirits-of-house-and-forest"
    ]
   }
  ]
