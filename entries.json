@@ -5880,7 +5880,8 @@
     "anomalies"
    ],
    "threads": [
-    "cryptids"
+    "cryptids",
+    "congo-worlds"
    ]
   },
   {
@@ -11895,7 +11896,8 @@
    "threads": [
     "lost-civilisations",
     "lost-continents",
-    "hidden-kingdoms"
+    "hidden-kingdoms",
+    "arabian-worlds"
    ]
   },
   {
@@ -17741,7 +17743,8 @@
     "deep-oral-memory",
     "sacred-kingship",
     "outsider-builder-claims",
-    "disappearances"
+    "disappearances",
+    "great-lakes-africa"
    ]
   },
   {
@@ -27381,7 +27384,8 @@
     "millenarian-movements",
     "suppressed-beliefs",
     "visionary-women",
-    "prophets-and-awakenings"
+    "prophets-and-awakenings",
+    "congo-worlds"
    ]
   },
   {
@@ -32365,7 +32369,8 @@
     "giant-monuments",
     "vanished-landscapes",
     "hunter-gatherer-monuments",
-    "rediscovered-civilisations"
+    "rediscovered-civilisations",
+    "arabian-worlds"
    ]
   },
   {
@@ -32499,7 +32504,8 @@
     "civilisation-collapses",
     "divine-punishment",
     "water-engineering",
-    "trade-networks"
+    "trade-networks",
+    "arabian-worlds"
    ]
   },
   {
@@ -32573,7 +32579,8 @@
     "hidden-tombs",
     "divine-punishment",
     "water-engineering",
-    "trade-networks"
+    "trade-networks",
+    "arabian-worlds"
    ]
   },
   {
@@ -39344,7 +39351,8 @@
    ],
    "threads": [
     "founding-ancestors",
-    "origin-of-death"
+    "origin-of-death",
+    "great-lakes-africa"
    ]
   },
   {
@@ -80007,7 +80015,8 @@
    "threads": [
     "creation-myths",
     "sacred-kingship",
-    "thunder-gods"
+    "thunder-gods",
+    "congo-worlds"
    ]
   },
   {
@@ -85471,7 +85480,8 @@
    "threads": [
     "plagues-and-epidemics",
     "divine-punishment",
-    "dating-the-past"
+    "dating-the-past",
+    "arabian-worlds"
    ]
   },
   {
@@ -89711,7 +89721,8 @@
     "myths-about-history",
     "moon-myths",
     "dating-the-past",
-    "bible-and-archaeology"
+    "bible-and-archaeology",
+    "arabian-worlds"
    ]
   },
   {
@@ -114782,6 +114793,570 @@
     "anomalous-photos",
     "pacific-northwest",
     "mistaken-animals"
+   ]
+  },
+  {
+   "id": "kasubi-tombs",
+   "title": "The Kasubi Tombs: the thatched resting place of Buganda's kings, its jawbone shrines, and the fire of 2010 (1882–present)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1882,
+   "end": null,
+   "dateNote": "Palace built 1882; royal tomb from 1884; burned 2010; rebuilt 2014–2023",
+   "evidenceTypes": [
+    "architectural",
+    "oral tradition",
+    "historical records (UNESCO)"
+   ],
+   "mainstream": "The Kasubi Tombs stand on Kasubi hill in Kampala, Uganda. Kabaka (king) Muteesa I of Buganda built a palace there in 1882; on his death in 1884 it became a royal burial ground, and it now holds four kabakas: Muteesa I, Mwanga II (who died in exile in the Seychelles and was brought back in 1910), Daudi Chwa II and Sir Edward Muteesa II (who died in exile in London in 1969 and was brought back in 1971). The main building, Muzibu Azaala Mpanga, is a circular, dome-shaped thatched house about 31 m round and 7.5 m high. Its straw rests on 52 rings of palm fronds, one for each of the 52 traditional Baganda clans, and the tombs lie in a 'sacred forest' behind a barkcloth curtain. Buganda tradition held that a dead king's jawbone, believed to contain his soul, was kept in a separate shrine from the body; it is one of 31 royal tomb sites across the kingdom. UNESCO listed it in 2001 as 'one of the most remarkable buildings using purely vegetal materials in the entire region of sub-Saharan Africa'. In March 2010 the main building was almost completely destroyed by fire; it was rebuilt with traditional thatching from 2014, funded partly by public donations and by Japan, and in 2023 the site was removed from the 'in danger' list.",
+   "alternatives": [
+    {
+     "label": "A living spiritual centre",
+     "text": "For the Baganda the site is not a museum but an active place of royal and spiritual authority, cared for by the dead kings' widows, a royal guardian (the Nalinya) and specialist clans of thatchers and barkcloth makers. The kingdom itself was abolished by Milton Obote in 1966 and restored in 1993."
+    },
+    {
+     "label": "The cause of the fire",
+     "text": "The cause of the 2010 fire was investigated but not publicly settled. It came amid tense relations between the Buganda kingdom and the national government after the riots of September 2009; when President Museveni visited the ruins, riots broke out and security forces shot dead at least two people."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kasubi Tombs",
+     "url": "https://en.wikipedia.org/wiki/Kasubi_Tombs",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Tombs of Buganda Kings at Kasubi (UNESCO)",
+     "url": "https://whc.unesco.org/en/list/1022",
+     "type": "institution"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kampala_Kasubi_Tombs.jpg/500px-Kampala_Kasubi_Tombs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kampala_Kasubi_Tombs.jpg",
+     "author": "not not phil from SF, CA, US",
+     "license": "CC BY-SA 2.0",
+     "title": "Kampala_Kasubi_Tombs.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology",
+    "religion"
+   ],
+   "threads": [
+    "hidden-tombs",
+    "sacred-kingship",
+    "death-rites",
+    "great-lakes-africa"
+   ]
+  },
+  {
+   "id": "nyabinghi",
+   "title": "Nyabinghi: the spirit of a Rwandan woman who led a revolt against colonial rule – and became a name for Rastafari drumming (c. 1800–present)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1800,
+   "end": null,
+   "dateNote": "Cult from c. 1800; Muhumuza captured 1913; adopted in Jamaica from c. 1935",
+   "evidenceTypes": [
+    "oral tradition",
+    "colonial records",
+    "ethnography"
+   ],
+   "mainstream": "Nyabinghi (or Nyabingi), whose name means 'mother of abundance' or 'the one who possesses many things', was a legendary woman of the Rwanda–Uganda borderlands. From around 1800 a spirit cult formed around her, especially in northern Rwanda and southern Uganda, the former kingdom of Ndorwa: believers brought offerings to mediums who negotiated with her spirit, and she could also possess ordinary people, mostly women. The most famous medium, Muhumuza, claimed to be the mother of the rightful heir to the Rwandan throne, opposed King Yuhi V Musinga, and led and inspired resistance against European colonial authorities until she was captured in 1913; possessions by Nyabinghi continued afterwards. In 1934–35 an Italian article, reprinted in the Jamaica Times, falsely claimed that a secret society called 'Nya-Binghi', devoted to killing white people, had made Haile Selassie its head. The article was colonial propaganda, but early Jamaican Rastafari adopted the name for their gatherings, and by the 1950s 'Nyabinghi drumming' had become a ritual style and the name of one of the oldest branches of Rastafari.",
+   "alternatives": [
+    {
+     "label": "A spirit of resistance",
+     "text": "Scholars such as the anthropologist Jim Freedman, and Elizabeth Hopkins in Protest and Power in Black Africa (1970), have studied the Nyabingi movement as a religious form of political protest, first against Rwandan royal power and then against colonial rule."
+    },
+    {
+     "label": "A propaganda story that took on a new meaning",
+     "text": "The Jamaican use of the name came via a hostile, invented article; Rastafari reinterpreted it as a symbol of African resistance, and among Rasta women Queen Nyabinghi became a symbol of women's agency."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nyabinghi",
+     "url": "https://en.wikipedia.org/wiki/Nyabinghi",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Nyabinghi.jpg/500px-Nyabinghi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Nyabinghi.jpg",
+     "author": "RawWriter",
+     "license": "CC BY-SA 4.0",
+     "title": "Nyabinghi.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "visionary-women",
+    "caribbean-worlds",
+    "resistance-to-empire",
+    "rumour-and-disinformation",
+    "myths-that-travelled",
+    "spirit-possession",
+    "great-lakes-africa"
+   ]
+  },
+  {
+   "id": "luba-lukasa",
+   "title": "The Luba Epic and the lukasa: a kingdom remembered on beaded \"memory boards\" (founding disputed – 1889)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1400,
+   "end": null,
+   "dateNote": "Founding date disputed (8th–18th centuries proposed); state split 1889",
+   "statusNote": "The kingdom and lukasa are well attested; the founding story and its date are debated",
+   "evidenceTypes": [
+    "oral tradition",
+    "museum objects",
+    "archaeological (Upemba Depression)"
+   ],
+   "mainstream": "The Luba kingdom arose in the grasslands of the Upemba Depression in what is now the southern Democratic Republic of the Congo; archaeology shows iron-working fishing and farming communities there from the 4th century CE, trading salt, iron, copper, and later glass beads and cowries from the Indian Ocean. Its charter myth, the Luba Epic, tells how the cruel, red-skinned Nkongolo Mwamba ('the rainbow'), a conqueror who ruled by force, was visited by Mbidi Kiluwe, a black-skinned hunter from the east, who taught him royal manners such as never eating in public. Mbidi's son Kalala Ilunga, born to Nkongolo's sister, outwitted and finally killed Nkongolo and founded sacred kingship. These histories were kept by the Bambudye society's 'men of memory', who ran their fingertips over a lukasa – an hourglass-shaped wooden board, 20–25 cm long, covered with beads, shells and carved signs – while reciting king lists, genealogies, migration stories and the epic, each bead cluster prompting a person, place or event. The unified state split in a succession dispute in 1889 and was absorbed into the Congo Free State.",
+   "alternatives": [
+    {
+     "label": "Remembered history",
+     "text": "Congolese historians such as Isidore Ndaywel è Nziem treat Luba oral traditions as based on real events, with founding dates proposed from the 8th to the 15th centuries; Jan Vansina placed it before the 15th century."
+    },
+    {
+     "label": "A political myth",
+     "text": "Others, such as Thomas Reefe and Mary Nooter Roberts, read the Luba Epic as myth and date the kingdom's rise to the 18th century; the capital region has not yet been excavated."
+    },
+    {
+     "label": "An old device",
+     "text": "The historian Thomas Reefe noted that the lukasa cannot be dated, but its deep integration into the Bambudye society and Luba oral lore suggests the art form is of considerable antiquity."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Luba Empire",
+     "url": "https://en.wikipedia.org/wiki/Luba_Empire",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Lukasa",
+     "url": "https://en.wikipedia.org/wiki/Lukasa",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Brooklyn_Museum_76.20.4_Lukasa_Memory_Board.jpg/500px-Brooklyn_Museum_76.20.4_Lukasa_Memory_Board.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_76.20.4_Lukasa_Memory_Board.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "CC BY 3.0",
+     "title": "Brooklyn Museum 76.20.4 Lukasa Memory Board.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "deep-oral-memory",
+    "origins-of-writing",
+    "sacred-kingship",
+    "founding-ancestors",
+    "myths-about-history",
+    "dating-the-past",
+    "congo-worlds"
+   ]
+  },
+  {
+   "id": "nkondi-power-figures",
+   "title": "Nkondi: the nail-studded power figures of the Kongo, hammered to seal oaths and hunt down wrongdoers (19th century)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1864,
+   "end": null,
+   "dateNote": "Nailed figures documented from 1864; older nkisi from at least the 16th century",
+   "evidenceTypes": [
+    "museum objects",
+    "ethnography",
+    "missionary and explorer records"
+   ],
+   "mainstream": "A nkondi (plural minkondi) is a type of nkisi – a sacred object made by a Kongo religious specialist (nganga) to house a spirit – from the region of the lower Congo River. Its name comes from konda, 'to hunt'. Chiefs used minkondi to witness oaths, seal agreements and settle disputes: as an agreement was spoken, the parties touched a nail or blade to their lips, which was then driven into the figure, each one recording an obligation, and the spirit would hunt down anyone who broke it; an obligation could be annulled by paying to remove the nail. Many figures stand with a raised arm, sometimes holding a weapon. A raised-arm nkisi already appears in the coat of arms of the Kingdom of Kongo designed around 1512, but nailed figures are not described in missionary writings of the 16th–19th centuries; the earliest securely documented nailed nkondi was taken in 1864 by a British commodore at the mouth of the Congo.",
+   "alternatives": [
+    {
+     "label": "Christian influence?",
+     "text": "Some scholars suggest Portuguese images of the crucifixion and of St Sebastian, pierced by arrows, influenced the nailing; in the 1624 Kongo catechism the verb koma, used for hammering nails into nkondi, translated \"to crucify\"."
+    },
+    {
+     "label": "An older African idea",
+     "text": "The anthropologist Wyatt MacGaffey argues that nailing is tied to too many Kongo concepts to be a misunderstanding of missionary teaching, noting that 17th-century nganga banged minkisi together to activate them, and that iron nails replaced that older practice."
+    },
+    {
+     "label": "Witchcraft or justice",
+     "text": "The same spiritual power was condemned as witchcraft when used privately to harm, but accepted as justice when used publicly by a community or its leaders."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nkondi",
+     "url": "https://en.wikipedia.org/wiki/Nkondi",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Nkisi",
+     "url": "https://en.wikipedia.org/wiki/Nkisi",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Nkisi_Nkondi%2C_Congo%2C_c._1880-1920_-_IMG_1628.JPG/500px-Nkisi_Nkondi%2C_Congo%2C_c._1880-1920_-_IMG_1628.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Nkisi_Nkondi,_Congo,_c._1880-1920_-_IMG_1628.JPG",
+     "author": "Sculpture by unknown artist(s); I took this photograph.",
+     "license": "Public domain",
+     "title": "Nkisi_Nkondi,_Congo,_c._1880-1920_-_IMG_1628.JPG"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "sacred-relics",
+    "witch-hunts",
+    "repatriation-debates",
+    "congo-worlds"
+   ]
+  },
+  {
+   "id": "bwiti-iboga",
+   "title": "Bwiti: Gabon's initiation religion and the visionary iboga root (tradition; documented 19th century–present)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1860,
+   "end": null,
+   "dateNote": "Tradition of uncertain age; described by Europeans from the 19th century",
+   "evidenceTypes": [
+    "ethnography",
+    "oral tradition",
+    "pharmacology"
+   ],
+   "mainstream": "Bwiti is a spiritual discipline of the Punu, Mitsogo and Fang peoples of Gabon, where it is one of the officially recognised religions. It combines animism and ancestor veneration, and in many groups Christianity. Its central rite is initiation, in which young women and men eat the root bark of the Tabernanthe iboga shrub for the first time, in separate huts, during ceremonies lasting three to seven days with repetitive music, dancing, the ngombi harp, fasting and purification; the large initiatory dose produces long visions, introspection and temporary unconsciousness, and too high a dose can kill. Ceremonies led by a spiritual leader (n'ganga) honour the ancestors, heal the sick and drive out harmful spirits. Bwiti traditions attribute the discovery of iboga to the forest-dwelling Pygmy peoples, who are said to have noticed its effects on animals and used small doses to hunt for long periods without sleep. Iboga's main alkaloid, ibogaine, later isolated by chemists, has been controversially researched as a treatment for addiction.",
+   "alternatives": [
+    {
+     "label": "A path to the ancestors",
+     "text": "For initiates iboga lets them meet the ancestors and see their own lives, and the Bwiti community is strengthened by shared initiation."
+    },
+    {
+     "label": "Pharmacology and risk",
+     "text": "Medical researchers note that ibogaine's safety and effectiveness for addiction are unconfirmed; it can cause dangerous heart rhythm problems and has been linked to deaths, especially outside medical supervision."
+    },
+    {
+     "label": "Misrepresented abroad",
+     "text": "Because Bwiti is an oral, partly secret tradition, its rites are often misrepresented in the West, through lack of information, appropriation and deliberate secrecy."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bwiti",
+     "url": "https://en.wikipedia.org/wiki/Bwiti",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Ibogaine",
+     "url": "https://en.wikipedia.org/wiki/Ibogaine",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Tabernanthe iboga",
+     "url": "https://en.wikipedia.org/wiki/Tabernanthe_iboga",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Iboga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Iboga.jpg",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "Iboga.jpg"
+    }
+   ],
+   "categories": [
+    "religion"
+   ],
+   "threads": [
+    "altered-states",
+    "tested-by-experiment",
+    "congo-worlds"
+   ]
+  },
+  {
+   "id": "najran-ditch-523",
+   "title": "The People of the Ditch: Dhu Nuwas, the Jewish king of Himyar, and the burning of the Christians of Najran (c. 523)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 523,
+   "end": null,
+   "dateNote": "Massacre c. 523 (some reckonings 524); Aksumite invasion c. 525",
+   "statusNote": "The persecution is confirmed by several sources; its scale and the link to Quran 85 are debated",
+   "evidenceTypes": [
+    "inscriptions (Sabaean)",
+    "textual (Syriac letters, Procopius, Quran 85, hadith)"
+   ],
+   "mainstream": "Yusuf As'ar Yath'ar, known in Arab tradition as Dhu Nuwas ('he of the sidelocks'), was a king of Himyar in Yemen who had converted to Judaism and seized power around 522. Contemporary sources describe him attacking Christians allied with Christian Aksum and the Byzantine Empire: he burned the Aksumite church at Zafar and its people, then besieged the Christian oasis city of Najran. According to Syriac sources, after the city surrendered on an oath of safety, those who refused to renounce Christianity – including their leader Arethas (al-Harith) – were killed, some burned alive; Sabaean inscriptions of his commanders boast of 1,000 killed and 1,500 prisoners in one campaign. News of the massacre reached Constantinople, and King Kaleb of Aksum invaded Yemen; Dhu Nuwas was defeated and, in Arab tradition, rode his horse into the sea. Surah 85 of the Quran speaks of the 'people of the ditch', believers burned in a fiery trench, and early Muslim commentators such as Ibn Ishaq linked it to Najran; a site south of modern Najran is called al-Ukhdud ('the ditch').",
+   "alternatives": [
+    {
+     "label": "The ditch was at Najran",
+     "text": "The traditional view, shared by Christian and many Muslim writers, identifies the Quranic story with the Najran martyrs, venerated in Christian churches as St Arethas and companions."
+    },
+    {
+     "label": "Other identifications",
+     "text": "Some Muslim traditions place the story elsewhere – with a prophet in Abyssinia, the companions of Daniel, or several separate persecutions. The Saudi archaeologist Abdulrahman al-Ansary doubted that the burning happened at Najran, noting that no church or Christian inscription has been found at al-Ukhdud."
+    },
+    {
+     "label": "Religion and geopolitics",
+     "text": "Most historians see Dhu Nuwas's Judaism as partly political – a counterweight to Christian Aksum and Byzantium and a link to Sasanian Persia – though some, like Christopher Haas, take his faith more seriously."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Dhu Nuwas",
+     "url": "https://en.wikipedia.org/wiki/Dhu_Nuwas",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: People of the Ditch",
+     "url": "https://en.wikipedia.org/wiki/People_of_the_Ditch",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Christian community of Najran",
+     "url": "https://en.wikipedia.org/wiki/Christian_community_of_Najran",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Kaleb of Axum",
+     "url": "https://en.wikipedia.org/wiki/Kaleb_of_Axum",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Ancient_site_of_al-Ukhdud%2C_Najran%2C_Saudi_Arabia_%2852%29.jpg/500px-Ancient_site_of_al-Ukhdud%2C_Najran%2C_Saudi_Arabia_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ancient_site_of_al-Ukhdud,_Najran,_Saudi_Arabia_(52).jpg",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "title": "Ancient site of al-Ukhdud, Najran, Saudi Arabia (52).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "suppressed-beliefs",
+    "holy-wars",
+    "horn-of-africa",
+    "contested-texts",
+    "arabian-worlds"
+   ]
+  },
+  {
+   "id": "dadan-lihyan",
+   "title": "Dadan and the Lihyanites: the Biblical Dedan, a caravan kingdom of northwest Arabia, and the giant royal statues of al-Ula (c. 6th–1st century BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -550,
+   "end": null,
+   "dateNote": "Kingdom between c. 5th and 1st century BCE; Dadan mentioned c. 552 BCE",
+   "evidenceTypes": [
+    "inscriptions (Dadanitic, Aramaic, Minaic)",
+    "archaeological (al-Ula, Tayma)",
+    "textual (Hebrew Bible, Nabonidus)"
+   ],
+   "mainstream": "Dadan (Dedan in the Hebrew Bible, where Dedanites appear as traders in Isaiah and Ezekiel and Dedan as a descendant of Abraham in Genesis) lay at the oasis of al-Ula in northwestern Saudi Arabia, on the incense road linking South Arabia with Egypt and the Levant. Around 552 BCE the Babylonian king Nabonidus claimed to have defeated the 'king of Dadan' during his ten-year stay in Arabia. Afterwards the kingdom of Lihyan, using its own Dadanitic script, ruled from Dadan for at least 150 years somewhere between the 5th and 1st centuries BCE; in antiquity the Gulf of Aqaba was even called the Gulf of Lihyan. Excavations since 2004 by a Saudi–German team at Tayma found Aramaic inscriptions dated by the reigns of Lihyanite kings and at least three over-life-size royal statues, matching statues from Dadan itself. The Nabataeans later dominated the region, building nearby Hegra; nearly 300 inscriptions at Jabal Ikmah near al-Ula, in Aramaic, Dadanitic, Thamudic and Minaic, were added to UNESCO's Memory of the World register in 2023.",
+   "alternatives": [
+    {
+     "label": "A chronology still unsettled",
+     "text": "Scholars disagree about when the Lihyanite kingdom flourished; W. Caskel's short chronology has been abandoned and F. Winnett's longer one is widely used, but local inscriptions rarely mention datable outside events."
+    },
+    {
+     "label": "Roots of Arabic",
+     "text": "The inscriptions around al-Ula are central to research on how the Arabic language and its scripts developed before Islam."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lihyan",
+     "url": "https://en.wikipedia.org/wiki/Lihyan",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Al-Ula",
+     "url": "https://en.wikipedia.org/wiki/Al-Ula",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Dadanitic",
+     "url": "https://en.wikipedia.org/wiki/Dadanitic",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Statues_du_sanctuaire_de_Dadan_%28Institut_du_monde_arabe%2C_Paris%29.jpg/500px-Statues_du_sanctuaire_de_Dadan_%28Institut_du_monde_arabe%2C_Paris%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Statues_du_sanctuaire_de_Dadan_(Institut_du_monde_arabe,_Paris).jpg",
+     "author": "Jean-Pierre Dalbéra",
+     "license": "CC BY 2.0",
+     "title": "Statues du sanctuaire de Dadan (Institut du monde arabe, Paris).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "trade-networks",
+    "rediscovered-civilisations",
+    "dating-the-past",
+    "bible-and-archaeology",
+    "arabian-worlds"
+   ]
+  },
+  {
+   "id": "qaryat-al-faw",
+   "title": "Qaryat al-Faw: the \"Red City\" of the Kinda on the edge of the Empty Quarter, with Roman-style frescoes (4th century BCE–c. 300 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -350,
+   "end": null,
+   "dateNote": "Flourished 3rd century BCE–3rd century CE; abandoned c. 300 CE",
+   "evidenceTypes": [
+    "archaeological (King Saud University excavations from the 1970s)",
+    "inscriptions",
+    "frescoes"
+   ],
+   "mainstream": "Qaryat al-Faw, about 700 km southwest of Riyadh on the northwestern edge of the Rub' al-Khali (Empty Quarter), was the capital of the Kingdom of Kinda, a caravan stop on the route from South Arabia to the Gulf with more than seventeen wells. It emerged in the 4th century BCE, flourished from the 3rd century BCE to the 3rd century CE, came under Himyarite overlordship, and was abandoned around 300 CE when the Kinda moved to Hadhramaut. Its people called it 'the Red City' and 'the City of Gardens'. Excavations revealed houses, markets, roads, temples, tombs and a palace; its chief god was Kahl, and a temple of the sun god Shams contained a banqueting hall (mrzḥ) decorated with frescoes of reclining banqueters, vines, cupids, camel drivers and figures in Roman dress, in a style close to Roman Egypt and the Fayum mummy portraits. The Namara inscription (328 CE) mentions an expedition by Imru' al-Qays ibn 'Amr towards Najran that reached Qaryat al-Faw and drove out the ruling Madh'hij tribe. It became a UNESCO World Heritage Site in 2024.",
+   "alternatives": [
+    {
+     "label": "Central Arabia was not isolated",
+     "text": "The site's frescoes and bronzes show that a desert caravan town deep in Arabia shared in the Hellenistic and Roman visual world, mainly through Egypt."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Qaryat al-Faw",
+     "url": "https://en.wikipedia.org/wiki/Qaryat_al-Faw",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Cultural Landscape of Al-Faw Archaeological Area (UNESCO)",
+     "url": "https://whc.unesco.org/en/list/1712",
+     "type": "institution"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pergamon-Museum_-_Wandmalerei_1.jpg/500px-Pergamon-Museum_-_Wandmalerei_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pergamon-Museum_-_Wandmalerei_1.jpg",
+     "author": "Wolfgang Sauber",
+     "license": "CC BY-SA 3.0",
+     "title": "Pergamon-Museum - Wandmalerei 1.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "trade-networks",
+    "rediscovered-civilisations",
+    "classical-world",
+    "arabian-worlds"
+   ]
+  },
+  {
+   "id": "desert-kites",
+   "title": "Desert kites: thousands of giant stone \"traps\" seen from the air, and the oldest scale plans in the world (Holocene–19th century)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -7000,
+   "end": null,
+   "dateNote": "Dated examples span the Holocene; some used into the last few centuries; first noticed 1920s",
+   "evidenceTypes": [
+    "aerial and satellite imagery",
+    "archaeological",
+    "luminescence and radiocarbon dating",
+    "engraved plans"
+   ],
+   "mainstream": "Desert kites are low dry-stone walls, usually under a metre high, forming two converging 'antennae' – sometimes kilometres long – that lead into an enclosure, often with small cells and deep pits at its edges. They were first noticed from the air in the 1920s, and the RAF pilot Lionel Rees named them 'kites' for their resemblance to toy kites. More than 6,000 are known, from Arabia, Jordan, Syria, Israel and Egypt to Turkey, Armenia, Kazakhstan and Uzbekistan, with similar structures in Mongolia and South Africa; in parts of Syria there is one every 2 km². Few have been dated, but those dated span the whole Holocene, and the earliest are the most complex man-made structures of their time. They are hard to see from the ground and built so that animals inside could not see the drop ahead. Most archaeologists interpret them as mass-hunting traps into which herds of gazelles and other hoofed animals were driven and killed. In 2023 a team led by Rémy Crassard described engravings of kites on stones from Jordan and Saudi Arabia, about 9,000 years old, which are drawn nearly to scale – the oldest known scale plans of human-made structures.",
+   "alternatives": [
+    {
+     "label": "Hunting traps",
+     "text": "The majority view, supported by kill pits, ethnographic parallels and the shape of the structures, is that kites were used for driving and trapping wild game such as gazelles."
+    },
+    {
+     "label": "Livestock pens",
+     "text": "A minority of researchers suggest kites were used for managing livestock; the debate persists partly because the traditions of using them have died out."
+    },
+    {
+     "label": "Seen from above",
+     "text": "Because their full shape is visible only from the air, kites are sometimes cited in alternative writing alongside the Nazca lines as designs \"meant for the sky\"; archaeologists note their builders could plan them from vantage points and, as the engraved plans show, could draw them to scale."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Desert kite",
+     "url": "https://en.wikipedia.org/wiki/Desert_kite",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The oldest plans to scale of humanmade mega-structures",
+     "authors": "Crassard, R. et al.",
+     "year": 2023,
+     "doi": "10.1371/journal.pone.0277927",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Satellite_view_of_desert_kite%2C_with_contouring.jpg/500px-Satellite_view_of_desert_kite%2C_with_contouring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Satellite_view_of_desert_kite,_with_contouring.jpg",
+     "author": "Rémy Crassard  ,Wael Abu-Azizeh ,Olivier Barge ,Jacques Élie Brochier,Frank Preusser,Hamida Seba,Abd Errahmane Kiouche,E",
+     "license": "CC BY-SA 4.0",
+     "title": "Satellite view of desert kite, with contouring.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "anomalies"
+   ],
+   "threads": [
+    "giant-monuments",
+    "vanished-landscapes",
+    "hunter-gatherer-monuments",
+    "arabian-worlds"
    ]
   }
  ]

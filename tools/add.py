@@ -4,7 +4,7 @@ UA={'User-Agent':'history-timeline-builder/1.0 (https://github.com/krielherman8-
 def get(u):
   return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30))
 def status(u):
-  try: return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=30).status
+  try: return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36'}),timeout=30).status
   except Exception as e: return getattr(e,'code',0)
 log=[];out=[]
 def strip(s): return html.unescape(re.sub('<[^>]+>','',s or '')).strip()
