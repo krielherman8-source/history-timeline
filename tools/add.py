@@ -4,8 +4,12 @@ UA={'User-Agent':'history-timeline-builder/1.0 (https://github.com/krielherman8-
 def get(u):
   return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30))
 def status(u):
-  try: return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36'}),timeout=30).status
-  except Exception as e: return getattr(e,'code',0)
+  # try a plain browser UA first, then the project UA (some sites, e.g. usgs.gov, reject the short UA; Wikimedia rate-limits browser UAs)
+  c=0
+  for ua in ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36',UA['User-Agent']):
+    try: return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':ua}),timeout=30).status
+    except Exception as e: c=getattr(e,'code',0)
+  return c
 log=[];out=[]
 def strip(s): return html.unescape(re.sub('<[^>]+>','',s or '')).strip()
 import importlib

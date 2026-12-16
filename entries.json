@@ -108682,7 +108682,8 @@
     "cold-war-secrets",
     "southern-cone",
     "patagonia-and-fuegia",
-    "rumour-and-disinformation"
+    "rumour-and-disinformation",
+    "nazi-afterlives"
    ]
   },
   {
@@ -116609,6 +116610,525 @@
     "seeing-what-we-expect",
     "lost-libraries",
     "fringe-theories"
+   ]
+  },
+  {
+   "id": "mels-hole",
+   "title": "Mel's Hole (1997): a \"bottomless pit\" in Washington State, reported on late-night radio",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1997,
+   "end": null,
+   "dateNote": "First broadcast 21 February 1997; further appearances 2000 and 2002",
+   "evidenceTypes": [
+    "radio testimony",
+    "local records search",
+    "geological assessment"
+   ],
+   "mainstream": "On 21 February 1997 a caller calling himself Mel Waters appeared on Art Bell's late-night radio show Coast to Coast AM and described a mysterious hole on his land about 14 km west of Ellensburg, in Kittitas County, Washington. He said he had lowered more than 80,000 feet (24 km) of weighted fishing line without reaching the bottom, that a neighbour's dead dog thrown into it had later been seen alive, and that federal agents had seized the land and paid him to move to Australia. He returned to the show in 1997, 2000 and 2002, and rebroadcasts turned the story into what has been called a 'modern, rural myth'. A self-described medicine man, Gerald Osborne ('Red Elk'), told reporters in 2012 that he had visited the hole many times since 1961 and that the government ran a secret base there with 'alien activity'. In 2002 a group of about thirty people led by Osborne searched for it without success. Local reporters found no public record of anyone named Mel Waters living in or owning property in Kittitas County.",
+   "alternatives": [
+    {
+     "label": "A hidden government site (claim)",
+     "text": "Believers say the hole exists but was concealed by the government, which Waters reportedly claimed in 2008; no location or physical evidence has been offered."
+    },
+    {
+     "label": "Geologically impossible",
+     "text": "State geologist Jack Powell said a hole of that depth would collapse under the heat and pressure of the surrounding rock, and suggested an ordinary old mine shaft may have inspired the story; geologist Pat Pringle noted the Earth's heat would have snapped the line long before 24 km."
+    },
+    {
+     "label": "Radio folklore",
+     "text": "The story is a classic example of legend created and spread through call-in radio; in 2008 it even inspired an art exhibition of 41 artists in California."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Mel's Hole",
+     "url": "https://en.wikipedia.org/wiki/Mel's_Hole",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "anomalies",
+    "hoaxes"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "underground-worlds",
+    "modern-legends",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "mapimi-silent-zone",
+   "title": "The Zone of Silence (Mapimí, Mexico): a desert where \"radios don't work\" – born from a crashed US rocket (1970)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1970,
+   "end": null,
+   "dateNote": "Rocket crash July 1970; legend grew in the following decades",
+   "evidenceTypes": [
+    "military records",
+    "local testimony",
+    "scientific measurements"
+   ],
+   "mainstream": "The Mapimí Silent Zone (La Zona del Silencio) is a desert area near the Bolsón de Mapimí in Durango, northern Mexico, overlapping the Mapimí Biosphere Reserve – once the floor of an ancient sea, rich in marine fossils and salt. In July 1970 an Athena test rocket launched from Green River, Utah, towards the White Sands Missile Range in New Mexico went off course and crashed in the Mapimí desert, carrying two small containers of radioactive cobalt-57. The US Air Force recovery operation removed hundreds of tons of soil from the impact site. Around the operation a set of legends grew up – reportedly helped by a local man hired to guard the debris – that the area suffers 'strange magnetic anomalies that prevent radio transmission', mutated plants and animals, and visits by extraterrestrials. The legend has since been used to promote tourism.",
+   "alternatives": [
+    {
+     "label": "A natural anomaly zone (claim)",
+     "text": "Visitors and promoters report radios and compasses failing, odd lights and UFOs, and suggest unusual magnetism or meteorite material in the ground."
+    },
+    {
+     "label": "An urban legend (mainstream)",
+     "text": "Investigators such as the writer Brian Dunning (Skeptoid) describe the \"silence\" as a legend that grew out of the 1970 rocket recovery; there is no evidence that radio signals cannot be received there."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Mapimí Silent Zone",
+     "url": "https://en.wikipedia.org/wiki/Mapim%C3%AD_Silent_Zone",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Zona-del-Silencio.jpg/500px-Zona-del-Silencio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Zona-del-Silencio.jpg",
+     "author": "Cryptocône",
+     "license": "CC BY-SA 3.0",
+     "title": "Zona-del-Silencio.jpg"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "hoaxes",
+    "aliens-ufo",
+    "history"
+   ],
+   "threads": [
+    "mysterious-lights",
+    "modern-legends",
+    "cold-war-secrets",
+    "myths-about-history",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "chase-vault",
+   "title": "The Chase Vault of Barbados: the sealed tomb where heavy lead coffins were said to move (1812–1820)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1812,
+   "end": null,
+   "dateNote": "Openings said to be 1812, 1816, 1819 and 1820; first published 1833",
+   "statusNote": "The vault and family are real; the moving coffins are unverified",
+   "evidenceTypes": [
+    "published accounts (from 1833)",
+    "church records search (Lang 1907)",
+    "site inspection (2019)"
+   ],
+   "mainstream": "The Chase Vault, in the churchyard of Christ Church Parish Church at Oistins, Barbados, is famous for the story of 'moving coffins'. The first published version appeared in 1833 in James Edward Alexander's Transatlantic Sketches: after the burials of Mrs Goddard (1807) and the Chase children Ann Maria (1808) and Dorcas (1812), the vault was opened later in 1812 for their father Thomas Chase and the lead coffins were found 'in a confused state'. The same disorder was said to be found at each later opening, in 1816 and 1819, although the massive stone door had been cemented shut and the sand floor showed no footprints or water marks. At the 1819 opening, attended by the Governor of Barbados, Lord Combermere, the coffins were reportedly thrown about, some upside down; after a final inspection in April 1820 the bodies were reburied elsewhere and the vault left empty. The story was retold through the 19th century; Arthur Conan Doyle speculated that animal magnetism might be involved.",
+   "alternatives": [
+    {
+     "label": "An unexplained event",
+     "text": "The earliest published account already asked whether an earthquake or flooding could be to blame, while noting that no other vault on the island had been affected; others have suggested a supernatural cause."
+    },
+    {
+     "label": "No contemporary evidence",
+     "text": "The folklorist Andrew Lang (1907) found nothing in the parish burial register or Barbados newspapers of the time to support the story, except an account attributed to one Nathan Lucas, which Nickell and Radford say was itself attributed to him by another, unidentified source; Joe Nickell and Benjamin Radford note that the versions differ and trace back to anecdotes by the rector Thomas Orderson. In 2019 Radford found the vault's bricks intact, with no damage from moving lead coffins."
+    },
+    {
+     "label": "A Masonic allegory?",
+     "text": "Nickell argued the tale may draw on the Masonic symbolism of a \"secret vault\", noting that two men named in it were Freemasons and that a similar \"restless coffins\" story of 1943 involved Freemasons."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Chase Vault",
+     "url": "https://en.wikipedia.org/wiki/Chase_Vault",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Chase_Vault_-Barbados_-3.jpg/500px-Chase_Vault_-Barbados_-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Chase_Vault_-Barbados_-3.jpg",
+     "author": "BathyMetrix",
+     "license": "CC0",
+     "title": "Chase Vault -Barbados -3.jpg"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "hoaxes",
+    "history"
+   ],
+   "threads": [
+    "modern-legends",
+    "curses-and-hauntings",
+    "caribbean-worlds",
+    "poltergeists",
+    "scientists-and-the-occult"
+   ]
+  },
+  {
+   "id": "shanti-devi",
+   "title": "Shanti Devi: the Delhi girl who said she had lived before in Mathura, and Gandhi's commission (1930s)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1930,
+   "end": null,
+   "dateNote": "Claims from c. 1930; Gandhi's commission visited Mathura 15 November 1935",
+   "evidenceTypes": [
+    "testimony and interviews",
+    "commission reports (1936, 1952)",
+    "later investigations (Stevenson, Rawat)"
+   ],
+   "mainstream": "Shanti Devi (1926–1987) was born in Delhi. From the age of about four she told her parents that her real home was in Mathura, about 145 km away, where her husband lived; she said she had died ten days after giving birth to a son. At school she used words from the Mathura dialect and named her husband as 'Kedarnath Chaube'. Her headmaster found a merchant in Mathura, Kedar Nath, whose wife Lugdi Devi had died in 1925, ten days after giving birth. When Kedar Nath visited Delhi pretending to be his own brother, Shanti Devi reportedly recognised him and Lugdi Devi's son, and knew details of the couple's life. The case reached Mahatma Gandhi, who set up a commission; in November 1935 it took her to Mathura, where she was said to recognise relatives including Lugdi Devi's grandfather. Its 1936 report concluded she was Lugdi Devi reborn. Shanti Devi never married; she was interviewed again in the 1950s and in 1986 by the psychiatrist Ian Stevenson and K. S. Rawat, the last time four days before her death in December 1987.",
+   "alternatives": [
+    {
+     "label": "A case for reincarnation",
+     "text": "Gandhi's commission concluded in 1936 that she was Lugdi Devi reborn, and later reincarnation researchers such as Ian Stevenson and K. S. Rawat interviewed her and published on the case, citing the specific details she gave about a family she had not met."
+    },
+    {
+     "label": "Not proven",
+     "text": "A separate report by Bal Chand Nahata concluded that the material did \"not warrant us to conclude that Shanti Devi has former life recollections\"; a further report based on 1936 interviews was published in 1952. Mainstream science does not accept reincarnation, and such childhood cases are generally regarded as unproven."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Shanti Devi",
+     "url": "https://en.wikipedia.org/wiki/Shanti_Devi",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Reincarnation",
+     "url": "https://en.wikipedia.org/wiki/Reincarnation",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Shanti_Devi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Shanti_Devi.png",
+     "author": "John H. Manas",
+     "license": "Public domain",
+     "title": "Shanti Devi.png"
+    }
+   ],
+   "categories": [
+    "religion",
+    "anomalies"
+   ],
+   "threads": [
+    "tested-by-experiment",
+    "children-as-witnesses",
+    "past-lives"
+   ]
+  },
+  {
+   "id": "philip-experiment",
+   "title": "The Philip experiment (1972): Toronto researchers invent a ghost – and the table starts to rap",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1972,
+   "end": null,
+   "dateNote": "1972",
+   "evidenceTypes": [
+    "experimental records",
+    "audio and video recordings",
+    "witness accounts"
+   ],
+   "mainstream": "In 1972 the Toronto Society for Psychical Research, led by the mathematician and geneticist A. R. George Owen and overseen by the psychologist Joel Whitton, set out to test whether a group could produce séance phenomena from a ghost they knew to be fictional. Eight people, including Owen's wife Iris, an industrial designer, an accountant and a former chair of Mensa Canada, invented 'Philip Aylesford', an English nobleman born in 1624, a Royalist spy who fell in love with a Romani woman burned as a witch and killed himself in 1654 – a biography mixing real places and events with deliberate errors. Months of meditation produced nothing; when Owen changed the setting to resemble a traditional Victorian séance, with dimmed light, the group began to feel a presence, breezes and table vibrations, and to hear raps that answered questions about Philip's life. At times the table tilted on one leg or slid across the room. Philip never appeared. Later groups created other characters, 'Lilith' and 'Humphrey', with similar results.",
+   "alternatives": [
+    {
+     "label": "Mind over matter",
+     "text": "Participants and some parapsychologists took the results as evidence of collective psychokinesis – that a group's shared belief can produce physical effects, and that séance \"spirits\" may be projections of the sitters."
+    },
+    {
+     "label": "Unconscious muscle movements",
+     "text": "Critics note the experiment lacked solid controls and that table-tilting and rapping are classic results of the ideomotor effect, small unconscious movements by people touching the table, which scientific tests by Michael Faraday and others have demonstrated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Philip experiment",
+     "url": "https://en.wikipedia.org/wiki/Philip_experiment",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Ideomotor phenomenon",
+     "url": "https://en.wikipedia.org/wiki/Ideomotor_phenomenon",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tables_Tournantes_-_L%27Illustration%2C_Paris%2C_14_May_1853_%28page_1_crop%29.jpg/500px-Tables_Tournantes_-_L%27Illustration%2C_Paris%2C_14_May_1853_%28page_1_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Tables_Tournantes_-_L%27Illustration,_Paris,_14_May_1853_(page_1_crop).jpg",
+     "author": "Ange Louis Janet",
+     "license": "Public domain",
+     "title": "Tables_Tournantes_-_L'Illustration,_Paris,_14_May_1853_(page_1_crop).jpg"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "science-cosmos"
+   ],
+   "threads": [
+    "collective-experiences",
+    "seeing-what-we-expect",
+    "tested-by-experiment",
+    "poltergeists",
+    "scientists-and-the-occult"
+   ]
+  },
+  {
+   "id": "overtoun-bridge",
+   "title": "Overtoun Bridge: Scotland's \"dog suicide bridge\" (1950s–present)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1955,
+   "end": null,
+   "dateNote": "Bridge built 1895; reports from the 1950s; media attention from 2005",
+   "evidenceTypes": [
+    "anecdotal reports",
+    "animal behaviour tests",
+    "wildlife surveys"
+   ],
+   "mainstream": "Overtoun Bridge, near Dumbarton in West Dunbartonshire, Scotland, was built in 1895 to carry the drive to Overtoun House across a deep ravine, the Overtoun Burn, some 15 m (50 ft) above the rocks. Since the 1950s there have been reports of dogs suddenly leaping from the bridge, usually from the same side; the bridge became known as the 'Bridge of Death' or the 'Dog Suicide Bridge'. Cases became widely known online and in the media in the 2000s and early 2010s – at least five dogs reportedly jumped within six months in 2005 – it has been reported that at least 300 dogs have jumped from the bridge and at least 50 have died. Owners describe dogs suddenly bolting and jumping; one owner in 2014 said her obedient spaniel had stared at something before leaping. The Scottish SPCA investigated and was unable to reach a conclusion. The bridge also has human tragedies: in 1994 a father with severe mental illness threw his infant son from it.",
+   "alternatives": [
+    {
+     "label": "The smell of mink",
+     "text": "In 2014 the canine psychologist David Sands proposed that strong scents – especially male mink urine – lure dogs up onto the parapet, while the foliage hides the steep drop; a survey found nests of mice, squirrels and mink on the favoured side, and in a test most dogs went straight for mink scent. A long-time local hunter, however, said there were no mink in the area."
+    },
+    {
+     "label": "Something sinister",
+     "text": "Some owners and local residents believe animals sense a supernatural presence at the bridge, and one of Overtoun House's owners, while blaming animal scents, also believed the grounds possess a spiritual quality."
+    },
+    {
+     "label": "Scent and a tapered wall",
+     "text": "The owners of Overtoun House, who said in 2019 they had seen agitated dogs fall, believed the scent of mink, pine martens or other mammals makes dogs jump onto the parapet, which is tapered, so that they topple over."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Overtoun Bridge",
+     "url": "https://en.wikipedia.org/wiki/Overtoun_Bridge",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Overtoun_Bridge_-_geograph.org.uk_-_4625800.jpg/500px-Overtoun_Bridge_-_geograph.org.uk_-_4625800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Overtoun_Bridge_-_geograph.org.uk_-_4625800.jpg",
+     "author": "Lairich Rig",
+     "license": "CC BY-SA 2.0",
+     "title": "Overtoun Bridge - geograph.org.uk - 4625800.jpg"
+    }
+   ],
+   "categories": [
+    "anomalies"
+   ],
+   "threads": [
+    "modern-legends",
+    "tested-by-experiment",
+    "curses-and-hauntings",
+    "mistaken-animals"
+   ]
+  },
+  {
+   "id": "candido-godoi-twins",
+   "title": "Mengele's hiding years and the \"twin town\" of Cândido Godói: a Nazi experiment or a founder effect? (1949–2011)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1949,
+   "end": null,
+   "dateNote": "Mengele in South America 1949–1979; identified 1985/1992; genetic study 2011",
+   "evidenceTypes": [
+    "historical records",
+    "forensic and DNA identification (1985, 1992)",
+    "population genetics (2011)"
+   ],
+   "mainstream": "Josef Mengele, the SS doctor at Auschwitz notorious for his experiments on twins, escaped to Argentina in 1949, moved to Paraguay in 1959 and to Brazil in 1960, eluding West German extradition requests, Nazi hunters such as Simon Wiesenthal, and operations by the Israeli intelligence agency Mossad. He lived under false names near São Paulo and drowned after a stroke while swimming at Bertioga on 7 February 1979; he was buried at Embu das Artes as 'Wolfgang Gerhard'. Until his grave was found in 1985, Wiesenthal and others claimed sightings of him in many places. Forensic experts identified the remains in 1985, confirmed by DNA in 1992. Cândido Godói, a small town in Rio Grande do Sul near the Argentine border, has an unusually high rate of twin births – about 10%, compared with 1.8% in the state. The Argentine historian Jorge Camarasa suggested that Mengele had experimented on local women there, causing the twins. A genetic study published in 2011 found that the high twinning rate already existed before Mengele could have been there and pointed instead to a genetic founder effect.",
+   "alternatives": [
+    {
+     "label": "Mengele's experiments (claim)",
+     "text": "Camarasa linked the twins to Mengele's notorious experiments on twins at Auschwitz; some commentators claimed twin births rose after Mengele arrived in southern Brazil around 1963."
+    },
+    {
+     "label": "A founder effect (scientific consensus)",
+     "text": "Geneticists found twin births recorded from the early 20th century – the first settlers included seventeen sets of twins – and attributed the rate to inherited traits concentrated in a small, isolated population of mainly German (Hunsrück) and Polish descent; a local historian also disputed that Mengele studied twins there."
+    },
+    {
+     "label": "The real fugitive",
+     "text": "Mengele's actual escape is well documented and became a symbol of how Nazi criminals evaded justice in South America; rumours of sightings continued until his remains were identified."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Cândido Godói",
+     "url": "https://en.wikipedia.org/wiki/C%C3%A2ndido_God%C3%B3i",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Josef Mengele",
+     "url": "https://en.wikipedia.org/wiki/Josef_Mengele",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Twin Town in South Brazil: A Nazi's Experiment or a Genetic Founder Effect?",
+     "authors": "Tagliani-Ribeiro, A. et al.",
+     "year": 2011,
+     "doi": "10.1371/journal.pone.0020328",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Portico_Candido_Godoi.jpg/500px-Portico_Candido_Godoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Portico_Candido_Godoi.jpg",
+     "author": "Felipe P at Portuguese Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "title": "Portico Candido Godoi.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "hoaxes",
+    "science-cosmos"
+   ],
+   "threads": [
+    "modern-legends",
+    "tested-by-experiment",
+    "southern-cone",
+    "myths-about-history",
+    "rumour-and-disinformation",
+    "brazilian-worlds",
+    "nazi-afterlives"
+   ]
+  },
+  {
+   "id": "andes-flight-571",
+   "title": "The Andes survivors (1972): 72 days on a glacier, an impossible decision, and the walk out",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1972,
+   "end": null,
+   "dateNote": "Crash 13 October 1972; rescue 22–23 December 1972",
+   "evidenceTypes": [
+    "survivor testimony",
+    "investigation reports",
+    "physical remains (crash site)"
+   ],
+   "mainstream": "On 13 October 1972 Uruguayan Air Force Flight 571, a Fairchild FH-227D chartered to fly the Old Christians Club rugby team, with family and friends, from Montevideo to Santiago, crashed in the Andes. The co-pilot, believing they had passed Curicó, began descending too early; the aircraft struck a ridge, lost its wings and tail, and the fuselage slid down a glacier in Argentina at about 3,660 m. Of the 45 people on board, twelve died at once and others soon after; searchers overflew the site but could not see the white fuselage against the snow and gave up after eight days. On 29 October an avalanche buried the wreck, killing eight more. With no food, the survivors decided to eat the bodies of those who had died. On 12 December Nando Parrado, Roberto Canessa and Antonio Vizintín set out to cross the mountains; Vizintín was sent back, and after nine days the other two reached a Chilean valley and met a herdsman, Sergio Catalán. Sixteen people were rescued on 22–23 December 1972, 72 days after the crash.",
+   "alternatives": [
+    {
+     "label": "The Miracle of the Andes",
+     "text": "The event is also known as the Miracle of the Andes. After the survivors explained their pact to let their bodies feed the others if they died, public outcry subsided, and a Roman Catholic priest who heard their confessions reassured them they would not be damned for it."
+    },
+    {
+     "label": "Endurance and decision-making",
+     "text": "Others emphasise the group's organisation, invention and leadership; the story is widely studied as a case of survival psychology, and was retold in the films Alive (1993) and Society of the Snow (2023)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Uruguayan Air Force Flight 571",
+     "url": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Restos_del_vuelo_571.jpg/500px-Restos_del_vuelo_571.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Restos_del_vuelo_571.jpg",
+     "author": "Wunabbis",
+     "license": "CC BY-SA 4.0",
+     "title": "Restos del vuelo 571.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "catastrophes"
+   ],
+   "threads": [
+    "stories-proven-true",
+    "southern-cone",
+    "cannibalism-real-and-imagined"
+   ]
+  },
+  {
+   "id": "catatumbo-lightning",
+   "title": "The Catatumbo lightning: the \"everlasting storm\" and \"Lighthouse of Maracaibo\" (recorded from colonial times)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1822,
+   "end": null,
+   "dateNote": "Known in colonial times; described 1822 and 1841; measured in modern decades",
+   "evidenceTypes": [
+    "meteorological measurements",
+    "historical accounts (Walker 1822, Codazzi 1841)",
+    "satellite data"
+   ],
+   "mainstream": "Over the marshes where the Catatumbo River flows into Lake Maracaibo in Venezuela, thunderstorms occur on 140 to 160 nights a year, for up to nine hours a night, with 16 to 40 flashes a minute – the highest density of lightning recorded anywhere, about 250 flashes per square kilometre per year. Catatumbo means 'House of Thunder' in the language of the Barí people. Colonial Portuguese and Spanish sources called the glow the 'Lanterns of Saint Anthony' or the 'Lighthouse of Maracaibo'; Alexander Walker noted it in 1822, and the geographer Agustin Codazzi wrote in 1841 that it guided navigators like a lighthouse. The storms are thought to form as warm, moist air from the lake and swamps meets the surrounding Andes, Perijá and Mérida ranges on three sides, forcing it upwards. The lightning varies from year to year; it stopped from January to March 2010, apparently because of drought, raising fears that it had gone out for good.",
+   "alternatives": [
+    {
+     "label": "Methane and uranium?",
+     "text": "Studies in 1997–2000 proposed that methane from the swamps and oil fields helps generate the lightning, and an earlier researcher, Andrei Zavrotsky, speculated about uranium in the bedrock; other studies found the lightning's seasonal pattern contradicts the methane model."
+    },
+    {
+     "label": "The Drake legend (false)",
+     "text": "Some authors have read a glow in the night sky in Lope de Vega's epic about Sir Francis Drake's attack on San Juan de Puerto Rico as an early mention of the lightning; it actually describes the glow of burning ships during the battle."
+    },
+    {
+     "label": "Indigenous knowledge",
+     "text": "The phenomenon has been known to the Wayuu, Yukpa and Barí for a very long time and is part of their cosmology; in Wayuu culture it is a signal from nature for respect and strength."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Catatumbo lightning",
+     "url": "https://en.wikipedia.org/wiki/Catatumbo_lightning",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Catatumbo_Lightning_%28141677107%29.jpeg/500px-Catatumbo_Lightning_%28141677107%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Catatumbo_Lightning_(141677107).jpeg",
+     "author": "Fernando Flores",
+     "license": "CC BY-SA 3.0",
+     "title": "Catatumbo Lightning (141677107).jpeg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "anomalies",
+    "history"
+   ],
+   "threads": [
+    "stories-proven-true",
+    "mysterious-lights",
+    "storms-that-changed-history",
+    "myths-about-history"
    ]
   }
  ]
