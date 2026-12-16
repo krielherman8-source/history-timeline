@@ -8021,7 +8021,8 @@
    ],
    "threads": [
     "ufo-encounters",
-    "mysterious-lights"
+    "mysterious-lights",
+    "brazilian-worlds"
    ]
   },
   {
@@ -10461,7 +10462,8 @@
     "anomalies"
    ],
    "threads": [
-    "ufo-encounters"
+    "ufo-encounters",
+    "brazilian-worlds"
    ]
   },
   {
@@ -30883,7 +30885,8 @@
     "lost-civilisations",
     "disappearances",
     "hidden-kingdoms",
-    "amazonian-earthworks"
+    "amazonian-earthworks",
+    "brazilian-worlds"
    ]
   },
   {
@@ -36039,7 +36042,8 @@
     "changed-understanding",
     "human-origins",
     "lost-evidence",
-    "first-americans"
+    "first-americans",
+    "brazilian-worlds"
    ]
   },
   {
@@ -36090,7 +36094,8 @@
    ],
    "threads": [
     "ancient-astronomy",
-    "decipherments"
+    "decipherments",
+    "brazilian-worlds"
    ]
   },
   {
@@ -59694,7 +59699,8 @@
    "threads": [
     "ufo-encounters",
     "close-encounters",
-    "alien-abductions"
+    "alien-abductions",
+    "brazilian-worlds"
    ]
   },
   {
@@ -81937,7 +81943,8 @@
     "sleeping-heroes",
     "resistance-to-empire",
     "prophecies",
-    "prophets-and-awakenings"
+    "prophets-and-awakenings",
+    "brazilian-worlds"
    ]
   },
   {
@@ -115871,6 +115878,737 @@
     "suppressed-beliefs",
     "island-southeast-asia",
     "spirits-of-house-and-forest"
+   ]
+  },
+  {
+   "id": "thanh-giong",
+   "title": "Thánh Gióng: the mute three-year-old who grew into a giant, rode an iron horse against the invaders and flew to heaven",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": -1500,
+   "end": null,
+   "dateNote": "Legend set in the Hùng-king era (legendary; placed here c. 1500 BCE); first written down in the 14th–15th centuries",
+   "evidenceTypes": [
+    "textual (Việt Điện U Linh Tập, Lĩnh Nam chích quái, 14th–15th centuries)",
+    "oral tradition",
+    "festival"
+   ],
+   "mainstream": "Thánh Gióng ('Saint Gióng'), also called Phù Đổng Thiên Vương, is one of the Four Immortals of Vietnamese folk religion. In the best-known version, set in the time of the sixth Hùng king, invaders from the land of Ân threaten the country and the king sends out a call for heroes. In Phù Đổng village a three-year-old boy who has never spoken or crawled suddenly speaks, asking for an iron horse, an iron sword and iron armour. He eats enormous amounts of food, grows into a giant, and rides out against the enemy; when his sword breaks he fights on with uprooted bamboo, and after victory he rides to Sóc Sơn mountain and rises into the sky. In one version his mother conceived him after stepping into a giant footprint in her field. Medieval collections record other versions: in the Việt Điện U Linh Tập the enemy is unnamed, and in the Thiền uyển tập anh a monk dreams of a golden-armoured deity who announces himself as Vaiśravaṇa, the Buddhist guardian king of the north. The Gióng festival, which became a national celebration under the Lý dynasty in the 11th century, is still held at the Phù Đổng and Sóc temples and is recognised by UNESCO as intangible cultural heritage.",
+   "alternatives": [
+    {
+     "label": "The first resistance hero",
+     "text": "In Vietnamese tradition Gióng embodies resistance to foreign invasion; the Ân invaders are often identified with China's Shang (Yin) dynasty, and the story is taught in schools alongside the Hùng kings and Âu Cơ."
+    },
+    {
+     "label": "A Buddhist guardian in Vietnamese dress",
+     "text": "Some researchers argue Gióng is a Vietnamese form of Vaiśravaṇa, pointing to the medieval dream account."
+    },
+    {
+     "label": "A shared motif",
+     "text": "The footprint conception resembles the Chinese myth of Jiang Yuan, who conceived Hou Ji, ancestor of the Zhou, by stepping into the footprint of the sky god; whether this is borrowing or a shared older motif is unclear."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Thánh Gióng",
+     "url": "https://en.wikipedia.org/wiki/Th%C3%A1nh_Gi%C3%B3ng",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Hou Ji",
+     "url": "https://en.wikipedia.org/wiki/Hou_Ji",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Vaiśravaṇa",
+     "url": "https://en.wikipedia.org/wiki/Vai%C5%9Brava%E1%B9%87a",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Tranh_%C4%90%C3%B4ng_H%E1%BB%93_v%E1%BA%BD_Ph%C3%B9_%C4%90%E1%BB%95ng_Thi%C3%AAn_V%C6%B0%C6%A1ng.jpg/500px-Tranh_%C4%90%C3%B4ng_H%E1%BB%93_v%E1%BA%BD_Ph%C3%B9_%C4%90%E1%BB%95ng_Thi%C3%AAn_V%C6%B0%C6%A1ng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Tranh_%C4%90%C3%B4ng_H%E1%BB%93_v%E1%BA%BD_Ph%C3%B9_%C4%90%E1%BB%95ng_Thi%C3%AAn_V%C6%B0%C6%A1ng.jpg",
+     "author": "Vietnamese artist",
+     "license": "Public domain",
+     "title": "Tranh Đông Hồ vẽ Phù Đổng Thiên Vương.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "giants-and-little-people",
+    "sleeping-heroes",
+    "southeast-asian-kingdoms",
+    "myths-about-history",
+    "resistance-to-empire"
+   ]
+  },
+  {
+   "id": "emerald-buddha",
+   "title": "The Emerald Buddha: a jade image found inside a lightning-struck stupa, carried between kingdoms for 350 years (1434–1784)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1434,
+   "end": null,
+   "dateNote": "Chronicle date 43 BCE; found 1434; in Laos 1552–1779; Bangkok from 1784",
+   "statusNote": "The statue's history since 1434 is documented; its claimed ancient Indian origin is legendary",
+   "evidenceTypes": [
+    "chronicles (Ratanabimbavamsa, Jinakalamali)",
+    "art history",
+    "the object itself"
+   ],
+   "mainstream": "The Emerald Buddha (Phra Kaeo Morakot) is a 66 cm seated Buddha carved from green jasper or jade – 'emerald' refers only to its colour – and is regarded as the palladium, the sacred protector, of Thailand. Its chronicle, the Pali Ratanabimbavamsa written in the 15th century, says it was made in 43 BCE in Pataliputra in India by the sage Nagasena with the help of the gods Vishnu and Indra, and then passed through Sri Lanka and Southeast Asia. Historical sources first record it in 1434, when lightning struck a stupa in Chiang Rai and a stucco-covered Buddha was found inside; when the stucco on its nose flaked off, the green stone appeared. King Sam Fang Kaen of Lan Na tried to bring it to Chiang Mai, but three times the elephant carrying it went to Lampang instead, where it stayed 32 years; in 1468 it was moved to Chiang Mai. In 1552 King Setthathirath took it to Luang Prabang in Laos, and in 1564 to Vientiane, where it remained for 214 years. In 1779 the Siamese general Chao Phraya Chakri sacked Vientiane and took it to Thonburi; as King Rama I he enshrined it in Bangkok's Temple of the Emerald Buddha in 1784. Three times a year the Thai king changes its gold seasonal costumes.",
+   "alternatives": [
+    {
+     "label": "An ancient Indian image",
+     "text": "In the chronicle tradition the statue is far older than its 1434 discovery and its journeys fulfil a prophecy by Nagasena that it would bring glory to Buddhism in Sri Lanka, Lan Na, Lan Xang and other lands."
+    },
+    {
+     "label": "A 15th-century northern Thai work",
+     "text": "Some art historians assign it to the 15th-century Chiang Saen style, which would make it a Lan Na creation shortly before its \"discovery\"."
+    },
+    {
+     "label": "A taken palladium",
+     "text": "For Laos it is remembered as the sacred image that protected Vientiane for over two centuries until it was carried off in 1779; its possession has long been tied to royal legitimacy."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Emerald Buddha",
+     "url": "https://en.wikipedia.org/wiki/Emerald_Buddha",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Wat Phra Kaew",
+     "url": "https://en.wikipedia.org/wiki/Wat_Phra_Kaew",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B9%80%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%A1%E0%B8%A3%E0%B8%81%E0%B8%95%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%A4%E0%B8%94%E0%B8%B9%E0%B8%9D%E0%B8%99.jpg/500px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B9%80%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%A1%E0%B8%A3%E0%B8%81%E0%B8%95%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%A4%E0%B8%94%E0%B8%B9%E0%B8%9D%E0%B8%99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B9%80%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%A1%E0%B8%A3%E0%B8%81%E0%B8%95%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%A4%E0%B8%94%E0%B8%B9%E0%B8%9D%E0%B8%99.jpg",
+     "author": "Mastertongapollo",
+     "license": "CC BY-SA 4.0",
+     "title": "พระเเก้วมรกตเครื่องทรงฤดูฝน.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "sacred-relics",
+    "sacred-kingship",
+    "southeast-asian-kingdoms",
+    "prophecies",
+    "repatriation-debates"
+   ]
+  },
+  {
+   "id": "ramkhamhaeng-inscription",
+   "title": "The Ram Khamhaeng stele: Thailand's founding document – or \"a Piltdown skull of Southeast Asian history\"? (1292 / found 1833)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1292,
+   "end": null,
+   "dateNote": "Usually dated 1292; found 1833; forgery debate from 1987",
+   "evidenceTypes": [
+    "the stele (siltstone)",
+    "epigraphic and linguistic analysis",
+    "scanning electron microscopy (1990)"
+   ],
+   "mainstream": "Sukhothai Inscription No. 1, a four-sided siltstone pillar 114.5 cm tall, was found in 1833 by Prince Mongkut – then a monk, later King Rama IV – among the ruins of Sukhothai, together with a stone slab believed to be a royal throne. Its text, in an early form of the Thai script without vowel marks above or below the line, tells Ram Khamhaeng's early life in the first person, then describes Sukhothai as a land of abundance, freedom and just, paternal rule, and records his installation of a stone throne in 1292, his enshrinement of relics in 1285 and his invention of the script in 1283; it is usually dated to 1292. It became the cornerstone of Thai national history, which came to regard Sukhothai as the first Thai kingdom, and UNESCO added it to the Memory of the World register in 2003. In July 1987 the historian Michael Vickery presented a paper titled 'The Ram Khamhaeng Inscription: A Piltdown Skull of Southeast Asian History?', and in 1988 the art historian Piriya Krairiksh argued that Mongkut himself had forged it. A 1990 analysis by scanning electron microscopy and X-ray spectroscopy found its surface weathering to be similar in age (500–700 years) to four other Sukhothai inscriptions.",
+   "alternatives": [
+    {
+     "label": "Authentic (majority view)",
+     "text": "Most scholars today regard the stele as at least partly authentic, citing the 1990 analysis and linguistic rebuttals; the last section, praising the king in a different hand and spelling, is widely thought to be a later addition."
+    },
+    {
+     "label": "A 19th-century creation",
+     "text": "Vickery, Piriya and others pointed to unusual script features, vocabulary and an idealised content that suited Mongkut's modernising agenda; some remain convinced, and the debate has not been definitively settled."
+    },
+    {
+     "label": "A sensitive question",
+     "text": "The debate was largely open-minded within Thai academia, but in 2004 a newspaper article by Piriya and Michael Wright provoked protests in Sukhothai and threats of prosecution for defaming the kings."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ram Khamhaeng Inscription",
+     "url": "https://en.wikipedia.org/wiki/Ram_Khamhaeng_Inscription",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Ramkhamhaeng",
+     "url": "https://en.wikipedia.org/wiki/Ramkhamhaeng",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ram_Khamhaeng_Inscription%2C_December_2024.jpg/500px-Ram_Khamhaeng_Inscription%2C_December_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ram_Khamhaeng_Inscription,_December_2024.jpg",
+     "author": "Paul_012",
+     "license": "CC BY-SA 4.0",
+     "title": "Ram Khamhaeng Inscription, December 2024.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "hoaxes",
+    "archaeology"
+   ],
+   "threads": [
+    "changed-understanding",
+    "origins-of-writing",
+    "sacred-kingship",
+    "forged-documents",
+    "southeast-asian-kingdoms",
+    "royal-propaganda",
+    "myths-about-history"
+   ]
+  },
+  {
+   "id": "koh-ker",
+   "title": "Koh Ker: the jungle capital of a Khmer king, its seven-tiered pyramid, and the looted warrior statues (928–944)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 928,
+   "end": null,
+   "dateNote": "Capital 928–944 CE; earlier settlement from the 7th–8th centuries",
+   "evidenceTypes": [
+    "archaeological",
+    "inscriptions",
+    "radiocarbon (2015)"
+   ],
+   "mainstream": "Koh Ker, about 120 km from Angkor in northern Cambodia, is an archaeological site of more than 180 sanctuaries spread over 81 km² of forest, much of it still not fully cleared of landmines. Inscriptions call the city Lingapura ('city of lingas') or Chok Gargyar. Under Jayavarman IV (928–941) and his son Harshavarman II (941–944) it was briefly the capital of the whole Khmer Empire; Jayavarman IV built about forty temples, a huge reservoir (baray) and the main complex of Prasat Thom and the Prang – a seven-tiered pyramid 36 m high, unique among Khmer temples, which probably served as his state temple and once held a Shiva linga about 4.5 m tall. Inscriptions describe rice taxes from across the country used to feed workers from many provinces, and suggest more than ten thousand people lived there. Sculpture in the 'Koh Ker style' reached a high point, and the remote site was repeatedly looted. In 2011 Sotheby's tried to sell a statue of a mythical warrior from Koh Ker; in 2012 the US and Cambodian governments went to court to seize it as illegally removed, and a twin statue was on display at the Norton Simon Museum in California. Koh Ker became a UNESCO World Heritage Site in 2023.",
+   "alternatives": [
+    {
+     "label": "A usurper's capital?",
+     "text": "Some historians think Jayavarman IV was a usurper who built a rival capital; most believe he was a legitimate ruler who married a half-sister of King Yasovarman I."
+    },
+    {
+     "label": "Older than the capital",
+     "text": "Radiocarbon dates from excavations in 2015 show significant habitation from the 7th–8th centuries, and scholars concluded that not all the monuments could have been built in the 16 years when Koh Ker was capital."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Koh Ker",
+     "url": "https://en.wikipedia.org/wiki/Koh_Ker",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Koh Ker: Archaeological Site of Ancient Lingapura or Chok Gargyar (UNESCO)",
+     "url": "https://whc.unesco.org/en/list/1667",
+     "type": "institution"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/0505280017PThompyramid.jpg/500px-0505280017PThompyramid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:0505280017PThompyramid.jpg",
+     "author": "(WT-en) Peaceofangkor at English Wikivoyage",
+     "license": "Public domain",
+     "title": "0505280017PThompyramid.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "giant-monuments",
+    "sacred-kingship",
+    "lost-treasures",
+    "rediscovered-civilisations",
+    "southeast-asian-kingdoms",
+    "repatriation-debates"
+   ]
+  },
+  {
+   "id": "palmares-zumbi",
+   "title": "Palmares and Zumbi: the runaway kingdom in Brazil's hills that resisted for almost a century (1605–1695)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1605,
+   "end": null,
+   "dateNote": "Settlements from c. 1605; destroyed 1694; Zumbi killed 20 November 1695",
+   "evidenceTypes": [
+    "colonial documents",
+    "Dutch accounts (Barlaeus 1647, Nieuhof 1682)",
+    "archaeological"
+   ],
+   "mainstream": "Palmares was the largest community of escaped enslaved people (a quilombo or mocambo) in colonial Brazil, in the hills of Pernambuco, now Alagoas. From the early 1600s enslaved Africans – most from Portuguese Angola – fled the sugar plantations there, joined by Indigenous people and poor or deserting Portuguese. During the Dutch occupation of Pernambuco (1630–1654) thousands more escaped. By the 1640s the scattered settlements had joined into larger units ruled by kings, with fortified towns of 5,000–6,000 people, churches, smithies and council houses; estimates of the total population in the 1690s range from about 11,000 to 20,000. Its government drew on Central African political models. In 1678, after devastating attacks, King Ganga Zumba accepted a peace offer from the governor of Pernambuco, but Zumbi, a leader styled as his nephew, rejected it and took power; Ganga Zumba died, possibly poisoned. After six failed Portuguese expeditions (1680–1686), an army under the bandeirante Domingos Jorge Velho destroyed the main town in 1694. Zumbi escaped but was betrayed, killed and beheaded on 20 November 1695; his head was displayed to disprove legends that he was immortal. 20 November is now Black Consciousness Day in Brazil.",
+   "alternatives": [
+    {
+     "label": "An African kingdom in the Americas",
+     "text": "Historians such as Stuart Schwartz call Palmares \"undoubtedly the largest fugitive community to have existed in Brazil\", combining Central African models with European and local elements."
+    },
+    {
+     "label": "Hero and legend",
+     "text": "Zumbi became a symbol of Black resistance; tradition says he was born free in Palmares, captured as a child and raised by a priest who baptised him Francisco, and that his grandmother was a Kongo princess, Aqualtune – details that are hard to verify from documents."
+    },
+    {
+     "label": "Debated details",
+     "text": "The size of Palmares, whether it had a single kingdom or a confederation, and whether Zumbi had Ganga Zumba poisoned or Ganga Zumba took poison himself are all debated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Palmares (quilombo)",
+     "url": "https://en.wikipedia.org/wiki/Palmares_(quilombo)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Zumbi",
+     "url": "https://en.wikipedia.org/wiki/Zumbi",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ant%C3%B4nio_Parreiras_-_Zumbi_2.jpg/500px-Ant%C3%B4nio_Parreiras_-_Zumbi_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ant%C3%B4nio_Parreiras_-_Zumbi_2.jpg",
+     "author": "Antônio Parreiras",
+     "license": "Public domain",
+     "title": "Antônio Parreiras - Zumbi 2.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "hidden-kingdoms",
+    "resistance-to-empire",
+    "slave-revolts-and-maroons",
+    "brazilian-worlds"
+   ]
+  },
+  {
+   "id": "luzia-woman",
+   "title": "Luzia: the 11,500-year-old woman of Lapa Vermelha, the \"Australo-Melanesian\" migration theory, and the skull pulled from a burned museum (excavated 1974)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -9500,
+   "end": null,
+   "dateNote": "Lived c. 11,500 years ago; excavated 1974; damaged in the museum fire of 2018",
+   "evidenceTypes": [
+    "skeletal (morphology)",
+    "radiocarbon",
+    "ancient DNA (other Lagoa Santa individuals)"
+   ],
+   "mainstream": "Luzia is the skeleton of a young woman, under 1.5 m tall, who died in her early twenties about 11,500 years ago and was laid in a rock niche at Lapa Vermelha IV near Pedro Leopoldo, Minas Gerais, Brazil. A French–Brazilian team led by Annette Laming-Emperaire excavated her in 1974 from about 12 m below the surface; her nickname honours the Australopithecus 'Lucy'. Charcoal from the same layer was redated in 2013 to 11,243–11,710 calibrated years before present, making her one of the oldest human skeletons in the Americas. In the late 1990s the Brazilian anthropologist Walter Neves argued that her narrow skull and projecting face resembled Indigenous Australians and Melanesians more than later Native Americans, suggesting an earlier, separate migration into the Americas; a facial reconstruction made in 1999 became famous worldwide. On 2 September 2018 a fire destroyed Brazil's National Museum in Rio de Janeiro; six weeks later staff announced that about 80% of her skull had been found in the rubble, and 3D scans made earlier allowed it to be reconstructed.",
+   "alternatives": [
+    {
+     "label": "Two migrations (Neves)",
+     "text": "Neves and colleagues proposed that a \"Paleo-Indian\" population, related to peoples of Southeast Asia and Australia, reached the Americas before the ancestors of today's Native Americans."
+    },
+    {
+     "label": "One population, varied skulls",
+     "text": "Other anthropologists (González-José, Williams, Armelagos) argued that skull shape varies through genetic drift and environmental factors. Ancient genomes published in 2018 from five Lagoa Santa individuals (about 10,400–9,800 years old) showed they were most closely related to Native Americans, not to a separate Australo-Melanesian population."
+    },
+    {
+     "label": "A faint Australasian signal after all",
+     "text": "The same 2018 study (Moreno-Mayar et al.) detected a small Australasian-related genetic signal in one Lagoa Santa individual, suggesting early South Americans mixed with a population carrying such ancestry; a similar signal (\"Population Y\") had been found in 2015 in some present-day Amazonian peoples. How that ancestry arrived is still unknown, and it does not match Neves's idea of a separate earlier migration."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Luzia Woman",
+     "url": "https://en.wikipedia.org/wiki/Luzia_Woman",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Genetic history of the Indigenous peoples of the Americas",
+     "url": "https://en.wikipedia.org/wiki/Genetic_history_of_the_Indigenous_peoples_of_the_Americas",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Early human dispersals within the Americas",
+     "authors": "Moreno-Mayar, J. et al.",
+     "year": 2018,
+     "doi": "10.1126/science.aav2621",
+     "type": "paper"
+    },
+    {
+     "title": "Reconstructing the Deep Population History of Central and South America",
+     "authors": "Posth, C. et al.",
+     "year": 2018,
+     "doi": "10.1016/j.cell.2018.10.027",
+     "type": "paper"
+    },
+    {
+     "title": "Genetic evidence for two founding populations of the Americas",
+     "authors": "Skoglund, P. et al.",
+     "year": 2015,
+     "doi": "10.1038/nature14895",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Reconstitui%C3%A7%C3%A3o_de_Luzia_MN_01.jpg/500px-Reconstitui%C3%A7%C3%A3o_de_Luzia_MN_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Reconstitui%C3%A7%C3%A3o_de_Luzia_MN_01.jpg",
+     "author": "Dornicke",
+     "license": "CC BY-SA 4.0",
+     "title": "Reconstituição de Luzia MN 01.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "lost-evidence",
+    "genetic-migrations",
+    "first-americans",
+    "brazilian-worlds"
+   ]
+  },
+  {
+   "id": "juazeiro-host-miracle",
+   "title": "The bleeding host of Juazeiro (1889): Padre Cícero, the beata Maria de Araújo, and two commissions that disagreed",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1889,
+   "end": null,
+   "dateNote": "Phenomenon from 1 March 1889; first commission 1891; Maria de Araújo died 1914",
+   "statusNote": "The events and investigations are documented; whether the blood was miraculous or faked is disputed",
+   "evidenceTypes": [
+    "eyewitness testimony",
+    "church commission reports (1891 and after)",
+    "relics (bloodstained cloths)"
+   ],
+   "mainstream": "On 1 March 1889, in the chapel of Our Lady of Sorrows at Juazeiro in Ceará, northeastern Brazil, the priest Cícero Romão Batista ('Padre Cícero') gave communion to Maria de Araújo, a 26-year-old lay religious woman (beata) who lived in his household. According to accounts, the host turned to blood in her mouth; the phenomenon reportedly happened 47 times, especially on Wednesdays and Fridays in Lent. Cloths stained with the blood were kept as relics, and Juazeiro became a pilgrimage centre for thousands of people from across the Northeast. At Padre Cícero's request the Bishop of Ceará sent a commission of priests, two doctors and a pharmacist, which concluded in October 1891 that there was no natural explanation. Dissatisfied, the bishop appointed a second commission, which concluded the phenomenon had been deliberately faked; its report was sent to Rome, which upheld the bishop's decision. Padre Cícero was suspended from priestly duties and Maria de Araújo was confined until her death in 1914; her remains were stolen from her tomb in 1931. Padre Cícero went on to become Juazeiro's first mayor (1911) and a powerful political figure; he died in 1934.",
+   "alternatives": [
+    {
+     "label": "A miracle",
+     "text": "For many devotees the blood was Christ's, and Padre Cícero is venerated as a saint in popular religion; hundreds of thousands still make pilgrimages to his giant statue at Juazeiro. In 2015 the Catholic Church formally reconciled with him, and in 2022 his cause for beatification was opened."
+    },
+    {
+     "label": "A fraud",
+     "text": "The second episcopal commission concluded the phenomenon had been deliberately faked, and Rome upheld the bishop's decision; the Catholic Church has never recognised it as a miracle."
+    },
+    {
+     "label": "The woman at the centre",
+     "text": "Historians such as Edianne Nobre have written doctoral studies of Maria de Araújo's mystical experience and of the beatas of Juazeiro; she is considered a saint by popular devotion, and her memory is now commemorated in the city."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipédia (pt): Milagre da hóstia de Juazeiro",
+     "url": "https://pt.wikipedia.org/wiki/Milagre_da_h%C3%B3stia_de_Juazeiro",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipédia (pt): Maria de Araújo",
+     "url": "https://pt.wikipedia.org/wiki/Maria_de_Ara%C3%BAjo",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Padre Cícero",
+     "url": "https://en.wikipedia.org/wiki/Padre_C%C3%ADcero",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Juazeiro Sedition",
+     "url": "https://en.wikipedia.org/wiki/Juazeiro_Sedition",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Padre_C%C3%ADcero_c._1924_%28cropped%29.jpg/500px-Padre_C%C3%ADcero_c._1924_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Padre_C%C3%ADcero_c._1924_(cropped).jpg",
+     "author": "Unknown author",
+     "license": "Public domain",
+     "title": "Padre Cícero c. 1924 (cropped).jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "anomalies",
+    "hoaxes"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "sacred-relics",
+    "visionary-women",
+    "miracle-workers",
+    "brazilian-worlds"
+   ]
+  },
+  {
+   "id": "pedra-da-gavea",
+   "title": "Pedra da Gávea: a giant stone face over Rio and the \"Phoenician inscription\" of King Badezir",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1839,
+   "end": null,
+   "dateNote": "First official study 1839; Ramos's reading 1930s; government rejection mid-1950s",
+   "evidenceTypes": [
+    "geological",
+    "epigraphic claims",
+    "official investigations (1839, 1950s)"
+   ],
+   "mainstream": "Pedra da Gávea is an 844 m granite-and-gneiss dome in the Tijuca Forest of Rio de Janeiro, named 'Rock of the Topsail' by Portuguese sailors who sighted it on 1 January 1502. Weathering has carved one side into what looks like a stylised human face, and marks on another face have long been described as an inscription. In 1839 the Brazilian Historic and Geographic Institute sent Januário da Cunha Barbosa and Araújo Porto-Alegre to study it; they concluded it was either an inscription left by ancient visitors or 'the result of mere chance'. In the 1930s Bernardo de Azevedo da Silva Ramos, helped by a rabbi in Manaus, read the marks as Phoenician: 'Tyre, Phoenicia, Badezir, firstborn of Jethbaal', referring to a 9th-century BCE king of Tyre, and argued for a pre-Columbian civilisation in contact with the Mediterranean. Other writers linked the rock to Norse colonists or UFOs. In the mid-1950s the Brazilian Ministry of Education and Health declared that geologists had shown it to be 'nothing more than the effect of weather erosion which happened to look like an inscription'.",
+   "alternatives": [
+    {
+     "label": "Erosion and pareidolia (mainstream)",
+     "text": "Geologists explain the \"face\" and \"letters\" as differential weathering of the granite cap and gneiss base; Brazilian archaeologists do not regard the mountain as an archaeological site."
+    },
+    {
+     "label": "Phoenicians in Brazil (fringe)",
+     "text": "Supporters of Ramos's reading see the marks as evidence that Phoenician ships reached Brazil; no Phoenician artefacts or settlements have been found in Brazil."
+    },
+    {
+     "label": "Other alternative ideas",
+     "text": "The rock has also been tied to claims of a Norse colony and of UFO activity; no supporting evidence has been presented."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Pedra da Gávea",
+     "url": "https://en.wikipedia.org/wiki/Pedra_da_G%C3%A1vea",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Archaeological interest of Pedra da Gávea",
+     "url": "https://en.wikipedia.org/wiki/Archaeological_interest_of_Pedra_da_G%C3%A1vea",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Pedra_da_Gavea_proche.jpg/500px-Pedra_da_Gavea_proche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pedra_da_Gavea_proche.jpg",
+     "author": "No machine-readable author provided. Parigot assumed (based on copyright claims).",
+     "license": "Public domain",
+     "title": "Pedra da Gavea proche.jpg"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "lost-civilisations",
+    "hoaxes"
+   ],
+   "threads": [
+    "outsider-builder-claims",
+    "seeing-what-we-expect",
+    "pareidolia",
+    "decipherments",
+    "fringe-theories",
+    "old-world-inscriptions-in-america",
+    "who-got-there-first",
+    "brazilian-worlds"
+   ]
+  },
+  {
+   "id": "paraiba-stone-1872",
+   "title": "The Paraíba stone (1872): a Phoenician shipwreck message from Brazil that no scholar ever saw",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1872,
+   "end": null,
+   "dateNote": "Copy received 1872; declared a forgery 1873–74; revived by Cyrus Gordon in the 1960s",
+   "evidenceTypes": [
+    "transcription only (no stone)",
+    "epigraphic analysis"
+   ],
+   "mainstream": "In 1872 a copy of an inscription in Phoenician letters, said to come from a stone found in Paraíba, northeastern Brazil, reached Ladislau Netto, director of the National Museum of Brazil. It told of a Phoenician ship from Sidon separated by a storm from a fleet sailing around Africa from Egypt, and mentioned a pharaoh Necho – recalling the circumnavigation of Africa that Herodotus said Necho II ordered. Netto first accepted it, but by 1873 the French philologist Ernest Renan convinced him it was a forgery; Netto tried in 1873–74 and failed to find the person who had sent the copy, and no scholar ever saw the stone or found where it came from. In the 1960s the American scholar Cyrus Gordon retranslated the text and declared it genuine, arguing that it did not copy any Semitic text available at the time. The Semitist Frank Moore Cross replied that 'everything in the inscription was available to the forger in nineteenth century handbooks', and that its letter forms mix styles spanning about ten centuries.",
+   "alternatives": [
+    {
+     "label": "Genuine (Gordon)",
+     "text": "Cyrus Gordon, who also believed ancient Hebrew inscriptions had been found in the southeastern United States, argued the text did not copy any Semitic writing widely accessible in 1872."
+    },
+    {
+     "label": "Forgery (consensus)",
+     "text": "Most scholars, following Renan and Cross, regard it as a clever forgery; letter forms from 800–1,000 years of Phoenician writing appear together, and there is no stone, findspot or finder."
+    },
+    {
+     "label": "Part of a wider debate",
+     "text": "The stone is one of many claimed Old World inscriptions in the Americas, alongside the Bat Creek and Los Lunas stones, which mainstream archaeology rejects; historians note that Phoenician crossings were technically possible, but no archaeological trace has been found."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Theory of Phoenician discovery of the Americas",
+     "url": "https://en.wikipedia.org/wiki/Theory_of_Phoenician_discovery_of_the_Americas",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Phoenician_ship.jpg/500px-Phoenician_ship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Phoenician_ship.jpg",
+     "author": "NMB",
+     "license": "CC BY-SA 3.0",
+     "title": "Phoenician ship.jpg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "lost-civilisations"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "forged-documents",
+    "decipherments",
+    "old-world-inscriptions-in-america",
+    "who-got-there-first",
+    "brazilian-worlds"
+   ]
+  },
+  {
+   "id": "ratanaba-2022",
+   "title": "Ratanabá (2022): the viral \"alien-built capital of the world\" under the Amazon",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 2022,
+   "end": null,
+   "dateNote": "Went viral June 2022",
+   "evidenceTypes": [
+    "social-media claims",
+    "statements by archaeologists and IPHAN"
+   ],
+   "mainstream": "Ratanabá is a conspiracy theory about a lost city under the Brazilian Amazon, supposedly built by extraterrestrials and dating back to the Ordovician period, more than 440 million years ago – long before humans existed. It was promoted by Urandir Fernandes de Oliveira, a businessman who claims contact with aliens (and was earlier arrested over illegal land sales for a planned 'alien reception city'), and by the writer Isah Pavão. On 10 June 2022 the gossip page Choquei shared the story with its millions of followers; it became a top Twitter trend before the page retracted it the same day. On 14 June the then culture secretary Mário Frias promoted it, in the same week that the murders of the journalist Dom Phillips and the Indigenous expert Bruno Pereira in the Amazon dominated the news. Brazil's national heritage institute IPHAN declared the theories false, particularly false links to the 18th-century Forte Príncipe da Beira, and archaeologists told BBC Brasil the legend 'makes no sense'.",
+   "alternatives": [
+    {
+     "label": "A hidden capital (claim)",
+     "text": "Promoters say Ratanabá was the capital of an ancient advanced civilisation built with extraterrestrial help; no evidence has been offered, and the Ordovician date is long before any humans – or even land animals with backbones – existed."
+    },
+    {
+     "label": "Disinformation and politics",
+     "text": "Critics such as The Intercept tied its spread to Bolsonaro-era politics and to moral panic about Brazilian sovereignty over the Amazon; it also became a widely mocked meme."
+    },
+    {
+     "label": "Real lost cities",
+     "text": "Unlike Ratanabá, genuine pre-Columbian settlements and earthworks in the Amazon have been revealed by lidar and excavation, which is part of why such stories find an audience."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ratanabá",
+     "url": "https://en.wikipedia.org/wiki/Ratanab%C3%A1",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ru%C3%ADnas_do_interior_do_forte_Vista_de_cima_da_parte_esquerda_para_a_direita.jpg/500px-Ru%C3%ADnas_do_interior_do_forte_Vista_de_cima_da_parte_esquerda_para_a_direita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ru%C3%ADnas_do_interior_do_forte_Vista_de_cima_da_parte_esquerda_para_a_direita.jpg",
+     "author": "Ubeatan Gomes dos Reis",
+     "license": "CC BY-SA 4.0",
+     "title": "Ruínas do interior do forte Vista de cima da parte esquerda para a direita.jpg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "aliens-ufo",
+    "lost-civilisations"
+   ],
+   "threads": [
+    "lost-civilisations",
+    "hoaxes-exposed",
+    "outsider-builder-claims",
+    "underground-worlds",
+    "amazonian-earthworks",
+    "rumour-and-disinformation",
+    "internet-folklore",
+    "brazilian-worlds"
+   ]
+  },
+  {
+   "id": "tayos-metal-library",
+   "title": "The Tayos cave and the \"metal library\": golden books, von Däniken and Neil Armstrong's expedition (1969–1976)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1969,
+   "end": null,
+   "dateNote": "Móricz's claims 1960s–1969; von Däniken 1973; expedition 1976",
+   "evidenceTypes": [
+    "explorers' claims",
+    "expedition surveys (1976)",
+    "archaeological finds"
+   ],
+   "mainstream": "Cueva de los Tayos, named after the oilbirds (tayos) that nest there, is a cave on the eastern slopes of the Andes in Morona-Santiago, Ecuador; a 65 m shaft leads to 4.6 km of passages and a chamber 240 m long. The Indigenous Shuar descend into it each year on vine ladders to collect young oilbirds. In the 1960s the Hungarian explorer János 'Juan' Móricz claimed to have found inside it a library of books made of gold, engraved with hieroglyphs, left by an ancient Magyar civilisation that had reached South America via the lost continent of Lemuria; he said four aliens spoke to him telepathically in the cave, but he never gave a location. Erich von Däniken's 1973 book The Gold of the Gods described the library, tunnels and gold treasures. In 1976 the Scottish amateur archaeologist Stan Hall led one of the largest cave expeditions ever, with over a hundred people – British and Ecuadorian soldiers, scientists, cavers and the former astronaut Neil Armstrong. They mapped the cave and found burials dating to about 1500 BCE and items of zoological and botanical interest, but no library.",
+   "alternatives": [
+    {
+     "label": "The library is real but hidden",
+     "text": "Hall later said he believed with all his heart that the library exists – he and others reported being told by Móricz's source that they had explored the wrong cave – and an informant, Petronio Jaramillo, described shelves of golden books and a crystal coffin; Jaramillo's wife said she never believed him."
+    },
+    {
+     "label": "Unusual features",
+     "text": "Some passages have strikingly square, neatly cut-looking rock surfaces (the \"Moricz portal\"), which supporters see as artificial; the 1976 expedition reported that some features approximated von Däniken's descriptions but found no evidence for his more exotic claims."
+    },
+    {
+     "label": "A hoax (mainstream)",
+     "text": "Archaeologists generally regard the metal library as a hoax; a 1968 Mormon expedition hoping to find golden plates also found nothing, and one member concluded Móricz had probably never been to the cave."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Cueva de los Tayos",
+     "url": "https://en.wikipedia.org/wiki/Cueva_de_los_Tayos",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Puerta_geometrica_-_Cueva_de_los_Tayos.JPG/500px-Puerta_geometrica_-_Cueva_de_los_Tayos.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Puerta_geometrica_-_Cueva_de_los_Tayos.JPG",
+     "author": "MezzoforteF",
+     "license": "CC BY-SA 3.0",
+     "title": "Puerta geometrica - Cueva de los Tayos.JPG"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "lost-civilisations",
+    "aliens-ufo",
+    "anomalies"
+   ],
+   "threads": [
+    "lost-civilisations",
+    "sky-beings",
+    "hoaxes-exposed",
+    "lost-continents",
+    "outsider-builder-claims",
+    "underground-worlds",
+    "lost-treasures",
+    "seeing-what-we-expect",
+    "lost-libraries",
+    "fringe-theories"
    ]
   }
  ]
