@@ -15214,7 +15214,8 @@
     "deep-oral-memory",
     "mysterious-lights",
     "earth-lights",
-    "aboriginal-australia"
+    "aboriginal-australia",
+    "mirages-and-optical-illusions"
    ]
   },
   {
@@ -17273,7 +17274,8 @@
     "sacred-kingship",
     "strange-sounds",
     "hidden-peoples",
-    "hawaiian-worlds"
+    "hawaiian-worlds",
+    "wild-hunt-and-ghost-processions"
    ]
   },
   {
@@ -25853,7 +25855,8 @@
     "otherworld-visits",
     "sea-mysteries",
     "phantom-islands",
-    "earthly-paradises"
+    "earthly-paradises",
+    "mirages-and-optical-illusions"
    ]
   },
   {
@@ -29580,7 +29583,8 @@
     "sky-omens",
     "collective-experiences",
     "otherworld-visits",
-    "norse-worlds"
+    "norse-worlds",
+    "wild-hunt-and-ghost-processions"
    ]
   },
   {
@@ -35078,7 +35082,8 @@
     "sea-mysteries",
     "seeing-what-we-expect",
     "ghost-ships",
-    "southern-african-shipwrecks"
+    "southern-african-shipwrecks",
+    "mirages-and-optical-illusions"
    ]
   },
   {
@@ -54928,7 +54933,8 @@
     "phantom-islands",
     "elixirs-of-immortality",
     "earthly-paradises",
-    "chinese-worlds"
+    "chinese-worlds",
+    "mirages-and-optical-illusions"
    ]
   },
   {
@@ -79260,7 +79266,8 @@
     "collective-experiences",
     "seeing-what-we-expect",
     "media-hoaxes",
-    "rumour-and-disinformation"
+    "rumour-and-disinformation",
+    "battle-visions"
    ]
   },
   {
@@ -104051,7 +104058,8 @@
     "sky-omens",
     "royal-propaganda",
     "classical-world",
-    "first-centuries-ce"
+    "first-centuries-ce",
+    "battle-visions"
    ]
   },
   {
@@ -110060,7 +110068,8 @@
     "royal-propaganda",
     "myths-about-history",
     "resistance-to-empire",
-    "iberia-and-the-maghreb"
+    "iberia-and-the-maghreb",
+    "battle-visions"
    ]
   },
   {
@@ -117195,6 +117204,526 @@
     "mysterious-lights",
     "storms-that-changed-history",
     "myths-about-history"
+   ]
+  },
+  {
+   "id": "numidian-royal-mausolea",
+   "title": "The Medracen and the \"Tomb of the Christian Woman\": the stepped royal mausolea of Numidia and Mauretania (c. 300 BCE – 3 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -300,
+   "end": -3,
+   "dateNote": "Medracen 4th–2nd century BCE; Mauretanian mausoleum c. 3 BCE",
+   "evidenceTypes": [
+    "archaeological",
+    "architectural",
+    "classical texts"
+   ],
+   "mainstream": "Two great round, stepped stone tombs stand in northern Algeria. The older, the Medracen (Imedghassen) near Batna, is a tumulus of cut ashlar ringed by sixty Doric columns under an Egyptian-style cornice, with a stepped cone above; it is identified as a royal mausoleum of the Berber kingdom of Numidia and dated either to the 4th century BCE or to the time of King Masinissa (r. 202–148 BCE). The second, the Royal Mausoleum of Mauretania on a hill between Cherchell and Tipaza, is about 60 m square at the base and was originally about 40 m high, with sixty Ionic columns and a long internal passage leading to two vaulted chambers closed by stone doors that could be raised with levers. It is usually attributed to King Juba II and Queen Cleopatra Selene II, daughter of Cleopatra VII and Mark Antony, around 3 BCE, and resembles the Mausoleum of Augustus in Rome; the Roman geographer Pomponius Mela probably meant it when he described 'the communal tomb of the royal family'. No royal remains have been found in it. Its French and Arabic names, Tombeau de la Chrétienne and Kbor er Roumia ('tomb of the Christian woman'), probably come from the cross-like panels on its false doors.",
+   "alternatives": [
+    {
+     "label": "Treasure and curses",
+     "text": "In the 16th century some Spaniards believed it was the tomb of Florinda la Cava, the woman whose rape was said to have caused the Muslim conquest of Spain. In 1555 the Pasha of Algiers, Salah Rais, ordered it pulled down, but the work stopped when swarms of large black wasps stung workers to death; at the end of the 18th century Baba Mohammed tried to destroy it with artillery, and the French navy later used it for target practice."
+    },
+    {
+     "label": "Empty tomb or memorial?",
+     "text": "Whether Juba and Cleopatra Selene were ever buried there is unknown: the tomb may have been robbed early, or may have been a memorial rather than an actual grave."
+    },
+    {
+     "label": "\"Pyramids of Algeria\"",
+     "text": "Algerian writers group these tombs, and the later Djedars, as the \"pyramids of Algeria\". Their stepped cones look like Egyptian pyramids, but archaeologists see them as a native North African tumulus tradition dressed in Greek and Egyptian architectural detail. ICOMOS warned in 2006–07 that the Medracen had suffered damaging \"repair work\"."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Medracen",
+     "url": "https://en.wikipedia.org/wiki/Medracen",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Royal Mausoleum of Mauretania",
+     "url": "https://en.wikipedia.org/wiki/Royal_Mausoleum_of_Mauretania",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Tipasa (UNESCO World Heritage)",
+     "url": "https://whc.unesco.org/en/list/193",
+     "type": "institution"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Royal_Mausoleum_of_Mauretania_01.jpg/500px-Royal_Mausoleum_of_Mauretania_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Royal_Mausoleum_of_Mauretania_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY 4.0",
+     "title": "Royal_Mausoleum_of_Mauretania_01.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "giant-monuments",
+    "hidden-tombs",
+    "lost-treasures",
+    "curses-and-hauntings",
+    "classical-world",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "kerkouane",
+   "title": "Kerkouane: the Punic town that was abandoned and never rebuilt (c. 650–250 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -650,
+   "end": -250,
+   "dateNote": "Occupied for nearly 400 years; abandoned c. 250 BCE",
+   "evidenceTypes": [
+    "archaeological",
+    "UNESCO"
+   ],
+   "mainstream": "Kerkouane, near Cape Bon in north-east Tunisia, is the only Phoenician-Punic town known to survive largely as its people left it. It existed for almost 400 years, was probably abandoned during the First Punic War (around 250 BCE), and, unlike Carthage, was never rebuilt by the Romans; even its ancient name is lost, and 'Kerkouane' is a modern name taken from a Berber word meaning 'to wall up'. It was a small place, probably never home to more than about 1,200 people, mostly fishermen and craftsmen who made purple dye from murex shells, salt and garum fish sauce. The town was laid out on a grid with wide streets and squares; many houses still show their walls and coloured plaster, with mosaic floors and peristyle courtyards in the richer homes. A sanctuary had a sacrificial altar and an area for ritual banquets, possibly dedicated to Melqart, Sid and Tanit. Red ochre in the tombs echoes native Libyan burial customs, while a Greek wine jug showing a scene from the Odyssey shows contact with the wider Mediterranean. UNESCO listed the town and its necropolis in 1985.",
+   "alternatives": [
+    {
+     "label": "A rare look at ordinary Punic life",
+     "text": "Because Rome rebuilt Carthage and most other Punic cities, almost everything known about Carthaginian daily life comes from Greek and Roman enemies. Kerkouane is valued as a direct, unedited view of how ordinary Punic people lived."
+    },
+    {
+     "label": "A town now threatened by the sea",
+     "text": "The IPCC's 2022 report listed Kerkouane among African heritage sites at risk from coastal flooding and erosion under high-emission scenarios."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kerkouane",
+     "url": "https://en.wikipedia.org/wiki/Kerkouane",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Punic Town of Kerkuane and its Necropolis (UNESCO)",
+     "url": "https://whc.unesco.org/en/list/332",
+     "type": "institution"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kerkouane_-_panorama.jpg/500px-Kerkouane_-_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kerkouane_-_panorama.jpg",
+     "author": "CarlesVA on ca.wikipedia or eo.wikipedia",
+     "license": "Public domain",
+     "title": "Kerkouane_-_panorama.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "civilisation-collapses",
+    "trade-networks",
+    "classical-world",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "jugurtha-city-for-sale",
+   "title": "Jugurtha: the Numidian king who called Rome \"a city for sale\" (118–104 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -118,
+   "end": -104,
+   "dateNote": "Succession struggle from 118 BCE; Jugurthine War 112–105 BCE; executed 104 BCE",
+   "evidenceTypes": [
+    "classical texts (Sallust)",
+    "coins"
+   ],
+   "mainstream": "Jugurtha (c. 160–104 BCE), an illegitimate grandson of Masinissa, was adopted by the Numidian king Micipsa and served with the Romans at the siege of Numantia in Spain (134–133 BCE), where he made powerful friends. When Micipsa died in 118 BCE, Jugurtha had his adoptive brother Hiempsal killed and fought the other, Adherbal; Roman commissioners divided Numidia between them amid accusations that they had been bribed. In 112 BCE Jugurtha took Adherbal's capital Cirta and his troops massacred its inhabitants, including Italian traders, which drew Rome into war. Peace terms were again suspiciously generous. Sallust has Jugurtha describe Rome as 'a city for sale and doomed to quick destruction, if it should find a buyer' (Jugurthine War 35.10). Jugurtha fought a long guerrilla war with fast light cavalry until his father-in-law Bocchus I of Mauretania betrayed him to Sulla in 105 BCE. He was paraded in Gaius Marius's triumph and strangled in the Tullianum prison in 104 BCE.",
+   "alternatives": [
+    {
+     "label": "A morality tale written by a Roman",
+     "text": "Almost everything known comes from the Roman historian Sallust, writing about 60 years later and using the war to attack the corruption of the Roman nobility; historians read his portrait of Jugurtha with that agenda in mind. Later Roman propaganda also claimed Jugurtha had received the richer half of Numidia, which seems untrue."
+    },
+    {
+     "label": "A Berber resistance hero",
+     "text": "In modern Algeria and among Amazigh activists Jugurtha is celebrated as an early hero of resistance to foreign empire; his name is thought to come from a Libyco-Berber word meaning \"he exceeded them\"."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Jugurtha",
+     "url": "https://en.wikipedia.org/wiki/Jugurtha",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Faustus_Cornelius_Sulla%2C_AR_denarius%2C_56_BC%2C_RRC_426-1.jpg/500px-Faustus_Cornelius_Sulla%2C_AR_denarius%2C_56_BC%2C_RRC_426-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Faustus_Cornelius_Sulla,_AR_denarius,_56_BC,_RRC_426-1.jpg",
+     "author": "CNG",
+     "license": "CC BY-SA 2.5",
+     "title": "Faustus_Cornelius_Sulla,_AR_denarius,_56_BC,_RRC_426-1.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "myths-about-history",
+    "classical-world",
+    "resistance-to-empire",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "aisha-qandisha",
+   "title": "Aisha Qandisha: the goat-footed jinniyya of Morocco's rivers and seas",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1600,
+   "end": null,
+   "dateNote": "Undated folklore; recorded in ethnographies from the early 20th century",
+   "evidenceTypes": [
+    "folklore",
+    "ethnography",
+    "oral tradition"
+   ],
+   "mainstream": "Aisha Qandisha (Aicha Kandicha) is a female spirit of Moroccan folklore, one of several jinn-like beings with distinct personalities. She is usually described as a beautiful young woman with the hooves of a goat or camel, wearing a cloak, who lives in mist near rivers, lakes or the sea and seduces young men, then drives them mad or kills them; in Tangier she is said to live in the sea, in Tetouan in the Martil river, in Fez in a drainage canal. Some groups say she fears steel knives and needles and has a male partner, Hammu Qayyu. She is tied to the Hamadsha and other brotherhoods whose members deliberately seek possession by her and other jinn in healing rituals, and appears in Gnawa music (the song 'Lalla Aicha') and in modern films. She was described by ethnographers such as Edvard Westermarck in the early 20th century; the date given here is only a rough marker for the period of Portuguese coastal forts to which one origin story points.",
+   "alternatives": [
+    {
+     "label": "An ancient goddess in disguise? (old theory)",
+     "text": "The Finnish anthropologist Edvard Westermarck argued that her name came from the Canaanite Qetesh and that she was a survival of the Phoenician cult of Astarte, brought by Carthaginian colonies; her partner Hammu was linked to the god Hammon. Modern scholars regard his \"sacred harlot\" reading of these goddesses as outdated, so the link is unproven."
+    },
+    {
+     "label": "A real woman who fought the Portuguese (local story)",
+     "text": "A more recent proposal is that she began as a real woman, a \"contessa\" of El Jadida, who lured Portuguese soldiers to their deaths after her husband was killed, and was credited with supernatural powers. No contemporary record confirms this."
+    },
+    {
+     "label": "A pan-human motif",
+     "text": "Folklorists compare her with other seductive water or forest women who kill men: the sihuanaba of Central America, the Scottish baobhan sith, the Malay pontianak and the Scandinavian hulder."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Aisha Qandicha",
+     "url": "https://en.wikipedia.org/wiki/Aisha_Qandicha",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Aisha_Kandisha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Aisha_Kandisha.jpg",
+     "author": "Maribel Lazáro",
+     "license": "CC0",
+     "title": "Aisha Kandisha.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "shapeshifters",
+    "water-spirits",
+    "night-demons",
+    "spirit-possession",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "gnawa-lila",
+   "title": "The Gnawa and their lila: healing trance nights carried to Morocco by enslaved West Africans (16th century–present)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1550,
+   "end": null,
+   "dateNote": "Music formed 16th–17th centuries; UNESCO listing 2019",
+   "evidenceTypes": [
+    "ethnography",
+    "music",
+    "oral tradition",
+    "UNESCO"
+   ],
+   "mainstream": "The Gnawa are a Moroccan brotherhood and community descended largely from West Africans – Hausa, Fulani, Bambara and others from a region stretching from Senegal to Chad – who were brought north across the Sahara as slaves between the 11th and 17th centuries; many served in the sultans' 'Black Guard'. Their music, which took shape in the 16th and 17th centuries, is played on the guembri or gimbri (a three-stringed lute) and qraqeb (iron castanets). Its core is the lila or derdeba, an all-night ceremony of prayer and healing led by a maâlem (master musician) and a moqadma or shuwafa (female seer). Its songs call in a series of saints and spirits (mluk), each with its own colour, incense and rhythm, and adepts fall into trance as their spirit's suite is played. Songs still contain West African words and speak of abduction and suffering, remembering slavery, but Gnawa identify first as Moroccan Muslims. UNESCO inscribed Gnawa on its list of the intangible cultural heritage of humanity on 12 December 2019, and the music has spread to Europe and into collaborations with Western musicians.",
+   "alternatives": [
+    {
+     "label": "Memory of slavery or Islamic mysticism?",
+     "text": "Scholars describe the lila as a ritual that both recalls the experience of enslaved ancestors and works as a Sufi-style devotion; other Moroccan brotherhoods trace authority to a written saint's text, while the Gnawa begin by retelling their origins in song."
+    },
+    {
+     "label": "Spirits, therapy or theatre?",
+     "text": "Adepts believe the mluk are real spirits that must be pacified; anthropologists often describe possession trance as a culturally shaped therapy; a growing number of public performances are entertainment, while private lilas keep the sacred form."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gnawa music",
+     "url": "https://en.wikipedia.org/wiki/Gnawa_music",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Gnawa (UNESCO Intangible Cultural Heritage)",
+     "url": "https://ich.unesco.org/en/RL/gnawa-01170",
+     "type": "institution"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lila_Gnawa.jpg/500px-Lila_Gnawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lila_Gnawa.jpg",
+     "author": "Nekima2 at Italian Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "title": "Lila Gnawa.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "altered-states",
+    "sahel-kingdoms",
+    "slave-revolts-and-maroons",
+    "spirit-possession",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "ourique-miracle-1139",
+   "title": "The miracle of Ourique: did Christ appear to Portugal's first king before battle? (1139)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1139,
+   "end": null,
+   "dateNote": "Battle 25 July 1139; miracle first recorded 1416/1419; challenged by Herculano 1840s–1850s",
+   "statusNote": "Battle confirmed; miracle first recorded c. 1416–1419",
+   "evidenceTypes": [
+    "medieval chronicles",
+    "heraldry"
+   ],
+   "mainstream": "On 25 July 1139 Afonso Henriques, Count of Portugal, defeated an Almoravid force near a place called Ourique; its exact location is still argued over. Soon afterwards he began calling himself king, and the battle became the founding victory of the Kingdom of Portugal. Later tradition added a miracle: the night before the battle an old hermit told Afonso that God would give him victory, and when he went out alone at the sound of a chapel bell he saw Christ on the cross in a ray of light and heard a promise that he would win. The five shields on the Portuguese coat of arms were said to stand for five Muslim 'kings' defeated that day. The earliest known references to the miracle are from the early 15th century – the Livro de Arautos (1416) and the Crónica de Portugal of 1419 – nearly three centuries after the battle; contemporary sources mention no vision. In the mid-19th century the historian Alexandre Herculano re-examined the sources and judged it a 'pious fraud', and later historians debated how important the battle itself had been.",
+   "alternatives": [
+    {
+     "label": "A divine charter for a nation",
+     "text": "For centuries the miracle was taught as fact and used to argue that Portugal's independence was willed by God; it fed later ideas of a Portuguese providential mission such as Sebastianism."
+    },
+    {
+     "label": "A borrowed story",
+     "text": "Historians note how closely it follows older battle-vision stories – Constantine's cross before the Milvian Bridge (312) and St James at Clavijo – and that a similar heavenly apparition was claimed for Afonso I of Kongo's victory around 1509."
+    },
+    {
+     "label": "A real battle, a later legend",
+     "text": "Most historians accept that a victory took place and mattered politically, but treat the apparition as a 15th-century legend."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Battle of Ourique",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Ourique",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/BatalhaOurique.jpg/500px-BatalhaOurique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:BatalhaOurique.jpg",
+     "author": "Domingos Sequeira",
+     "license": "Public domain",
+     "title": "BatalhaOurique.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion",
+    "myth-legend"
+   ],
+   "threads": [
+    "changed-understanding",
+    "sacred-kingship",
+    "royal-propaganda",
+    "myths-about-history",
+    "iberia-and-the-maghreb",
+    "battle-visions"
+   ]
+  },
+  {
+   "id": "san-borondon",
+   "title": "San Borondón: the island the Canaries kept seeing (1526–1759)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1526,
+   "end": 1759,
+   "dateNote": "Inquiry 1566; expedition 1721; 1759 sworn sighting",
+   "evidenceTypes": [
+    "eyewitness reports",
+    "official inquiries",
+    "maps"
+   ],
+   "mainstream": "The Navigatio of Saint Brendan placed a blessed island somewhere in the western ocean, and by the late Middle Ages maps such as Martin Behaim's globe of 1492 showed 'Saint Brendan's Island' in the Atlantic. In the Canary Islands it became San Borondón, an eighth island that people on La Palma, La Gomera and El Hierro said they saw on the western horizon and that vanished when approached. Spanish authorities took it seriously: in 1566 the regent of the Canary Islands court ordered judges on La Palma, El Hierro and La Gomera to investigate, and a new commission of inquiry was appointed in 1721, after a sighting sworn by the mayor of Valverde on El Hierro; nothing was found. In 1759 a Franciscan friar wrote that on 3 May he had watched the island through a telescope for 90 minutes with about forty other witnesses, while El Hierro was in view at the same time. Further searches followed, but from the 19th century onwards reported sightings became rare.",
+   "alternatives": [
+    {
+     "label": "A mirage or cloud bank",
+     "text": "The usual explanation is a superior mirage or a cloud formation resembling an island; the Canaries' sea fogs and temperature inversions can produce such images."
+    },
+    {
+     "label": "A wandering, enchanted island",
+     "text": "Canarian legend says the island exists but drifts or is hidden by enchantment, appearing only when it chooses; one priest is said to have tried to exorcise it in 1723."
+    },
+    {
+     "label": "A lost real island (speculative)",
+     "text": "Some writers suggest it preserves a memory of a real island or volcanic islet; there is no geological evidence for one at the reported positions."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Saint Brendan's Island",
+     "url": "https://en.wikipedia.org/wiki/Saint_Brendan's_Island",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/St_Brendan%27s_island.jpg/500px-St_Brendan%27s_island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:St_Brendan%27s_island.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "St_Brendan's_island.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "anomalies"
+   ],
+   "threads": [
+    "collective-experiences",
+    "seeing-what-we-expect",
+    "phantom-islands",
+    "iberia-and-the-maghreb",
+    "mirages-and-optical-illusions"
+   ]
+  },
+  {
+   "id": "santa-compana",
+   "title": "The Santa Compaña: the night procession of the dead in Galicia and Asturias",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1500,
+   "end": null,
+   "dateNote": "Undated folk belief; recorded mainly from the 19th century",
+   "evidenceTypes": [
+    "folklore",
+    "oral tradition"
+   ],
+   "mainstream": "In rural Galicia, Asturias, El Bierzo and northern Portugal people tell of the Santa Compaña ('holy company'), also called the Estadea, Estantiga (from Latin hostis antiquus, 'the ancient host') or, in Asturias, the Güestia. At midnight a procession of souls in white hooded robes walks the village paths carrying candles, sometimes unseen but announced by the smell of melted wax or the sound of a bell. It is led by a living parishioner carrying a cross or a cauldron of holy water, forced by a curse to walk each night without remembering it, and growing pale and thin until he can pass the cross to someone else. Someone who meets the procession risks being handed the cross; to avoid the curse, tradition says, they must quickly draw 'Solomon's circle' on the ground in chalk and stand inside it. Folklorists class it as the Iberian form of the pan-European Wild Hunt, but it is remarkable for being a solemn religious procession rather than a wild ride. The date is only a nominal marker: the belief is undated and was recorded mainly from the 19th century on.",
+   "alternatives": [
+    {
+     "label": "Christianised pagan belief",
+     "text": "Many folklorists see it as an ancient belief in wandering souls of the dead, absorbed into Catholic ideas of souls in purgatory who need prayers."
+    },
+    {
+     "label": "Night fears and real processions",
+     "text": "Sceptics point to night-time funeral customs, real candle-lit processions, fog and the way rural roads at night breed shared fear and story."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Santa Compaña",
+     "url": "https://en.wikipedia.org/wiki/Santa_Compa%C3%B1a",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/A_Santa_Compa%C3%B1a._Camilo_D%C3%ADaz_Bali%C3%B1o._1919.jpg/500px-A_Santa_Compa%C3%B1a._Camilo_D%C3%ADaz_Bali%C3%B1o._1919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Santa_Compa%C3%B1a._Camilo_D%C3%ADaz_Bali%C3%B1o._1919.jpg",
+     "author": "Camilo Díaz Baliño",
+     "license": "Public domain",
+     "title": "A Santa Compaña. Camilo Díaz Baliño. 1919.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "otherworld-visits",
+    "curses-and-hauntings",
+    "iberia-and-the-maghreb",
+    "wild-hunt-and-ghost-processions"
+   ]
+  },
+  {
+   "id": "iruna-veleia-inscriptions",
+   "title": "The Iruña-Veleia inscriptions: \"the oldest Basque\" and an early Calvary, ruled a fraud (2006–2020)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 2006,
+   "end": 2020,
+   "dateNote": "Finds announced 2006; committee verdict 2008; court conviction June 2020",
+   "evidenceTypes": [
+    "archaeological",
+    "epigraphic",
+    "court ruling"
+   ],
+   "mainstream": "Iruña-Veleia, near Vitoria in the Basque Country, is a real Roman town on the road from Astorga to Bordeaux, founded in the Late Bronze Age and occupied into the 5th century CE. In 2006 its excavation director, Eliseo Gil, announced sensational finds on pottery sherds and bones said to be from the 3rd century: the oldest known sentences in the Basque language, words and drawings referring to Egyptian history and even hieroglyphs, and the earliest known image of the Crucifixion. A scientific advisory committee set up by the provincial government of Álava, mostly professors of the University of the Basque Country, examined them, and at its meeting on 19 November 2008 every report except Gil's found problems with the 'exceptional' pieces, largely on linguistic and epigraphic grounds. Álava's culture deputy called it 'the biggest archaeological fraud in the history of the Iberian Peninsula'. Gil was removed, and in June 2020 a court found him guilty of fraud for presenting pieces altered with modern incisions as ancient; his appeal was dismissed.",
+   "alternatives": [
+    {
+     "label": "Genuine finds (minority view)",
+     "text": "Gil and some supporters, including a few linguists and epigraphers, maintain the inscriptions are authentic and in line with the stratigraphic dating; they argue the committee did not do proper physical tests on the sherds. The scholarly argument continued after the verdict, and Gil took his case to Spain's Constitutional Court."
+    },
+    {
+     "label": "Why the forgery convinced",
+     "text": "Critics note that the \"finds\" offered exactly what different audiences hoped for – early written Basque for Basque nationalism and the earliest Christian imagery – a pattern seen in many archaeological forgeries."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Iruña-Veleia",
+     "url": "https://en.wikipedia.org/wiki/Iru%C3%B1a-Veleia",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Iru%C3%B1a_Veleia_muralla.JPG/500px-Iru%C3%B1a_Veleia_muralla.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Iru%C3%B1a_Veleia_muralla.JPG",
+     "author": "Txo",
+     "license": "Public domain",
+     "title": "Iruña Veleia muralla.JPG"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "archaeology"
+   ],
+   "threads": [
+    "changed-understanding",
+    "hoaxes-exposed",
+    "origins-of-writing",
+    "seeing-what-we-expect",
+    "forged-documents",
+    "iberia-and-the-maghreb"
    ]
   }
  ]
