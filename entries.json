@@ -119396,6 +119396,534 @@
     "earth-lights",
     "voices-of-doubt"
    ]
+  },
+  {
+   "id": "francevillian-biota",
+   "title": "The Francevillian biota of Gabon: claimed 2.1-billion-year-old multicellular life (c. 2.1 Ga)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": -2100000000,
+   "end": null,
+   "dateNote": "c. 2.1 billion years ago",
+   "statusNote": "The 2.1 Ga rock age and pyritized structures are confirmed; whether they are biological fossils or abiotic mineral concretions is disputed",
+   "evidenceTypes": [
+    "palaeontological",
+    "geochemical"
+   ],
+   "mainstream": "In 2010, Abderrazak El Albani and colleagues reported more than 250 pyritized, disc- and lobe-shaped macroscopic structures up to 12 cm wide from 2.1-billion-year-old black shales of the Francevillian B Formation in Gabon. Because they show radially ribbed skirts, folded rims, and sulphur-isotope signatures associated with biological decay during a brief Paleoproterozoic oxygen spike (the Lomagundi Event), the team interpreted them as Earth's earliest known colonial multicellular organisms — roughly 1.5 billion years older than the Ediacaran biota.",
+   "alternatives": [
+    {
+     "label": "Abiotic pyrite concretions",
+     "text": "Many palaeontologists and geochemists remain unconvinced, arguing that radial pyrite nodules and diagenetic mineral growths in organic-rich mud can mimic ribbed discs without requiring complex multicellular life, and noting the lack of undisputed cellular structure."
+    },
+    {
+     "label": "A failed experiment in complexity?",
+     "text": "Proponents suggest that rising oxygen after the Great Oxidation Event briefly allowed macroscopic life to evolve in a shallow inland sea, only for it to die out completely when oxygen levels fell again."
+    },
+    {
+     "label": "Speculative early biosphere claims",
+     "text": "Popular accounts occasionally frame the Francevillian forms as evidence of a lost pre-Cambrian ecosystem far older than standard textbooks allow; this remains speculative until independent morphological and chemical proof settles the biogenic debate."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Large colonial organisms with coordinated growth in oxygenated environments 2.1 Gyr ago",
+     "authors": "Albani, A. et al.",
+     "year": 2010,
+     "doi": "10.1038/nature09166",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Francevillian biota",
+     "url": "https://en.wikipedia.org/wiki/Francevillian_biota",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Gabonionta_I.jpg/500px-Gabonionta_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Gabonionta_I.jpg",
+     "author": "Ventus55",
+     "license": "CC BY-SA 3.0",
+     "title": "Gabonionta_I.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "changed-understanding",
+    "deep-time-earth",
+    "how-life-began",
+    "anomalies-in-the-data"
+   ]
+  },
+  {
+   "id": "deccan-traps",
+   "title": "The Deccan Traps: the volcanic rival to the dinosaur-killing asteroid (c. 66.25–65.5 Ma)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": -66250000,
+   "end": -65500000,
+   "dateNote": "Main eruptive phase c. 66.25–65.5 million years ago",
+   "statusNote": "The eruptions and their timing across the K–Pg boundary are confirmed; their relative role versus the Chicxulub impact in causing the extinction remains debated",
+   "evidenceTypes": [
+    "geological",
+    "radiometric dating",
+    "palaeontological"
+   ],
+   "mainstream": "Covering roughly 500,000 square kilometres of west-central India in stacked basalt layers up to two kilometres thick, the Deccan Traps form one of the largest volcanic provinces on Earth. High-precision uranium-lead and argon-argon dating shows that enormous lava pulses erupted right across the Cretaceous–Paleogene (K–Pg) boundary about 66 million years ago, releasing vast quantities of carbon dioxide and sulphur dioxide that destabilised global climate before, during, and after the mass extinction that ended the non-avian dinosaurs.",
+   "alternatives": [
+    {
+     "label": "Volcanism as the primary killer",
+     "text": "Gerta Keller and a minority of geologists have long argued that Deccan volcanism — not the Chicxulub impact — was the main driver of the K–Pg extinction, stressing that ecosystems were already stressed before the impact."
+    },
+    {
+     "label": "Impact-triggered mega-eruptions",
+     "text": "Other researchers propose a one-two punch in which seismic waves from the Chicxulub asteroid impact accelerated Deccan magma chambers, amplifying the largest volcanic pulses right at the boundary."
+    },
+    {
+     "label": "Mainstream consensus leans to impact first",
+     "text": "Climate modelling and marine microfossil records led most palaeontologists to conclude that the Chicxulub impact was the decisive trigger, with Deccan outgassing acting as a background stressor or even aiding post-impact warming."
+    }
+   ],
+   "changed": "Before 1980 volcanism was a leading extinction hypothesis; after the Alvarez asteroid theory took over, high-precision dating in the 2010s brought the Deccan Traps back into the centre of the debate.",
+   "sources": [
+    {
+     "title": "U-Pb geochronology of the Deccan Traps and relation to the end-Cretaceous mass extinction",
+     "authors": "Schoene, B. et al.",
+     "year": 2015,
+     "doi": "10.1126/science.aaa0118",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Deccan Traps",
+     "url": "https://en.wikipedia.org/wiki/Deccan_Traps",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/India_Geology_Zones.jpg/500px-India_Geology_Zones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:India_Geology_Zones.jpg",
+     "author": "CamArchGrad",
+     "license": "Public domain",
+     "title": "India_Geology_Zones.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "catastrophes"
+   ],
+   "threads": [
+    "cosmic-impacts",
+    "changed-understanding",
+    "volcanoes-and-memory",
+    "mass-extinctions",
+    "deep-time-earth"
+   ]
+  },
+  {
+   "id": "olorgesailie-basin",
+   "title": "Olorgesailie: a million years of handaxes and the sudden leap to long-distance trade (c. 1.2 Ma – 300 ka)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -1200000,
+   "end": -300000,
+   "dateNote": "Acheulean c. 1.2 Ma–500 ka; Middle Stone Age shift c. 320–305 ka",
+   "evidenceTypes": [
+    "archaeological",
+    "geological",
+    "geochemical"
+   ],
+   "mainstream": "In southern Kenya's Rift Valley, the Olorgesailie Basin preserves one of the densest carpets of Acheulean stone handaxes ever found, deposited by early hominins over nearly a million years from about 1.2 million to 500,000 years ago. Then, in layers dated to around 320,000–305,000 years ago, Rick Potts, Alison Brooks, and colleagues documented an abrupt behavioural shift: heavy handaxes vanished, replaced by smaller Middle Stone Age points made from obsidian carried 25 to 50 kilometres across the landscape, alongside scraped black and red mineral pigments.",
+   "alternatives": [
+    {
+     "label": "Environmental instability as the driver",
+     "text": "The excavation team links this technological leap to dramatic wet–dry climate swings in the East African Rift, arguing that unpredictable resources favoured social networks, trade, and symbolic signalling."
+    },
+    {
+     "label": "Was the shift really sudden?",
+     "text": "Because an erosional gap separates the youngest Acheulean layers (~500 ka) from the earliest Middle Stone Age layers (~320 ka), some archaeologists note that the transition may have been more gradual than it appears at Olorgesailie alone."
+    }
+   ],
+   "changed": "Long famous mainly for its vast handaxe pavements, Olorgesailie became a benchmark for the early origins of modern human trade and pigment use after the 2018 Science studies.",
+   "sources": [
+    {
+     "title": "Long-distance stone transport and pigment use in the earliest Middle Stone Age",
+     "authors": "Brooks, A. et al.",
+     "year": 2018,
+     "doi": "10.1126/science.aao2646",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Olorgesailie",
+     "url": "https://en.wikipedia.org/wiki/Olorgesailie",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/OlorgesailieLandscape1993.jpg/500px-OlorgesailieLandscape1993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:OlorgesailieLandscape1993.jpg",
+     "author": "Rossignol Benoît",
+     "license": "CC BY-SA 3.0",
+     "title": "OlorgesailieLandscape1993.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "trade-networks",
+    "cradle-of-humankind"
+   ]
+  },
+  {
+   "id": "bodo-cranium",
+   "title": "The Bodo cranium: the earliest cut marks on a human-lineage skull (c. 600,000 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -600000,
+   "end": null,
+   "dateNote": "c. 600,000 years ago",
+   "statusNote": "The fossil and stone-tool cut marks are confirmed; the motive (cannibalism vs ritual) and species name (H. bodoensis) are debated",
+   "evidenceTypes": [
+    "palaeoanthropological",
+    "archaeological"
+   ],
+   "mainstream": "Found in 1976 in Ethiopia's Middle Awash Valley, the Bodo cranium is a thick-browed Middle Pleistocene hominin face dated to around 600,000 years ago, traditionally assigned to Homo heidelbergensis or Homo rhodesiensis (and proposed in 2021 as the type specimen of Homo bodoensis). In 1986, Tim White identified 17 distinct stone-tool cut marks on the cheekbones, eye sockets, and nasal bones — the oldest known evidence of one hominin deliberately defleshing another.",
+   "alternatives": [
+    {
+     "label": "Cannibalism or mortuary ritual?",
+     "text": "The cut marks closely match patterns made when removing facial soft tissue with a stone flake. Whether this reflects nutritional cannibalism, trophy-taking, or an early funerary practice cannot be determined from the skull alone."
+    },
+    {
+     "label": "A contested species name",
+     "text": "In 2021 Mirjana Roksandic and colleagues proposed renaming Middle Pleistocene African and Levantine fossils Homo bodoensis after Bodo, dropping the colonial-era name Homo rhodesiensis; other palaeoanthropologists objected that the reclassification was premature and taxonomically messy."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Cut marks on the Bodo cranium: A case of prehistoric defleshing",
+     "authors": "White, T.",
+     "year": 1986,
+     "doi": "10.1002/ajpa.1330690410",
+     "type": "paper"
+    },
+    {
+     "title": "Homo bodoensis and why it matters",
+     "authors": "Roksandic, M. et al.",
+     "year": 2022,
+     "doi": "10.1002/evan.21954",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Homo rhodesiensis",
+     "url": "https://en.wikipedia.org/wiki/Homo_rhodesiensis",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Bodo_cranium.jpg/500px-Bodo_cranium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bodo_cranium.jpg",
+     "author": "Ryan Somma from Occoquan, USA",
+     "license": "CC BY-SA 2.0",
+     "title": "Bodo cranium.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "human-origins",
+    "cradle-of-humankind",
+    "cannibalism-real-and-imagined",
+    "death-rites"
+   ]
+  },
+  {
+   "id": "panga-ya-saidi-mtoto",
+   "title": "Panga ya Saidi (\"Mtoto\"): the oldest known human burial in Africa (c. 78,000 years ago)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -76000,
+   "end": null,
+   "dateNote": "c. 78,000 years ago (~76,000 BCE)",
+   "evidenceTypes": [
+    "archaeological",
+    "palaeoanthropological",
+    "micro-CT"
+   ],
+   "mainstream": "Excavations in the limestone cave of Panga ya Saidi in coastal Kenya uncovered a shallow circular pit dated to roughly 78,000 years ago containing the fragile skeleton of a two-and-a-half- to three-year-old Homo sapiens child, nicknamed Mtoto ('child' in Swahili). Micro-CT scans and soil micromorphology showed the body had been tightly wrapped or shrouded, laid on its right side with knees drawn to the chest, and its head rested on a perishable pillow that later decayed.",
+   "alternatives": [
+    {
+     "label": "Why are early African burials so rare?",
+     "text": "Although Homo sapiens evolved in Africa over 300,000 years ago, deliberate burials older than 70,000 years are far better known from the Levant and Eurasia (such as Skhul, Qafzeh, and Neanderthal caves) than from Africa — probably reflecting excavation bias, poor preservation in tropical soils, or diverse mortuary customs that left no pit."
+    },
+    {
+     "label": "Symbolic grief in the Middle Stone Age",
+     "text": "The careful positioning and likely shroud indicate shared community mortuary ritual in East Africa nearly 80,000 years ago, matching other Middle Stone Age signs of symbolic thought."
+    }
+   ],
+   "changed": "Before the 2021 Nature study, the oldest widely accepted deliberate human burials in Africa were slightly younger (such as Taramsa Hill in Egypt and Border Cave); Mtoto pushed the African burial record securely to ~78,000 years ago.",
+   "sources": [
+    {
+     "title": "Earliest known human burial in Africa",
+     "authors": "Martinón-Torres, M. et al.",
+     "year": 2021,
+     "doi": "10.1038/s41586-021-03457-8",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Panga ya Saidi",
+     "url": "https://en.wikipedia.org/wiki/Panga_ya_Saidi",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "ice-age-burials",
+    "cradle-of-humankind",
+    "death-rites"
+   ]
+  },
+  {
+   "id": "el-sidron-neanderthals",
+   "title": "El Sidrón: a Neanderthal family's dental plaque, medicine, and cannibalism (c. 49,000 years ago)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -47000,
+   "end": null,
+   "dateNote": "c. 49,000 years ago (~47,000 BCE)",
+   "evidenceTypes": [
+    "archaeological",
+    "ancient DNA",
+    "palaeoanthropological"
+   ],
+   "mainstream": "Inside the karst cave of El Sidrón in Asturias, northern Spain, archaeologists recovered over 2,500 skeletal fragments from 13 Neanderthals — seven adults, three adolescents, two juveniles, and an infant — who died together about 49,000 years ago. Ancient DNA showed the adult males were closely related while the females came from outside groups, pointing to patrilocal mating. DNA preserved in their calcified dental plaque revealed a largely vegetarian diet of mushrooms, pine nuts, and moss, plus poplar bark (which contains salicylic acid, the active ingredient in aspirin) and Penicillium mould in a young man suffering from a painful dental abscess and an intestinal parasite.",
+   "alternatives": [
+    {
+     "label": "Self-medication or accidental ingestion?",
+     "text": "Proponents of Neanderthal medicinal knowledge note that the sick individual had both poplar and Penicillium in his tartar while healthy group members did not; sceptics caution that traces of mould or bitter plants could enter the mouth through decaying food or environmental contamination."
+    },
+    {
+     "label": "Survival cannibalism",
+     "text": "Cut marks, percussion fractures, and marrow extraction on the bones indicate the family was butchered and eaten by other Neanderthals, likely during a period of severe food stress — showing that complex social care and cannibalism coexisted in the Neanderthal world."
+    }
+   ],
+   "changed": "El Sidrón helped overturn the stereotype of Neanderthals as strictly carnivorous brutes, adding genetic evidence for kinship structure, plant-heavy diets, and possible medicinal plant use.",
+   "sources": [
+    {
+     "title": "Neanderthal behaviour, diet, and disease inferred from ancient DNA in dental calculus",
+     "authors": "Weyrich, L. et al.",
+     "year": 2017,
+     "doi": "10.1038/nature21674",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Sidrón Cave",
+     "url": "https://en.wikipedia.org/wiki/Sidr%C3%B3n_Cave",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "neanderthal-minds",
+    "neanderthal-encounters",
+    "cannibalism-real-and-imagined"
+   ]
+  },
+  {
+   "id": "warratyi-rock-shelter",
+   "title": "Warratyi rock shelter: early people in Australia's arid interior (c. 49,000 years ago)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -47000,
+   "end": null,
+   "dateNote": "c. 49,000–46,000 years ago (~47,000 BCE)",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon",
+    "OSL dating"
+   ],
+   "mainstream": "In the northern Flinders Ranges of South Australia, Adnyamathanha elder Clifford Coulthard and archaeologist Giles Hamm located Warratyi rock shelter in 2011. Excavations published in Nature in 2016 revealed hearths, stone artefacts, red ochre, white gypsum pigment, a bone point, and bones of the giant extinct marsupial Diprotodon optatum and giant bird eggshell in layers dated to 49,000–46,000 years ago — pushing back confirmed human settlement of Australia's arid interior by roughly 10,000 years.",
+   "alternatives": [
+    {
+     "label": "Did people hunt Diprotodon?",
+     "text": "The presence of a single Diprotodon radius bone alongside human artefacts confirms humans and giant marsupials overlapped in the arid interior, though archaeologists debate whether the bone reflects direct hunting, scavenging, or natural transport."
+    },
+    {
+     "label": "Earlier innovation than expected",
+     "text": "Backed stone tools and hafted implements at Warratyi appeared thousands of years earlier than previously documented in Australia, challenging models that assumed early Sahul settlers clung only to coastlines for millennia."
+    }
+   ],
+   "changed": "Previously, most archaeologists thought humans did not settle Australia's arid interior until around 38,000–40,000 years ago; Warratyi moved that threshold back by a full ten millennia.",
+   "sources": [
+    {
+     "title": "Cultural innovation and megafauna interaction in the early settlement of arid Australia",
+     "authors": "Hamm, G. et al.",
+     "year": 2016,
+     "doi": "10.1038/nature20125",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Warratyi",
+     "url": "https://en.wikipedia.org/wiki/Warratyi",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Razorback_Lookout%2C_Ikara-Flinders_Ranges_NP_20230212_1.jpg/500px-Razorback_Lookout%2C_Ikara-Flinders_Ranges_NP_20230212_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Razorback_Lookout,_Ikara-Flinders_Ranges_NP_20230212_1.jpg",
+     "author": "DXR",
+     "license": "CC BY-SA 4.0",
+     "title": "Razorback Lookout, Ikara-Flinders Ranges NP 20230212 1.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "vanished-species",
+    "dating-the-past",
+    "aboriginal-australia"
+   ]
+  },
+  {
+   "id": "chiquihuite-cave",
+   "title": "Chiquihuite Cave: claimed Ice Age stone tools in Mexico before the Last Glacial Maximum (c. 30,000–26,000 BCE)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": -28000,
+   "end": -11000,
+   "dateNote": "Claimed occupation c. 33,000–13,000 BP (~31,000–11,000 BCE)",
+   "statusNote": "The cave stratigraphy and dates are confirmed; whether the fractured limestone pieces are human tools or natural geofacts is sharply disputed",
+   "evidenceTypes": [
+    "archaeological",
+    "OSL dating",
+    "radiocarbon"
+   ],
+   "mainstream": "High in the Astillero Mountains of Zacatecas, Mexico (2,740 m above sea level), Ciprian Ardelean and colleagues excavated roughly 1,900 fractured green and black limestone pieces from deep layers of Chiquihuite Cave dated by radiocarbon and OSL to between 33,000 and 13,000 years ago. Published in Nature in 2020, the team argued that these represent a distinctive, previously unknown pre-Clovis lithic tradition showing humans reached North America before the peak of the Last Glacial Maximum.",
+   "alternatives": [
+    {
+     "label": "Natural roof-fall geofacts?",
+     "text": "A prominent group of Paleoindian archaeologists (including James Chatters, Ben Potter, and Stuart Fiedel) replied that the fractured limestone matches natural rocks falling from the cave ceiling and shattering on the floor, noting the absence of hearths, butchered bones, human DNA, or classic bifacial tools."
+    },
+    {
+     "label": "Part of a wider pre-Clovis shift",
+     "text": "Supporters point out that White Sands footprints (~23,000–21,000 years ago) and other sites already broke the old Clovis-first ceiling, making an earlier human presence plausible even if Chiquihuite itself remains fiercely contested."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Evidence of human occupation in Mexico around the Last Glacial Maximum",
+     "authors": "Ardelean, C. et al.",
+     "year": 2020,
+     "doi": "10.1038/s41586-020-2509-0",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Chiquihuite cave",
+     "url": "https://en.wikipedia.org/wiki/Chiquihuite_cave",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "archaeology",
+    "anomalies"
+   ],
+   "threads": [
+    "changed-understanding",
+    "first-americans",
+    "dating-the-past",
+    "anomalies-in-the-data"
+   ]
+  },
+  {
+   "id": "koonalda-cave",
+   "title": "Koonalda Cave: Ice Age flint mining and finger flutings in pitch darkness (c. 22,000–15,000 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -20000,
+   "end": -15000,
+   "dateNote": "c. 22,000–15,000 BCE (radiocarbon dates up to ~24,000 BP)",
+   "evidenceTypes": [
+    "archaeological",
+    "rock art",
+    "radiocarbon"
+   ],
+   "mainstream": "Beneath the treeless Nullarbor Plain of South Australia, a dramatic sinkhole drops into Koonalda Cave, whose underground passages plunge 70 metres below ground into total darkness. Between roughly 22,000 and 15,000 BCE (and possibly earlier), Aboriginal people climbed down with burning wooden torches to quarry nodules of fine flint from the limestone walls and dragged their fingers across the soft chalky surfaces to create hundreds of square metres of wavy, parallel 'finger flutings' and incised grids.",
+   "alternatives": [
+    {
+     "label": "Art, ritual, or mining markers?",
+     "text": "Because the flutings lie deep inside dark, dangerous passages far from daylight, archaeologists have variously interpreted them as ceremonial or initiation art, acoustic/sensory rituals in the dark, or wayfinding markers left by miners."
+    },
+    {
+     "label": "Deep Mirning connection",
+     "text": "Traditional Mirning custodians regard Koonalda Cave as a sacred Dreaming place; vandalism in 2022 damaged sections of the ancient finger flutings, prompting renewed protection efforts for the National Heritage-listed site."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Archaeology of the Gallus Site, Koonalda Cave.",
+     "authors": "McBryde, I. et al.",
+     "year": 1972,
+     "doi": "10.2307/2799965",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Koonalda Cave",
+     "url": "https://en.wikipedia.org/wiki/Koonalda_Cave",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "underground-worlds",
+    "first-art",
+    "aboriginal-australia"
+   ]
   }
  ]
 }
