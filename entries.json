@@ -120434,6 +120434,504 @@
     "andean-empires",
     "first-cities"
    ]
+  },
+  {
+   "id": "periplus-erythraean-sea",
+   "title": "The Periplus of the Erythraean Sea and the lost port of Rhapta (c. 40–70 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 50,
+   "end": 70,
+   "dateNote": "Composed c. 40–70 CE",
+   "statusNote": "The Periplus text and monsoon trade network are confirmed; the physical location of Rhapta remains unconfirmed",
+   "evidenceTypes": [
+    "textual",
+    "archaeological"
+   ],
+   "mainstream": "Written in Koine Greek around the mid-first century CE by an anonymous Alexandria-based merchant, the Periplus of the Erythraean Sea is a practical sailing manual mapping monsoon trade routes from Roman Egypt down the Red Sea, along the Horn and East Coast of Africa ('Azania'), across Arabia, and to the ports of western and southern India. It describes sewn-plank boats, ivory, cinnamon, frankincense, and iron tools, and names Rhapta as the southernmost great emporium of Azania — a rich East African port whose exact location remains unconfirmed.",
+   "alternatives": [
+    {
+     "label": "Where was Rhapta?",
+     "text": "Archaeologists have proposed candidates from the Rufiji River delta and Pangani in Tanzania to Lamu in Kenya; in 2016 diver Alan Sutton reported submerged rectangular stone blocks near Mafia Island, Tanzania, as possible ruins of Rhapta, though archaeologists have not confirmed them as ancient port walls."
+    },
+    {
+     "label": "A globalised first-century Indian Ocean",
+     "text": "The Periplus proves that Roman, Arab, Indian, and East African sailors were already tied into a regular, wind-timed commercial network two millennia ago."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Periplus of the Erythraean Sea",
+     "url": "https://en.wikipedia.org/wiki/Periplus_of_the_Erythraean_Sea",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Rhapta",
+     "url": "https://en.wikipedia.org/wiki/Rhapta",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Map_of_the_Periplus_of_the_Erythraean_Sea.jpg/500px-Map_of_the_Periplus_of_the_Erythraean_Sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_Periplus_of_the_Erythraean_Sea.jpg",
+     "author": "PHGCOM",
+     "license": "CC BY-SA 4.0",
+     "title": "Map_of_the_Periplus_of_the_Erythraean_Sea.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "ocean-voyagers",
+    "sunken-cities",
+    "trade-networks",
+    "travellers-tales",
+    "first-centuries-ce",
+    "indian-ocean-world"
+   ]
+  },
+  {
+   "id": "gan-ying-mission-97",
+   "title": "Gan Ying's embassy to the edge of Rome: turned back by Parthian sea tales (97 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 97,
+   "end": null,
+   "dateNote": "97 CE",
+   "evidenceTypes": [
+    "textual (Hou Hanshu)"
+   ],
+   "mainstream": "In 97 CE, the Han Chinese general Ban Chao dispatched his envoy Gan Ying westward across Central Asia with orders to reach Da Qin — the Chinese name for the Roman Empire. Reaching the shores of the 'Western Sea' (generally identified as the Persian Gulf, or possibly the eastern Mediterranean), Gan Ying prepared to sail on, but Parthian sailors warned him that the crossing took three months with good winds and up to two years against them, causing sailors to die of homesickness. Gan Ying turned back, recording the earliest substantial Chinese account of Parthia and Rome in the Book of the Later Han (Hou Hanshu).",
+   "alternatives": [
+    {
+     "label": "Commercial bluff by middlemen?",
+     "text": "Many historians suspect the Parthians deliberately exaggerated the sea voyage to prevent Han China and Rome from establishing direct diplomatic and silk-trade links that would bypass Parthian tolls."
+    },
+    {
+     "label": "What did he think Rome looked like?",
+     "text": "Because Gan Ying relied on secondhand reports, the Hou Hanshu blends real details (stone cities, postal relays, glass, coral) with idealised legends of a realm whose kings were chosen for virtue and deposed if storms or droughts struck."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gan Ying",
+     "url": "https://en.wikipedia.org/wiki/Gan_Ying",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "trade-networks",
+    "silk-road",
+    "travellers-tales",
+    "chinese-worlds",
+    "first-centuries-ce"
+   ]
+  },
+  {
+   "id": "begram-hoard",
+   "title": "The Begram Hoard: Roman glass, Indian ivories, and Chinese lacquer sealed in one Afghan palace (c. 1st–2nd century CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 100,
+   "end": 200,
+   "dateNote": "Artefacts c. 1st–2nd century CE; sealed c. 2nd–3rd century CE",
+   "evidenceTypes": [
+    "archaeological",
+    "art-historical"
+   ],
+   "mainstream": "In 1937–1939, French archaeologists Joseph and Ria Hackin broke into two bricked-up rooms inside the Kushan-era summer palace at Begram (ancient Kapisa, north of Kabul, Afghanistan) and found one of the most extraordinary time capsules of the ancient world: painted Roman glassware from Alexandria (including a beaker depicting the Lighthouse of Pharos), Greco-Roman bronze statuettes, over a thousand intricately carved Indian ivory and bone furniture plaques, and Han Chinese lacquerware bowls — all sealed together in the same rooms.",
+   "alternatives": [
+    {
+     "label": "Royal treasury, customs warehouse, or emergency stash?",
+     "text": "Scholars debate whether the sealed rooms were a royal collector's cabinet, a Kushan customs depot storing luxury transit goods, or valuables hurriedly walled up ahead of a Sasanian invasion in the 3rd century CE."
+    },
+    {
+     "label": "Survived civil war in a secret vault",
+     "text": "During the Afghan civil war and Taliban era of the 1990s–2001, museum staff secretly hid the Begram ivories and glass in bank vaults and safe houses, saving much of the hoard while looted pieces were later recovered and repatriated via the British Museum."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Begram ivories",
+     "url": "https://en.wikipedia.org/wiki/Begram_ivories",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Bagram",
+     "url": "https://en.wikipedia.org/wiki/Bagram",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Fragment_of_a_frieze%2C_1st_-_2nd_century_CE%2C_Afghanistan%2C_164982_%28cropped%29.jpg/500px-Fragment_of_a_frieze%2C_1st_-_2nd_century_CE%2C_Afghanistan%2C_164982_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Fragment_of_a_frieze,_1st_-_2nd_century_CE,_Afghanistan,_164982_(cropped).jpg",
+     "author": "Zde",
+     "license": "CC BY-SA 4.0",
+     "title": "Fragment_of_a_frieze,_1st_-_2nd_century_CE,_Afghanistan,_164982_(cropped).jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "lost-treasures",
+    "trade-networks",
+    "silk-road",
+    "south-asian-worlds",
+    "first-centuries-ce"
+   ]
+  },
+  {
+   "id": "hatra-city-of-sun",
+   "title": "Hatra: the circular desert fortress-city of the Sun god Shamash (c. 100–241 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 100,
+   "end": 241,
+   "dateNote": "Peak c. 100–241 CE; fell to Shapur I c. 240–241 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "architectural",
+    "UNESCO",
+    "textual"
+   ],
+   "mainstream": "Rising in the steppe of northern Iraq between the Tigris and Euphrates, Hatra was a heavily fortified circular caravan city (about 2 km across) dedicated to the Sun god Shamash and ruled by Arab kings under Parthian suzerainty. Its double stone walls, 160 towers, and colossal vaulted iwans repelled sieges by both Roman emperors Trajan (117 CE) and Septimius Severus (198–199 CE) before Sasanian king Shapur I finally captured and destroyed it around 240–241 CE. Parts of the UNESCO World Heritage site were later damaged by ISIS in 2015.",
+   "alternatives": [
+    {
+     "label": "The legend of Princess al-Nadirah",
+     "text": "Later Arabic chronicles (including al-Tabari) claimed Hatra fell only when the king's daughter, al-Nadirah, fell in love with Shapur I and revealed the secret talisman or water channel — after which Shapur had her executed for betraying her own father. Historians treat the tale as a literary motif (resembling the Greek myth of Scylla and Nisus) rather than literal history."
+    },
+    {
+     "label": "Crossroads of gods and styles",
+     "text": "Hatra's temples fused Greek, Roman, Mesopotamian, and Arabian deities and architecture, worshipping Shamash alongside Allat, Nergal, and Heracles."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Hatra",
+     "url": "https://en.wikipedia.org/wiki/Hatra",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Hatra (UNESCO World Heritage)",
+     "url": "https://whc.unesco.org/en/list/277",
+     "type": "institution"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%D8%A7%D8%AB%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%B1.jpg/500px-%D8%A7%D8%AB%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D8%AB%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%B1.jpg",
+     "author": "Husseinal-mauktar",
+     "license": "CC BY-SA 4.0",
+     "title": "اثار_الحضر.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "trade-networks",
+    "sun-cults",
+    "mesopotamia-and-anatolia",
+    "resistance-to-empire",
+    "first-centuries-ce"
+   ]
+  },
+  {
+   "id": "niya-taklamakan",
+   "title": "Niya (Cadota): sealed wooden letters from a vanished Taklamakan oasis (c. 1st–4th century CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 100,
+   "end": 350,
+   "dateNote": "c. 1st–4th century CE",
+   "evidenceTypes": [
+    "archaeological",
+    "epigraphic"
+   ],
+   "mainstream": "Deep in the southern Taklamakan Desert of Xinjiang, China, the ruined oasis town of Niya — ancient Cadota, an eastern outpost of the Shanshan (Kroraina) kingdom — was abandoned around the 4th century CE and buried in dry sand. Starting in 1901, explorer Aurel Stein excavated timber-framed houses, orchards, and hundreds of wedge-shaped wooden tablets written in Gandhari Prakrit using the Indian Kharoshthi script, still bound with string and sealed with clay impressions of Greek deities like Athena and Eros.",
+   "alternatives": [
+    {
+     "label": "Why was Niya abandoned?",
+     "text": "The sealed letters capture tax disputes, camel sales, runaway slaves, and married Buddhist monks right up to the town's sudden end; archaeologists point to shifting river channels, aridification, or political collapse of the Shanshan kingdom."
+    },
+    {
+     "label": "A forgotten Indo-Greek-Chinese fusion",
+     "text": "Niya's archives revealed that an Indian language and script served as the everyday administrative language of a kingdom on the edge of China, stamped with Hellenistic seals."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Niya ruins",
+     "url": "https://en.wikipedia.org/wiki/Niya_ruins",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Niya_batik.jpg/500px-Niya_batik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Niya_batik.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Niya_batik.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "trade-networks",
+    "rediscovered-civilisations",
+    "silk-road",
+    "ordinary-lives",
+    "chinese-worlds",
+    "first-centuries-ce"
+   ]
+  },
+  {
+   "id": "st-christopher-cynocephalus",
+   "title": "Saint Christopher: the dog-headed giant who became the river-carrier (c. 3rd century CE)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 250,
+   "end": null,
+   "dateNote": "Traditional martyrdom c. 251 CE; earliest legends 5th–6th century CE",
+   "evidenceTypes": [
+    "hagiography",
+    "iconography",
+    "textual"
+   ],
+   "mainstream": "Venerated as the patron saint of travellers, Saint Christopher is best known in Western art as a towering man carrying the Christ Child across a raging river. Yet early Eastern Christian legends (dating from the 5th–6th centuries CE and set during the 3rd-century reign of Emperor Decius) told a very different story: originally named Reprobus, he was a gigantic, fearsome cynocephalus — a dog-headed cannibal warrior from a distant race — who received human speech upon converting to Christianity and was martyred for his faith. Dog-headed icons of Saint Christopher survive in Eastern Orthodox churches from Greece to Russia.",
+   "alternatives": [
+    {
+     "label": "A Latin mistranslation?",
+     "text": "One long-standing scholarly hypothesis argues that the Latin phrase Cananeus (\"Canaanite\") was misread or punned as canineus (\"canine / dog-like\"), turning a giant Canaanite convert into a literal dog-headed man — though folklorists also note older Egyptian (Anubis) and Greek travellers' tales of dog-headed peoples."
+    },
+    {
+     "label": "Church bans and demotion",
+     "text": "In 1722 the Russian Orthodox Synod formally forbade painting Saint Christopher with a dog's head as \"contrary to nature and history\", and in 1969 the Catholic Church removed his feast from the universal Roman Calendar because his life was deemed largely legendary."
+    }
+   ],
+   "changed": "Eastern iconography gradually replaced the dog-headed warrior with a human face, while Western medieval collections like the Golden Legend popularised the river-crossing story.",
+   "sources": [
+    {
+     "title": "Wikipedia: Saint Christopher",
+     "url": "https://en.wikipedia.org/wiki/Saint_Christopher",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Jheronimus_Bosch_-_Saint_Christopher_-_Google_Art_ProjectFXD_%28Cropped%29.jpg/500px-Jheronimus_Bosch_-_Saint_Christopher_-_Google_Art_ProjectFXD_%28Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_-_Saint_Christopher_-_Google_Art_ProjectFXD_(Cropped).jpg",
+     "author": "Hieronymus Bosch",
+     "license": "Public domain",
+     "title": "Jheronimus_Bosch_-_Saint_Christopher_-_Google_Art_ProjectFXD_(Cropped).jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "changed-understanding",
+    "giants-and-little-people",
+    "myths-about-history",
+    "travellers-tales",
+    "miracle-workers",
+    "cannibalism-real-and-imagined",
+    "monsters-at-the-edge-of-the-map",
+    "first-centuries-ce"
+   ]
+  },
+  {
+   "id": "st-ursula-11000-virgins",
+   "title": "Saint Ursula and the Eleven Thousand Virgins of Cologne (c. 383 CE)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 383,
+   "end": null,
+   "dateNote": "Legendary date c. 383 CE; Clematius inscription c. 400 CE; legend elaborated 9th–12th century",
+   "evidenceTypes": [
+    "hagiography",
+    "epigraphic",
+    "archaeological"
+   ],
+   "mainstream": "According to medieval legend, Ursula was a Romano-British princess who sailed with a fleet of 11,000 virgin companions on a pilgrimage to Rome, only for all of them to be massacred by Huns outside Cologne on their return journey around 383 CE. In 1106, workers digging outside Cologne uncovered a vast Roman-era cemetery (the Ager Ursulanus); medieval churchmen identified the thousands of skeletons as Ursula's slain followers, fuelling a Europe-wide relic trade and inspiring the Golden Chamber of St. Ursula's Basilica, whose walls are lined with bones.",
+   "alternatives": [
+    {
+     "label": "A misread Roman abbreviation?",
+     "text": "A famous 4th/5th-century stone inscription in Cologne (the Clematius inscription) mentions unnamed virgin martyrs without giving a number. Many historians suspect an early text reading \"XI M V\" — meaning eleven virgin martyrs (undecim martyres virgines) — was misread as undecim milia virgines (\"eleven thousand virgins\")."
+    },
+    {
+     "label": "What were the bones actually?",
+     "text": "Modern forensic checks of the Cologne cemetery bones found men, women, and children of all ages, confirming it was an ordinary Roman municipal burial ground rather than a single massacre of young women."
+    }
+   ],
+   "changed": "The Catholic Church removed Saint Ursula from the General Roman Calendar in 1969 because her legend was judged historically unverified.",
+   "sources": [
+    {
+     "title": "Wikipedia: Saint Ursula",
+     "url": "https://en.wikipedia.org/wiki/Saint_Ursula",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Carlo_Crivelli_041.jpg/500px-Carlo_Crivelli_041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Carlo_Crivelli_041.jpg",
+     "author": "Carlo Crivelli",
+     "license": "Public domain",
+     "title": "Carlo_Crivelli_041.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "sacred-relics",
+    "myths-about-history",
+    "first-centuries-ce"
+   ]
+  },
+  {
+   "id": "faxian-pilgrimage",
+   "title": "Faxian's fourteen-year pilgrimage: from Chang'an across the Taklamakan to India and Sri Lanka (399–412 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 399,
+   "end": 412,
+   "dateNote": "399–412 CE",
+   "evidenceTypes": [
+    "textual (Foguoji)"
+   ],
+   "mainstream": "In 399 CE, at roughly sixty years of age, the Chinese Buddhist monk Faxian (Fa-hsien) set out on foot from Chang'an with several companions to obtain complete monastic Vinaya texts in India. Crossing the Taklamakan Desert ('where there are no birds above and no beasts below, only dry bones to mark the trail') and the Pamir mountains, he spent years copying scriptures across Gupta India and two years in Sri Lanka before sailing home on merchant ships carrying 200 passengers through violent monsoon storms via Java, finally landing in Shandong in 412 CE. His memoir, A Record of Buddhist Kingdoms (Foguoji), is one of the earliest surviving eyewitness accounts of classical India and Indian Ocean navigation.",
+   "alternatives": [
+    {
+     "label": "An outsider's snapshot of Gupta India",
+     "text": "Because surviving Indian texts from the Gupta era rarely describe everyday administration, historians rely heavily on Faxian's account of peaceful roads, free hospitals, vegetarianism, and caste customs — while noting he viewed India through a devout Buddhist lens."
+    },
+    {
+     "label": "Did Faxian reach America?",
+     "text": "A few 19th-century fringe writers misread Faxian's storm-tossed voyage back to China as a crossing to Mexico; historians and textual scholars universally reject this, noting his route clearly ran from Sri Lanka to Java (Yavadvipa) and northern China."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Faxian",
+     "url": "https://en.wikipedia.org/wiki/Faxian",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Faxian_statue_in_Maritime_Experiential_Museum_%26_Aquarium_Singapore.jpg/500px-Faxian_statue_in_Maritime_Experiential_Museum_%26_Aquarium_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Faxian_statue_in_Maritime_Experiential_Museum_%26_Aquarium_Singapore.jpg",
+     "author": "Ms Sarah Welch",
+     "license": "CC0",
+     "title": "Faxian_statue_in_Maritime_Experiential_Museum_&_Aquarium_Singapore.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "ocean-voyagers",
+    "silk-road",
+    "travellers-tales",
+    "chinese-worlds",
+    "south-asian-worlds",
+    "first-centuries-ce",
+    "indian-ocean-world"
+   ]
+  },
+  {
+   "id": "bodhidharma-shaolin",
+   "title": "Bodhidharma: the wall-gazing founder of Zen, Shaolin legend, and tea (c. 5th–6th century CE)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 475,
+   "end": 530,
+   "dateNote": "Active in China c. late 5th to early 6th century CE",
+   "statusNote": "A historical foreign monk named Bodhidharma is plausibly attested in 6th-century China; the wall-gazing, tea, and Shaolin kung fu stories are later legends",
+   "evidenceTypes": [
+    "textual",
+    "hagiography"
+   ],
+   "mainstream": "Revered as the first Chinese patriarch of Chan (Zen) Buddhism, Bodhidharma is described in the earliest surviving Chinese notice (Yang Xuanzhi, 547 CE) simply as a Central Asian or Persian Buddhist monk of great age who visited Luoyang in northern China. Later Tang- and Song-dynasty biographies transformed him into a blue-eyed South Indian prince who sailed to China, held a terse interview with Emperor Wu of Liang, crossed the Yangtze on a reed, and sat staring at a cave wall near the Shaolin Monastery for nine years.",
+   "alternatives": [
+    {
+     "label": "Eyelids, tea, and Shaolin kung fu",
+     "text": "Popular legends claim Bodhidharma sliced off his own eyelids to stay awake during meditation — where they fell, the first tea plants sprouted — and that he taught physical exercises to the Shaolin monks that evolved into kung fu. Historians trace the martial-arts attribution to 17th-century texts (like the Yijin Jing), over a thousand years after his lifetime."
+    },
+    {
+     "label": "Historical core vs layered myth",
+     "text": "Modern Buddhologists generally accept that a real foreign meditation master named Bodhidharma taught in early 6th-century northern China, while viewing almost all the famous biographical anecdotes as later sectarian folklore."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bodhidharma",
+     "url": "https://en.wikipedia.org/wiki/Bodhidharma",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/BodhidharmaYoshitoshi1887.jpg/500px-BodhidharmaYoshitoshi1887.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:BodhidharmaYoshitoshi1887.jpg",
+     "author": "Yoshitoshi",
+     "license": "Public domain",
+     "title": "BodhidharmaYoshitoshi1887.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "silk-road",
+    "myths-about-history",
+    "miracle-workers",
+    "chinese-worlds",
+    "south-asian-worlds",
+    "first-centuries-ce"
+   ]
   }
  ]
 }
