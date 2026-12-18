@@ -33644,7 +33644,8 @@
    "threads": [
     "changed-understanding",
     "life-beyond-earth",
-    "how-life-began"
+    "how-life-began",
+    "scientific-false-alarms"
    ]
   },
   {
@@ -106320,7 +106321,8 @@
     "life-beyond-earth",
     "contact-attempts",
     "anomalies-in-the-data",
-    "twenty-first-century"
+    "twenty-first-century",
+    "scientific-false-alarms"
    ]
   },
   {
@@ -120931,6 +120933,521 @@
     "chinese-worlds",
     "south-asian-worlds",
     "first-centuries-ce"
+   ]
+  },
+  {
+   "id": "cuba-underwater-formation-2001",
+   "title": "The Cuban underwater formation: sonar \"city\" 650 metres below the Yucatán Channel (2001)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 2001,
+   "end": null,
+   "dateNote": "Reported May–December 2001",
+   "statusNote": "The sonar images exist; whether they show natural rock formations or artificial structures is unproven, with mainstream geology strongly favouring natural rock",
+   "evidenceTypes": [
+    "sonar survey",
+    "geological"
+   ],
+   "mainstream": "In 2001, marine engineers Pauline Zalitzki and Paul Weinzweig of Advanced Digital Communications, conducting a survey off Cuba's Guanahacabibes Peninsula in partnership with the Cuban government, released side-scan sonar and ROV images showing symmetrical, block-like shapes roughly 650 metres underwater. Media headlines immediately hailed a 'sunken city' — and internet commentators linked it to Atlantis or a pre-Ice Age Mesoamerican civilisation — though Cuban marine geologist Manuel Iturralde-Vinent cautioned that sinking land 650 metres below sea level would require roughly 50,000 years, far older than any known urban architecture.",
+   "alternatives": [
+    {
+     "label": "Natural fractured rock?",
+     "text": "Geologists and marine archaeologists point out that side-scan sonar often makes straight-jointed limestone or granite formations look deceptively architectural, and that without core samples or high-resolution mapping, natural geological fracturing remains the leading mainstream explanation."
+    },
+    {
+     "label": "Why has nobody gone back?",
+     "text": "Although several follow-up expeditions were announced in the 2000s, funding, deep-water costs, and US–Cuba political restrictions meant no independent peer-reviewed archaeological survey ever returned to settle the site — keeping the \"Cuban sunken city\" alive in alternative-history lore as an untested, speculative claim."
+    }
+   ],
+   "sources": [
+    {
+     "title": "BBC News: \"Lost city\" found beneath Cuban waters (2001)",
+     "url": "http://news.bbc.co.uk/2/hi/americas/1697038.stm",
+     "type": "news"
+    },
+    {
+     "title": "Wikipedia: Guanahacabibes Peninsula",
+     "url": "https://en.wikipedia.org/wiki/Guanahacabibes_Peninsula",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "anomalies",
+    "lost-civilisations",
+    "archaeology"
+   ],
+   "threads": [
+    "lost-civilisations",
+    "sunken-cities",
+    "sea-mysteries",
+    "seeing-what-we-expect",
+    "pareidolia",
+    "caribbean-worlds",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "campeche-ufo-2004",
+   "title": "The Campeche Mexican Air Force FLIR video (2004)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 2004,
+   "end": null,
+   "dateNote": "5 March 2004 (released May 2004)",
+   "statusNote": "Widely attributed to offshore oil-rig gas flares in the Bay of Campeche, though still contested by UFO proponents",
+   "evidenceTypes": [
+    "infrared video",
+    "radar",
+    "military report"
+   ],
+   "mainstream": "On 5 March 2004, a Mexican Air Force C-26A reconnaissance aircraft on an anti-drug patrol over Campeche tracked radar returns and filmed eleven bright infrared light sources with its forward-looking infrared (FLIR) camera. The crew could not see the objects visually through the cockpit windows, yet the Mexican Ministry of National Defense unusually released the footage to UFO researcher Jaime Maussan in May 2004, triggering worldwide headlines as an official military UFO encounter.",
+   "alternatives": [
+    {
+     "label": "Offshore oil-rig gas flares",
+     "text": "Sceptical investigators (including James McGaha, Robert Sheaffer, and Julio Herrera) plotted the plane's GPS coordinates and camera azimuth and found the camera was looking directly across the Bay of Campeche toward the Cantarell offshore oil-field complex, where gas flares burn brightly in infrared above the cloud deck."
+    },
+    {
+     "label": "UFO proponents dispute the flare match",
+     "text": "Maussan and some UFO researchers rejected the oil-rig explanation, arguing that the lights appeared to move in formation and surround the aircraft and that some returns registered on radar; analysts replied that parallax from a moving aircraft makes distant stationary flares appear to drift alongside it."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: UFO sightings in Mexico",
+     "url": "https://en.wikipedia.org/wiki/UFO_sightings_in_Mexico",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "aliens-ufo",
+    "anomalies"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "mysterious-lights",
+    "seeing-what-we-expect",
+    "radar-cases",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "opera-ftl-neutrinos-2011",
+   "title": "The OPERA \"faster-than-light\" neutrino anomaly (2011–2012)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 2011,
+   "end": 2012,
+   "dateNote": "Announced September 2011; resolved February–June 2012",
+   "evidenceTypes": [
+    "experimental physics",
+    "instrument audit"
+   ],
+   "mainstream": "In September 2011, physicists of the OPERA collaboration announced a bombshell preliminary result: neutrinos beamed 730 kilometres underground from CERN in Geneva to the Gran Sasso laboratory in Italy appeared to arrive about 60 nanoseconds faster than light would in a vacuum — a direct apparent violation of Einstein's special relativity. Rather than claiming victory, the team invited the global physics community to scrutinise their apparatus. By February–June 2012, independent checks traced the entire 60-nanosecond offset to two hardware faults: a loosely connected fibre-optic cable linking the GPS receiver to the master clock, and a master oscillator ticking slightly too fast.",
+   "alternatives": [
+    {
+     "label": "A textbook case of scientific self-correction",
+     "text": "Physicists often cite OPERA as a model of open science: the collaboration resisted sensational claims, published its raw anomaly for outside checking, and promptly retracted it once the cable fault was found — though two senior leaders resigned amid internal tensions."
+    },
+    {
+     "label": "Brief burst of exotic physics papers",
+     "text": "In the months before the cable was found, hundreds of theoretical preprints explored extra dimensions, tachyons, and Lorentz violation to explain the 60-nanosecond lead — all rendered moot once the hardware was fixed."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 2011 OPERA faster-than-light neutrino anomaly",
+     "url": "https://en.wikipedia.org/wiki/2011_OPERA_faster-than-light_neutrino_anomaly",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/TotalTimingSystem.png/500px-TotalTimingSystem.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:TotalTimingSystem.png",
+     "author": "https://www.cia.gov/library/publications/the-world-factbook/geos/it.html",
+     "license": "Public domain",
+     "title": "TotalTimingSystem.png"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "tested-by-experiment",
+    "anomalies-in-the-data",
+    "twenty-first-century",
+    "scientific-false-alarms"
+   ]
+  },
+  {
+   "id": "anita-antarctic-pulses-2016",
+   "title": "NASA's ANITA Antarctic pulses and the \"parallel universe\" headlines (2016–2020)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 2016,
+   "end": 2020,
+   "dateNote": "Events reported 2016–2018; viral headlines May 2020",
+   "statusNote": "The radio pulses are real measurements; the \"parallel universe\" claim is sensationalised speculation, and the physical cause of the pulses remains under study",
+   "evidenceTypes": [
+    "balloon radio astronomy",
+    "particle physics"
+   ],
+   "mainstream": "During high-altitude balloon flights over Antarctica, NASA's Antarctic Impulsive Transient Antenna (ANITA) detected two anomalous radio pulses (reported in 2016 and 2018) that looked like ultra-high-energy cosmic-ray showers shooting straight UP out of the Antarctic ice rather than down from space. Standard-model neutrinos of that energy should have been absorbed while crossing the Earth. In 2020, tabloid headlines went viral claiming NASA had 'found evidence of a parallel universe where time runs backwards' — a wild leap from a speculative theoretical paper about CPT-symmetric cosmology.",
+   "alternatives": [
+    {
+     "label": "Ice reflections and subsurface layers",
+     "text": "Subsequent analyses by ANITA, IceCube, and glaciologists found no matching neutrino flux from the same directions, pointing instead to unusual subsurface firn/ice reflections or glancing cosmic-ray radio signals bouncing off buried ice layers without inverting polarity."
+    },
+    {
+     "label": "Could new physics still be involved?",
+     "text": "A few physicists keep beyond-Standard-Model explanations (such as decaying dark matter or sterile neutrinos) on the table as speculative possibilities while next-generation detectors like PUEO prepare to fly."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Observation of an Unusual Upward-Going Cosmic-Ray-like Event in the Third Flight of ANITA",
+     "authors": "Gorham, P. et al.",
+     "year": 2018,
+     "doi": "10.1103/physrevlett.121.161102",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Antarctic Impulsive Transient Antenna",
+     "url": "https://en.wikipedia.org/wiki/Antarctic_Impulsive_Transient_Antenna",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/ANITA-4_prior_to_launch.jpg/500px-ANITA-4_prior_to_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ANITA-4_prior_to_launch.jpg",
+     "author": "Drummermean",
+     "license": "CC BY-SA 4.0",
+     "title": "ANITA-4_prior_to_launch.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "polar-mysteries",
+    "rumour-and-disinformation",
+    "anomalies-in-the-data",
+    "twenty-first-century",
+    "scientific-false-alarms"
+   ]
+  },
+  {
+   "id": "betelgeuse-great-dimming-2019",
+   "title": "The Great Dimming of Betelgeuse: supernova scare solved by star dust (2019–2021)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 2019,
+   "end": 2021,
+   "dateNote": "Dimming Oct 2019 – Feb 2020; dust-cloud solution published June 2021",
+   "evidenceTypes": [
+    "astronomical observation",
+    "interferometry"
+   ],
+   "mainstream": "Between October 2019 and February 2020, the bright red supergiant star Betelgeuse in the shoulder of Orion mysteriously lost roughly 60% of its visible brightness — the deepest fade ever recorded for the star. Astronomers and skywatchers worldwide wondered whether Betelgeuse was entering its final collapse before exploding as a naked-eye supernova. High-resolution imaging with the European Southern Observatory's Very Large Telescope (VLT) and the Hubble Space Telescope, published in Nature in 2021, solved the mystery: a cool patch on Betelgeuse's southern hemisphere had triggered a massive surface ejection of gas that condensed into an opaque cloud of dust, temporarily shading the star from our line of sight.",
+   "alternatives": [
+    {
+     "label": "Still a ticking supernova clock",
+     "text": "Although the Great Dimming was a dust veil rather than an imminent explosion, Betelgeuse remains a late-stage red supergiant expected to go supernova sometime within the next 100,000 years — a blink of an eye on cosmic timescales."
+    },
+    {
+     "label": "How red supergiants seed the cosmos",
+     "text": "The event gave astronomers a rare front-row seat to how dying massive stars shed heavy elements and dust into interstellar space."
+    }
+   ],
+   "sources": [
+    {
+     "title": "A dusty veil shading Betelgeuse during its Great Dimming",
+     "authors": "Montargès, M. et al.",
+     "year": 2021,
+     "doi": "10.1038/s41586-021-03546-8",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Betelgeuse",
+     "url": "https://en.wikipedia.org/wiki/Betelgeuse",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Orion_constellation_map.svg/500px-Orion_constellation_map.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Orion_constellation_map.svg",
+     "author": "Orion_constellation_map.png: Torsten Bronger\nderivative work: Kxx (talk)",
+     "license": "CC BY-SA 3.0",
+     "title": "Orion_constellation_map.svg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "changed-understanding",
+    "star-lore",
+    "anomalies-in-the-data",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "museum-bible-scroll-forgeries-2020",
+   "title": "The Museum of the Bible Dead Sea Scroll forgeries (2020)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 2020,
+   "end": null,
+   "dateNote": "Forensic report published March 2020",
+   "evidenceTypes": [
+    "forensic microscopy",
+    "materials analysis",
+    "textual"
+   ],
+   "mainstream": "In March 2020, an independent team of art-fraud investigators led by Colette Loll released a 200-page forensic report commissioned by Washington, D.C.'s Museum of the Bible concluding that all sixteen of the museum's prized Dead Sea Scroll fragments — purchased on the post-2002 antiquities market for millions of dollars — were modern forgeries. Microscopy and chemical testing showed the Hebrew text had been inked with modern pigments onto genuine ancient archaeological leather (likely salvaged from old Roman-era shoes or sandals) coated with animal-skin glue to mimic aged parchment.",
+   "alternatives": [
+    {
+     "label": "A wider wave of post-2002 fakes",
+     "text": "Scholars had warned for years that dozens of small biblical scroll fragments suddenly appearing in private collections after 2002 had suspicious handwriting and shaky provenance; the 2020 report did not cast doubt on the original Qumran Dead Sea Scrolls found in 1947–1956, which remain authenticated."
+    },
+    {
+     "label": "Why collectors kept buying",
+     "text": "High demand from evangelical and private collectors, combined with opaque antiquities dealers, created a lucrative market for skilled modern forgers using genuine ancient leather to defeat simple radiocarbon dating."
+    }
+   ],
+   "sources": [
+    {
+     "title": "BBC News: Museum of the Bible Dead Sea Scrolls are all forgeries (2020)",
+     "url": "https://www.bbc.com/news/world-us-canada-51916849",
+     "type": "news"
+    },
+    {
+     "title": "National Geographic: Exclusive report on the Museum of the Bible scroll forgeries (2020)",
+     "url": "https://www.nationalgeographic.com/history/article/museum-of-the-bible-dead-sea-scrolls-forgeries",
+     "type": "news"
+    },
+    {
+     "title": "Wikipedia: Museum of the Bible",
+     "url": "https://en.wikipedia.org/wiki/Museum_of_the_Bible",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Museum_of_the_Bible_%2853839146587%29.jpg/500px-Museum_of_the_Bible_%2853839146587%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Museum_of_the_Bible_(53839146587).jpg",
+     "author": "ajay_suresh",
+     "license": "CC BY 2.0",
+     "title": "Museum_of_the_Bible_(53839146587).jpg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "religion",
+    "archaeology"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "forged-documents",
+    "bible-and-archaeology",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "lk-99-superconductor-2023",
+   "title": "LK-99: the viral \"room-temperature superconductor\" that gripped the internet (2023)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 2023,
+   "end": null,
+   "dateNote": "Preprints posted July 2023; debunked August 2023",
+   "evidenceTypes": [
+    "condensed-matter physics",
+    "independent replication"
+   ],
+   "mainstream": "In late July 2023, two preprints posted to arXiv by South Korean researchers Lee Sukbae, Kim Ji-hoon, and colleagues claimed that a simple lead–copper–phosphate compound nicknamed LK-99 was a room-temperature, ambient-pressure superconductor — a holy grail of physics that would revolutionise power grids, computing, and levitating transport. Because the recipe was simple enough for small labs to try, amateur and university chemists worldwide live-streamed synthesis attempts to millions of viewers online. Within weeks, careful replications in China, Germany, India, and the United States showed that pure LK-99 is an insulator, and that the sharp drop in resistance and partial magnet levitation were caused by copper-sulphide (Cu2S) impurities and ordinary ferromagnetism.",
+   "alternatives": [
+    {
+     "label": "Preprint-era hype vs rapid verification",
+     "text": "Some commentators criticised the media frenzy and stock-market swings sparked by unreviewed preprints, while others praised how open preprints allowed the global physics community to test and debunk the claim in under a month."
+    },
+    {
+     "label": "Original authors continue claims",
+     "text": "Members of the original team later presented a modified material (\"PCPOSOS\") claiming partial superconductivity, though no independent peer-reviewed confirmation has materialised."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: LK-99",
+     "url": "https://en.wikipedia.org/wiki/LK-99",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/LK-99_pellet.png/500px-LK-99_pellet.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:LK-99_pellet.png",
+     "author": "Hyun-Tak Kim",
+     "license": "CC BY 4.0",
+     "title": "LK-99_pellet.png"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "seeing-what-we-expect",
+    "tested-by-experiment",
+    "rumour-and-disinformation",
+    "anomalies-in-the-data",
+    "twenty-first-century",
+    "scientific-false-alarms"
+   ]
+  },
+  {
+   "id": "amazon-upano-valley-2024",
+   "title": "The Upano Valley \"garden cities\" of the Ecuadorian Amazon (2024)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 2024,
+   "end": null,
+   "dateNote": "LiDAR study published January 2024 (sites built c. 500 BCE – 600 CE)",
+   "evidenceTypes": [
+    "LiDAR",
+    "archaeological",
+    "radiocarbon"
+   ],
+   "mainstream": "In January 2024, archaeologist Stéphen Rostain and colleagues published in Science the results of a 300-square-kilometre airborne LiDAR survey of the Upano Valley in the eastern foothills of the Ecuadorian Andes. Beneath dense rainforest canopy, the lasers mapped more than 6,000 rectangular earthen platforms arranged in plazas and clusters, linked by a geometric network of wide, straight roads and surrounded by drained agricultural fields — a 'garden urbanism' landscape built by the Kilamope and Upano cultures between roughly 500 BCE and 300–600 CE, housing tens of thousands of people.",
+   "alternatives": [
+    {
+     "label": "Overturning the \"pristine empty Amazon\" myth",
+     "text": "For much of the 20th century, anthropologists argued that poor Amazonian soils could only support small, nomadic bands; Upano joins Casarabe (Bolivia) and Kuhikugu (Brazil) in proving that large, planned urban societies thrived in the Amazon long before European contact."
+    },
+    {
+     "label": "Volcanic ash and abandonment",
+     "text": "Layers of ash from nearby Sangay volcano suggest eruptions may have disrupted or contributed to the abandonment of Upano's monumental centres after ~600 CE."
+    }
+   ],
+   "changed": "Rewrote textbook views of Amazonian prehistory by revealing one of the oldest and largest low-density urban networks ever documented in the Amazon basin.",
+   "sources": [
+    {
+     "title": "Two thousand years of garden urbanism in the Upper Amazon",
+     "authors": "Rostain, S. et al.",
+     "year": 2024,
+     "doi": "10.1126/science.adi6317",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Upano Valley sites",
+     "url": "https://en.wikipedia.org/wiki/Upano_Valley_sites",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/V_R%C3%ADo_Upano_1205_%282%29_%2816673601234%29.jpg/500px-V_R%C3%ADo_Upano_1205_%282%29_%2816673601234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:V_R%C3%ADo_Upano_1205_(2)_(16673601234).jpg",
+     "author": "Diego Tirira from Quito, Ecuador",
+     "license": "CC BY-SA 2.0",
+     "title": "V_Río_Upano_1205_(2)_(16673601234).jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "rediscovered-civilisations",
+    "amazonian-earthworks",
+    "lidar-discoveries",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "dark-oxygen-2024",
+   "title": "\"Dark oxygen\" on the pitch-black Pacific seafloor (2024)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 2024,
+   "end": null,
+   "dateNote": "Published July 2024",
+   "statusNote": "Measured oxygen increases were published in Nature Geoscience; whether polymetallic nodules genuinely split seawater in situ or whether chamber artefacts caused the readings is actively contested",
+   "evidenceTypes": [
+    "oceanographic",
+    "electrochemical",
+    "geochemical"
+   ],
+   "mainstream": "In July 2024, deep-sea ecologist Andrew Sweetman and an international team published a startling study in Nature Geoscience: benthic chambers placed 4,000 metres deep on the pitch-black abyssal floor of the Pacific's Clarion–Clipperton Zone measured oxygen levels rising instead of falling over 48 hours. Laboratory tests showed voltage charges up to 0.95 volts on the surfaces of potato-sized polymetallic (manganese–cobalt–nickel) nodules, leading the team to propose that clustered nodules act like natural 'geobatteries' splitting seawater into oxygen and hydrogen without sunlight.",
+   "alternatives": [
+    {
+     "label": "Fierce scientific and industrial pushback",
+     "text": "Because the Clarion–Clipperton Zone is the prime target for commercial deep-sea mining of battery metals, the Metals Company (which had funded part of the original survey) and several independent geochemists published formal rebuttals arguing the oxygen rise could be an experimental artefact from trapped air bubbles, chamber leaks, or sensor drift."
+    },
+    {
+     "label": "Implications for the origin of life and alien oceans",
+     "text": "If confirmed by independent follow-up expeditions, non-photosynthetic \"dark oxygen\" would challenge the textbook assumption that aerobic life required sunlight first — and raise the speculative possibility of oxygen-producing chemistry on dark ocean worlds like Europa or Enceladus."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Evidence of dark oxygen production at the abyssal seafloor",
+     "authors": "Sweetman, A. et al.",
+     "year": 2024,
+     "doi": "10.1038/s41561-024-01480-8",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Dark oxygen",
+     "url": "https://en.wikipedia.org/wiki/Dark_oxygen",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Comparison_of_seafloor_oxygen_fluxes.jpg/500px-Comparison_of_seafloor_oxygen_fluxes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Comparison_of_seafloor_oxygen_fluxes.jpg",
+     "author": "Downes et al. (2025)",
+     "license": "CC BY 4.0",
+     "title": "Comparison of seafloor oxygen fluxes.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "changed-understanding",
+    "sea-mysteries",
+    "life-beyond-earth",
+    "tested-by-experiment",
+    "how-life-began",
+    "anomalies-in-the-data",
+    "twenty-first-century"
    ]
   }
  ]
