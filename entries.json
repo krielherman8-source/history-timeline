@@ -122028,6 +122028,517 @@
     "myths-about-history",
     "classical-world"
    ]
+  },
+  {
+   "id": "maya-blue-pigment",
+   "title": "Maya Blue: the indestructible ritual pigment of indigo and clay (c. 600–1500 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 600,
+   "end": 1500,
+   "dateNote": "c. 600–1500 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "materials analysis",
+    "chemical"
+   ],
+   "mainstream": "Across murals at Bonampak, pottery from Palenque, and sacrificial offerings dredged from the Sacred Cenote at Chichén Itzá, Maya artisans used a luminous turquoise pigment known as Maya Blue that resists boiling nitric acid, solvents, and centuries of tropical humidity. For decades after its rediscovery in the 1930s, chemists could not explain how an organic plant dye could survive conditions that destroy ordinary pigments.",
+   "alternatives": [
+    {
+     "label": "Nanoscale clay–indigo hybrid",
+     "text": "Modern spectroscopy and X-ray diffraction showed that Maya makers heated organic indigo from the añil plant together with fibrous palygorskite clay — often burning copal incense in the same ritual bowls — locking dye molecules inside microscopic nanoporous channels in the clay."
+    },
+    {
+     "label": "Ritual as chemistry",
+     "text": "Anthropologist Dean Arnold argued that the preparation of Maya Blue at Chichén Itzá was itself a sacred rain-making rite uniting indigo, white clay, and copal smoke for the rain god Chaac, blending practical materials science with cosmology."
+    }
+   ],
+   "changed": "Materials science solved a decades-old archaeological puzzle, revealing Maya Blue to be an engineered organic–inorganic nanocomposite.",
+   "sources": [
+    {
+     "title": "Maya Blue and Indigo",
+     "authors": "Arnold, D.",
+     "year": 2024,
+     "doi": "10.5876/9781646426683.c007",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Maya blue",
+     "url": "https://en.wikipedia.org/wiki/Maya_blue",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Azulm6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Azulm6.jpg",
+     "author": "Constantino Reyes",
+     "license": "Public domain",
+     "title": "Azulm6.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos",
+    "religion"
+   ],
+   "threads": [
+    "changed-understanding",
+    "ancient-technology",
+    "central-america"
+   ]
+  },
+  {
+   "id": "banu-musa-devices",
+   "title": "The Banu Musa brothers' Book of Ingenious Devices: Baghdad's hydraulic automata (c. 850 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 850,
+   "end": null,
+   "dateNote": "c. 850 CE",
+   "evidenceTypes": [
+    "manuscripts",
+    "engineering history"
+   ],
+   "mainstream": "Working in Abbasid Baghdad under Caliph al-Ma'mun and his successors, the three Banu Musa brothers — Muhammad, Ahmad, and al-Hasan — compiled the Kitab al-Hiyal (Book of Ingenious Devices), illustrating roughly 100 pneumatic and hydraulic contraptions. Among them were conical valves, float-regulated self-refilling basins, trick vessels that poured different liquids on command, gas masks for well-diggers, and a water-powered mechanical flute whose pinned cylinder could be changed to play different melodies.",
+   "alternatives": [
+    {
+     "label": "Precursors of feedback control and programming",
+     "text": "Historians of technology such as Donald Hill and Noel Sharkey highlight the Banu Musa's use of two-step float valves as early automatic feedback controllers, and their pinned-cylinder flute as one of the earliest documented programmable musical machines."
+    },
+    {
+     "label": "Hellenistic roots vs Abbasid innovation",
+     "text": "While the brothers drew openly on Hero of Alexandria and Philo of Byzantium, detailed engineering analysis shows they went well beyond Greek prototypes in valve design, small pressure-differential controls, and practical water-lifting mechanisms."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Book of Ingenious Devices",
+     "url": "https://en.wikipedia.org/wiki/Book_of_Ingenious_Devices",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Banu_musa_mechanical.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Banu_musa_mechanical.jpg",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "Banu_musa_mechanical.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "science-cosmos"
+   ],
+   "threads": [
+    "ancient-technology",
+    "water-engineering",
+    "automata-and-robots",
+    "islamic-golden-age"
+   ]
+  },
+  {
+   "id": "zanj-rebellion",
+   "title": "The Zanj Rebellion: the 14-year revolt that shook the Abbasid Caliphate (869–883 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 869,
+   "end": 883,
+   "dateNote": "869–883 CE",
+   "evidenceTypes": [
+    "historical chronicles",
+    "numismatics",
+    "archaeological"
+   ],
+   "mainstream": "In 869 CE, tens of thousands of enslaved East African labourers (called Zanj in Arabic sources), joined by marsh dwellers, Bedouin, and disaffected soldiers, rose up in the salt marshes of southern Iraq under the charismatic leader Ali ibn Muhammad. Operating from fortified canal cities such as al-Mukhtara, the rebels captured Basra, minted their own coins, and held off Abbasid imperial armies for fourteen years before Caliph al-Mu'tamid's brother al-Muwaffaq crushed the movement in 883.",
+   "alternatives": [
+    {
+     "label": "A slave revolt or a broader social coalition?",
+     "text": "While classic histories portray the uprising strictly as the largest slave rebellion in the medieval Islamic world, historian Alexandre Popovic and later scholars note that although enslaved East African salt-flat workers formed its core shock troops, the coalition also drew heavily on free peasants, deserters, and heterodox sectarian factions."
+    },
+    {
+     "label": "Bias in Abbasid chronicles",
+     "text": "Because nearly all surviving accounts — above all al-Tabari's History — were written from the victorious Abbasid court's viewpoint, Ali ibn Muhammad was cast as an impostor and heretic, leaving the rebels' own ideology and goals only partly recoverable."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Zanj Rebellion",
+     "url": "https://en.wikipedia.org/wiki/Zanj_Rebellion",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Zanj_Rebellion.svg/500px-Zanj_Rebellion.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Zanj_Rebellion.svg",
+     "author": "Ro4444",
+     "license": "CC BY-SA 3.0",
+     "title": "Zanj_Rebellion.svg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "resistance-to-empire",
+    "islamic-golden-age",
+    "slave-revolts-and-maroons",
+    "indian-ocean-world"
+   ]
+  },
+  {
+   "id": "waqwaq-tree",
+   "title": "The Waqwaq Islands and the Human-Bearing Tree: a medieval Indian Ocean marvel (c. 900 CE)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 900,
+   "end": null,
+   "dateNote": "c. 9th–14th centuries CE",
+   "evidenceTypes": [
+    "manuscripts",
+    "cartography",
+    "folklore"
+   ],
+   "mainstream": "Medieval Arabic and Persian geographers, sailors' tales, and illustrated manuscripts — from Ibn Khordadbeh and al-Idrisi to the Book of the Wonders of India — described remote islands called al-Waqwaq at the eastern and southern edges of the known world. The most famous legend told of giant trees bearing fruit shaped like human heads or women that cried out 'Waq! Waq!' when ripe before falling to the ground and perishing.",
+   "alternatives": [
+    {
+     "label": "Real Indian Ocean geography behind the myth",
+     "text": "Historians identify the 'two Waqwaqs' of medieval maps with real trading lands at opposite ends of the monsoon network: Japan or Sumatra/Java in the east, and Madagascar or coastal Mozambique (populated by Austronesian-speaking Malagasy) in the southwest."
+    },
+    {
+     "label": "Botanical and folkloric origins",
+     "text": "Some scholars trace the screaming-fruit legend to sailors' garbled reports of exotic tropical trees (such as the pandanus or coconut), birds of paradise, or Indian Narilata ('woman-vine') folklore carried west along Indian Ocean sea lanes."
+    },
+    {
+     "label": "Monsters at the edge of the map",
+     "text": "Like European tales of dog-headed peoples or Antipodean marvels, the Waqwaq tree illustrates how medieval cartographers filled the poorly known fringes of real trade networks with mythic wonders."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Al-Wakwak",
+     "url": "https://en.wikipedia.org/wiki/Al-Wakwak",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Muhammad_ibn_Muhammad_Shakir_Ruzmah-%27i_Nathani_-_Queen_of_the_Island_of_Vaqvaq_-_Walters_W659150A_-_Full_Page.jpg/500px-Muhammad_ibn_Muhammad_Shakir_Ruzmah-%27i_Nathani_-_Queen_of_the_Island_of_Vaqvaq_-_Walters_W659150A_-_Full_Page.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Muhammad_ibn_Muhammad_Shakir_Ruzmah-%27i_Nathani_-_Queen_of_the_Island_of_Vaqvaq_-_Walters_W659150A_-_Full_Page.jpg",
+     "author": "Zakariya al-Qazwini",
+     "license": "Public domain",
+     "title": "Muhammad_ibn_Muhammad_Shakir_Ruzmah-'i_Nathani_-_Queen_of_the_Island_of_Vaqvaq_-_Walters_W659150A_-_Full_Page.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "madagascar-worlds",
+    "island-southeast-asia",
+    "travellers-tales",
+    "islamic-golden-age",
+    "monsters-at-the-edge-of-the-map",
+    "medieval-legends-and-chronicles",
+    "indian-ocean-world"
+   ]
+  },
+  {
+   "id": "sn-1006-supernova",
+   "title": "SN 1006: the brightest stellar event in recorded human history (1006 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1006,
+   "end": null,
+   "dateNote": "30 April–May 1006 CE",
+   "evidenceTypes": [
+    "historical chronicles",
+    "astronomy",
+    "astrophysics"
+   ],
+   "mainstream": "In late April and May 1006 CE, astronomers and chroniclers across Egypt, Iraq, Switzerland, China, Korea, and Japan recorded a dazzling 'guest star' blazing low in the southern constellation Lupus. Egyptian physician Ali ibn Ridwan wrote that it appeared two-and-a-half to three times as large as Venus and shone more than a quarter as bright as the Moon, casting shadows on the ground and remaining visible for months; modern radio and X-ray telescopes identified its expanding shell 7,200 light-years away as a Type Ia supernova.",
+   "alternatives": [
+    {
+     "label": "Omens of plague and famine",
+     "text": "Medieval chroniclers from St. Gallen in Switzerland to Song China interpreted the sudden brilliant star as a portent of drought, famine, and political upheaval — a classic example of sky omens tied to real astronomical events."
+    },
+    {
+     "label": "Possible North American rock art?",
+     "text": "In 2006, researchers proposed that a petroglyph at White Tank Mountain Regional Park in Arizona depicts SN 1006 beside the Scorpion constellation, though archaeologists caution that dating rock art precisely to a single year remains unproven."
+    }
+   ],
+   "sources": [
+    {
+     "title": "SN 1006: the brightest supernova",
+     "authors": "Stephenson, F.",
+     "year": 2010,
+     "doi": "10.1111/j.1468-4004.2010.51527.x",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: SN 1006",
+     "url": "https://en.wikipedia.org/wiki/SN_1006",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Supernova_Remnant_SN_1006.jpg/500px-Supernova_Remnant_SN_1006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Supernova_Remnant_SN_1006.jpg",
+     "author": "X-ray: NASA/CXC/Rutgers/G.Cassam-Chenaï, J.Hughes et al.; Radio: NRAO/AUI/NSF/GBT/VLA/Dyer, Maddalena & Cornwell; Optica",
+     "license": "CC BY 4.0",
+     "title": "Supernova_Remnant_SN_1006.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "sky-omens",
+    "ancient-astronomy",
+    "korean-kingdoms",
+    "star-lore",
+    "islamic-golden-age",
+    "chinese-worlds",
+    "medieval-legends-and-chronicles"
+   ]
+  },
+  {
+   "id": "siege-of-kaifeng-1232",
+   "title": "The Siege of Kaifeng: iron-cased gunpowder bombs and fire lances in medieval China (1232 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1232,
+   "end": 1233,
+   "dateNote": "1232–1233 CE",
+   "evidenceTypes": [
+    "historical chronicles",
+    "military history"
+   ],
+   "mainstream": "During the Mongol siege of the Jurchen Jin capital of Kaifeng in 1232–1233 CE, Jin defenders deployed the earliest well-documented battlefield arsenal of true explosive gunpowder weapons. Contemporary eyewitness records describe iron-shelled 'thunder-crash bombs' (zhen tian lei) lowered on chains to shatter Mongol siege cowhides with blasts audible 50 kilometres away, alongside paper-tubed 'flying fire lances' that sprayed flames and shrapnel.",
+   "alternatives": [
+    {
+     "label": "Turning point in gunpowder warfare",
+     "text": "Military historians such as Tonio Andrade identify Kaifeng as the transition from incendiary fire-arrows to high-nitrate explosive ordnance, demonstrating that metal-cased bombs were operational in East Asia decades before firearms appeared in Europe."
+    },
+    {
+     "label": "Limits of early explosives",
+     "text": "Despite their psychological shock and effectiveness in close siege defence, gunpowder weapons could not save Kaifeng from starvation, epidemic, and Mongol encirclement, illustrating that logistics still outweighed wonder-weapons."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Siege of Kaifeng (1232)",
+     "url": "https://en.wikipedia.org/wiki/Siege_of_Kaifeng_(1232)",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Conquest_of_Jin.png/500px-Conquest_of_Jin.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Conquest_of_Jin.png",
+     "author": "SY",
+     "license": "CC BY-SA 4.0",
+     "title": "Conquest_of_Jin.png"
+    }
+   ],
+   "categories": [
+    "history",
+    "science-cosmos"
+   ],
+   "threads": [
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "ingombe-ilede",
+   "title": "Ingombe Ilede: the Zambezi gold and copper-ingot trading hub (c. 1300–1500 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1300,
+   "end": 1500,
+   "dateNote": "c. 1300–1500 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon dating",
+    "metallurgical"
+   ],
+   "mainstream": "Excavated in 1960 during construction near the Kariba Dam in southern Zambia, the riverside hill of Ingombe Ilede yielded richly furnished graves containing hammered gold beads, copper cross-shaped currency ingots (handa), iron gongs, Indian Ocean glass beads, and woven cotton textiles. Radiocarbon dating places its main trading florescence in the 14th and 15th centuries CE, linking interior copper mines and Zimbabwe Plateau goldfields to Swahili Coast merchants via the Zambezi River.",
+   "alternatives": [
+    {
+     "label": "Independent interior trade network",
+     "text": "Early archaeologists initially misdated the rich burials to the 9th century, but revised radiocarbon dates in the late 1960s showed Ingombe Ilede peaked as Great Zimbabwe waned — revealing dynamic, African-run long-distance commercial networks deep in the continental interior."
+    },
+    {
+     "label": "Who were the buried elites?",
+     "text": "Scholars debate whether the gold-adorned individuals were local Zambezi valley rulers controlling salt and ivory, or resident foreign-linked merchants brokering copper from Katanga and gold from the Zimbabwe Plateau."
+    }
+   ],
+   "changed": "Revised radiocarbon dating overturned earlier timelines and demonstrated an indigenous, sophisticated 14th–15th century Zambezi trading hub connected to Indian Ocean commerce.",
+   "sources": [
+    {
+     "title": "Iron Age Cultures in Zambia. Vol. 2. (Dambwa, Ingombe Ilede and the Tonga)",
+     "authors": "Summers, R. et al.",
+     "year": 1969,
+     "doi": "10.2307/2798212",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Ingombe Ilede",
+     "url": "https://en.wikipedia.org/wiki/Ingombe_Ilede",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ingombe.jpg/500px-Ingombe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ingombe.jpg",
+     "author": "Edwin Smith and Andrew Dale",
+     "license": "CC BY-SA 4.0",
+     "title": "Ingombe.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "trade-networks",
+    "southern-africa",
+    "indian-ocean-world"
+   ]
+  },
+  {
+   "id": "catalan-atlas-1375",
+   "title": "The Catalan Atlas: Mansa Musa, portolan charts, and Gog and Magog on one map (1375 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1375,
+   "end": null,
+   "dateNote": "1375 CE",
+   "evidenceTypes": [
+    "manuscripts",
+    "cartography"
+   ],
+   "mainstream": "Created in Majorca by Jewish cartographer Abraham Cresques and his son Jehuda as a diplomatic gift for King Charles V of France, the six-panel Catalan Atlas is the crowning achievement of medieval European mapmaking. Its western sheets use remarkably accurate Mediterranean portolan rhumb lines and depict Mali's emperor Mansa Musa enthroned holding a golden orb, while its eastern sheets draw on Marco Polo and medieval legend to show the walled-off apocalyptic nations of Gog and Magog alongside the caravan routes of the Silk Road.",
+   "alternatives": [
+    {
+     "label": "Science and legend side by side",
+     "text": "Historians of cartography note that Cresques seamlessly combined empirical sailors' charts, trans-Saharan trade intelligence, and biblical/mythic geography — showing how 14th-century Europeans simultaneously expanded real-world knowledge and preserved ancient marvels."
+    },
+    {
+     "label": "The golden image of West Africa",
+     "text": "The atlas's caption calling Mansa Musa 'the richest and most noble king in all these regions on account of the abundance of gold' fuelled two centuries of European fascination with West African wealth and early Portuguese voyages down the Atlantic coast."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Catalan Atlas",
+     "url": "https://en.wikipedia.org/wiki/Catalan_Atlas",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Compass_rose_from_Catalan_Atlas_%281375%29.jpg/500px-Compass_rose_from_Catalan_Atlas_%281375%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Compass_rose_from_Catalan_Atlas_(1375).jpg",
+     "author": "Cresques Abraham",
+     "license": "Public domain",
+     "title": "Compass_rose_from_Catalan_Atlas_(1375).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "trade-networks",
+    "sahel-kingdoms",
+    "map-mysteries",
+    "travellers-tales",
+    "monsters-at-the-edge-of-the-map",
+    "medieval-legends-and-chronicles"
+   ]
+  },
+  {
+   "id": "cheugugi-rain-gauge",
+   "title": "The Cheugugi rain gauge of Joseon Korea: the world's first national rainfall network (1441 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1441,
+   "end": null,
+   "dateNote": "1441–1442 CE",
+   "evidenceTypes": [
+    "historical records",
+    "archaeological",
+    "meteorology"
+   ],
+   "mainstream": "In 1441–1442 CE, under King Sejong the Great and Crown Prince Munjong, the Joseon dynasty of Korea designed and deployed the cheugugi — a standardized cylindrical bronze rain gauge set on stone pedestals across provincial offices nationwide. Magistrates measured precipitation depth after every rainfall using standardized rulers and reported the figures to Seoul, creating the earliest documented nationwide quantitative meteorological network, roughly two centuries before Benedetto Castelli's rain gauge in Europe.",
+   "alternatives": [
+    {
+     "label": "Statecraft, taxation, and Heaven's Mandate",
+     "text": "Historians emphasize that the network served both practical agricultural tax assessment and Confucian cosmology, in which balanced rainfall signalled a virtuous ruler's harmony with Heaven."
+    },
+    {
+     "label": "Continuous historical climate record",
+     "text": "Although no 15th-century bronze cylinder survives (the oldest extant example dates to 1837), archival records from the revived 1770 network provide one of East Asia's longest continuous quantitative rainfall time series for modern climatologists."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Politics of the Rainfall Measurement in Late Joseon Period: Agricultural Administration, Rain-making Rituals, and the Rain-measuring Utensil(cheugugi) in King Yeongjo and Jeongjo Reigns",
+     "authors": "Lim, J.",
+     "year": 2015,
+     "doi": "10.16912/tkhr.2015.03.225.89",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Ch'ŭgugi",
+     "url": "https://en.wikipedia.org/wiki/Ch'%C5%ADgugi",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Jang_Yeong-sil_Science_Garden-Rain_Gauges_13-11789_Busan%2C_South_Korea_03.JPG/500px-Jang_Yeong-sil_Science_Garden-Rain_Gauges_13-11789_Busan%2C_South_Korea_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Jang_Yeong-sil_Science_Garden-Rain_Gauges_13-11789_Busan,_South_Korea_03.JPG",
+     "author": "Steve46814",
+     "license": "CC BY-SA 3.0",
+     "title": "Jang_Yeong-sil_Science_Garden-Rain_Gauges_13-11789_Busan,_South_Korea_03.JPG"
+    }
+   ],
+   "categories": [
+    "history",
+    "science-cosmos"
+   ],
+   "threads": [
+    "ancient-technology",
+    "rain-and-drought",
+    "korean-kingdoms"
+   ]
   }
  ]
 }
