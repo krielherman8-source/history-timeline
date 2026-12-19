@@ -90,6 +90,44 @@ html.tl-rotated #app{
 html.tl-rotated #fbtn{top:10px;left:10px}
 html.tl-rotated #trbtns{top:10px;right:10px}
 html.tl-rotated #side{padding:10px}
+
+/* Search */
+#searchbox{position:absolute;z-index:5;top:max(10px,env(safe-area-inset-top));left:calc(max(10px,env(safe-area-inset-left)) + 112px);display:flex;flex-direction:column;align-items:flex-start}
+#sbtn{display:none;background:#1a1a1a;color:#eee;border:1px solid #555;border-radius:18px;padding:8px 12px;font-size:14px;cursor:pointer}
+#searchbox input{width:230px;box-sizing:border-box;background:#1a1a1a;color:#eee;border:1px solid #555;border-radius:18px;padding:8px 14px;font-size:14px;outline:none}
+#searchbox input:focus{border-color:#8af}
+#searchbox input::-webkit-search-cancel-button{-webkit-appearance:none}
+#sres{display:none;margin-top:6px;width:340px;max-width:88vw;max-height:min(60vh,520px);overflow:auto;background:#0b0b0b;border:1px solid #444;border-radius:10px;box-shadow:0 6px 20px #000c}
+#sres.open{display:block}
+.sitem{display:flex;align-items:center;gap:9px;width:100%;text-align:left;background:transparent;color:#eee;border:0;border-bottom:1px solid #1c1c1c;padding:8px 10px;font-size:13px;cursor:pointer}
+.sitem:last-child{border-bottom:0}
+.sitem.sel,.sitem:hover{background:#1c1c1c}
+.sitem .sd{flex:none;width:9px;height:9px;border-radius:50%}
+.sitem .st{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sitem .sy{flex:none;color:#999;font-size:12px}
+.sempty{padding:9px 10px;color:#999;font-size:13px}
+#tip{position:absolute;z-index:4;display:none;pointer-events:none;background:#0b0b0bee;border:1px solid #444;border-radius:8px;padding:6px 9px;font-size:12px;color:#ddd;max-width:280px;line-height:1.35}
+#tip b{color:#fff}
+.plist{list-style:none;padding:0;margin:8px 0}
+.plist li{border-bottom:1px solid #1c1c1c}
+.plist button{display:flex;align-items:center;gap:9px;width:100%;text-align:left;background:transparent;color:#eee;border:0;padding:9px 4px;font-size:14px;cursor:pointer}
+.plist button:hover{background:#161616}
+.plist .sd{flex:none;width:9px;height:9px;border-radius:50%}
+html.tl-narrow #searchbox,html.tl-short #searchbox,html.tl-rotated #searchbox{left:calc(max(10px,env(safe-area-inset-left)) + 104px)}
+html.tl-narrow #sbtn,html.tl-short #sbtn,html.tl-rotated #sbtn{display:inline-block;padding:8px 11px}
+html.tl-narrow #searchbox input,html.tl-short #searchbox input,html.tl-rotated #searchbox input{display:none}
+html.tl-narrow #searchbox.open input,html.tl-short #searchbox.open input,html.tl-rotated #searchbox.open input{display:block;position:absolute;top:46px;left:calc(-1 * (max(10px,env(safe-area-inset-left)) + 94px));width:calc(100vw - 20px)}
+html.tl-rotated #searchbox.open input{left:-92px;width:calc(100vh - 20px);width:calc(100dvh - 20px)}
+html.tl-narrow #searchbox.open #sres,html.tl-short #searchbox.open #sres,html.tl-rotated #searchbox.open #sres{margin-top:52px}
+html.tl-narrow #searchbox.open,html.tl-short #searchbox.open,html.tl-rotated #searchbox.open{z-index:6}
+html.tl-short #searchbox.open input{top:38px}
+html.tl-narrow #searchbox.open #sbtn,html.tl-short #searchbox.open #sbtn,html.tl-rotated #searchbox.open #sbtn{visibility:hidden}
+html.tl-narrow #sres,html.tl-short #sres,html.tl-rotated #sres{width:min(330px,calc(100vw - 125px))}
+html.tl-short #sbtn,html.tl-rotated #sbtn{padding:5px 9px;font-size:12px}
+html.tl-short #searchbox,html.tl-rotated #searchbox{left:calc(max(10px,env(safe-area-inset-left)) + 92px)}
+html.tl-short #searchbox input,html.tl-rotated #searchbox input{padding:5px 10px;font-size:13px}
+html.tl-short #sres,html.tl-rotated #sres{max-height:calc(100% - 50px)}
+html.tl-rotated #searchbox{top:10px;left:102px}
 </style>
 </head>
 <body>
@@ -98,6 +136,12 @@ html.tl-rotated #side{padding:10px}
 <canvas id="bg"></canvas>
 <canvas id="c"></canvas>
 <button id="fbtn" aria-label="Filters">&#9776; Filters</button>
+<div id="searchbox" role="search">
+<button id="sbtn" aria-label="Search" title="Search entries">&#128269;</button>
+<input id="sq" type="search" placeholder="Search entries…  ( / )" autocomplete="off" spellcheck="false" aria-label="Search entries" role="combobox" aria-expanded="false">
+<div id="sres" role="listbox"></div>
+</div>
+<div id="tip" aria-hidden="true"></div>
 <div id="filters"><button id="fclose" aria-label="Close filters">&times;</button><h3>Filters</h3><div class="body"></div></div>
 <div id="trbtns">
 <button id="rotbtn" aria-label="Rotate screen" aria-pressed="false" title="Rotate to landscape">&#8635; Rotate</button>
@@ -106,8 +150,8 @@ html.tl-rotated #side{padding:10px}
 </div>
 <div id="side"><button id="close" aria-label="Close">&times;</button><div id="content"><h3>Timeline prototype</h3><p>Wheel = zoom, drag = pan, click a marker. Scale: log of years-before-present.</p></div></div>
 </div>
-<script src="data.js?v=250"></script>
-<script src="bg.js?v=250"></script>
-<script src="app.js?v=250"></script>
+<script src="data.js?v=251"></script>
+<script src="bg.js?v=251"></script>
+<script src="app.js?v=251"></script>
 </body>
 </html>
