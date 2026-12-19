@@ -121504,6 +121504,530 @@
     "anomalies-in-the-data",
     "twenty-first-century"
    ]
+  },
+  {
+   "id": "dhar-tichitt",
+   "title": "Dhar Tichitt: West Africa's earliest stone-built towns (c. 2000–400 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -2000,
+   "end": -400,
+   "dateNote": "c. 2000–400 BCE",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon dating",
+    "botanical"
+   ],
+   "mainstream": "Along the sandstone escarpments of Dhar Tichitt, Dhar Oualata, and Dhar Nema in south-central Mauritania, agro-pastoral communities built hundreds of dry-stone walled villages and multi-hectare towns beginning around 2000 BCE. Excavations reveal domesticated pearl millet, cattle pastoralism, granary foundations, and hierarchical settlement layouts — the earliest monumental stone architecture known in West Africa, thriving as the Green Sahara dried into desert.",
+   "alternatives": [
+    {
+     "label": "Proto-Ghanaian continuity",
+     "text": "Many archaeologists, including Augustin Holl and Kevin MacDonald, link the Tichitt tradition to the ancestral Soninke populations who later founded the Ghana (Wagadu) Empire further south as desertification accelerated."
+    },
+    {
+     "label": "Independent West African urbanism",
+     "text": "Earlier colonial-era scholarship assumed complex stone settlements in the Sahel had to be inspired by North African or Mediterranean contact; radiocarbon dating instead showed Dhar Tichitt developed centuries before Phoenician or Carthaginian trade reached the region."
+    },
+    {
+     "label": "Lost-civilisation speculation",
+     "text": "Occasional popular accounts group Saharan stone ruins into speculative pre-historical lost empires; mainstream archaeology explains Dhar Tichitt firmly within indigenous Neolithic-to-Iron-Age Sahelian adaptation."
+    }
+   ],
+   "changed": "Radiocarbon and archaeobotanical research overturned older diffusionist models, showing indigenous West African stone urbanism and millet farming arose in the southern Sahara by the early 2nd millennium BCE.",
+   "sources": [
+    {
+     "title": "Subsistence patterns of the Dhar Tichitt Neolithic, Mauritania",
+     "authors": "Holl, A.",
+     "year": 1985,
+     "doi": "10.1007/bf01117458",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Dhar Tichitt",
+     "url": "https://en.wikipedia.org/wiki/Dhar_Tichitt",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "bronze-age-world",
+    "sahel-kingdoms",
+    "first-cities",
+    "when-the-sahara-was-green"
+   ]
+  },
+  {
+   "id": "erlitou-culture",
+   "title": "Erlitou: China's earliest bronze-casting palace city, and the Xia dynasty debate (c. 1900–1500 BCE)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": -1900,
+   "end": -1500,
+   "dateNote": "c. 1900–1500 BCE",
+   "statusNote": "Erlitou's archaeology and bronze industry are confirmed; its identification with the textual Xia dynasty is disputed",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon dating",
+    "metallurgical",
+    "textual"
+   ],
+   "mainstream": "Covering roughly 300 hectares in western Henan Province, the Erlitou site contains China's earliest known palatial rammed-earth enclosures, gridded roads, turquoise-inlaid dragon plaques, and state-controlled piece-mould bronze foundries producing ritual jue vessels. It marks a decisive threshold in East Asian state formation just before the historically attested Shang dynasty.",
+   "alternatives": [
+    {
+     "label": "The historical Xia dynasty",
+     "text": "Many Chinese archaeologists identify Erlitou with the capital of the Xia dynasty described in later texts such as the Bamboo Annals and Sima Qian's Shiji, treating the site as archaeological proof that the Xia was real."
+    },
+    {
+     "label": "A pre-literate polity without a verified name",
+     "text": "Other scholars note that Erlitou has yielded no contemporary writing, making any equation with the much later textual Xia dynasty impossible to prove; some argue Erlitou represents an early Shang phase or a distinct unnamed Bronze Age state."
+    },
+    {
+     "label": "Mythic flood-tamer traditions",
+     "text": "Traditional historiography links the Xia's founding to Yu the Great taming a catastrophic Yellow River flood; geoarchaeologists have debated whether a massive c. 1920 BCE landslide-dam outburst flood at Jishi Gorge inspired that legend, though the timing and reach remain contested."
+    }
+   ],
+   "sources": [
+    {
+     "title": "1. Dawn of the Bronze Age: The Erlitou Culture (C. 1900–1500 B.C.E.)",
+     "authors": "",
+     "year": 2006,
+     "doi": "10.9783/9780812203615.21",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Erlitou culture",
+     "url": "https://en.wikipedia.org/wiki/Erlitou_culture",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Erlitou_map.svg/500px-Erlitou_map.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Erlitou_map.svg",
+     "author": "Kanguole",
+     "license": "CC BY-SA 3.0",
+     "title": "Erlitou_map.svg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "flood-myths",
+    "sacred-kingship",
+    "bronze-age-world",
+    "first-cities",
+    "chinese-worlds",
+    "first-states"
+   ]
+  },
+  {
+   "id": "la-tolita-platinum",
+   "title": "La Tolita–Tumaco: the world's earliest platinum metallurgy (c. 600 BCE–400 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -600,
+   "end": 400,
+   "dateNote": "c. 600 BCE–400 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "metallurgical"
+   ],
+   "mainstream": "Metalsmiths of the coastal La Tolita–Tumaco culture along the border of modern Ecuador and Colombia mastered working alluvial platinum grains more than 1,800 years before European metallurgists could melt the metal. Because platinum's melting point (1,768 °C) exceeded ancient furnaces, artisans sintered platinum dust with molten gold using charcoal blowpipes, then hammered and annealed the resulting white gold–platinum alloy into nose rings, masks, and miniature pendants.",
+   "alternatives": [
+    {
+     "label": "Powder-metallurgy ingenuity",
+     "text": "Metallographic analyses by David Scott and Warwick Bray confirmed that the artisans achieved a true sintered diffusion bond — an indigenous form of powder metallurgy developed entirely independently of Old World traditions."
+    },
+    {
+     "label": "Out-of-place artifact claims",
+     "text": "Before the sintering technique was understood, popular writers occasionally cited pre-Columbian platinum objects as evidence of impossibly high-temperature ancient technology; laboratory replication showed charcoal furnaces and blowpipes suffice when gold acts as a binder."
+    }
+   ],
+   "changed": "Modern metallography explained how pre-Columbian smiths worked high-melting-point platinum without modern furnaces, replacing mystery with documented indigenous powder metallurgy.",
+   "sources": [
+    {
+     "title": "The La Tolita—Tumaco Culture: Master Metalsmiths in Gold and Platinum",
+     "authors": "Scott, D.",
+     "year": 2011,
+     "doi": "10.7183/1045-6635.22.1.65",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Tumaco-La Tolita culture",
+     "url": "https://en.wikipedia.org/wiki/Tumaco-La_Tolita_culture",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mapa_de_la_cultura_Tumaco-La_Tolita.jpg/500px-Mapa_de_la_cultura_Tumaco-La_Tolita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mapa_de_la_cultura_Tumaco-La_Tolita.jpg",
+     "author": "NASA",
+     "license": "Public domain",
+     "title": "Mapa_de_la_cultura_Tumaco-La_Tolita.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "ancient-technology",
+    "andean-empires",
+    "out-of-place-artifacts"
+   ]
+  },
+  {
+   "id": "brazen-bull-phalaris",
+   "title": "The Brazen Bull of Phalaris: ancient execution device or political legend? (c. 560 BCE)",
+   "lane": "myth",
+   "status": "disputed",
+   "priority": 3,
+   "start": -560,
+   "end": null,
+   "dateNote": "c. 560 BCE",
+   "statusNote": "Phalaris was a historical tyrant; whether the acoustic brazen bull actually existed as described is disputed",
+   "evidenceTypes": [
+    "classical texts"
+   ],
+   "mainstream": "According to classical authors including Pindar, Diodorus Siculus, and Lucian, the sculptor Perilaus of Athens built a hollow life-sized bronze bull for Phalaris, tyrant of Acragas (Agrigento) in Sicily. Condemned victims were locked inside while a fire burned beneath, and acoustic pipes in the bull's head were said to turn their screams into the bellowing of an angry bull; legend adds that Phalaris tested the device on Perilaus himself before eventually dying inside it.",
+   "alternatives": [
+    {
+     "label": "Historical instrument of tyranny",
+     "text": "Some historians accept that Phalaris, whose harsh rule is attested within a century of his death by Pindar, may indeed have used a bronze effigy or fire-execution ritual, possibly echoing Carthaginian bull imagery in Sicily."
+    },
+    {
+     "label": "Anti-tyrant propaganda and myth",
+     "text": "No physical bull or contemporary 6th-century BCE inscription survives, and many classicists suspect the elaborate acoustic pipes and poetic-justice ending were invented or exaggerated by later Greek moralists and Sicilian opponents of tyranny."
+    },
+    {
+     "label": "Carthaginian trophy story",
+     "text": "Diodorus wrote that Carthage seized the bull in 406 BCE and Scipio Aemilianus returned it to Acragas in 146 BCE, yet skeptics note this could equally reflect a cult statue reinterpreted through the famous legend."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Brazen bull",
+     "url": "https://en.wikipedia.org/wiki/Brazen_bull",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Pierre_Woeiriot_Phalaris.jpg/500px-Pierre_Woeiriot_Phalaris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pierre_Woeiriot_Phalaris.jpg",
+     "author": "Pierre Woeiriot",
+     "license": "Public domain",
+     "title": "Pierre_Woeiriot_Phalaris.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "myths-about-history",
+    "classical-world"
+   ]
+  },
+  {
+   "id": "oracle-of-trophonius",
+   "title": "The Oracle of Trophonius at Lebadeia: descending into the underworld for prophecy (c. 6th c. BCE)",
+   "lane": "myth",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -550,
+   "end": null,
+   "dateNote": "c. 6th century BCE–2nd century CE",
+   "statusNote": "The oracle cult and its ritual procedure are historically confirmed; the nature of the visions experienced inside the chasm is interpreted in multiple ways",
+   "evidenceTypes": [
+    "classical texts",
+    "archaeological",
+    "inscriptions"
+   ],
+   "mainstream": "At Lebadeia in Boeotia, Greece, pilgrims seeking the oracle of the subterranean hero Trophonius underwent days of purification, sacrificed a black ram, and drank from two sacred springs — Lethe (Forgetfulness) and Mnemosyne (Memory) — before climbing down a ladder into a narrow underground chasm. As Pausanias described from firsthand experience in the 2nd century CE, consultants were pulled feet-first through a hole, received visions in total darkness, and emerged dazed onto the Chair of Memory to recount what they had seen.",
+   "alternatives": [
+    {
+     "label": "Psychological and sensory deprivation",
+     "text": "Modern historians of religion and cognitive scientists point to fasting, darkness, claustrophobia, cold spring water, and ritual suggestion as powerful triggers for vivid hypnagogic or dissociative visions without needing supernatural intervention."
+    },
+    {
+     "label": "Hidden priests or geological gases",
+     "text": "Some ancient skeptics and modern commentators have suggested theatrical staging inside an artificial chamber, or natural karstic gases, though the exact subterranean adyton has never been conclusively excavated."
+    },
+    {
+     "label": "Underworld initiation motif",
+     "text": "Mythologists compare the descent to Trophonius with katabasis myths such as Orpheus and Odysseus, noting that the twin springs of Forgetfulness and Memory also appear on Orphic gold funerary tablets."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Trophonius",
+     "url": "https://en.wikipedia.org/wiki/Trophonius",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ancient_Greece_Limestone_Votive_Relief%2C_350-325_BC_%2827880856203%29.jpg/500px-Ancient_Greece_Limestone_Votive_Relief%2C_350-325_BC_%2827880856203%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Limestone_Votive_Relief,_350-325_BC_(27880856203).jpg",
+     "author": "Gary Todd from Xinzheng, China",
+     "license": "CC0",
+     "title": "Ancient_Greece_Limestone_Votive_Relief,_350-325_BC_(27880856203).jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion",
+    "archaeology"
+   ],
+   "threads": [
+    "altered-states",
+    "classical-world",
+    "descents-to-the-underworld"
+   ]
+  },
+  {
+   "id": "urewe-iron-culture",
+   "title": "The Urewe culture: early iron-smelting furnaces of the African Great Lakes (c. 500 BCE–500 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -500,
+   "end": 500,
+   "dateNote": "c. 500 BCE–500 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon dating",
+    "metallurgical"
+   ],
+   "mainstream": "Around Lake Victoria in modern Kenya, Uganda, Tanzania, Rwanda, and Burundi, the Urewe archaeological tradition represents the earliest widespread Early Iron Age complex of eastern Africa. Characterised by distinctive bevelled, dimple-based pottery and brick-lined shaft furnaces capable of reaching temperatures above 1,100 °C, Urewe communities farmed sorghum and millet while forging iron hoes, knives, and spears.",
+   "alternatives": [
+    {
+     "label": "Preheated-air iron smelting debate",
+     "text": "Archaeologist Peter Schmidt argued from excavations in Buhaya (Tanzania) that ancient Great Lakes smelters placed clay tuyeres deep inside furnaces to preheat incoming air — producing medium-carbon steel centuries before similar preheating in Europe — though other archaeometallurgists debate how much preheating actually occurred."
+    },
+    {
+     "label": "Bantu expansion and independent origins",
+     "text": "Mainstream models associate Urewe with the eastward spread of Bantu-speaking farmers, while ongoing dating debates ask whether Great Lakes iron metallurgy arrived from Central/West Africa or included independent local innovations."
+    }
+   ],
+   "changed": "Excavations around Lake Victoria disproved older assumptions that sub-Saharan ironworking was a late, simple import, revealing sophisticated early furnace engineering.",
+   "sources": [
+    {
+     "title": "Archaeological evidence for modes of air supply into iron smelting furnaces in the African Great Lakes region",
+     "authors": "Lyaya, E.",
+     "year": 2016,
+     "doi": "10.1080/0067270x.2016.1210365",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Urewe",
+     "url": "https://en.wikipedia.org/wiki/Urewe",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Urewe_Culture_Map.png/500px-Urewe_Culture_Map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Urewe_Culture_Map.png",
+     "author": "Yaldi5",
+     "license": "CC BY-SA 4.0",
+     "title": "Urewe_Culture_Map.png"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "ancient-technology",
+    "great-lakes-africa"
+   ]
+  },
+  {
+   "id": "oxus-treasure",
+   "title": "The Oxus Treasure: Achaemenid gold rescued from bandits on the Amu Darya (c. 5th–4th c. BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -450,
+   "end": null,
+   "dateNote": "c. 550–330 BCE (found c. 1877–1880)",
+   "evidenceTypes": [
+    "archaeological",
+    "iconography",
+    "archival records"
+   ],
+   "mainstream": "Consisting of roughly 180 surviving gold and silver objects — including a miniature four-horse golden chariot, winged-griffin armlets, votive plaques, and about 1,500 coins — the Oxus Treasure is the most important surviving hoard of Achaemenid Persian metalwork. Discovered around 1877–1880 near Takht-i Kuwad on the Amu Darya (Oxus River) along the Tajik–Afghan border, much of it was seized by bandits from travelling merchants before British political officer Frederick Burton tracked the robbers down and recovered it.",
+   "alternatives": [
+    {
+     "label": "A temple deposit or royal treasury?",
+     "text": "Most archaeologists believe the hoard accumulated over generations as votive offerings at a Zoroastrian or river sanctuary, possibly the nearby Temple of the Oxus at Takht-i Sangin, rather than a single buried royal chest."
+    },
+    {
+     "label": "Forgeries mixed into the hoard",
+     "text": "Because merchants and local dealers bought pieces piecemeal in Rawalpindi bazaars, scholars recognise that a handful of 19th-century imitations entered the market alongside authentic Achaemenid masterpieces, requiring careful metallurgical vetting."
+    },
+    {
+     "label": "Repatriation debates",
+     "text": "The bulk of the treasure entered the British Museum via Augustus Wollaston Franks in 1897; Tajikistan has periodically raised calls for its return or long-term loan."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Oxus Treasure",
+     "url": "https://en.wikipedia.org/wiki/Oxus_Treasure",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/The_Oxus_Treasure_at_the_British_Museum%2C_London._From_Takht-i_Kuwad%2C_Tajikistan._Achaemenid_period%2C_5th-4th_century_BCE.jpg/500px-The_Oxus_Treasure_at_the_British_Museum%2C_London._From_Takht-i_Kuwad%2C_Tajikistan._Achaemenid_period%2C_5th-4th_century_BCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Oxus_Treasure_at_the_British_Museum,_London._From_Takht-i_Kuwad,_Tajikistan._Achaemenid_period,_5th-4th_century_BCE.jpg",
+     "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+     "license": "CC BY-SA 4.0",
+     "title": "The_Oxus_Treasure_at_the_British_Museum,_London._From_Takht-i_Kuwad,_Tajikistan._Achaemenid_period,_5th-4th_century_BCE.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "lost-treasures",
+    "iranian-worlds",
+    "repatriation-debates"
+   ]
+  },
+  {
+   "id": "nine-tripod-cauldrons",
+   "title": "The Nine Tripod Cauldrons (Jiuding): lost bronze symbols of the Mandate of Heaven (lost 219 BCE)",
+   "lane": "myth",
+   "status": "disputed",
+   "priority": 3,
+   "start": -219,
+   "end": null,
+   "dateNote": "Traditional Xia origin; recorded lost 256–219 BCE",
+   "statusNote": "Zhou-era sets of nine ritual bronze ding are archaeologically confirmed; the single mythic set cast by Yu the Great and the 219 BCE dragon-rope rescue are legendary",
+   "evidenceTypes": [
+    "textual",
+    "archaeological"
+   ],
+   "mainstream": "In Chinese tradition, Yu the Great cast nine monumental bronze ding (tripod cauldrons) from metal sent as tribute by the Nine Provinces, inscribing them with maps and spirits so rulers could ward off evil and demonstrate the Mandate of Heaven. Passed down from the Xia through the Shang and Zhou dynasties, the cauldrons were said to vanish into the Si River as the Zhou collapsed; in 219 BCE the First Emperor, Qin Shi Huang, reportedly ordered a thousand men to dredge the river, only for a dragon to bite through the rope as one cauldron broke the surface.",
+   "alternatives": [
+    {
+     "label": "Real Zhou ritual bronzes mythologised",
+     "text": "Archaeology confirms that sets of nine graduated bronze ding vessels really were the supreme status markers of Western and Eastern Zhou kings, suggesting the Jiuding legend grew around actual royal bronzes seized or melted down when Qin conquered Zhou in 256 BCE."
+    },
+    {
+     "label": "Symbolic propaganda of the Mandate",
+     "text": "Historians note that stories of the cauldrons growing miraculously heavy or light depending on a ruler's virtue served as political allegory rather than literal physics — and justified why new dynasties had to claim Heaven's favour without possessing the originals."
+    },
+    {
+     "label": "Still sunken in the Si River?",
+     "text": "Popular treasure-hunting lore occasionally speculates that the nine vessels remain buried in river silt in Shandong or Jiangsu, though no ancient royal set matching the legend has ever been found."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nine Tripod Cauldrons",
+     "url": "https://en.wikipedia.org/wiki/Nine_Tripod_Cauldrons",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "myth-legend",
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "lost-treasures",
+    "sacred-vessels",
+    "myths-about-history",
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "gold-of-tolosa",
+   "title": "The Cursed Gold of Tolosa (Aurum Tolosanum): plundered temple treasure that vanished in transit (106 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -106,
+   "end": null,
+   "dateNote": "106 BCE",
+   "evidenceTypes": [
+    "classical texts",
+    "historical records"
+   ],
+   "mainstream": "In 106 BCE, the Roman consul Quintus Servilius Caepio recaptured the Gallic town of Tolosa (Toulouse) and looted an immense treasure of gold and silver ingots deposited in sacred lakes and temples of the Volcae Tectosages. While being escorted to Massilia (Marseille), the convoy was ambushed by unknown raiders and the gold disappeared; the following year Caepio's army was annihilated by the Cimbri and Teutones at the Battle of Arausio, leaving him disgraced in exile and giving Rome the proverb 'he has the gold of Tolosa' for any ill-gotten, ruinous wealth.",
+   "alternatives": [
+    {
+     "label": "An inside job by Caepio",
+     "text": "Roman prosecutors and historians such as Strabo and Justin widely suspected Caepio arranged the ambush himself to embezzle the treasure, leading to his prosecution and loss of citizenship."
+    },
+    {
+     "label": "The Delphic curse legend",
+     "text": "Classical writers claimed the Volcae had originally stolen the gold during the 279 BCE Celtic sack of Apollo's sanctuary at Delphi, so Apollo's curse destroyed everyone who touched it — though Posidonius noted Delphi had already been stripped of its gold decades earlier, making the hoard more likely native Gallic sacred lake offerings."
+    },
+    {
+     "label": "Celtic votive lake deposits",
+     "text": "Modern archaeology confirms that Iron Age Gauls really did deposit gold torcs and bullion into sacred ponds and bogs as offerings, explaining the real-world origin of the Tolosa treasure."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gold of Tolosa",
+     "url": "https://en.wikipedia.org/wiki/Gold_of_Tolosa",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Boums.JPG/500px-Boums.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Boums.JPG",
+     "author": "AchilleT",
+     "license": "Public domain",
+     "title": "Boums.JPG"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend",
+    "archaeology"
+   ],
+   "threads": [
+    "lost-treasures",
+    "curses-and-hauntings",
+    "bog-bodies-and-offerings",
+    "celtic-worlds",
+    "myths-about-history",
+    "classical-world"
+   ]
   }
  ]
 }
