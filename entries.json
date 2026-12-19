@@ -122539,6 +122539,509 @@
     "rain-and-drought",
     "korean-kingdoms"
    ]
+  },
+  {
+   "id": "great-comet-1577",
+   "title": "The Great Comet of 1577: Tycho Brahe shatters Aristotle's crystal spheres (1577)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1577,
+   "end": null,
+   "dateNote": "November 1577–January 1578",
+   "evidenceTypes": [
+    "astronomy",
+    "historical records"
+   ],
+   "mainstream": "Visible across Europe, the Islamic world, and East Asia from November 1577 to January 1578, the Great Comet blazed with a vast curved tail observed by Taqi al-Din in Istanbul, Michael Maestlin in Tübingen, and Tycho Brahe on the Danish island of Hven. By comparing the comet's position against background stars from different latitudes, Tycho proved it showed almost no diurnal parallax — placing it at least four times farther away than the Moon, straight through the region where Aristotelian astronomy insisted solid, impenetrable crystal spheres carried the planets.",
+   "alternatives": [
+    {
+     "label": "Death of the solid heavens",
+     "text": "Together with the 1572 supernova, Tycho's measurements forced astronomers to abandon Aristotle's two-thousand-year-old model of immutable crystalline orbs, clearing the way for Kepler's elliptical orbits."
+    },
+    {
+     "label": "Omens vs natural philosophy",
+     "text": "While Tycho himself still regarded comets as divine warnings of war and plague — and pamphlets across Europe predicted catastrophe — his rigorous geometric method separated observational measurement from astrological fear."
+    }
+   ],
+   "changed": "Parallax measurements proved comets are superlunary bodies rather than atmospheric vapours, dismantling the Aristotelian solid-sphere cosmos.",
+   "sources": [
+    {
+     "title": "Wikipedia: Great Comet of 1577",
+     "url": "https://en.wikipedia.org/wiki/Great_Comet_of_1577",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Von_einem_Schrecklichen_vnd_Wunderbarlichen_Cometen_so_sich_den_Dienstag_nach_Martini_dieses_lauffenden_M._D._Lxxvij._Jahrs_am_Himmel_erzeiget_hat_%28grayscale%29.png/500px-thumbnail.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Von_einem_Schrecklichen_vnd_Wunderbarlichen_Cometen_so_sich_den_Dienstag_nach_Martini_dieses_lauffenden_M._D._Lxxvij._Jahrs_am_Himmel_erzeiget_hat_(grayscale).png",
+     "author": "Jiřrí Jakubuv Dačický",
+     "license": "Public domain",
+     "title": "Von_einem_Schrecklichen_vnd_Wunderbarlichen_Cometen_so_sich_den_Dienstag_nach_Martini_dieses_lauffenden_M._D._Lxxvij._Jahrs_am_Himmel_erzeiget_hat_(grayscale).png"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "sky-omens",
+    "ancient-astronomy",
+    "scientific-revolution"
+   ]
+  },
+  {
+   "id": "wanggongchang-explosion-1626",
+   "title": "The Wanggongchang Explosion: the mysterious Ming-dynasty blast that devastated Beijing (1626)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1626,
+   "end": null,
+   "dateNote": "30 May 1626",
+   "statusNote": "The devastating 30 May 1626 Beijing explosion is historically confirmed; whether it was purely a gunpowder-magazine detonation or involved a meteor airburst or tornado remains disputed",
+   "evidenceTypes": [
+    "historical chronicles",
+    "geological"
+   ],
+   "mainstream": "On the morning of 30 May 1626, a colossal explosion centred on the Wanggongchang imperial gunpowder armoury in southwestern Beijing flattened roughly two square kilometres, killed an estimated 20,000 people, and sent a mushroom-like dark cloud towering over the capital. Contemporary Ming accounts report bizarre details — including people stripped completely naked by the blast wave, stones and timber raining kilometres away, and the blast heard 150 kilometres distant — fuelling centuries of debate over whether gunpowder alone could explain it.",
+   "alternatives": [
+    {
+     "label": "Catastrophic gunpowder magazine accident",
+     "text": "Most historians point out that Wanggongchang was one of the Ming Empire's largest gunpowder depots, storing tens of thousands of kilograms of black powder; a chain-reaction detonation during handling or lightning strike could plausibly match the damage radius."
+    },
+    {
+     "label": "Bolide airburst or tornado hypotheses",
+     "text": "Some Chinese scientists and popular writers have proposed a Tunguska-like meteor airburst, a violent tornado hitting the arsenal, or a sudden release of subterranean natural gas to explain the strange wind-stripping and luminous phenomena reported in the Tianbian Dichao gazette."
+    },
+    {
+     "label": "Omen of the Ming collapse",
+     "text": "In the politically turbulent Tianqi reign, officials immediately read the disaster as Heaven's rebuke of the powerful eunuch Wei Zhongxian and the corrupt court — an omen later linked to the dynasty's fall in 1644."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Wanggongchang Explosion",
+     "url": "https://en.wikipedia.org/wiki/Wanggongchang_Explosion",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/John-Speed-The-Kingdome-of-China-1626-2544.jpg/500px-John-Speed-The-Kingdome-of-China-1626-2544.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:John-Speed-The-Kingdome-of-China-1626-2544.jpg",
+     "author": "John Speed",
+     "license": "Public domain",
+     "title": "John-Speed-The-Kingdome-of-China-1626-2544.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "anomalies",
+    "history"
+   ],
+   "threads": [
+    "cosmic-impacts",
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "transit-of-venus-1761",
+   "title": "The Transits of Venus (1761 & 1769): the first global scientific collaboration to measure the Sun",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1761,
+   "end": 1769,
+   "dateNote": "6 June 1761 & 3 June 1769",
+   "evidenceTypes": [
+    "astronomy",
+    "archival records"
+   ],
+   "mainstream": "Following Edmond Halley's 1716 proposal, astronomers from Britain, France, Russia, Sweden, and the American colonies fanned out to Siberia, Tahiti (aboard Captain James Cook's HMS Endeavour), South Africa, India, and Baja California to time Venus crossing the face of the Sun in 1761 and 1769. Even during the Seven Years' War, rival nations granted safe-conduct passes to astronomers, yielding the first accurate calculation of the Astronomical Unit — the distance from Earth to the Sun — at roughly 150 million kilometres.",
+   "alternatives": [
+    {
+     "label": "The mysterious Black Drop Effect",
+     "text": "Observers expecting crisp contact timings were thwarted when Venus appeared to stretch a dark teardrop ligament toward the Sun's limb — a blur caused by telescope diffraction and atmospheric seeing that introduced stubborn uncertainty into the measurements."
+    },
+    {
+     "label": "Mikhail Lomonosov and Venus's atmosphere",
+     "text": "Observing the 1761 transit from St. Petersburg, Russian polymath Mikhail Lomonosov noticed a luminous aureole around Venus's dark disc and deduced that the planet possesses a substantial atmosphere — a landmark discovery later confirmed by spacecraft."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Transit of Venus",
+     "url": "https://en.wikipedia.org/wiki/Transit_of_Venus",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/NASA%27s_SDO_Satellite_Captures_First_Image_of_2012_Venus_Transit_%28Full_Disc%29.jpg/500px-NASA%27s_SDO_Satellite_Captures_First_Image_of_2012_Venus_Transit_%28Full_Disc%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:NASA%27s_SDO_Satellite_Captures_First_Image_of_2012_Venus_Transit_(Full_Disc).jpg",
+     "author": "NASA/SDO, HMI",
+     "license": "CC BY 2.0",
+     "title": "NASA's_SDO_Satellite_Captures_First_Image_of_2012_Venus_Transit_(Full_Disc).jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "ocean-voyagers",
+    "ancient-astronomy",
+    "scientific-revolution",
+    "age-of-enlightenment"
+   ]
+  },
+  {
+   "id": "phrenology-gall-1796",
+   "title": "Phrenology: Franz Joseph Gall's skull-bump science that swept the 19th century (1796)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 2,
+   "start": 1796,
+   "end": 1850,
+   "dateNote": "1796–mid-19th century",
+   "evidenceTypes": [
+    "medical history",
+    "neuroscience"
+   ],
+   "mainstream": "Beginning in Vienna in 1796, anatomist Franz Joseph Gall proposed that the human mind consists of distinct mental faculties — such as combativeness, benevolence, and language — housed in separate brain 'organs' whose size moulded bumps and hollows on the outer skull. Popularised across Europe and America by Johann Spurzheim and George Combe, phrenology became a Victorian craze used in hiring, education, and criminal profiling before anatomical experiments decisively showed that skull contours do not reflect cortical traits.",
+   "alternatives": [
+    {
+     "label": "Debunked pseudoscience with dark social uses",
+     "text": "By the 1840s, neurophysiologists such as Pierre Flourens had discredited skull-reading, yet phrenological charts were widely deployed during the 19th century to justify racial hierarchies, colonial domination, and gender stereotypes."
+    },
+    {
+     "label": "A flawed stepping stone to brain localisation",
+     "text": "Historians of neuroscience note an ironic legacy: while Gall's cranial bumps and list of faculties were completely wrong, his core intuition that different regions of the cerebral cortex specialise in distinct functions was later vindicated by Paul Broca, Carl Wernicke, and modern brain imaging."
+    }
+   ],
+   "changed": "Discredited as pseudoscience in the 19th century, yet historians recognise its indirect role in prompting scientific research into cortical localisation.",
+   "sources": [
+    {
+     "title": "Wikipedia: Phrenology",
+     "url": "https://en.wikipedia.org/wiki/Phrenology",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Phrenological_skull%2C_European%2C_19th_century_CE._On_display_at_the_Wellcome_Collection%2C_London.jpg/500px-Phrenological_skull%2C_European%2C_19th_century_CE._On_display_at_the_Wellcome_Collection%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Phrenological_skull,_European,_19th_century_CE._On_display_at_the_Wellcome_Collection,_London.jpg",
+     "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+     "license": "CC BY-SA 4.0",
+     "title": "Phrenological_skull,_European,_19th_century_CE._On_display_at_the_Wellcome_Collection,_London.jpg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "hoaxes-exposed",
+    "knowledge-and-power",
+    "science-gone-wrong",
+    "pathological-science",
+    "age-of-enlightenment"
+   ]
+  },
+  {
+   "id": "new-madrid-earthquakes-1811",
+   "title": "The New Madrid Earthquakes: when the Mississippi ran backwards and Tecumseh's prophecy spread (1811–1812)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1811,
+   "end": 1812,
+   "dateNote": "December 1811–February 1812",
+   "evidenceTypes": [
+    "geological",
+    "seismology",
+    "historical records"
+   ],
+   "mainstream": "Between December 1811 and February 1812, three massive intraplate earthquakes (estimated magnitudes 7.0–7.7) struck the New Madrid Seismic Zone in the central Mississippi Valley, ringing church bells as far away as Boston and Washington, D.C. Uplift across the riverbed created temporary waterfalls and caused the Mississippi River to appear to flow backwards for hours, while vast tracts of forest sank to form Reelfoot Lake in Tennessee.",
+   "alternatives": [
+    {
+     "label": "Tecumseh's comet and earthquake prophecy",
+     "text": "Earlier in 1811, Shawnee leader Tecumseh had travelled south urging Native nations to unite, reportedly warning that he would stamp his foot and shake their houses; when the Great Comet of 1811 was followed by the December quake, both Indigenous and frontier accounts wove the seismic shock into a dramatic prophetic legend."
+    },
+    {
+     "label": "Mid-continent seismic puzzle",
+     "text": "Because New Madrid lies far from any active tectonic plate boundary, geologists spent generations debating why such huge quakes occurred there, tracing them to an ancient failed continental rift (the Reelfoot Rift) reactivated by modern crustal stress."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Seismic moment assessment of earthquakes in stable continental regions-III. New Madrid 1811-1812, Charleston 1886 and Lisbon 1755",
+     "authors": "Johnston, A.",
+     "year": 1996,
+     "doi": "10.1111/j.1365-246x.1996.tb05294.x",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: 1811–1812 New Madrid earthquakes",
+     "url": "https://en.wikipedia.org/wiki/1811%E2%80%931812_New_Madrid_earthquakes",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/New_Madrid_Erdbeben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:New_Madrid_Erdbeben.jpg",
+     "author": "UnknownUnknown , but published 1851 in a book by Henry Howe (1816–1893)",
+     "license": "Public domain",
+     "title": "New_Madrid_Erdbeben.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "sky-omens",
+    "earthquake-lore",
+    "native-north-america",
+    "prophecies"
+   ]
+  },
+  {
+   "id": "great-stink-1858",
+   "title": "The Great Stink of London: the sewage crisis that drove Bazalgette's sewers (1858)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1858,
+   "end": null,
+   "dateNote": "July–August 1858",
+   "evidenceTypes": [
+    "archival records",
+    "engineering history",
+    "medical history"
+   ],
+   "mainstream": "During the hot summer of 1858, raw sewage from nearly three million Londoners fermented along the tidal mudflats of the River Thames, producing an overpowering stench that forced curtains at the Houses of Parliament to be soaked in chloride of lime. Within eighteen days, Parliament approved funding for civil engineer Joseph Bazalgette's monumental network of brick intercepting sewers and Thames embankments, transforming London's sanitation and cutting cholera outbreaks in the decades that followed.",
+   "alternatives": [
+    {
+     "label": "Right engineering for the wrong theory",
+     "text": "Ironically, politicians acted mainly out of fear of 'miasma' (foul-smelling air believed to carry disease) rather than John Snow's waterborne germ findings from 1854 — yet intercepting sewage away from drinking-water intakes accidentally broke the faecal–oral chain of cholera anyway."
+    },
+    {
+     "label": "Turning point in urban public health",
+     "text": "Historians cite the Great Stink as a landmark moment when visible environmental collapse overcame laissez-faire reluctance to fund large-scale public infrastructure."
+    }
+   ],
+   "changed": "Although triggered by miasma fears, the resulting sewer system vindicated sanitation reform and helped clear the way for acceptance of waterborne germ theory.",
+   "sources": [
+    {
+     "title": "The Great Stink of London: Sir Joseph Bazalgette and the Cleansing of the Victorian Metropolis (review)",
+     "authors": "Porter, D.",
+     "year": 2001,
+     "doi": "10.1353/vic.2001.0074",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Great Stink",
+     "url": "https://en.wikipedia.org/wiki/Great_Stink",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/The_silent_highwayman.jpg/500px-The_silent_highwayman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_silent_highwayman.jpg",
+     "author": "Punch Magazine",
+     "license": "Public domain",
+     "title": "The_silent_highwayman.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "science-cosmos",
+    "catastrophes"
+   ],
+   "threads": [
+    "changed-understanding",
+    "plagues-and-epidemics",
+    "water-engineering",
+    "industrial-age-disasters"
+   ]
+  },
+  {
+   "id": "hms-challenger-1872",
+   "title": "The HMS Challenger Expedition: birth of modern oceanography and the Mariana Trench (1872–1876)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1872,
+   "end": 1876,
+   "dateNote": "December 1872–May 1876",
+   "evidenceTypes": [
+    "oceanographic",
+    "biological",
+    "archival records"
+   ],
+   "mainstream": "Sailing 68,890 nautical miles around the globe between 1872 and 1876, the converted Royal Navy corvette HMS Challenger carried a team of naturalists led by Charles Wyville Thomson to systematically sound, dredge, and sample the deep oceans. The expedition recorded the deepest point then known in the Mariana Trench (Challenger Deep, over 8,100 metres), mapped the Mid-Atlantic Ridge, catalogued more than 4,700 previously unknown marine species, and published 50 encyclopaedic volumes that founded modern oceanography.",
+   "alternatives": [
+    {
+     "label": "Overturning the Azoic Hypothesis",
+     "text": "For decades, influential naturalist Edward Forbes had argued that no life could survive below 550 metres; Challenger's deep dredges pulled up thriving sea lilies, brittle stars, and strange deep-sea fishes from abyssal plains, permanently demolishing the lifeless-abyss theory."
+    },
+    {
+     "label": "Polymetallic nodules discovered",
+     "text": "Challenger also dredged mysterious manganese-rich concretions from the Pacific seafloor — the very polymetallic nodules that sparked 20th-century deep-sea mining schemes and 21st-century 'dark oxygen' debates."
+    }
+   ],
+   "changed": "Deep-sea dredging overturned the Azoic Hypothesis, proving life flourishes even in the darkest abyssal trenches.",
+   "sources": [
+    {
+     "title": "Full Fathom 5000",
+     "authors": "Bell, G.",
+     "year": 2022,
+     "doi": "10.1093/oso/9780197541579.001.0001",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Challenger expedition",
+     "url": "https://en.wikipedia.org/wiki/Challenger_expedition",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/HMS_Challenger_%281858%29.jpg/500px-HMS_Challenger_%281858%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:HMS_Challenger_(1858).jpg",
+     "author": "Unidentified engraver",
+     "license": "Public domain",
+     "title": "HMS_Challenger_(1858).jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "ocean-voyagers",
+    "sea-mysteries",
+    "tested-by-experiment"
+   ]
+  },
+  {
+   "id": "great-diamond-hoax-1872",
+   "title": "The Great Diamond Hoax of 1872: the salted Wyoming gem field exposed by Clarence King (1872)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1872,
+   "end": null,
+   "dateNote": "1872",
+   "evidenceTypes": [
+    "archival records",
+    "geological"
+   ],
+   "mainstream": "In 1872, two prospectors, Philip Arnold and John Slack, walked into the Bank of California with sacks of rough diamonds, rubies, and emeralds, convincing San Francisco financier William Chapman Ralston, Baron Rothschild's agents, and Tiffany's gem appraiser that they had found a fabulously rich diamond field in the American West. Investors paid roughly $660,000 before U.S. Geological Survey pioneer Clarence King tracked down the secret mesa in northwestern Colorado/Wyoming and proved the site had been 'salted' — finding cut stones, gems jammed into ant hills, and minerals that never occur together in nature.",
+   "alternatives": [
+    {
+     "label": "A triumph of field geology",
+     "text": "King's rapid exposure of the scam became a textbook case of scientific scepticism defeating Wall Street gold-rush fever, boosting the prestige of professional geological surveys in the United States."
+    },
+    {
+     "label": "What happened to the hoaxers?",
+     "text": "Arnold had bought low-grade industrial bort diamonds in London and Antwerp; after the fraud collapsed he settled out of court with Ralston for a fraction of the money and died in a Kentucky gunfight in 1879, while Slack vanished into New Mexico."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Great Diamond Hoax",
+     "url": "https://en.wikipedia.org/wiki/Great_Diamond_Hoax",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Clarence_King.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Clarence_King.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Clarence_King.jpg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "history"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "tested-by-experiment",
+    "showmen-and-spectacle"
+   ]
+  },
+  {
+   "id": "bone-wars-1877",
+   "title": "The Bone Wars: Cope vs. Marsh, Badlands sabotage, and 130+ new dinosaurs (1877–1892)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1877,
+   "end": 1892,
+   "dateNote": "1877–1892",
+   "evidenceTypes": [
+    "palaeontological",
+    "archival records"
+   ],
+   "mainstream": "What began as a collegial friendship between American palaeontologists Edward Drinker Cope and Othniel Charles Marsh deteriorated into a bitter 15-year fossil-hunting war across the American West after Marsh publicly pointed out that Cope had mounted a plesiosaur's skull on the wrong end of its spine. Rival crews bribed quarrymen, spied on digs, rushed competing species names into print, and even dynamited fossil sites to keep them out of the other's hands — yet together the two men named more than 130 new dinosaur species, including Triceratops, Stegosaurus, Allosaurus, and Diplodocus.",
+   "alternatives": [
+    {
+     "label": "Scientific rush and taxonomic chaos",
+     "text": "Their race to publish first created decades of taxonomic confusion — including Marsh naming Brontosaurus separately from Apatosaurus, a debate only revisited by modern cladistics in 2015 — while financially ruining Cope and tarnishing both reputations."
+    },
+    {
+     "label": "Indigenous lands and fossil extraction",
+     "text": "Modern historians of science note that the Bone Wars unfolded directly alongside the U.S. Army's wars against the Lakota and Cheyenne, with fossil expeditions relying on military escorts and extracting specimens from contested Indigenous territories."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bone Wars",
+     "url": "https://en.wikipedia.org/wiki/Bone_Wars",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Othniel_Charles_Marsh_%26_Edward_Drinker_Cope_bw.jpg/500px-Othniel_Charles_Marsh_%26_Edward_Drinker_Cope_bw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Othniel_Charles_Marsh_%26_Edward_Drinker_Cope_bw.jpg",
+     "author": "Frederick Gutekunst",
+     "license": "Public domain",
+     "title": "Othniel_Charles_Marsh_&_Edward_Drinker_Cope_bw.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "dragons-and-fossils",
+    "knowledge-and-power",
+    "native-north-america"
+   ]
   }
  ]
 }
