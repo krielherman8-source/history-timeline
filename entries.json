@@ -121908,6 +121908,12 @@
      "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
      "license": "CC BY-SA 4.0",
      "title": "The_Oxus_Treasure_at_the_British_Museum,_London._From_Takht-i_Kuwad,_Tajikistan._Achaemenid_period,_5th-4th_century_BCE.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=MWZhD4cabd0",
+     "title": "Scythians: scientific analysis of the Oxus treasure",
+     "channel": "The British Museum"
     }
    ],
    "categories": [
@@ -122301,6 +122307,12 @@
      "author": "X-ray: NASA/CXC/Rutgers/G.Cassam-Chenaï, J.Hughes et al.; Radio: NRAO/AUI/NSF/GBT/VLA/Dyer, Maddalena & Cornwell; Optica",
      "license": "CC BY 4.0",
      "title": "Supernova_Remnant_SN_1006.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=BukKR_41r9g",
+     "title": "SN 1006 in 60 Seconds (HIGH DEFINITION)",
+     "channel": "Chandra X-ray Observatory"
     }
    ],
    "categories": [
@@ -122466,6 +122478,12 @@
      "author": "Cresques Abraham",
      "license": "Public domain",
      "title": "Compass_rose_from_Catalan_Atlas_(1375).jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=O3YJMaL55TM",
+     "title": "Mansa Musa, one of the wealthiest people who ever lived - Jessica Smith",
+     "channel": "TED-Ed"
     }
    ],
    "categories": [
@@ -122580,6 +122598,12 @@
      "author": "Jiřrí Jakubuv Dačický",
      "license": "Public domain",
      "title": "Von_einem_Schrecklichen_vnd_Wunderbarlichen_Cometen_so_sich_den_Dienstag_nach_Martini_dieses_lauffenden_M._D._Lxxvij._Jahrs_am_Himmel_erzeiget_hat_(grayscale).png"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=yB9HHyPpKds",
+     "title": "Comets: Crash Course Astronomy #21",
+     "channel": "CrashCourse"
     }
    ],
    "categories": [
@@ -122688,6 +122712,12 @@
      "author": "NASA/SDO, HMI",
      "license": "CC BY 2.0",
      "title": "NASA's_SDO_Satellite_Captures_First_Image_of_2012_Venus_Transit_(Full_Disc).jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=Zuh87q53Ehg",
+     "title": "Chasing Venus lecture series, Part 2: Endeavour's Wake: Captain Cook and the Transit of Venus",
+     "channel": "Smithsonian Libraries and Archives"
     }
    ],
    "categories": [
@@ -122741,6 +122771,12 @@
      "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
      "license": "CC BY-SA 4.0",
      "title": "Phrenological_skull,_European,_19th_century_CE._On_display_at_the_Wellcome_Collection,_London.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=ojxqUcfTpm0",
+     "title": "Phrenology: The weirdest pseudoscience of them all? - BBC REEL",
+     "channel": "BBC Global"
     }
    ],
    "categories": [
@@ -122804,6 +122840,12 @@
      "author": "UnknownUnknown , but published 1851 in a book by Henry Howe (1816–1893)",
      "license": "Public domain",
      "title": "New_Madrid_Erdbeben.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=Jh_DSYoS4Js",
+     "title": "Effects and Accounts of the 1811-1812 New Madrid Earthquakes",
+     "channel": "USGS"
     }
    ],
    "categories": [
@@ -122866,6 +122908,12 @@
      "author": "Punch Magazine",
      "license": "Public domain",
      "title": "The_silent_highwayman.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=5JuDNUgekRs",
+     "title": "What’s inside Britain's biggest sewer? – BBC News",
+     "channel": "BBC News"
     }
    ],
    "categories": [
@@ -123031,6 +123079,12 @@
      "author": "Frederick Gutekunst",
      "license": "Public domain",
      "title": "Othniel_Charles_Marsh_&_Edward_Drinker_Cope_bw.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=v8s9_64mDsI",
+     "title": "The Bone Wars: A Feud That Rocked U.S. Paleontology",
+     "channel": "SciShow"
     }
    ],
    "categories": [
@@ -123090,6 +123144,12 @@
      "author": "Unknown authorUnknown author",
      "license": "Public domain",
      "title": "Lysenko_with_Stalin.gif"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=MuikGTW1LvQ",
+     "title": "Stalin’s War on Genetics | HISTORY This Week",
+     "channel": "HISTORY"
     }
    ],
    "categories": [
@@ -123430,7 +123490,14 @@
      "type": "encyclopedia"
     }
    ],
-   "media": [],
+   "media": [
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=8HslUzw35mc",
+     "title": "Homeopathy Explained – Gentle Healing or Reckless Fraud?",
+     "channel": "Kurzgesagt – In a Nutshell"
+    }
+   ],
    "categories": [
     "science-cosmos",
     "hoaxes",
