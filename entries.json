@@ -123042,6 +123042,498 @@
     "knowledge-and-power",
     "native-north-america"
    ]
+  },
+  {
+   "id": "lysenkoism-1935",
+   "title": "Lysenkoism: the Soviet political suppression of Mendelian genetics (1935–1964)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 2,
+   "start": 1935,
+   "end": 1964,
+   "dateNote": "1935–1964",
+   "evidenceTypes": [
+    "archival records",
+    "biological",
+    "historical records"
+   ],
+   "mainstream": "Backed by Joseph Stalin and later Nikita Khrushchev, Soviet agronomist Trofim Lysenko rejected Mendelian genetics and chromosomes as 'bourgeois pseudoscience', claiming instead that plants and animals could be rapidly transformed by environmental conditioning (vernalisation) and pass those acquired traits to offspring. In 1948, classical genetics was formally banned across the USSR: thousands of biologists were fired, imprisoned, or — like pioneer botanist Nikolai Vavilov — died in prison, setting Soviet biology back decades and contributing to disastrous agricultural policies in both the USSR and Maoist China.",
+   "alternatives": [
+    {
+     "label": "Ideology overriding experimental evidence",
+     "text": "Historians of science treat Lysenkoism as the clearest modern case of state power enforcing a falsified scientific doctrine, showing what happens when political orthodoxy replaces independent replication."
+    },
+    {
+     "label": "Modern epigenetics comparisons",
+     "text": "Occasionally commentators compare Lysenko's ideas to modern epigenetics; mainstream biologists stress that while limited transgenerational epigenetic marks exist, they operate through molecular mechanisms on DNA and never vindicated Lysenko's claims of transforming wheat into rye or rejecting genes."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Lysenkoism and the Suppression of Genetics in the PRC, 1949–1956",
+     "authors": "Schneider, L.",
+     "year": 2010,
+     "doi": "10.5040/9781666988505.ch-13",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Lysenkoism",
+     "url": "https://en.wikipedia.org/wiki/Lysenkoism",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Lysenko_with_Stalin.gif/500px-Lysenko_with_Stalin.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lysenko_with_Stalin.gif",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Lysenko_with_Stalin.gif"
+    }
+   ],
+   "categories": [
+    "history",
+    "science-cosmos",
+    "hoaxes"
+   ],
+   "threads": [
+    "knowledge-and-power",
+    "suppressed-beliefs",
+    "science-gone-wrong",
+    "pathological-science"
+   ]
+  },
+  {
+   "id": "project-habakkuk-1943",
+   "title": "Project Habakkuk: Churchill's WWII plan for an aircraft carrier made of pykrete ice (1943)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1943,
+   "end": null,
+   "dateNote": "1942–1944",
+   "evidenceTypes": [
+    "archival records",
+    "engineering history"
+   ],
+   "mainstream": "To close the mid-Atlantic air gap against German U-boats without exhausting scarce steel supplies, eccentric British inventor Geoffrey Pyke proposed building colossal unsinkable aircraft carriers out of ice — an idea enthusiastically backed by Winston Churchill and Lord Mountbatten. When engineers found that freezing 14% wood pulp into water created 'pykrete', a slow-melting composite nearly as tough as concrete, a 1,000-ton refrigerated prototype was secretly built on Patricia Lake in Alberta, Canada, in 1943 before rising costs and longer-range aircraft led the Allies to cancel the project.",
+   "alternatives": [
+    {
+     "label": "The Quebec Conference gunshot legend",
+     "text": "A famous wartime anecdote holds that Mountbatten demonstrated pykrete's strength at the 1943 Quebec Conference by firing a pistol at a block of plain ice (shattering it) and then at a block of pykrete — whose ricocheting bullet grazed Admiral Ernest King's trouser leg; historians note details vary across accounts, though the pykrete toughness tests themselves are well documented."
+    },
+    {
+     "label": "Feasible physics, impractical logistics",
+     "text": "Post-war engineering reviews confirmed that pykrete really is remarkably bullet-resistant and slow to melt, yet a full-scale 2-million-ton ice ship would have required more steel for its refrigeration plant and hull bracing than an entire fleet of conventional carriers."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Project Habakkuk",
+     "url": "https://en.wikipedia.org/wiki/Project_Habakkuk",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Habakukk_aircraft_01_%28cropped%29.jpg/500px-Habakukk_aircraft_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Habakukk_aircraft_01_(cropped).jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Habakukk_aircraft_01_(cropped).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "science-cosmos"
+   ],
+   "threads": [
+    "tested-by-experiment",
+    "secrets-kept-for-decades",
+    "canadian-worlds"
+   ]
+  },
+  {
+   "id": "pont-saint-esprit-1951",
+   "title": "The Pont-Saint-Esprit Mass Poisoning: France's \"cursed bread\" — ergot, mercury, or CIA LSD? (1951)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1951,
+   "end": null,
+   "dateNote": "August 1951",
+   "statusNote": "The 1951 mass poisoning and hallucinations are confirmed; the exact toxic agent (ergot, mercury fungicide, mycotoxin, or claimed covert LSD) remains disputed",
+   "evidenceTypes": [
+    "medical history",
+    "archival records",
+    "toxicology"
+   ],
+   "mainstream": "In August 1951, more than 250 residents of the southern French town of Pont-Saint-Esprit fell violently ill after eating bread from a local bakery, suffering burning limbs, delirium, and terrifying hallucinations that left at least five people dead and dozens committed to asylums. Investigators quickly focused on contaminated flour — most famously ergot fungus (Claviceps purpurea), which produces psychoactive alkaloids — though no definitive toxin was ever isolated from surviving bread samples.",
+   "alternatives": [
+    {
+     "label": "Ergotism vs organic mercury or mycotoxins",
+     "text": "While local physicians blamed ergotism ('St. Anthony's Fire'), later toxicologists pointed out that the symptoms also fit poisoning by Panogen (an organic mercury fungicide used on seed grain) or nitrogen trichloride flour bleach, and that ergot was never conclusively proven in lab tests."
+    },
+    {
+     "label": "The 2009 CIA MKUltra LSD claim",
+     "text": "In 2009, journalist Hank Albarelli Jr. argued from declassified U.S. documents that the CIA and U.S. Army Special Operations Division secretly sprayed or laced the town with LSD as part of Cold War mind-control experiments; historians and French investigators largely view this claim as unproven, noting the symptoms lasted days longer than typical LSD trips and lacked direct documentary proof of an operation in the town."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1951 Pont-Saint-Esprit mass poisoning",
+     "url": "https://en.wikipedia.org/wiki/1951_Pont-Saint-Esprit_mass_poisoning",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Pont-Saint-Esprit_10.JPG/500px-Pont-Saint-Esprit_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pont-Saint-Esprit_10.JPG",
+     "author": "Vi..Cult...",
+     "license": "CC BY-SA 3.0",
+     "title": "Pont-Saint-Esprit_10.JPG"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "history",
+    "catastrophes"
+   ],
+   "threads": [
+    "collective-experiences",
+    "altered-states",
+    "cold-war-secrets",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "lituya-bay-megatsunami-1958",
+   "title": "The Lituya Bay Megatsunami: the 524-metre Alaskan wave geologists first doubted (1958)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1958,
+   "end": null,
+   "dateNote": "9 July 1958",
+   "evidenceTypes": [
+    "geological",
+    "eyewitness accounts",
+    "seismology"
+   ],
+   "mainstream": "On 9 July 1958, a magnitude 7.8 earthquake along the Fairweather Fault triggered a 30-million-cubic-metre rockslide into the narrow fjord of Lituya Bay, Alaska, generating a colossal splash wave that stripped trees and soil up to 524 metres (1,720 feet) high on the opposite mountain slope — the tallest wave ever recorded in human history. Two fishing boats anchored in the bay were swept over the spit or lifted above the treetops, with five survivors living to describe the wall of water.",
+   "alternatives": [
+    {
+     "label": "From scepticism to physical confirmation",
+     "text": "Before 1958, many geologists doubted that waves hundreds of metres high could occur outside mythical flood stories; USGS geologist Don Miller's field mapping of the razor-sharp forest trimline and later scale-model flume tests by Hermann Fritz proved landslide-generated megatsunamis are physically real."
+    },
+    {
+     "label": "Tlingit oral memory of giant waves",
+     "text": "Local Tlingit oral traditions had long described Lituya Bay as home to Kah Lituya, a sea spirit who periodically shook the waters and swallowed canoes — preserving cultural memory of earlier trimline waves geologists later dated to 1853, 1899, and 1936."
+    }
+   ],
+   "changed": "Direct field mapping and eyewitness survival proved landslide megatsunamis over 500 metres high can occur, validating earlier trimline evidence and local Indigenous oral traditions.",
+   "sources": [
+    {
+     "title": "The Alaska earthquake of July 10, 1958: Giant wave in Lituya Bay",
+     "authors": "Miller, D.",
+     "year": 1960,
+     "doi": "10.1785/bssa0500020253",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: 1958 Lituya Bay earthquake and megatsunami",
+     "url": "https://en.wikipedia.org/wiki/1958_Lituya_Bay_earthquake_and_megatsunami",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/1958_Lituya_Bay_earthquake_and_megatsunami.jpg/500px-1958_Lituya_Bay_earthquake_and_megatsunami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:1958_Lituya_Bay_earthquake_and_megatsunami.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "CC0",
+     "title": "1958_Lituya_Bay_earthquake_and_megatsunami.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "deep-oral-memory",
+    "pacific-northwest",
+    "tsunami-memory"
+   ]
+  },
+  {
+   "id": "project-west-ford-1963",
+   "title": "Project West Ford: 480 million copper needles launched into Earth orbit (1963)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1963,
+   "end": null,
+   "dateNote": "May 1963",
+   "evidenceTypes": [
+    "astronomy",
+    "archival records",
+    "military history"
+   ],
+   "mainstream": "Fearing Soviet sabotage of undersea cables and solar-storm disruption of the natural ionosphere, MIT Lincoln Laboratory and the U.S. Air Force launched 480 million hair-thin copper dipole needles into a 3,500-kilometre polar orbit in May 1963, forming an artificial 15-kilometre-wide reflective ring around Earth to bounce military radio signals. Although the belt briefly relayed voice and data between California and Massachusetts, the rapid rise of active communications satellites soon rendered the scheme obsolete.",
+   "alternatives": [
+    {
+     "label": "International scientific outcry",
+     "text": "Optical and radio astronomers worldwide — including the International Astronomical Union and Sir Bernard Lovell — protested that filling orbit with metallic chaff could blind radio telescopes and pollute near-Earth space, prompting the first global debates over space debris."
+    },
+    {
+     "label": "Clumps still orbiting decades later",
+     "text": "While most individual needles deorbited within a few years due to solar radiation pressure as planned, dozens of tightly fused clumps failed to disperse and remain tracked in medium Earth orbit more than sixty years later."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Optical Effects of the 1963 Project West Ford Experiment",
+     "authors": "Liller, W.",
+     "year": 1964,
+     "doi": "10.1126/science.143.3605.437",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Project West Ford",
+     "url": "https://en.wikipedia.org/wiki/Project_West_Ford",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/West_Ford_Needles_and_Stamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:West_Ford_Needles_and_Stamp.jpg",
+     "author": "Stamp produced by  theUnited States Post Office Department",
+     "license": "Public domain",
+     "title": "West_Ford_Needles_and_Stamp.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "space-race",
+    "cold-war-secrets"
+   ]
+  },
+  {
+   "id": "project-azorian-1974",
+   "title": "Project Azorian and the Glomar Explorer: the CIA's fake mining ship and \"neither confirm nor deny\" (1974)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1974,
+   "end": null,
+   "dateNote": "July–August 1974 (partially declassified 2010)",
+   "evidenceTypes": [
+    "declassified documents",
+    "archival records",
+    "oceanographic"
+   ],
+   "mainstream": "In 1974, the CIA secretly spent hundreds of millions of dollars to build the Hughes Glomar Explorer — ostensibly a deep-sea manganese-nodule mining vessel funded by billionaire Howard Hughes — to secretly grapple and lift the sunken Soviet ballistic-missile submarine K-129 from 5,000 metres beneath the Pacific Ocean. During recovery, part of the submarine broke free and fell back to the seafloor, though the CIA retrieved a forward section; when journalist Jack Anderson broke the story in 1975, the agency's refusal to respond to FOIA requests coined the legal 'Glomar response': 'we can neither confirm nor deny.'",
+   "alternatives": [
+    {
+     "label": "What was actually recovered?",
+     "text": "Declassified CIA histories acknowledge recovering part of K-129's bow and the remains of six Soviet sailors (who were buried at sea with military honours), while competing accounts debate whether any nuclear torpedoes or codebooks were ever retrieved."
+    },
+    {
+     "label": "A cover story that reshaped oceanography",
+     "text": "To make the Howard Hughes mining cover convincing, the CIA genuinely spurred commercial interest in deep-sea polymetallic nodule mining — inadvertently launching a real global rush to study abyssal mineral fields."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Project Azorian",
+     "url": "https://en.wikipedia.org/wiki/Project_Azorian",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/USNS_Glomar_Explorer_%28T-AG-193%29.jpg/500px-USNS_Glomar_Explorer_%28T-AG-193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:USNS_Glomar_Explorer_(T-AG-193).jpg",
+     "author": "U.S. Government",
+     "license": "Public domain",
+     "title": "USNS_Glomar_Explorer_(T-AG-193).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "anomalies"
+   ],
+   "threads": [
+    "sea-mysteries",
+    "cold-war-secrets",
+    "secrets-kept-for-decades"
+   ]
+  },
+  {
+   "id": "benveniste-water-memory-1988",
+   "title": "Jacques Benveniste and \"Water Memory\": the Nature homeopathy paper investigated by a magician (1988)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 2,
+   "start": 1988,
+   "end": null,
+   "dateNote": "June–July 1988",
+   "evidenceTypes": [
+    "experimental physics",
+    "biological",
+    "independent replication"
+   ],
+   "mainstream": "In June 1988, the leading journal Nature published a paper by French immunologist Jacques Benveniste and colleagues claiming that white blood cells reacted to antibody solutions diluted so many times that not a single antibody molecule remained — implying water retained a 'memory' of substances once dissolved in it, a sensational apparent vindication of homeopathy. Nature's editor John Maddox published the paper only on condition that an investigation team — including fraud-buster Walter Stewart and stage magician James Randi — visit Benveniste's Paris lab; once samples were properly blinded, the effect vanished completely.",
+   "alternatives": [
+    {
+     "label": "Blind testing and observer bias",
+     "text": "The Nature team concluded that the earlier positive results stemmed from unblinded cell counting, statistical cherry-picking, and experimenter expectation rather than physical water memory; subsequent independent blinded replications published in Nature (1993) and elsewhere also failed to reproduce the effect."
+    },
+    {
+     "label": "Benveniste's later defence",
+     "text": "Benveniste denounced the investigation as a witch-hunt and later claimed water memory could be recorded digitally and transmitted by email, winning two satirical Ig Nobel Prizes; mainstream physics and chemistry regard water-memory claims as thoroughly refuted."
+    }
+   ],
+   "changed": "The high-profile Nature investigation became a textbook demonstration of why double-blind protocols and independent replication are indispensable in experimental science.",
+   "sources": [
+    {
+     "title": "Human basophil degranulation triggered by very dilute antiserum against IgE",
+     "authors": "Davenas, E. et al.",
+     "year": 1988,
+     "doi": "10.1038/333816a0",
+     "type": "paper"
+    },
+    {
+     "title": "\"High-dilution\" experiments a delusion",
+     "authors": "Maddox, J. et al.",
+     "year": 1988,
+     "doi": "10.1038/334287a0",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Water memory",
+     "url": "https://en.wikipedia.org/wiki/Water_memory",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "science-cosmos",
+    "hoaxes",
+    "anomalies"
+   ],
+   "threads": [
+    "changed-understanding",
+    "hoaxes-exposed",
+    "seeing-what-we-expect",
+    "tested-by-experiment",
+    "pathological-science",
+    "scientific-false-alarms"
+   ]
+  },
+  {
+   "id": "taos-hum-1993",
+   "title": "The Taos Hum: the persistent low-frequency sound of northern New Mexico (1993)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1993,
+   "end": null,
+   "dateNote": "1993 investigation (reports from c. 1991)",
+   "statusNote": "Residents' distress and the 1993 multi-lab investigation are confirmed; the physical or physiological cause of the Taos Hum remains disputed",
+   "evidenceTypes": [
+    "acoustic",
+    "official inquiries",
+    "eyewitness accounts"
+   ],
+   "mainstream": "Beginning in the early 1990s, roughly two percent of residents in and around Taos, New Mexico, reported hearing a maddening, persistent low-frequency droning sound — like a distant idling diesel engine — most audible indoors at night, prompting a U.S. Congressional inquiry and a 1993 field study by scientists from Los Alamos National Laboratory, Sandia National Laboratories, and the University of New Mexico. Despite sensitive acoustic, seismic, and electromagnetic monitoring, researchers detected no single external signal matching the reported hum, placing Taos alongside similar 'Hum' reports from Bristol, Kokomo, and Windsor.",
+   "alternatives": [
+    {
+     "label": "Auditory physiology and spontaneous tinnitus",
+     "text": "Many acousticians and audiologists suggest the Hum arises in a subset of listeners from low-frequency tinnitus, otoacoustic emissions, or heightened sensitivity to ordinary ambient industrial noise such as high-pressure gas pipelines and electrical grids."
+    },
+    {
+     "label": "Industrial or military low-frequency sources",
+     "text": "At other sites — notably Windsor, Ontario (traced largely to blast furnaces on Zug Island) and Kokomo, Indiana — industrial machinery explained much of the noise, while speculative theories about Taos have blamed ELF military transmitters or subterranean acoustics without verified proof."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: The Hum",
+     "url": "https://en.wikipedia.org/wiki/The_Hum",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "anomalies",
+    "science-cosmos"
+   ],
+   "threads": [
+    "strange-sounds",
+    "fortean-phenomena"
+   ]
+  },
+  {
+   "id": "michigan-ufo-1994",
+   "title": "The 1994 West Michigan UFO Event: 300 witnesses and National Weather Service radar tracks (1994)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1994,
+   "end": null,
+   "dateNote": "8 March 1994",
+   "statusNote": "The 911 calls and NWS radar operator's observations are confirmed; whether the cause was anomalous radar propagation and mirages or unexplained aerial craft remains disputed",
+   "evidenceTypes": [
+    "radar",
+    "eyewitness accounts",
+    "meteorological"
+   ],
+   "mainstream": "On the night of 8 March 1994, more than 300 residents across Holland, Muskegon, and western Michigan called 911 to report rows of bright red, white, and blue lights hovering, darting, and hovering over Lake Michigan for nearly two hours. Remarkably, National Weather Service meteorologist Jack Bushong at the Muskegon airport tracked three to four distinct, fast-moving radar returns over the lake on Doppler weather radar, describing targets that appeared to hover, climb abruptly, and move in triangular formations.",
+   "alternatives": [
+    {
+     "label": "Temperature inversions and anomalous propagation",
+     "text": "Skeptical meteorologists and investigators note that strong nocturnal temperature inversions over cold Lake Michigan routinely bend radar beams (anomalous propagation) and create shimmering mirages of distant aircraft, shoreline lights, or Great Lakes freighters."
+    },
+    {
+     "label": "Unexplained radar-visual correlation",
+     "text": "UFO researchers highlight the case as a rare post-Cold-War civilian radar-visual event in which a trained government meteorologist independently tracked manoeuvring targets over water at the same time hundreds of citizens flooded emergency lines."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1994 Michigan UFO event",
+     "url": "https://en.wikipedia.org/wiki/1994_Michigan_UFO_event",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "aliens-ufo",
+    "anomalies"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "collective-experiences",
+    "mysterious-lights",
+    "seeing-what-we-expect",
+    "radar-cases",
+    "mirages-and-optical-illusions"
+   ]
   }
  ]
 }
