@@ -124184,6 +124184,582 @@
     "steppe-empires",
     "mongolia-and-siberia"
    ]
+  },
+  {
+   "id": "musawwarat-es-sufra",
+   "title": "Musawwarat es-Sufra: the Meroitic \"Great Enclosure\" of Sudan, its Lion Temple and elephant imagery (c. 3rd century BCE onward)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -300,
+   "end": 350,
+   "dateNote": "mainly from the 3rd century BCE; Meroitic period",
+   "evidenceTypes": [
+    "archaeological",
+    "epigraphic",
+    "art historical"
+   ],
+   "mainstream": "Musawwarat es-Sufra lies in a basin among low sandstone hills of the western Butana in Sudan, about 180 km north-east of Khartoum and away from the Nile. With Meroë and Naqa it forms the UNESCO World Heritage property 'Archaeological Sites of the Island of Meroe'. Its main feature, the Great Enclosure, is a labyrinth-like complex of about 45,000 square metres, mostly built in the 3rd century BCE, whose plan the excavator Fritz Hintze called 'without parallel in the entire Nile valley'. The nearby Lion Temple, built by King Arnekhamani, is dedicated to the lion god Apedemak and shows a three-headed form of the god. A great reservoir (hafir) about 250 metres across stored rainwater from the short wet season, and images of elephants are unusually common across the site.",
+   "alternatives": [
+    {
+     "label": "Purpose debated",
+     "text": "Earlier suggestions for the Great Enclosure included a college, a hospital, a pilgrimage centre and an elephant-training camp; none has been confirmed, and its function remains uncertain."
+    },
+    {
+     "label": "Elephants and royal power",
+     "text": "The many elephant depictions suggest the animal had a special role at Musawwarat, perhaps linked to ceremony or to the capture of elephants, which the Ptolemaic rulers of Egypt sought from the south."
+    },
+    {
+     "label": "African royal women",
+     "text": "The historian Basil Davidson suggested that at least four Kushite queens — Amanirenas, Amanishakheto, Nawidemak and Amanitore — may have spent part of their lives at Musawwarat."
+    }
+   ],
+   "sources": [
+    {
+     "title": "UNESCO World Heritage Centre: Archaeological Sites of the Island of Meroe",
+     "url": "https://whc.unesco.org/en/list/1336/",
+     "type": "museum"
+    },
+    {
+     "title": "Wikipedia: Musawwarat es-Sufra",
+     "url": "https://en.wikipedia.org/wiki/Musawwarat_es-Sufra",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Apedemak_temple_in_Musawwarat_es-sufra_2018.jpg/500px-Apedemak_temple_in_Musawwarat_es-sufra_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Apedemak_temple_in_Musawwarat_es-sufra_2018.jpg",
+     "author": "Vaido Otsar",
+     "license": "CC BY-SA 4.0",
+     "title": "Apedemak_temple_in_Musawwarat_es-sufra_2018.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "water-engineering",
+    "trade-networks"
+   ]
+  },
+  {
+   "id": "loropeni-ruins",
+   "title": "The ruins of Loropéni: stone-walled enclosures of Burkina Faso and the West African gold trade (c. 11th–19th century)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1000,
+   "end": 1850,
+   "dateNote": "at least c. 1000 years old; height 14th–17th century; abandoned early 19th century",
+   "evidenceTypes": [
+    "archaeological",
+    "oral tradition",
+    "heritage records"
+   ],
+   "mainstream": "Near the town of Loropéni in southern Burkina Faso stand the best preserved of about ten stone-walled enclosures in the region. The main enclosure covers a little over one hectare, with walls up to about 6 metres high built without mortar. It is dated to at least a thousand years ago and is thought to have prospered through the trans-Saharan gold trade, reaching its height between the 14th and 17th centuries before being abandoned in the early 19th century. In 2009 it became Burkina Faso's first UNESCO World Heritage Site.",
+   "alternatives": [
+    {
+     "label": "A gold-trading stronghold",
+     "text": "A common interpretation links the high walls to protecting gold or traders connected with routes toward Djenné, Timbuktu and Gao; this rests largely on circumstantial evidence."
+    },
+    {
+     "label": "Who built them?",
+     "text": "Local traditions variously credit the Kaan (Gan), Lobi or Lorhon (Kulango) peoples. One assessment notes that the revised timeline suggests the Kaan occupied and abandoned the enclosures rather than building them; the question remains open."
+    },
+    {
+     "label": "Limited excavation",
+     "text": "The ruins are overgrown and have seen relatively little excavation, so many questions about their builders and use remain unanswered."
+    }
+   ],
+   "sources": [
+    {
+     "title": "UNESCO World Heritage Centre: Ruins of Loropéni",
+     "url": "https://whc.unesco.org/en/list/1225/",
+     "type": "museum"
+    },
+    {
+     "title": "Loropéni and Other Large Enclosed Sites in the South-West of Burkina Faso: An Outside Archaeological View",
+     "authors": "Hurst, H.",
+     "year": 2016,
+     "doi": "10.3366/edinburgh/9781474417099.003.0015",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Ruins of Loropéni",
+     "url": "https://en.wikipedia.org/wiki/Ruins_of_Lorop%C3%A9ni",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni%28Poni_Prv.%29%2CBF_sun15may2016-1106h.jpg/500px-2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni%28Poni_Prv.%29%2CBF_sun15may2016-1106h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni(Poni_Prv.),BF_sun15may2016-1106h.jpg",
+     "author": "Rik Schuiling / TropCrop-TCS",
+     "license": "CC BY-SA 4.0",
+     "title": "2016.05-441-131ap_wall_Loropéni_Ruins_nr.Loropéni(Poni_Prv.),BF_sun15may2016-1106h.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "trade-networks",
+    "sahel-kingdoms"
+   ]
+  },
+  {
+   "id": "sanchi-stupa",
+   "title": "The Great Stupa at Sanchi: Ashoka's brick shrine, its carved gateways and its rediscovery in 1818",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -250,
+   "end": 1200,
+   "dateNote": "3rd century BCE – c. 12th century CE",
+   "evidenceTypes": [
+    "archaeological",
+    "epigraphic",
+    "art historical"
+   ],
+   "mainstream": "On a hilltop in Madhya Pradesh, the Great Stupa at Sanchi began as a simple hemispherical brick mound built over relics of the Buddha in the 3rd century BCE, under the Mauryan emperor Ashoka. In later centuries it was enlarged and faced with stone, and in the 1st century BCE four elaborately carved gateways (toranas) and a stone railing were added. The complex grew with more stupas, monasteries and temples into the medieval period. After Buddhism declined in India the monuments fell out of use; a British officer, General Henry Taylor, documented the site in 1818. It is a UNESCO World Heritage Site.",
+   "alternatives": [
+    {
+     "label": "Relics removed",
+     "text": "In the 19th century bone relics and reliquaries recovered by Alexander Cunningham and F. C. Maisey were taken to England; some later passed to the Victoria and Albert Museum, and their return has been a subject of discussion."
+    },
+    {
+     "label": "Aniconic art",
+     "text": "The early carvings show the Buddha through symbols such as footprints, wheels and trees rather than in human form, making Sanchi a key site for studying early Buddhist art."
+    },
+    {
+     "label": "Continuity",
+     "text": "Inscriptions record donations by monks, nuns and laypeople over centuries, showing a long-lived community supported by ordinary devotees as well as rulers."
+    }
+   ],
+   "sources": [
+    {
+     "title": "UNESCO World Heritage Centre: Buddhist Monuments at Sanchi",
+     "url": "https://whc.unesco.org/en/list/524/",
+     "type": "museum"
+    },
+    {
+     "title": "Wikipedia: Sanchi Stupa",
+     "url": "https://en.wikipedia.org/wiki/Sanchi_Stupa",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/East_Gateway_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4398.JPG/500px-East_Gateway_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4398.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:East_Gateway_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4398.JPG",
+     "author": "Biswarup Ganguly",
+     "license": "CC BY 3.0",
+     "title": "East_Gateway_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4398.JPG"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "sacred-relics",
+    "rediscovered-civilisations",
+    "repatriation-debates",
+    "south-asian-worlds"
+   ]
+  },
+  {
+   "id": "barabar-caves",
+   "title": "The Barabar Caves: Ashoka's granite chambers for the Ajivika ascetics, polished like glass (3rd century BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -261,
+   "end": -230,
+   "dateNote": "3rd century BCE; Sudama cave dedicated 261 BCE",
+   "evidenceTypes": [
+    "archaeological",
+    "epigraphic"
+   ],
+   "mainstream": "In the granite hills of Barabar and nearby Nagarjuni in Bihar are the oldest surviving rock-cut caves in India, dating from the Maurya Empire. Inscriptions dedicate caves of the Barabar group in the name of 'King Piyadasi', identified with Ashoka (reigned c. 273–232 BCE), and those of Nagarjuni in the name of his grandson Dasharatha. The caves were given to ascetics of the Ajivika sect, founded by Makkhali Gosala, a contemporary of the Buddha and Mahavira. Most have two chambers cut entirely from granite, with interiors polished to a mirror-like finish and strong echo effects. The carved entrance of the Lomas Rishi cave is the earliest surviving example of the ogee-shaped 'chaitya arch' that became a hallmark of Indian rock-cut architecture.",
+   "alternatives": [
+    {
+     "label": "Mauryan polish",
+     "text": "How the granite was polished to such a gloss is not fully documented; the same finish appears on Mauryan pillars and sculptures."
+    },
+    {
+     "label": "A lost religion",
+     "text": "The Ajivikas, known for a doctrine of strict determinism, later disappeared, and the caves are among the main physical remains associated with them."
+    },
+    {
+     "label": "Later reuse",
+     "text": "Buddhist and Hindu images and inscriptions from later periods show the caves continued to be visited and reused long after the Mauryas."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Barabar Caves",
+     "url": "https://en.wikipedia.org/wiki/Barabar_Caves",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Lomas_Rishi_entrance.jpg/500px-Lomas_Rishi_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lomas_Rishi_entrance.jpg",
+     "author": "Photo Dharma from Penang, Malaysia",
+     "license": "CC BY 2.0",
+     "title": "Lomas_Rishi_entrance.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "religion"
+   ],
+   "threads": [
+    "south-asian-worlds"
+   ]
+  },
+  {
+   "id": "arikamedu",
+   "title": "Arikamedu: an Indo-Roman trading port on India's south-east coast (c. 2nd century BCE – 8th century CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -200,
+   "end": 800,
+   "dateNote": "c. 2nd century BCE – 8th century CE",
+   "evidenceTypes": [
+    "archaeological",
+    "textual"
+   ],
+   "mainstream": "Arikamedu, on the Ariyankuppam River near Puducherry in south-eastern India, was excavated by Mortimer Wheeler in 1945 and by Jean-Marie Casal in 1947–1950. The digs found Roman amphorae, Arretine pottery, lamps, glass and beads, and the site was identified with Podouke, an 'emporium' named in the Periplus of the Erythraean Sea and in Ptolemy's Geography. Wheeler concluded it was a Mediterranean (Yavana) trading station active from the late 1st century BCE for about two centuries. Excavations led by Vimala Begley from 1989 to 1992 revised this picture, placing the settlement from the 2nd century BCE to the 8th century CE.",
+   "alternatives": [
+    {
+     "label": "A Roman trading post",
+     "text": "Wheeler's interpretation stressed Roman merchants resident at the port, making Arikamedu a symbol of direct Indo-Roman trade."
+    },
+    {
+     "label": "An Indian port in a wider network",
+     "text": "Later work emphasised the site's longer local history and its role in regional trade, including the production of Indo-Pacific glass beads, rather than a purely Roman establishment."
+    },
+    {
+     "label": "Links to Tamil tradition",
+     "text": "The nearby port of Virai is mentioned in Sangam literature, connecting the excavated site with the Tamil coastal trading world."
+    }
+   ],
+   "changed": "Wheeler (1940s) saw Arikamedu as a Greco-Roman trading post of about two centuries; Begley's excavations (1989–1992) showed a longer-lived settlement from the 2nd century BCE to the 8th century CE.",
+   "sources": [
+    {
+     "title": "New investigations at the port of Arikamedu",
+     "authors": "Begley, V.",
+     "year": 1993,
+     "doi": "10.1017/s104775940001148x",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Arikamedu",
+     "url": "https://en.wikipedia.org/wiki/Arikamedu",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/ChildWithBirdVirampatnamArikamedu1-2Century.jpg/500px-ChildWithBirdVirampatnamArikamedu1-2Century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ChildWithBirdVirampatnamArikamedu1-2Century.jpg",
+     "author": "PHGCOM",
+     "license": "CC BY-SA 3.0",
+     "title": "ChildWithBirdVirampatnamArikamedu1-2Century.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "trade-networks",
+    "south-asian-worlds",
+    "indian-ocean-world"
+   ]
+  },
+  {
+   "id": "kizil-caves",
+   "title": "The Kizil Caves: Buddhist grottoes of the Tocharian kingdom of Kucha on the northern Silk Road (c. 300–800 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 300,
+   "end": 800,
+   "dateNote": "c. 300 – early 8th century CE",
+   "evidenceTypes": [
+    "archaeological",
+    "art historical",
+    "radiocarbon dating",
+    "textual"
+   ],
+   "mainstream": "The Kizil Caves, carved into cliffs along the Muzat River near Kucha in Xinjiang, are the largest group of Buddhist cave temples linked to the ancient Tocharian kingdom of Kucha, with 236 caves along about 2 km. Radiocarbon dating places the earliest caves around 300 CE, and most researchers think the site was abandoned around the beginning of the 8th century. The paintings show strong influences from Gandhara and the Iranian world, and some use the costly blue pigment ultramarine made from Afghan lapis lazuli. Documents in the Tocharian languages were found in the caves. German expeditions led by Albert Grünwedel and Albert von Le Coq in the early 20th century cut out many murals and took them to Berlin. The caves are part of the UNESCO World Heritage property 'Silk Roads: the Routes Network of Chang'an-Tianshan Corridor'.",
+   "alternatives": [
+    {
+     "label": "Crossroads of styles",
+     "text": "Art historians divide the paintings into phases showing Indian, Iranian and later Chinese influences, reflecting Kucha's position on routes linking India, Central Asia and China."
+    },
+    {
+     "label": "Removal of murals",
+     "text": "The removal of paintings by foreign expeditions is viewed by many in China as cultural loss; some murals in Berlin were damaged or destroyed during the Second World War."
+    },
+    {
+     "label": "Cave types and schools",
+     "text": "Different cave types are associated with different Buddhist schools, such as the Sarvastivadins, showing the religious life of the oasis kingdom."
+    }
+   ],
+   "sources": [
+    {
+     "title": "UNESCO World Heritage Centre: Silk Roads — the Routes Network of Chang'an-Tianshan Corridor",
+     "url": "https://whc.unesco.org/en/list/1442/",
+     "type": "museum"
+    },
+    {
+     "title": "Wikipedia: Kizil Caves",
+     "url": "https://en.wikipedia.org/wiki/Kizil_Caves",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kizil_sky.jpg/500px-Kizil_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kizil_sky.jpg",
+     "author": "Hiroki Ogawa",
+     "license": "CC BY 3.0",
+     "title": "Kizil_sky.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "trade-networks",
+    "silk-road",
+    "repatriation-debates"
+   ]
+  },
+  {
+   "id": "loulan-kingdom",
+   "title": "Loulan (Kroraina): the Silk Road oasis kingdom by Lop Nur, abandoned as its waters failed (c. 2nd century BCE – 330 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -200,
+   "end": 330,
+   "dateNote": "known from the 2nd century BCE; town abandoned c. 330 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "textual",
+    "palaeoenvironmental"
+   ],
+   "mainstream": "Loulan, known locally as Kroraina, was an oasis kingdom on the north-eastern edge of the Lop Desert in the Tarim Basin, beside the lake Lop Nur, which has since dried up. Chinese records first mention it in 126 BCE. In 77 BCE a Han envoy assassinated its king, and the kingdom was renamed Shanshan. It lay on a main Silk Road route from Dunhuang and was contested between Han China and the Xiongnu. The town of Loulan was abandoned around 330 CE, probably because the Tarim River that fed it changed course. The Swedish explorer Sven Hedin found the ruins in 1900, and Aurel Stein excavated in the area in 1906 and 1914. Early mummies from the region, including the 'Beauty of Loulan', belong to the older Tarim Basin populations.",
+   "alternatives": [
+    {
+     "label": "Water and collapse",
+     "text": "A 2017 study described the decline of Loulan as an early environmental disaster driven by changes in water supply, comparable in kind to later lake shrinkages."
+    },
+    {
+     "label": "Human or natural causes",
+     "text": "Researchers debate how far river shifts, climate and human water use each contributed to the abandonment."
+    },
+    {
+     "label": "Silk Road explorers",
+     "text": "The finds of Hedin and Stein — wooden documents in Kharoshthi and Chinese manuscripts — revealed a multicultural oasis society, but their removal of objects also raised questions about ownership of Silk Road heritage."
+    }
+   ],
+   "sources": [
+    {
+     "title": "The world’s earliest Aral-Sea type disaster: the decline of the Loulan Kingdom in the Tarim Basin",
+     "authors": "Mischke, S. et al.",
+     "year": 2017,
+     "doi": "10.1038/srep43102",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Loulan",
+     "url": "https://en.wikipedia.org/wiki/Loulan",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/LoulanCarvedWoodenBeam.JPG/500px-LoulanCarvedWoodenBeam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:LoulanCarvedWoodenBeam.JPG",
+     "author": "No machine-readable author provided. World Imaging assumed (based on copyright claims).",
+     "license": "CC BY-SA 3.0",
+     "title": "LoulanCarvedWoodenBeam.JPG"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "civilisation-collapses",
+    "vanished-landscapes",
+    "water-engineering",
+    "trade-networks",
+    "rediscovered-civilisations",
+    "silk-road",
+    "repatriation-debates"
+   ]
+  },
+  {
+   "id": "marquesas-settlement",
+   "title": "The Marquesas Islands: an early hub of eastern Polynesia, its stone tiki and its tattoo tradition",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 300,
+   "end": 1800,
+   "dateNote": "settlement estimates range from c. 300 CE to the 12th century CE; traditional culture to the 19th century",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon dating",
+    "oral tradition",
+    "ethnohistorical"
+   ],
+   "mainstream": "The Marquesas Islands in eastern Polynesia were settled by voyaging Polynesians. Older summaries put the earliest colonisation around 300 CE, but radiocarbon studies have pushed many estimates later: a 2024 Bayesian analysis of the coastal site of Hanamiai placed the start of its earliest phase at about 1160–1266 CE, and compared it with seven other Marquesan sites. The islands are often seen as an early centre from which later voyagers settled other parts of eastern Polynesia, including Hawaii and Rapa Nui, though the timing and routes of those dispersals are debated. Marquesan society built stone ceremonial platforms (tohua and me'ae) and carved large stone figures (tiki), and developed elaborate tattooing that covered much of the body and recorded heritage, status and island identity. After European contact from 1595, introduced diseases caused a catastrophic population collapse. In 2024 the islands were inscribed as the UNESCO World Heritage property 'Te Henua Enata – The Marquesas Islands'.",
+   "alternatives": [
+    {
+     "label": "A dispersal centre",
+     "text": "Archaeological and linguistic evidence has long pointed to the Marquesas as an early hub for the settlement of eastern Polynesia."
+    },
+    {
+     "label": "Revised chronologies",
+     "text": "Radiocarbon redating has shifted estimates for the settlement of eastern Polynesia later than earlier studies suggested, and the exact role of the Marquesas continues to be discussed."
+    },
+    {
+     "label": "Colonial collapse",
+     "text": "Introduced diseases, especially in the 19th century, together with colonial disruption, destroyed much of the traditional population and culture; cultural revival efforts continue today."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Polynesian settlement of the Marquesas Islands: The chronology of Hanamiai in comparative context",
+     "authors": "Rolett, B. et al.",
+     "year": 2024,
+     "doi": "10.70460/jpa.v13i2.348",
+     "type": "paper"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Te Henua Enata – The Marquesas Islands",
+     "url": "https://whc.unesco.org/en/list/1707/",
+     "type": "museum"
+    },
+    {
+     "title": "Wikipedia: Culture of the Marquesas Islands",
+     "url": "https://en.wikipedia.org/wiki/Culture_of_the_Marquesas_Islands",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Pareu_haka.jpg/500px-Pareu_haka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pareu_haka.jpg",
+     "author": "Frederick O'Brien",
+     "license": "Public domain",
+     "title": "Pareu_haka.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "ocean-voyagers",
+    "pacific-wayfinding",
+    "dating-the-past"
+   ]
+  },
+  {
+   "id": "uxmal",
+   "title": "Uxmal: the Puuc Maya city of the Pyramid of the Magician, the Governor's Palace and Venus alignments (c. 700–1000 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 700,
+   "end": 1000,
+   "dateNote": "mainly c. 700–1000 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "archaeoastronomy",
+    "ethnohistorical"
+   ],
+   "mainstream": "Uxmal, in the Puuc hills of Yucatán, is one of the great Maya cities of the Late and Terminal Classic periods. Its buildings show the Puuc style, with smooth lower walls and richly decorated upper friezes. The oval Pyramid of the Magician rises in five stages, and the Governor's Palace, on a huge platform, has one of the longest façades in pre-Columbian Mesoamerica. The palace faces roughly toward a small site about 5 km away, and researchers have argued that Venus at its extreme northerly risings or settings lined up with the palace; its façade carries hundreds of masks of the rain god Chaac decorated with Venus glyphs. A Yucatec tradition says the city was built in one night by the magic of a dwarf. Uxmal is a UNESCO World Heritage Site.",
+   "alternatives": [
+    {
+     "label": "Dwarf legend",
+     "text": "The popular name \"Pyramid of the Magician\" comes from a legend that a dwarf born from an egg, raised by a witch, built the pyramid overnight by magic."
+    },
+    {
+     "label": "Venus and rain",
+     "text": "The proposed Venus alignment and the Chaac masks are interpreted as linking the planet Venus, the rainy season and agricultural ritual."
+    },
+    {
+     "label": "Decline",
+     "text": "Like other Puuc centres, Uxmal declined around the end of the Classic period; drought and political change are among the explanations discussed for the wider Terminal Classic changes."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Astronomical References in the Throne Inscription of the Palace of the Governor at Uxmal",
+     "authors": "Bricker, H. et al.",
+     "year": 1996,
+     "doi": "10.1017/s0959774300001712",
+     "type": "paper"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Pre-Hispanic Town of Uxmal",
+     "url": "https://whc.unesco.org/en/list/791/",
+     "type": "museum"
+    },
+    {
+     "title": "Wikipedia: Uxmal",
+     "url": "https://en.wikipedia.org/wiki/Uxmal",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Uxmal_Pyramid_of_the_Magician.jpg/500px-Uxmal_Pyramid_of_the_Magician.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Uxmal_Pyramid_of_the_Magician.jpg",
+     "author": "Sybz",
+     "license": "CC BY-SA 3.0",
+     "title": "Uxmal_Pyramid_of_the_Magician.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "myth-legend"
+   ],
+   "threads": [
+    "ancient-astronomy",
+    "central-america"
+   ]
   }
  ]
 }
