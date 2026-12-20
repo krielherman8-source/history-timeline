@@ -124760,6 +124760,535 @@
     "ancient-astronomy",
     "central-america"
    ]
+  },
+  {
+   "id": "kaminaljuyu",
+   "title": "Kaminaljuyu: the great highland Maya city buried beneath Guatemala City, and its Teotihuacan-style tombs",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -1500,
+   "end": 1200,
+   "dateNote": "c. 1500 BCE – 1200 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "art historical"
+   ],
+   "mainstream": "Kaminaljuyu, whose name is taken from a K'iche' phrase meaning 'hill of the dead', was a major Maya centre in the Valley of Guatemala, occupied from about 1500 BCE to 1200 CE. At its height it had some 200 platforms and pyramid mounds built largely of adobe. In the 1930s a local football club cut into two mounds to extend its practice field and exposed a buried structure, leading to excavations by Alfred Kidder, Jesse Jennings and Edwin Shook of the Carnegie Institution. They found rich royal tombs of the Preclassic period. Early Classic tombs at the site contained elite pottery in unmistakable Teotihuacan style, linking the highland city to the great central Mexican metropolis. Much of the site has since been swallowed by the growth of Guatemala City, and only a fraction survives as a park.",
+   "alternatives": [
+    {
+     "label": "Obsidian and trade",
+     "text": "The nearby El Chayal obsidian beds and Kaminaljuyu's position between the Pacific coast and the Maya lowlands are seen as the basis of its wealth and influence."
+    },
+    {
+     "label": "Teotihuacan connection",
+     "text": "The Teotihuacan-style objects in the tombs are evidence of strong ties with central Mexico, but scholars debate whether they reflect trade, diplomacy, intermarriage or direct intervention."
+    },
+    {
+     "label": "Loss to urban growth",
+     "text": "Archaeologists have described the continuing destruction of the adobe mounds by urban development as a major loss of information about highland Maya history."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kaminaljuyu",
+     "url": "https://en.wikipedia.org/wiki/Kaminaljuyu",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/KaminalJuyu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:KaminalJuyu.jpg",
+     "author": "No machine-readable author provided. Authenticmaya~commonswiki assumed (based on copyright claims).",
+     "license": "CC BY-SA 2.5",
+     "title": "KaminalJuyu.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "hidden-tombs",
+    "trade-networks",
+    "central-america"
+   ]
+  },
+  {
+   "id": "tierradentro-hypogea",
+   "title": "The hypogea of Tierradentro: painted underground tombs of Colombia's mountains (c. 6th–10th century CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 500,
+   "end": 1000,
+   "dateNote": "park hypogea dated 6th–10th century CE; culture from c. 200 BCE",
+   "evidenceTypes": [
+    "archaeological",
+    "art historical"
+   ],
+   "mainstream": "In the mountains of Cauca in south-western Colombia, the archaeological park of Tierradentro — Spanish for 'inside the earth' — protects more than 160 underground tombs (hypogea) carved into the rock. A typical tomb is reached by a spiral staircase leading down to a main chamber 5 to 8 metres below the surface, surrounded by smaller chambers that held the dead. The walls are painted with geometric, human and animal designs in red, black and white, and some tombs contain carved stone figures. The culture is often considered part of the related San Agustín tradition. The park was listed as a UNESCO World Heritage Site in 1995.",
+   "alternatives": [
+    {
+     "label": "A shared regional tradition",
+     "text": "The sculpture and painted patterns resemble those of nearby San Agustín, suggesting related beliefs and artistic traditions in the southern Colombian highlands."
+    },
+    {
+     "label": "Looting",
+     "text": "Many tombs were robbed before the area became protected, so few objects remain inside them."
+    },
+    {
+     "label": "Meaning of the designs",
+     "text": "The paintings are generally interpreted as funerary and symbolic decoration, but their precise meanings are not known."
+    }
+   ],
+   "sources": [
+    {
+     "title": "UNESCO World Heritage Centre: National Archeological Park of Tierradentro",
+     "url": "https://whc.unesco.org/en/list/743/",
+     "type": "museum"
+    },
+    {
+     "title": "Wikipedia: Tierradentro",
+     "url": "https://en.wikipedia.org/wiki/Tierradentro",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Tombs_in_Tierra_Dentro.jpg/500px-Tombs_in_Tierra_Dentro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Tombs_in_Tierra_Dentro.jpg",
+     "author": "inyucho",
+     "license": "CC BY 2.0",
+     "title": "Tombs_in_Tierra_Dentro.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "religion"
+   ],
+   "threads": [
+    "hidden-tombs",
+    "andean-empires",
+    "death-rites"
+   ]
+  },
+  {
+   "id": "quimbaya-artifacts",
+   "title": "The Quimbaya gold of Colombia: lost-wax masterpieces, a treasure in Madrid, and the \"ancient aircraft\" claim",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 300,
+   "end": 700,
+   "dateNote": "Classic Quimbaya period c. 500 BCE – 600 CE",
+   "statusNote": "artifacts and history confirmed; ancient-aircraft interpretation unsupported",
+   "evidenceTypes": [
+    "archaeological",
+    "metallurgical",
+    "museum collections"
+   ],
+   "mainstream": "The Quimbaya peoples of the middle Cauca valley in Colombia produced finely worked gold and tumbaga (gold-copper alloy) objects, many made by lost-wax casting, including flasks called poporos used to hold lime for chewing coca leaves, human figures, bells and small animal pendants. The best-known collection, the Quimbaya Treasure of 433 objects found in 1890, was partly bought by the Colombian government and given to Spain in 1891; 122 pieces are held in the Museo de América in Madrid. In 2017 Colombia's Constitutional Court ordered the government to seek their return.",
+   "alternatives": [
+    {
+     "label": "Repatriation",
+     "text": "Colombia has pressed for the treasure's return as cultural heritage of an Indigenous people; the objects remain in Madrid."
+    },
+    {
+     "label": "The \"Quimbaya airplanes\"",
+     "text": "Some small gold pendants shaped like animals have been claimed by ancient-astronaut proponents, notably in a 2009 television programme, to represent aircraft. Museum and archaeological descriptions identify such pendants as stylised birds, insects, fish or other local animals, such as flying fish; the aircraft interpretation is speculative and not supported by archaeological evidence."
+    },
+    {
+     "label": "Gold as sacred metal",
+     "text": "The objects were mostly burial offerings, and gold is understood as a sacred material tied to status and the afterlife."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Quimbaya artifacts",
+     "url": "https://en.wikipedia.org/wiki/Quimbaya_artifacts",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Poporo_quimbaya.jpg/500px-Poporo_quimbaya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Poporo_quimbaya.jpg",
+     "author": "Turista Perene",
+     "license": "CC BY 2.5",
+     "title": "Poporo quimbaya.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "aliens-ufo"
+   ],
+   "threads": [
+    "ancient-flight",
+    "andean-empires",
+    "fringe-theories",
+    "repatriation-debates"
+   ]
+  },
+  {
+   "id": "olonkho",
+   "title": "Olonkho: the Yakut heroic epics of Siberia's three worlds, sung through the night",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1400,
+   "end": null,
+   "dateNote": "oral tradition; thought to predate the 14th-century Yakut migration north; recorded from the 18th century",
+   "evidenceTypes": [
+    "oral tradition",
+    "ethnographic",
+    "textual"
+   ],
+   "mainstream": "Olonkho is the tradition of heroic epic poetry of the Yakut (Sakha) and Dolgan peoples of north-eastern Siberia. More than a hundred Olonkho have been recorded, ranging from a few thousand to tens of thousands of verses; the best known, 'Nyurgun Bootur the Swift', runs to over 36,000 verses. Performers called olonkhosut recite the descriptive passages and sing the dialogue of the characters, and a typical performance lasts seven or eight hours through the night. The epics tell of heroes of the middle world of humans defending their people against beings of the lower world, within a cosmos of upper, middle and lower worlds. Many poems are thought to predate the northward migration of the Yakuts around the 14th century. In 1997 UNESCO recognised Olonkho as part of the oral and intangible heritage of humanity.",
+   "alternatives": [
+    {
+     "label": "Ancient Turkic roots",
+     "text": "Scholars link Olonkho to older Turkic epic traditions carried north as the ancestors of the Yakuts moved into the Lena basin."
+    },
+    {
+     "label": "A record of worldview",
+     "text": "The three-world cosmos and the heroes' struggles are read as expressions of Sakha beliefs about balance between worlds."
+    },
+    {
+     "label": "Revival",
+     "text": "After Soviet-era collecting and publication, including versions by Platon Oyunsky, Olonkho has become a symbol of Sakha identity and is taught in schools."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Olonkho – the Ancient Yakut Epic",
+     "authors": "Pukhov, I.",
+     "year": 2015,
+     "doi": "10.1515/9781898823377-003",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Olonkho",
+     "url": "https://en.wikipedia.org/wiki/Olonkho",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "mongolia-and-siberia"
+   ]
+  },
+  {
+   "id": "white-lady-brandberg",
+   "title": "The \"White Lady\" of the Brandberg: a Namibian rock painting Abbé Breuil traced to the Mediterranean",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1917,
+   "end": null,
+   "dateNote": "painted at least c. 2,000 years ago; discovered 1917",
+   "statusNote": "painting confirmed; Breuil's Mediterranean-origin theory rejected",
+   "evidenceTypes": [
+    "rock art",
+    "art historical",
+    "historiography"
+   ],
+   "mainstream": "Deep in the Brandberg, Namibia's highest mountain, a painted rock shelter holds a group of figures and antelope. The most detailed figure, about 40 cm tall, has pale arms and legs and holds a bow. The site was found in 1917 by the German surveyor Reinhard Maack. The French prehistorian Henri Breuil studied it and argued that the figure had a 'Greek profile' and might reflect visitors from the Mediterranean; he named it the 'White Lady' and published his theory in the late 1940s and 1950s. Later researchers concluded that the painting is the work of San (Bushman) artists and at least about 2,000 years old, and that the figure is probably a male ritual specialist or hunter rather than a woman.",
+   "alternatives": [
+    {
+     "label": "Mediterranean origin",
+     "text": "Breuil compared the figure with Aegean art and proposed outside influence; some later writers suggested Phoenician origins."
+    },
+    {
+     "label": "San authorship",
+     "text": "Most later scholars regard the painting as indigenous San art, often interpreted as a ritual dance or hunting scene."
+    },
+    {
+     "label": "Colonial context",
+     "text": "Critics have noted that the Mediterranean theory fitted colonial assumptions that denied African authorship of sophisticated art, as also happened with debates over Great Zimbabwe."
+    }
+   ],
+   "changed": "Breuil's Mediterranean interpretation (1940s–1950s) was gradually abandoned; the painting is now generally accepted as San rock art.",
+   "sources": [
+    {
+     "title": "The White Lady of Brandberg, South-West Africa, Her Companions and Her Guards",
+     "authors": "Breuil, A.",
+     "year": 1948,
+     "doi": "10.2307/3886881",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: The White Lady (Namibia)",
+     "url": "https://en.wikipedia.org/wiki/The_White_Lady_(Namibia)",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Wei%C3%9Fe_Dame_Brandberg.JPG/500px-Wei%C3%9Fe_Dame_Brandberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fe_Dame_Brandberg.JPG",
+     "author": "Harald Süpfle",
+     "license": "CC BY-SA 2.5",
+     "title": "Weiße_Dame_Brandberg.JPG"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "anomalies",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "outsider-builder-claims",
+    "first-art",
+    "southern-africa"
+   ]
+  },
+  {
+   "id": "dighton-rock",
+   "title": "Dighton Rock: a carved boulder in Massachusetts claimed for Phoenicians, Vikings, Portuguese and Chinese",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1680,
+   "end": null,
+   "dateNote": "first drawn 1680; carvings of uncertain age",
+   "evidenceTypes": [
+    "epigraphic",
+    "petroglyphs",
+    "historiography"
+   ],
+   "mainstream": "Dighton Rock is a 40-ton sandstone boulder that lay in the Taunton River in Massachusetts. Its face carries petroglyphs of lines, geometric shapes and figures, along with marks that some have read as writing. It was drawn in 1680 by the Rev. John Danforth and described in 1690 by Cotton Mather as engraved with 'strange Characters'. Over the centuries it has been attributed to Native Americans, Phoenicians (by Ezra Stiles in 1783), Norse voyagers (by Carl Christian Rafn in 1837), the Portuguese explorer Miguel Corte-Real (by Edmund Delabarre in 1912) and Chinese fleets (by Gavin Menzies in 2002). The rock was lifted from the river in 1963 and is displayed in a museum at Dighton Rock State Park.",
+   "alternatives": [
+    {
+     "label": "Native American petroglyphs",
+     "text": "Many archaeologists regard the carvings as primarily Native American rock art, similar to other petroglyphs in the region."
+    },
+    {
+     "label": "Old World visitors",
+     "text": "Supporters of Phoenician, Norse, Portuguese or Chinese origins have offered readings of the marks as inscriptions, but these readings conflict with one another and have not been accepted by mainstream scholars."
+    },
+    {
+     "label": "A mirror of its interpreters",
+     "text": "Historians such as Douglas Hunter have argued that the changing interpretations reveal more about the concerns of later Americans — including ideas that downplayed Indigenous history — than about the carvers."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Vinland Imagined",
+     "authors": "Hunter, D.",
+     "year": 2017,
+     "doi": "10.5149/northcarolina/9781469634401.003.0007",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Dighton Rock",
+     "url": "https://en.wikipedia.org/wiki/Dighton_Rock",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Dighton_Rock-Davis_photograph.jpg/500px-Dighton_Rock-Davis_photograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dighton_Rock-Davis_photograph.jpg",
+     "author": "Frank S. Davis",
+     "license": "Public domain",
+     "title": "Dighton_Rock-Davis_photograph.jpg"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "outsider-builder-claims",
+    "native-north-america",
+    "fringe-theories",
+    "old-world-inscriptions-in-america",
+    "norse-worlds"
+   ]
+  },
+  {
+   "id": "newport-tower",
+   "title": "The Newport Tower: a colonial stone mill in Rhode Island claimed as a Viking or Templar church",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1670,
+   "end": null,
+   "dateNote": "probably mid-17th century; Norse theory proposed 1837",
+   "statusNote": "colonial origin generally accepted; pre-Columbian theories rejected by most scholars",
+   "evidenceTypes": [
+    "archaeological",
+    "architectural",
+    "radiocarbon dating"
+   ],
+   "mainstream": "The Newport Tower, also called the Old Stone Mill, is a round stone tower about 28 feet tall on eight columns in Touro Park, Newport, Rhode Island. Colonial records describe it as 'the old stone mill', and the 1677 will of Governor Benedict Arnold mentions 'my stone built Wind Mill'. In 1837 the Danish scholar Carl Christian Rafn proposed that it was a Norse building, an idea taken up in Longfellow's poem 'The Skeleton in Armor'. Others later suggested medieval Scottish Templars. Excavations in 1948 found only 17th-century artifacts, and radiocarbon tests on mortar in 1993 pointed to the 1600s.",
+   "alternatives": [
+    {
+     "label": "A 17th-century windmill",
+     "text": "Most scholars accept that the tower is the remains of a colonial windmill, supported by documents, excavation and radiocarbon dating."
+    },
+    {
+     "label": "Norse or Templar origins",
+     "text": "Advocates of pre-Columbian contact argue that the tower's form resembles medieval European round churches, but these views have little or no support among mainstream scholars."
+    },
+    {
+     "label": "Dating caveats",
+     "text": "The tested mortar could come from later repointing rather than original construction, which supporters of older dates have emphasised."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Newport Tower (Rhode Island)",
+     "url": "https://en.wikipedia.org/wiki/Newport_Tower_(Rhode_Island)",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Newport_Tower_-_Newport%2C_RI_%2851488606239%29.jpg/500px-Newport_Tower_-_Newport%2C_RI_%2851488606239%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Newport_Tower_-_Newport,_RI_(51488606239).jpg",
+     "author": "ajay_suresh",
+     "license": "CC BY 2.0",
+     "title": "Newport_Tower_-_Newport,_RI_(51488606239).jpg"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "outsider-builder-claims",
+    "fringe-theories",
+    "old-world-inscriptions-in-america",
+    "norse-worlds"
+   ]
+  },
+  {
+   "id": "dare-stones",
+   "title": "The Dare Stones: messages from the Lost Colony of Roanoke, mostly traced to a Georgia stonecutter (1937–1941)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1937,
+   "end": 1941,
+   "dateNote": "1937–1941",
+   "statusNote": "later stones discredited as forgeries; first stone unresolved",
+   "evidenceTypes": [
+    "epigraphic",
+    "historiography",
+    "investigative journalism"
+   ],
+   "mainstream": "The Dare Stones are inscribed stones said to be messages from members of the English colony that disappeared from Roanoke Island after 1587. The first was brought to Emory University in 1937 by a man calling himself Louis Hammond, who said he found it near the Chowan River in North Carolina. After a reward was offered, dozens more stones appeared, and 48 are now catalogued at Brenau University in Georgia. Together they tell a story of colonists moving inland to Georgia. An investigation by the journalist Boyden Sparkes for The Saturday Evening Post linked the later stones to a Georgia stonecutter, Bill Eberhardt, and by 1941 scholars and the press had dismissed them as hoaxes.",
+   "alternatives": [
+    {
+     "label": "All hoaxes",
+     "text": "The later stones are widely regarded as forgeries, and the whole series is generally treated as a hoax."
+    },
+    {
+     "label": "The first stone",
+     "text": "The authenticity of Hammond's original stone has not been conclusively proven or disproven, and it differs in style from the others."
+    },
+    {
+     "label": "Public fascination",
+     "text": "The episode shows how strongly the mystery of the Lost Colony gripped the American public, and how rewards can encourage forgeries."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Dare Stones",
+     "url": "https://en.wikipedia.org/wiki/Dare_Stones",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Darestone.svg/500px-Darestone.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Darestone.svg",
+     "author": "Nesnad",
+     "license": "CC BY 4.0",
+     "title": "Darestone.svg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "history"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "native-north-america"
+   ]
+  },
+  {
+   "id": "newark-holy-stones",
+   "title": "The Newark Holy Stones: Hebrew inscriptions \"found\" in Ohio's Hopewell mounds (1860)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1860,
+   "end": null,
+   "dateNote": "1860",
+   "evidenceTypes": [
+    "epigraphic",
+    "archaeological",
+    "historiography"
+   ],
+   "mainstream": "In 1860 David Wyrick reported finding inscribed stones in ancient burial mounds of the Hopewell culture near Newark, Ohio. The first, the 'Keystone', carried short Hebrew phrases. Months later a stone box was found containing a black stone carved with a condensed version of the Ten Commandments and a figure labelled 'Moses'. The finds fed the popular 19th-century 'Mound Builder' idea that a lost race, rather than Native Americans, had built the mounds. The stones are now widely regarded as a hoax and are displayed at the Johnson-Humrickhouse Museum in Coshocton, Ohio.",
+   "alternatives": [
+    {
+     "label": "Hoax",
+     "text": "Most scholars consider the stones forgeries; the Hebrew letter forms are of a later type, and the finds fitted contemporary theories denying Indigenous authorship of the mounds."
+    },
+    {
+     "label": "Who made them?",
+     "text": "Wyrick himself has been suspected, but some researchers argue that his errors in copying the inscriptions suggest he was not the carver; the question is unresolved."
+    },
+    {
+     "label": "Motive",
+     "text": "One suggestion is that the stones were made to support the idea that all humans descend from a single origin, a debate tied to arguments over slavery in 1860."
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Newark Holy Stones",
+     "authors": "Bush, J. et al.",
+     "year": 2022,
+     "doi": "10.1525/tph.2022.44.1.78",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Newark Holy Stones",
+     "url": "https://en.wikipedia.org/wiki/Newark_Holy_Stones",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "hoaxes",
+    "archaeology"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "outsider-builder-claims",
+    "native-north-america",
+    "old-world-inscriptions-in-america",
+    "mound-builders-myth"
+   ]
   }
  ]
 }
