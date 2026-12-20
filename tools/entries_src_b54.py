@@ -251,7 +251,7 @@ X('lasseters-reef','Lasseter\'s Reef: the lost gold reef of central Australia an
  [('A real but lost deposit','Some prospectors believe the reef exists and have searched for it; it remains one of Australia\'s best-known lost-mine legends.'),
   ('Doubtful claims','Lasseter\'s conflicting stories and the lack of any confirmed find lead many historians to doubt that the reef existed.'),
   ('Legend-making','Ion Idriess\'s book Lasseter\'s Last Ride (1931) helped turn the story into a national legend.')],
- ["wiki:Lasseter's_Reef"],end=1931,dateNote='claims 1929–1930; Lasseter died 1931',
+ ["wiki:Lasseter's_Reef"],img='File:Harold Lasseter 1915.jpg',end=1931,dateNote='claims 1929–1930; Lasseter died 1931',
  statusNote='expedition and death documented; existence of the reef unverified'),
 
 X('eldgja-eruption-939','The Eldgjá eruption: Iceland\'s "fire canyon" and the great lava flood of 939 CE that cooled the northern hemisphere',H,'confirmed',2,939,['geological','ice cores','tree rings','historical records'],
