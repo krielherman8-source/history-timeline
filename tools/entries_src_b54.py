@@ -174,7 +174,7 @@ X('olonkho','Olonkho: the Yakut heroic epics of Siberia\'s three worlds, sung th
  [('Ancient Turkic roots','Scholars link Olonkho to older Turkic epic traditions carried north as the ancestors of the Yakuts moved into the Lena basin.'),
   ('A record of worldview','The three-world cosmos and the heroes\' struggles are read as expressions of Sakha beliefs about balance between worlds.'),
   ('Revival','After Soviet-era collecting and publication, including versions by Platon Oyunsky, Olonkho has become a symbol of Sakha identity and is taught in schools.')],
- ['doi:10.1515/9781898823377-003','wiki:Olonkho'],dateNote='oral tradition; thought to predate the 14th-century Yakut migration north; recorded from the 18th century'),
+ ['doi:10.1515/9781898823377-003','wiki:Olonkho'],img='File:Yakutka v prazdnichnom nariade.jpg',dateNote='oral tradition; thought to predate the 14th-century Yakut migration north; recorded from the 18th century'),
 
 X('white-lady-brandberg','The "White Lady" of the Brandberg: a Namibian rock painting Abbé Breuil traced to the Mediterranean',H,'disputed',2,1917,['rock art','art historical','historiography'],
  "Deep in the Brandberg, Namibia's highest mountain, a painted rock shelter holds a group of figures and antelope. The most detailed figure, about 40 cm tall, has pale arms and legs and holds a bow. The site was found in 1917 by the German surveyor Reinhard Maack. The French prehistorian Henri Breuil studied it and argued that the figure had a 'Greek profile' and might reflect visitors from the Mediterranean; he named it the 'White Lady' and published his theory in the late 1940s and 1950s. Later researchers concluded that the painting is the work of San (Bushman) artists and at least about 2,000 years old, and that the figure is probably a male ritual specialist or hunter rather than a woman.",
@@ -214,4 +214,73 @@ X('newark-holy-stones','The Newark Holy Stones: Hebrew inscriptions "found" in O
   ('Who made them?','Wyrick himself has been suspected, but some researchers argue that his errors in copying the inscriptions suggest he was not the carver; the question is unresolved.'),
   ('Motive','One suggestion is that the stones were made to support the idea that all humans descend from a single origin, a debate tied to arguments over slavery in 1860.')],
  ['doi:10.1525/tph.2022.44.1.78','wiki:Newark_Holy_Stones'],img='File:Decalogue Holy Stones.png',dateNote='1860'),
+]
+
+# --- part 4: Phantom islands, lost gold, volcanic & solar anomalies, UFO claims & mysterious lights ---
+E+=[
+X('sandy-island-phantom','Sandy Island: the Coral Sea island that stayed on maps for over a century and was "undiscovered" in 2012',H,'debunked',3,1876,['cartographic','hydrographic surveys','satellite imagery'],
+ "Sandy Island was shown for more than a century on maps and nautical charts in the eastern Coral Sea, between the Chesterfield Islands and New Caledonia. It appeared after the whaling ship Velocity reported 'Sandy Islets' in 1876, and later charts marked it 'ED' (existence doubtful) after failed attempts to find it. French hydrographers removed it from official charts in 1974 and the Australian Hydrographic Service in 1985, but it survived in global coastline datasets. In November 2012 the Australian research vessel Southern Surveyor sailed through the supposed location and found deep water; the island was then removed from many maps and from Google Maps.",
+ [('A charting error','The most common explanation is that the 1876 report was mistaken or misplaced, and that caution led chart-makers to keep potential hazards on charts.'),
+  ('Copied data','Its survival on modern maps shows how errors can be copied from one dataset to another long after official charts have dropped them.'),
+  ('Pumice rafts','Some commentators have suggested that floating pumice could have been mistaken for land, though the origin of the report remains uncertain.')],
+ ['wiki:Sandy_Island,_New_Caledonia'],img='Sandy_Island,_New_Caledonia',end=2012,dateNote='charted from 1876–79; "undiscovered" November 2012'),
+
+X('bermeja-island','Bermeja: the reddish islet off Yucatán that vanished from the Gulf of Mexico, and the oil-rights dispute',H,'debunked',3,1539,['cartographic','hydrographic surveys'],
+ "Bermeja is a small island shown off the northern coast of the Yucatán Peninsula on maps from the 16th to the 20th centuries. It was listed by Alonso de Santa Cruz in 1539, and Alonso de Chaves wrote that from a distance it looked 'blondish or reddish' (bermeja). Interest revived in 2008–2009 during negotiations between Mexico and the United States over oil rights in the Gulf of Mexico, because an island there would have extended Mexico's maritime zone. Searches in 1997 and a 2009 study by the National Autonomous University of Mexico found no island.",
+ [('Mapping error','The island may never have existed and could have been copied from one map to another.'),
+  ('Submerged or eroded','Some accounts, including British maps from 1844, reported that the island had sunk; rising sea levels or erosion have also been suggested.'),
+  ('Conspiracy claims','In 2008 some Mexican senators raised suspicions that the United States had secretly destroyed the island to gain advantage in oil negotiations; searches found no evidence of drastic changes to the sea floor, and the claim is unsupported.')],
+ ['wiki:Bermeja'],img='Bermeja',end=2009,dateNote='recorded from 1539; searched for in 1997 and 2009'),
+
+X('crocker-land','Crocker Land: Peary\'s Arctic island that turned out to be a mirage (1906–1914)',H,'debunked',3,1906,['expedition records','diaries','eyewitness accounts'],
+ "In 1906 the American explorer Robert Peary reported seeing a distant land to the north-west from Ellesmere Island, and named it Crocker Land after a financial backer. His diary at the time recorded that no land was visible, and historians now regard the claim as invented. After Peary and Frederick Cook both claimed the North Pole in 1909, Peary's supporters hoped that finding Crocker Land would disprove Cook. The Crocker Land Expedition of 1913–1917, led by Donald MacMillan, crossed the sea ice in April 1914 and saw what looked like hills and snow-capped peaks on the horizon. The Inuit hunter Piugaattoq said it was an illusion he called 'poo-jok' (mist); after days of pursuit the party agreed it was a mirage.",
+ [('Invented claim','Peary\'s own diary is taken as evidence that he reported land he had not seen, possibly to attract support.'),
+  ('Mirage','The 1914 sighting is explained as a fata morgana, an Arctic mirage that can make ice appear as distant land.'),
+  ('Indigenous knowledge','Piugaattoq recognised the illusion from experience, while the expedition leaders chased it — an example of local knowledge being more accurate than the explorers\' expectations.')],
+ ['wiki:Crocker_Land_Expedition'],img='Crocker_Land_Expedition',end=1917,dateNote='reported 1906; mirage identified 1914'),
+
+X('sannikov-land','Sannikov Land: the phantom Arctic land north of the New Siberian Islands that cost Baron Toll his life',H,'debunked',3,1811,['expedition records','eyewitness accounts','hydrographic surveys'],
+ "During surveys of the New Siberian Islands in 1809–1810, Yakov Sannikov and Matvei Gedenschtrom reported seeing land to the north, and Sannikov reported a 'new land' in 1811. In 1886 Baron Eduard von Toll also reported seeing it. In 1901–1902 Toll led the Russian Polar Expedition on the ship Zarya to search for it; in November 1902 he and three companions left Bennett Island and disappeared. A Soviet icebreaker search in 1937 found no trace of the land. The writer Vladimir Obruchev made it the setting of a 1926 novel about a lost warm land.",
+ [('A mirage','One explanation is that Sannikov Land was a mirage of Bennett Island, since Arctic mirages are common.'),
+  ('An eroded island','Some geographers suggest that an island of ice-rich permafrost once existed and was destroyed by coastal erosion, as has happened to other islands in the New Siberian group.'),
+  ('Legend','Its supposed existence became a lasting myth in 19th-century Russia and inspired fiction.')],
+ ['doi:10.7163/przg.2014.3.7','wiki:Sannikov_Land'],img='File:Sannikov Land Stanford map.jpg',end=1937,dateNote='reported 1811; searched until 1937'),
+
+X('lasseters-reef','Lasseter\'s Reef: the lost gold reef of central Australia and the death of its finder (1929–1931)',M,'myth-legend',3,1929,['expedition records','diaries','folklore'],
+ "In 1929 and 1930 Harold Bell Lasseter claimed that years earlier he had found a fabulously rich gold reef in a remote part of central Australia, giving differing accounts of when and where. In the Great Depression he raised private funding for an expedition that left Alice Springs in July 1930 with trucks and an aircraft. The search failed, the party broke up, and Lasseter went on alone. His camels bolted, and he was helped by Pitjantjatjara people, but he died in 1931; his body was found in March 1931. No map of the reef was ever found.",
+ [('A real but lost deposit','Some prospectors believe the reef exists and have searched for it; it remains one of Australia\'s best-known lost-mine legends.'),
+  ('Doubtful claims','Lasseter\'s conflicting stories and the lack of any confirmed find lead many historians to doubt that the reef existed.'),
+  ('Legend-making','Ion Idriess\'s book Lasseter\'s Last Ride (1931) helped turn the story into a national legend.')],
+ ["wiki:Lasseter's_Reef"],end=1931,dateNote='claims 1929–1930; Lasseter died 1931',
+ statusNote='expedition and death documented; existence of the reef unverified'),
+
+X('eldgja-eruption-939','The Eldgjá eruption: Iceland\'s "fire canyon" and the great lava flood of 939 CE that cooled the northern hemisphere',H,'confirmed',2,939,['geological','ice cores','tree rings','historical records'],
+ "Eldgjá, the 'fire canyon', is part of the Katla volcanic system in southern Iceland. Around 939 CE it produced the largest effusive (lava-pouring) eruption in recent history, covering about 780 square kilometres with some 18.6 cubic kilometres of lava. No contemporary Icelandic account survives, but the Book of Settlements, written about two centuries later, says lava forced settlers east of Katla to abandon their farms; some have suggested that images in the poem Völuspá may recall this or another Katla eruption. Records from Europe, the Islamic world and China describe darkened skies, cold winters and food shortages, and tree rings indicate northern hemisphere cooling of about 0.7–1.5 °C around 940.",
+ [('Dating','The eruption was long dated to 934–938; research published in 2015 placed its start in 939, possibly lasting into 940 or longer.'),
+  ('Overlap with Paektu','The Millennium Eruption of Paektu on the China–Korea border around 946 CE complicates attribution of climate effects in the following years.'),
+  ('Climate and society','Some historians have linked the eruption\'s hardships to social and religious changes in Iceland, including its later conversion to Christianity; such links are debated.')],
+ ['doi:10.1007/s10584-018-2171-9','wiki:Eldgjá'],img='Eldgjá',end=940,dateNote='c. 939–940 CE'),
+
+X('maunder-minimum','The Maunder Minimum: seventy years when sunspots nearly vanished, during the Little Ice Age (c. 1645–1715)',H,'confirmed',2,1645,['astronomical observations','proxy records','historiography'],
+ "Between about 1645 and 1715 sunspots became extremely rare: fewer than 50 were recorded in the 28 years from 1672 to 1699, compared with tens of thousands in a similar modern period. The lull was noticed by Gustav Spörer in the 1880s and studied by Edward and Annie Maunder, and was named the Maunder Minimum after John A. Eddy drew wide attention to it in 1976. It fell within the Little Ice Age. Records of cosmogenic isotopes such as carbon-14 and beryllium-10 confirm reduced solar activity.",
+ [('A solar contribution to cooling','Reduced solar activity may have contributed to the cold of the Little Ice Age, but the cooling began earlier and volcanism is currently regarded as its main cause.'),
+  ('Forgotten discovery','Annie Maunder\'s contribution was not publicly credited at the time because she lacked a university degree.'),
+  ('Solar cycle questions','Even during the minimum, weak 11-year cycles can be traced, which helps scientists study how the solar cycle behaves in quiet periods.')],
+ ['doi:10.1007/bf00211962','wiki:Maunder_Minimum'],img='Maunder_Minimum',end=1715,dateNote='c. 1645–1715'),
+
+X('bob-lazar-1989','Bob Lazar and Area 51: the 1989 claim of reverse-engineering alien craft at "S-4" (1989)',H,'disputed',2,1989,['media reports','interviews','investigative journalism'],
+ "In 1989 Bob Lazar told Las Vegas television journalist George Knapp, initially in shadow under the name 'Dennis', that he had worked briefly on classified projects to reverse-engineer extraterrestrial spacecraft at a site he called S-4, near the Nevada base known as Area 51. He said the craft were powered by a stable form of element 115. His claims brought Area 51 worldwide attention and became a foundation of later UFO lore about government-held alien technology.",
+ [('Unsupported claims','Lazar has provided no physical evidence, and investigators found that his claims about his education and employment could not be verified and included fabrications; he is dismissed by skeptics and by some ufologists.'),
+  ('Believers','Supporters point to his detailed descriptions and argue that missing records could reflect secrecy.'),
+  ('Disinformation hypothesis','Some critics have suggested that Lazar may have been used, knowingly or not, to spread disinformation; this is itself speculative.')],
+ ['wiki:Bob_Lazar'],img='Bob_Lazar',dateNote='claims made public 1989',
+ statusNote='claims unverified; credentials shown to be fabricated'),
+
+X('te-lapa-lights','Te lapa: the flashing "underwater lightning" Polynesian navigators used to find islands',M,'hypothesis',3,1972,['ethnographic','eyewitness accounts','oral tradition'],
+ "Te lapa is a Polynesian name for flashes or streaks of light seen under or on the surface of the sea, described as 'underwater lightning' or 'the flashing'. Navigators in the Santa Cruz Islands and elsewhere used it to find the direction of islands, typically at distances of up to about 120 miles from land. The scholar-sailor David Lewis brought it to academic attention in his 1972 book We, the Navigators, and in 1993 Marianne George sailed with the Taumako navigator Kaveia and saw the lights herself. George ruled out many known causes, including ordinary bioluminescence, ball lightning and meteors.",
+ [('A natural but unexplained phenomenon','Proposed explanations include bioluminescence, electromagnetic effects and optical effects of crossing swells, but none has been confirmed.'),
+  ('Traditional knowledge','Navigators treat te lapa as a reliable practical sign, showing sophisticated observation of the sea in Pacific wayfinding.'),
+  ('Psychic interpretations','Some popular accounts describe it as a psychic ability; researchers who observed it describe it as something seen in the water.')],
+ ['doi:10.2752/175169712x13294910382900','wiki:Te_lapa'],dateNote='traditional practice; documented by David Lewis (1972)',
+ statusNote='use in navigation documented; physical cause unexplained'),
 ]

@@ -124978,7 +124978,16 @@
      "type": "encyclopedia"
     }
    ],
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Yakutka_v_prazdnichnom_nariade.jpg/500px-Yakutka_v_prazdnichnom_nariade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Yakutka_v_prazdnichnom_nariade.jpg",
+     "author": "Irkutsk State University",
+     "license": "Public domain",
+     "title": "Yakutka v prazdnichnom nariade.jpg"
+    }
+   ],
    "categories": [
     "myth-legend"
    ],
@@ -125288,6 +125297,544 @@
     "native-north-america",
     "old-world-inscriptions-in-america",
     "mound-builders-myth"
+   ]
+  },
+  {
+   "id": "sandy-island-phantom",
+   "title": "Sandy Island: the Coral Sea island that stayed on maps for over a century and was \"undiscovered\" in 2012",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1876,
+   "end": 2012,
+   "dateNote": "charted from 1876–79; \"undiscovered\" November 2012",
+   "evidenceTypes": [
+    "cartographic",
+    "hydrographic surveys",
+    "satellite imagery"
+   ],
+   "mainstream": "Sandy Island was shown for more than a century on maps and nautical charts in the eastern Coral Sea, between the Chesterfield Islands and New Caledonia. It appeared after the whaling ship Velocity reported 'Sandy Islets' in 1876, and later charts marked it 'ED' (existence doubtful) after failed attempts to find it. French hydrographers removed it from official charts in 1974 and the Australian Hydrographic Service in 1985, but it survived in global coastline datasets. In November 2012 the Australian research vessel Southern Surveyor sailed through the supposed location and found deep water; the island was then removed from many maps and from Google Maps.",
+   "alternatives": [
+    {
+     "label": "A charting error",
+     "text": "The most common explanation is that the 1876 report was mistaken or misplaced, and that caution led chart-makers to keep potential hazards on charts."
+    },
+    {
+     "label": "Copied data",
+     "text": "Its survival on modern maps shows how errors can be copied from one dataset to another long after official charts have dropped them."
+    },
+    {
+     "label": "Pumice rafts",
+     "text": "Some commentators have suggested that floating pumice could have been mistaken for land, though the origin of the report remains uncertain."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sandy Island, New Caledonia",
+     "url": "https://en.wikipedia.org/wiki/Sandy_Island%2C_New_Caledonia",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sandy_Island_%28Alleged_Location%29_2002-01-10%2C_Landsat_7_ETM%2B.png/500px-Sandy_Island_%28Alleged_Location%29_2002-01-10%2C_Landsat_7_ETM%2B.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sandy_Island_(Alleged_Location)_2002-01-10,_Landsat_7_ETM%2B.png",
+     "author": "NASA",
+     "license": "Public domain",
+     "title": "Sandy_Island_(Alleged_Location)_2002-01-10,_Landsat_7_ETM+.png"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "seeing-what-we-expect",
+    "phantom-islands",
+    "map-mysteries"
+   ]
+  },
+  {
+   "id": "bermeja-island",
+   "title": "Bermeja: the reddish islet off Yucatán that vanished from the Gulf of Mexico, and the oil-rights dispute",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1539,
+   "end": 2009,
+   "dateNote": "recorded from 1539; searched for in 1997 and 2009",
+   "evidenceTypes": [
+    "cartographic",
+    "hydrographic surveys"
+   ],
+   "mainstream": "Bermeja is a small island shown off the northern coast of the Yucatán Peninsula on maps from the 16th to the 20th centuries. It was listed by Alonso de Santa Cruz in 1539, and Alonso de Chaves wrote that from a distance it looked 'blondish or reddish' (bermeja). Interest revived in 2008–2009 during negotiations between Mexico and the United States over oil rights in the Gulf of Mexico, because an island there would have extended Mexico's maritime zone. Searches in 1997 and a 2009 study by the National Autonomous University of Mexico found no island.",
+   "alternatives": [
+    {
+     "label": "Mapping error",
+     "text": "The island may never have existed and could have been copied from one map to another."
+    },
+    {
+     "label": "Submerged or eroded",
+     "text": "Some accounts, including British maps from 1844, reported that the island had sunk; rising sea levels or erosion have also been suggested."
+    },
+    {
+     "label": "Conspiracy claims",
+     "text": "In 2008 some Mexican senators raised suspicions that the United States had secretly destroyed the island to gain advantage in oil negotiations; searches found no evidence of drastic changes to the sea floor, and the claim is unsupported."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bermeja",
+     "url": "https://en.wikipedia.org/wiki/Bermeja",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Bermeja.jpg/500px-Bermeja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bermeja.jpg",
+     "author": "Tanner, Henry S.",
+     "license": "Public domain",
+     "title": "Bermeja.jpg"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "history"
+   ],
+   "threads": [
+    "phantom-islands",
+    "map-mysteries",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "crocker-land",
+   "title": "Crocker Land: Peary's Arctic island that turned out to be a mirage (1906–1914)",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1906,
+   "end": 1917,
+   "dateNote": "reported 1906; mirage identified 1914",
+   "evidenceTypes": [
+    "expedition records",
+    "diaries",
+    "eyewitness accounts"
+   ],
+   "mainstream": "In 1906 the American explorer Robert Peary reported seeing a distant land to the north-west from Ellesmere Island, and named it Crocker Land after a financial backer. His diary at the time recorded that no land was visible, and historians now regard the claim as invented. After Peary and Frederick Cook both claimed the North Pole in 1909, Peary's supporters hoped that finding Crocker Land would disprove Cook. The Crocker Land Expedition of 1913–1917, led by Donald MacMillan, crossed the sea ice in April 1914 and saw what looked like hills and snow-capped peaks on the horizon. The Inuit hunter Piugaattoq said it was an illusion he called 'poo-jok' (mist); after days of pursuit the party agreed it was a mirage.",
+   "alternatives": [
+    {
+     "label": "Invented claim",
+     "text": "Peary's own diary is taken as evidence that he reported land he had not seen, possibly to attract support."
+    },
+    {
+     "label": "Mirage",
+     "text": "The 1914 sighting is explained as a fata morgana, an Arctic mirage that can make ice appear as distant land."
+    },
+    {
+     "label": "Indigenous knowledge",
+     "text": "Piugaattoq recognised the illusion from experience, while the expedition leaders chased it — an example of local knowledge being more accurate than the explorers' expectations."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Crocker Land Expedition",
+     "url": "https://en.wikipedia.org/wiki/Crocker_Land_Expedition",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Crocker_Land_Expedition_Members.jpg/500px-Crocker_Land_Expedition_Members.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Crocker_Land_Expedition_Members.jpg",
+     "author": "Not stated",
+     "license": "Public domain",
+     "title": "Crocker_Land_Expedition_Members.jpg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "history",
+    "anomalies"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "seeing-what-we-expect",
+    "phantom-islands",
+    "map-mysteries",
+    "polar-mysteries",
+    "arctic-peoples",
+    "mirages-and-optical-illusions"
+   ]
+  },
+  {
+   "id": "sannikov-land",
+   "title": "Sannikov Land: the phantom Arctic land north of the New Siberian Islands that cost Baron Toll his life",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1811,
+   "end": 1937,
+   "dateNote": "reported 1811; searched until 1937",
+   "evidenceTypes": [
+    "expedition records",
+    "eyewitness accounts",
+    "hydrographic surveys"
+   ],
+   "mainstream": "During surveys of the New Siberian Islands in 1809–1810, Yakov Sannikov and Matvei Gedenschtrom reported seeing land to the north, and Sannikov reported a 'new land' in 1811. In 1886 Baron Eduard von Toll also reported seeing it. In 1901–1902 Toll led the Russian Polar Expedition on the ship Zarya to search for it; in November 1902 he and three companions left Bennett Island and disappeared. A Soviet icebreaker search in 1937 found no trace of the land. The writer Vladimir Obruchev made it the setting of a 1926 novel about a lost warm land.",
+   "alternatives": [
+    {
+     "label": "A mirage",
+     "text": "One explanation is that Sannikov Land was a mirage of Bennett Island, since Arctic mirages are common."
+    },
+    {
+     "label": "An eroded island",
+     "text": "Some geographers suggest that an island of ice-rich permafrost once existed and was destroyed by coastal erosion, as has happened to other islands in the New Siberian group."
+    },
+    {
+     "label": "Legend",
+     "text": "Its supposed existence became a lasting myth in 19th-century Russia and inspired fiction."
+    }
+   ],
+   "sources": [
+    {
+     "title": "In search of Sannikov Land",
+     "authors": "Kubiak, K.",
+     "year": 2014,
+     "doi": "10.7163/przg.2014.3.7",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Sannikov Land",
+     "url": "https://en.wikipedia.org/wiki/Sannikov_Land",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Sannikov_Land_Stanford_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Sannikov_Land_Stanford_map.jpg",
+     "author": "Stanford`s Geographical Estublishment, London",
+     "license": "Public domain",
+     "title": "Sannikov Land Stanford map.jpg"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "history"
+   ],
+   "threads": [
+    "phantom-islands",
+    "map-mysteries",
+    "polar-mysteries",
+    "mirages-and-optical-illusions"
+   ]
+  },
+  {
+   "id": "lasseters-reef",
+   "title": "Lasseter's Reef: the lost gold reef of central Australia and the death of its finder (1929–1931)",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1929,
+   "end": 1931,
+   "dateNote": "claims 1929–1930; Lasseter died 1931",
+   "statusNote": "expedition and death documented; existence of the reef unverified",
+   "evidenceTypes": [
+    "expedition records",
+    "diaries",
+    "folklore"
+   ],
+   "mainstream": "In 1929 and 1930 Harold Bell Lasseter claimed that years earlier he had found a fabulously rich gold reef in a remote part of central Australia, giving differing accounts of when and where. In the Great Depression he raised private funding for an expedition that left Alice Springs in July 1930 with trucks and an aircraft. The search failed, the party broke up, and Lasseter went on alone. His camels bolted, and he was helped by Pitjantjatjara people, but he died in 1931; his body was found in March 1931. No map of the reef was ever found.",
+   "alternatives": [
+    {
+     "label": "A real but lost deposit",
+     "text": "Some prospectors believe the reef exists and have searched for it; it remains one of Australia's best-known lost-mine legends."
+    },
+    {
+     "label": "Doubtful claims",
+     "text": "Lasseter's conflicting stories and the lack of any confirmed find lead many historians to doubt that the reef existed."
+    },
+    {
+     "label": "Legend-making",
+     "text": "Ion Idriess's book Lasseter's Last Ride (1931) helped turn the story into a national legend."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lasseter's Reef",
+     "url": "https://en.wikipedia.org/wiki/Lasseter's_Reef",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Harold_Lasseter_1915.jpg/500px-Harold_Lasseter_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Harold_Lasseter_1915.jpg",
+     "author": "Australian Army",
+     "license": "Public domain",
+     "title": "Harold Lasseter 1915.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "lost-treasures",
+    "modern-legends",
+    "aboriginal-australia"
+   ]
+  },
+  {
+   "id": "eldgja-eruption-939",
+   "title": "The Eldgjá eruption: Iceland's \"fire canyon\" and the great lava flood of 939 CE that cooled the northern hemisphere",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 939,
+   "end": 940,
+   "dateNote": "c. 939–940 CE",
+   "evidenceTypes": [
+    "geological",
+    "ice cores",
+    "tree rings",
+    "historical records"
+   ],
+   "mainstream": "Eldgjá, the 'fire canyon', is part of the Katla volcanic system in southern Iceland. Around 939 CE it produced the largest effusive (lava-pouring) eruption in recent history, covering about 780 square kilometres with some 18.6 cubic kilometres of lava. No contemporary Icelandic account survives, but the Book of Settlements, written about two centuries later, says lava forced settlers east of Katla to abandon their farms; some have suggested that images in the poem Völuspá may recall this or another Katla eruption. Records from Europe, the Islamic world and China describe darkened skies, cold winters and food shortages, and tree rings indicate northern hemisphere cooling of about 0.7–1.5 °C around 940.",
+   "alternatives": [
+    {
+     "label": "Dating",
+     "text": "The eruption was long dated to 934–938; research published in 2015 placed its start in 939, possibly lasting into 940 or longer."
+    },
+    {
+     "label": "Overlap with Paektu",
+     "text": "The Millennium Eruption of Paektu on the China–Korea border around 946 CE complicates attribution of climate effects in the following years."
+    },
+    {
+     "label": "Climate and society",
+     "text": "Some historians have linked the eruption's hardships to social and religious changes in Iceland, including its later conversion to Christianity; such links are debated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Eldgjá eruption: timing, long-range impacts and influence on the Christianisation of Iceland",
+     "authors": "Oppenheimer, C. et al.",
+     "year": 2018,
+     "doi": "10.1007/s10584-018-2171-9",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Eldgjá",
+     "url": "https://en.wikipedia.org/wiki/Eldgj%C3%A1",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Eldgja.jpg/500px-Eldgja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Eldgja.jpg",
+     "author": "Andreas Tille",
+     "license": "CC BY-SA 4.0",
+     "title": "Eldgja.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "deep-oral-memory",
+    "volcanoes-and-memory",
+    "abrupt-climate-shocks",
+    "norse-worlds"
+   ]
+  },
+  {
+   "id": "maunder-minimum",
+   "title": "The Maunder Minimum: seventy years when sunspots nearly vanished, during the Little Ice Age (c. 1645–1715)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1645,
+   "end": 1715,
+   "dateNote": "c. 1645–1715",
+   "evidenceTypes": [
+    "astronomical observations",
+    "proxy records",
+    "historiography"
+   ],
+   "mainstream": "Between about 1645 and 1715 sunspots became extremely rare: fewer than 50 were recorded in the 28 years from 1672 to 1699, compared with tens of thousands in a similar modern period. The lull was noticed by Gustav Spörer in the 1880s and studied by Edward and Annie Maunder, and was named the Maunder Minimum after John A. Eddy drew wide attention to it in 1976. It fell within the Little Ice Age. Records of cosmogenic isotopes such as carbon-14 and beryllium-10 confirm reduced solar activity.",
+   "alternatives": [
+    {
+     "label": "A solar contribution to cooling",
+     "text": "Reduced solar activity may have contributed to the cold of the Little Ice Age, but the cooling began earlier and volcanism is currently regarded as its main cause."
+    },
+    {
+     "label": "Forgotten discovery",
+     "text": "Annie Maunder's contribution was not publicly credited at the time because she lacked a university degree."
+    },
+    {
+     "label": "Solar cycle questions",
+     "text": "Even during the minimum, weak 11-year cycles can be traced, which helps scientists study how the solar cycle behaves in quiet periods."
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Maunder Minimum: A reappraisal",
+     "authors": "Eddy, J.",
+     "year": 1983,
+     "doi": "10.1007/bf00211962",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Maunder Minimum",
+     "url": "https://en.wikipedia.org/wiki/Maunder_Minimum",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sunspot_Numbers.png/500px-Sunspot_Numbers.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sunspot_Numbers.png",
+     "author": "This figure was prepared by Robert A. Rohde and is part of the Global Warming Art project.",
+     "license": "CC BY-SA 3.0",
+     "title": "Sunspot_Numbers.png"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "space-weather",
+    "abrupt-climate-shocks"
+   ]
+  },
+  {
+   "id": "bob-lazar-1989",
+   "title": "Bob Lazar and Area 51: the 1989 claim of reverse-engineering alien craft at \"S-4\" (1989)",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1989,
+   "end": null,
+   "dateNote": "claims made public 1989",
+   "statusNote": "claims unverified; credentials shown to be fabricated",
+   "evidenceTypes": [
+    "media reports",
+    "interviews",
+    "investigative journalism"
+   ],
+   "mainstream": "In 1989 Bob Lazar told Las Vegas television journalist George Knapp, initially in shadow under the name 'Dennis', that he had worked briefly on classified projects to reverse-engineer extraterrestrial spacecraft at a site he called S-4, near the Nevada base known as Area 51. He said the craft were powered by a stable form of element 115. His claims brought Area 51 worldwide attention and became a foundation of later UFO lore about government-held alien technology.",
+   "alternatives": [
+    {
+     "label": "Unsupported claims",
+     "text": "Lazar has provided no physical evidence, and investigators found that his claims about his education and employment could not be verified and included fabrications; he is dismissed by skeptics and by some ufologists."
+    },
+    {
+     "label": "Believers",
+     "text": "Supporters point to his detailed descriptions and argue that missing records could reflect secrecy."
+    },
+    {
+     "label": "Disinformation hypothesis",
+     "text": "Some critics have suggested that Lazar may have been used, knowingly or not, to spread disinformation; this is itself speculative."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bob Lazar",
+     "url": "https://en.wikipedia.org/wiki/Bob_Lazar",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Groom_Lake_and_Papoose_Lake.jpg/500px-Groom_Lake_and_Papoose_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Groom_Lake_and_Papoose_Lake.jpg",
+     "author": "Doc Searls from Santa Barbara, USA",
+     "license": "CC BY 2.0",
+     "title": "Groom_Lake_and_Papoose_Lake.jpg"
+    }
+   ],
+   "categories": [
+    "aliens-ufo",
+    "hoaxes"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "seeing-what-we-expect",
+    "modern-legends",
+    "cold-war-secrets",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "te-lapa-lights",
+   "title": "Te lapa: the flashing \"underwater lightning\" Polynesian navigators used to find islands",
+   "lane": "myth",
+   "status": "hypothesis",
+   "priority": 3,
+   "start": 1972,
+   "end": null,
+   "dateNote": "traditional practice; documented by David Lewis (1972)",
+   "statusNote": "use in navigation documented; physical cause unexplained",
+   "evidenceTypes": [
+    "ethnographic",
+    "eyewitness accounts",
+    "oral tradition"
+   ],
+   "mainstream": "Te lapa is a Polynesian name for flashes or streaks of light seen under or on the surface of the sea, described as 'underwater lightning' or 'the flashing'. Navigators in the Santa Cruz Islands and elsewhere used it to find the direction of islands, typically at distances of up to about 120 miles from land. The scholar-sailor David Lewis brought it to academic attention in his 1972 book We, the Navigators, and in 1993 Marianne George sailed with the Taumako navigator Kaveia and saw the lights herself. George ruled out many known causes, including ordinary bioluminescence, ball lightning and meteors.",
+   "alternatives": [
+    {
+     "label": "A natural but unexplained phenomenon",
+     "text": "Proposed explanations include bioluminescence, electromagnetic effects and optical effects of crossing swells, but none has been confirmed."
+    },
+    {
+     "label": "Traditional knowledge",
+     "text": "Navigators treat te lapa as a reliable practical sign, showing sophisticated observation of the sea in Pacific wayfinding."
+    },
+    {
+     "label": "Psychic interpretations",
+     "text": "Some popular accounts describe it as a psychic ability; researchers who observed it describe it as something seen in the water."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Polynesian Navigation andTe Lapa—“The Flashing”",
+     "authors": "George, M.",
+     "year": 2012,
+     "doi": "10.2752/175169712x13294910382900",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Te lapa",
+     "url": "https://en.wikipedia.org/wiki/Te_lapa",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "anomalies",
+    "myth-legend"
+   ],
+   "threads": [
+    "deep-oral-memory",
+    "mysterious-lights",
+    "pacific-wayfinding",
+    "fortean-phenomena"
    ]
   }
  ]
