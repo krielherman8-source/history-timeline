@@ -125891,6 +125891,591 @@
     "pacific-wayfinding",
     "fortean-phenomena"
    ]
+  },
+  {
+   "id": "boring-billion",
+   "title": "The Boring Billion: a billion years of Proterozoic climatic and tectonic steadiness (c. 1.8–0.8 billion years ago)",
+   "lane": "history",
+   "status": "hypothesis",
+   "priority": 3,
+   "start": -1800000000,
+   "end": -800000000,
+   "dateNote": "c. 1.8 to 0.8 billion years ago",
+   "evidenceTypes": [
+    "geological",
+    "isotope geochemistry",
+    "palaeobiology",
+    "tectonics"
+   ],
+   "mainstream": "Between roughly 1.8 and 0.8 billion years ago, in the mid-Proterozoic, Earth's geological and geochemical record shows unusually muted swings compared with the eras before and after: carbon isotope ratios stayed relatively flat, no confirmed global glaciations occurred, and atmospheric oxygen remained low — perhaps a few percent of modern levels. Coined informally by palaeobiologist Martin Brasier, the phrase 'Boring Billion' describes this long plateau. Yet biologically it was far from empty: the first undisputed eukaryotic cells, sexual reproduction, and early simple multicellular algae appeared during this interval, before the dramatic Snowball Earth glaciations and rise of animal life that followed.",
+   "alternatives": [
+    {
+     "label": "A lid on oxygen and tectonics",
+     "text": "Many geologists link the long stability to the assembly and slow breakup of the supercontinents Nuna (Columbia) and Rodinia, sluggish nutrient runoff into the oceans, and widespread low-oxygen, sulfide-rich marine waters."
+    },
+    {
+     "label": "Not actually boring",
+     "text": "A growing body of work argues the nickname overstates the stasis: recent geochemical studies detect transient oxygenation pulses, shifting mountain-building cycles, and crucial evolutionary steps in early eukaryotes."
+    },
+    {
+     "label": "Speculative astrobiology implications",
+     "text": "Some researchers speculate that if planets routinely spend a billion years in such a low-oxygen plateau, complex animal-like life elsewhere in the universe may be much rarer than microbial life; this remains an untested hypothesis."
+    }
+   ],
+   "changed": "Once pictured as an almost featureless evolutionary pause, the mid-Proterozoic is now seen as the quiet crucible in which eukaryotic cells and early multicellularity took hold.",
+   "sources": [
+    {
+     "title": "A billion years of environmental stability and the emergence of eukaryotes: New data from northern Australia",
+     "authors": "Brasier, M. et al.",
+     "year": 1998,
+     "doi": "10.1130/0091-7613(1998)026<0555:abyoes>2.3.co;2",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Boring Billion",
+     "url": "https://en.wikipedia.org/wiki/Boring_Billion",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Stromatolithe_Pal%C3%A9oarch%C3%A9en_-_MNHT.PAL.2009.10.1.jpg/500px-Stromatolithe_Pal%C3%A9oarch%C3%A9en_-_MNHT.PAL.2009.10.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Stromatolithe_Pal%C3%A9oarch%C3%A9en_-_MNHT.PAL.2009.10.1.jpg",
+     "author": "Didier Descouens",
+     "license": "CC BY-SA 4.0",
+     "title": "Stromatolithe_Paléoarchéen_-_MNHT.PAL.2009.10.1.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding"
+   ]
+  },
+  {
+   "id": "carnian-pluvial-episode",
+   "title": "The Carnian Pluvial Episode: two million years of rain and the dawn of the dinosaur age (c. 234–232 million years ago)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -234000000,
+   "end": -232000000,
+   "dateNote": "c. 234–232 million years ago (Late Triassic)",
+   "evidenceTypes": [
+    "geological",
+    "stratigraphy",
+    "palaeontology",
+    "isotope geochemistry"
+   ],
+   "mainstream": "Around 234 to 232 million years ago, in the Late Triassic, the largely arid supercontinent Pangaea experienced a series of intense humid pulses known as the Carnian Pluvial Episode. Across Europe, Asia, and the Americas, dry desert red beds and carbonate platforms are abruptly interrupted by river sandstones, coal seams, and fossilised amber, alongside sharp carbon-isotope shifts. Most geologists link the episode to massive flood-basalt eruptions in the Wrangellia Large Igneous Province (now preserved in western North America), which pumped greenhouse gases into the atmosphere, warmed the oceans, and supercharged the global monsoon. The resulting ecological turnover wiped out many older Triassic reptiles and marine groups while opening the way for dinosaurs, conifers, turtles, crocodiles, and early mammals to diversify rapidly.",
+   "alternatives": [
+    {
+     "label": "Volcanic greenhouse trigger",
+     "text": "The leading explanation ties the humid pulses directly to Wrangellia volcanism, ocean acidification, and an intensified hydrological cycle lasting roughly two million years."
+    },
+    {
+     "label": "Regional monsoon and tectonic factors",
+     "text": "Some stratigraphers note that the timing and intensity of rainfall varied by region, suggesting that uplift of mountain chains and shifting coastlines around the Tethys Ocean also shaped local climates."
+    },
+    {
+     "label": "The real launchpad of the dinosaurs",
+     "text": "Although dinosaurs had already evolved a few million years earlier, fossil footprints and skeletons show they were rare before the Carnian Pluvial Episode and became dominant land vertebrates immediately after it."
+    }
+   ],
+   "changed": "First recognised in the 1980s as a European rock-layer puzzle, the Carnian Pluvial Episode was recognised in the 2010s–2020s as a global mass-extinction and diversification event.",
+   "sources": [
+    {
+     "title": "Extinction and dawn of the modern world in the Carnian (Late Triassic)",
+     "authors": "Dal Corso, J. et al.",
+     "year": 2020,
+     "doi": "10.1126/sciadv.aba0099",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Carnian pluvial episode",
+     "url": "https://en.wikipedia.org/wiki/Carnian_pluvial_episode",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Faloria_Cortina_d%27Ampezzo_10.jpg/500px-Faloria_Cortina_d%27Ampezzo_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Faloria_Cortina_d%27Ampezzo_10.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "title": "Faloria_Cortina_d'Ampezzo_10.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "catastrophes",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "abrupt-climate-shocks"
+   ]
+  },
+  {
+   "id": "herto-man",
+   "title": "Herto Man (Homo sapiens idaltu): 160,000-year-old early modern humans and mortuary defleshing in Ethiopia",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -160000,
+   "end": -154000,
+   "dateNote": "c. 160,000–154,000 years ago",
+   "evidenceTypes": [
+    "palaeoanthropology",
+    "argon dating",
+    "osteology",
+    "archaeological"
+   ],
+   "mainstream": "In 1997 a team led by Tim White, Berhane Asfaw, and colleagues discovered three well-preserved fossilised human crania — two adults and a child — at Herto Bouri in Ethiopia's Middle Awash valley. Argon-argon dating of surrounding volcanic tuffs placed the fossils between 160,000 and 154,000 years ago. The skulls are anatomically modern Homo sapiens, though slightly more robust than most living humans, leading the discoverers to propose the subspecies name Homo sapiens idaltu ('elder' in Afar). Remarkably, the child's skull and one adult cranium bear fine stone-tool cut marks and polished surfaces consistent with deliberate post-mortem defleshing and handling rather than ordinary butchery for food, alongside stone tools and hippopotamus bones.",
+   "alternatives": [
+    {
+     "label": "Subspecies debate",
+     "text": "Many palaeoanthropologists accept the Herto fossils as early Homo sapiens without adopting the separate subspecies name idaltu, viewing their robust features as part of normal early modern human variation."
+    },
+    {
+     "label": "Early mortuary ritual",
+     "text": "The polish and cut marks on the child's cranium have been interpreted as evidence that early Homo sapiens curated or ritually handled skulls of the dead — one of the oldest hints of symbolic mortuary behaviour."
+    },
+    {
+     "label": "Out-of-Africa anchor",
+     "text": "Together with Jebel Irhoud and Omo Kibish, Herto helped confirm that Homo sapiens evolved across Africa well before the major dispersals into Eurasia."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Pleistocene Homo sapiens from Middle Awash, Ethiopia",
+     "authors": "White, T. et al.",
+     "year": 2003,
+     "doi": "10.1038/nature01669",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Herto Man",
+     "url": "https://en.wikipedia.org/wiki/Herto_Man",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Homo_Sapiens_Idaltu.JPG/500px-Homo_Sapiens_Idaltu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Homo_Sapiens_Idaltu.JPG",
+     "author": "Alessandrosmerilli",
+     "license": "Public domain",
+     "title": "Homo_Sapiens_Idaltu.JPG"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "human-origins",
+    "horn-of-africa",
+    "death-rites"
+   ]
+  },
+  {
+   "id": "howiesons-poort",
+   "title": "The Howiesons Poort industry: backed stone blades, bows, and engraved ostrich eggshells in southern Africa (c. 65,000–60,000 years ago)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -65000,
+   "end": -60000,
+   "dateNote": "c. 65,000–60,000 years ago",
+   "evidenceTypes": [
+    "archaeological",
+    "luminescence dating",
+    "microscopy",
+    "experimental archaeology"
+   ],
+   "mainstream": "Between roughly 65,000 and 60,000 years ago, Middle Stone Age hunter-gatherers across southern Africa — from Klasies River and Klipdrift Shelter to Sibudu and Diepkloof — produced a strikingly sophisticated toolkit known as the Howiesons Poort industry. Named after a rock shelter near Makhanda (Grahamstown) in South Africa, it is marked by small, crescent-shaped 'backed' stone blades hafted with compound adhesives, probable bow-and-arrow hunting, bone points, and hundreds of ostrich-eggshell water-container fragments engraved with standardised geometric motifs. After a few thousand years, this distinctive industry vanished from the archaeological record, replaced by simpler flake technologies before later microlithic traditions re-emerged.",
+   "alternatives": [
+    {
+     "label": "Symbolic identity and exchange",
+     "text": "The repeated geometric patterns on Diepkloof and Klipdrift ostrich eggshells are widely seen as early visual markers of group identity, ownership, or social exchange networks."
+    },
+    {
+     "label": "Why did it disappear?",
+     "text": "Researchers debate whether the end of the Howiesons Poort reflects climate shifts, population bottlenecks that disrupted the transmission of complex skills, or changing hunting strategies."
+    },
+    {
+     "label": "Early modern cognition",
+     "text": "Once thought to be an isolated anomaly, the Howiesons Poort — alongside the slightly earlier Still Bay industry — overturned the old idea that modern symbolic behaviour began abruptly in Upper Palaeolithic Europe."
+    }
+   ],
+   "changed": "For decades archaeologists thought complex microliths and symbolic art first appeared in Europe after 40,000 BP; optically stimulated luminescence dating of Howiesons Poort sites pushed these innovations back past 60,000 BP in southern Africa.",
+   "sources": [
+    {
+     "title": "The engraved ostrich eggshell from the Howiesons Poort layers from Klipdrift Shelter, southern Cape, South Africa",
+     "authors": "van Niekerk, K. et al.",
+     "year": 2016,
+     "doi": "10.1016/j.quaint.2015.08.145",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Howiesons Poort",
+     "url": "https://en.wikipedia.org/wiki/Howiesons_Poort",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Diepkloof-general-view.JPG/500px-Diepkloof-general-view.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Diepkloof-general-view.JPG",
+     "author": "Vincent Mourre / Inrap",
+     "license": "CC BY-SA 3.0",
+     "title": "Diepkloof-general-view.JPG"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "first-art",
+    "southern-africa"
+   ]
+  },
+  {
+   "id": "gavrinis-tomb",
+   "title": "Gavrinis passage tomb: spiral-carved megaliths and a broken giant menhir in Brittany (c. 3500 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -3500,
+   "end": -3000,
+   "dateNote": "c. 3500 BCE (Middle Neolithic)",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon dating",
+    "epigraphy and art history"
+   ],
+   "mainstream": "On a small tidal island in the Gulf of Morbihan, Brittany (which was still joined to the mainland in the Neolithic), the cairn of Gavrinis encloses a 14-metre stone passage and burial chamber built around 3500 BCE. Almost every one of its 29 upright granite orthostats is densely carved with concentric arcs, spirals, wavy lines, axes, and bows — making it one of the most lavishly decorated megalithic monuments in Europe. In 1984 archaeologists discovered that the giant capstone roofing the chamber originally belonged to a single colossal, 20-metre-tall engraved standing stone (menhir) that had been deliberately toppled, broken into pieces, and reused as roof slabs across three different tombs, including the Table des Marchand kilometres away.",
+   "alternatives": [
+    {
+     "label": "Deliberate iconoclasm or sacred recycling?",
+     "text": "Why Neolithic builders smashed an earlier giant menhir bearing carved bovids and redistributed its pieces across multiple tombs is debated: proposals range from a political or religious rupture to the intentional sharing of an ancestral stone's power."
+    },
+    {
+     "label": "Acoustic and solstice alignments",
+     "text": "Like Newgrange in Ireland, the passage at Gavrinis is roughly aligned toward the winter solstice sunrise, and some researchers have noted resonant acoustic properties inside the chamber."
+    },
+    {
+     "label": "Speculative map and energy claims",
+     "text": "Popular alternative writers have claimed the carvings represent maps, fingerprints, or earth-energy grids; archaeologists note that the motifs match a well-documented regional Armorican repertoire of axes, crooks, and abstract waves."
+    }
+   ],
+   "sources": [
+    {
+     "title": "In search of a representation of the Gavrinis megalithic tomb (Morbihan, France)",
+     "authors": "Cassen, S. et al.",
+     "year": 2015,
+     "doi": "10.4995/var.2013.4319",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Gavrinis",
+     "url": "https://en.wikipedia.org/wiki/Gavrinis",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cairn_de_Gavrinis_par_drone_-_vue_2.jpg/500px-Cairn_de_Gavrinis_par_drone_-_vue_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cairn_de_Gavrinis_par_drone_-_vue_2.jpg",
+     "author": "Pierre F631",
+     "license": "CC BY-SA 4.0",
+     "title": "Cairn_de_Gavrinis_par_drone_-_vue_2.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "religion"
+   ],
+   "threads": [
+    "ancient-astronomy",
+    "first-art",
+    "megalithic-europe",
+    "death-rites"
+   ]
+  },
+  {
+   "id": "valdivia-culture",
+   "title": "The Valdivia culture: early pottery and stone-and-clay \"Venus\" figurines of coastal Ecuador (c. 3500–1800 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -3500,
+   "end": -1800,
+   "dateNote": "c. 3500–1800 BCE",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon dating",
+    "ceramics",
+    "archaeobotany"
+   ],
+   "mainstream": "Emerging along the arid coast and river valleys of Ecuador around 3500 BCE, the Valdivia culture produced some of the earliest well-dated ceramics in the Americas. Valdivia villagers lived in circular or elliptical settlements — such as Real Alto, which grew around a central ceremonial plaza and twin earthen mounds — combining fishing and shellfish gathering with cultivation of maize, beans, squash, and cotton. The culture is best known for thousands of small, stylised female figurines (often called 'Valdivia Venuses') carved first in stone and later modelled in fired clay, with elaborate hairstyles and varied postures.",
+   "alternatives": [
+    {
+     "label": "The Jōmon transpacific contact hypothesis",
+     "text": "In the 1960s archaeologists Betty Meggers, Clifford Evans, and Emilio Estrada proposed that Valdivia pottery looked so similar to Japanese Jōmon wares that drifted Japanese fishermen must have introduced ceramics to Ecuador. Most archaeologists today reject this hypothesis, pointing to earlier pottery traditions in Colombia and the Amazon and to local antecedents."
+    },
+    {
+     "label": "Ritual role of the figurines",
+     "text": "Because many Valdivia figurines are found broken in domestic and ceremonial contexts, scholars suggest they were used in healing, fertility, or life-cycle rituals rather than as static idols."
+    },
+    {
+     "label": "Early Andean urban roots",
+     "text": "Excavations at Real Alto showed that planned ceremonial plazas and social differentiation appeared on the Ecuadorian coast millennia before the Inca."
+    }
+   ],
+   "changed": "Once cited as a textbook case for prehistoric transpacific diffusion from Japan, Valdivia pottery is now widely understood as an indigenous South American development.",
+   "sources": [
+    {
+     "title": "Early Formative Period of Coastal Ecuador: The Valdivia and Machalilla Phases",
+     "authors": "Meggers, B. et al.",
+     "year": 1965,
+     "doi": "10.5479/si.00810223.1.1",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Valdivia culture",
+     "url": "https://en.wikipedia.org/wiki/Valdivia_culture",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mapa_De_La_Cultura_Valdivia.jpg/500px-Mapa_De_La_Cultura_Valdivia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mapa_De_La_Cultura_Valdivia.jpg",
+     "author": "Simón Luzuriaga",
+     "license": "Public domain",
+     "title": "Mapa_De_La_Cultura_Valdivia.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "first-art",
+    "andean-empires",
+    "who-got-there-first",
+    "venus-figurines"
+   ]
+  },
+  {
+   "id": "longshan-culture",
+   "title": "The Longshan culture: eggshell-thin black pottery, walled towns, and early statecraft on China's Yellow River (c. 3000–1900 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -3000,
+   "end": -1900,
+   "dateNote": "c. 3000–1900 BCE",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon dating",
+    "ceramics",
+    "bioarchaeology"
+   ],
+   "mainstream": "Flourishing across the middle and lower Yellow River basin between roughly 3000 and 1900 BCE, the late Neolithic Longshan culture marked a decisive leap toward urbanism and state formation in China. Longshan potters mastered the fast potter's wheel and high-temperature reduction kilns to produce lustrous, wheel-thrown 'eggshell' black pottery with walls less than a millimetre thick. Communities built massive rammed-earth defensive walls around centres such as Taosi and Shimao, practised scapulimancy (divination by heating animal shoulder blades, a precursor to Shang oracle bones), worked jade and early copper, and buried elites in rich tombs alongside evidence of rising inter-group warfare.",
+   "alternatives": [
+    {
+     "label": "Bridge to the Xia and Shang",
+     "text": "Many Chinese archaeologists link regional Longshan centres — particularly Taosi in Shanxi — to the legendary pre-dynastic or early Xia era described in later histories, though no contemporary written records confirm dynastic names."
+    },
+    {
+     "label": "Social stratification and violence",
+     "text": "Skeletal trauma, mass graves, and heavy town walls point to intense competition between rival chiefdoms just before the emergence of Bronze Age states like Erlitou."
+    },
+    {
+     "label": "Climate stress at the end",
+     "text": "Palaeoclimate records indicate cooler, drier conditions and severe Yellow River flooding around 2000–1900 BCE, which may have destabilised several Longshan centres."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Alcoholic Drinking Practices During the Late Neolithic Longshan Culture in the Central Plains, North China",
+     "authors": "Li, L. et al.",
+     "year": 2024,
+     "doi": "10.21203/rs.3.rs-4694226/v1",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Longshan culture",
+     "url": "https://en.wikipedia.org/wiki/Longshan_culture",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Longshan_map.svg/500px-Longshan_map.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Longshan_map.svg",
+     "author": "Kanguole",
+     "license": "CC BY-SA 4.0",
+     "title": "Longshan_map.svg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "abrupt-climate-shocks",
+    "prehistoric-violence",
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "old-bering-sea",
+   "title": "The Old Bering Sea culture: engraved walrus-ivory art and early Arctic whaling across the Bering Strait (c. 200 BCE–500 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -200,
+   "end": 500,
+   "dateNote": "c. 200 BCE–500 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon dating",
+    "art history",
+    "ancient DNA"
+   ],
+   "mainstream": "Along the icy coasts of Chukotka (eastern Siberia) and St. Lawrence Island (Alaska), permafrost cemeteries such as Ekven and Uelen preserve the extraordinary material world of the Old Bering Sea culture (roughly 200 BCE to 500 CE). These maritime hunters pursued walrus, seals, and whales from skin boats using sophisticated toggling harpoons, drag floats, and snow goggles. Most striking are their walrus-ivory carvings — harpoon heads, winged objects, and figurines — incised with flowing curvilinear lines, circles, and animal eyes that rank among the finest prehistoric art of the circumpolar North. Old Bering Sea communities were key ancestors of the later Birnirk and Thule peoples who expanded rapidly across the North American Arctic to Greenland.",
+   "alternatives": [
+    {
+     "label": "The mysterious \"winged objects\"",
+     "text": "Curved, butterfly-shaped ivory carvings found in burials puzzled archaeologists for decades; most now interpret them as decorative counterweights mounted on the butts of harpoon shafts, possibly carrying spiritual meaning for hunting success."
+    },
+    {
+     "label": "Asian-Alaskan maritime bridge",
+     "text": "Old Bering Sea sites show that the Bering Strait was not a barrier but a bustling maritime highway linking Siberia and Alaska long before European contact, with iron-tipped engraving tools likely traded indirectly from East Asia."
+    },
+    {
+     "label": "Genetic and cultural continuity",
+     "text": "Ancient DNA confirms that Old Bering Sea people were direct biological and cultural forebears of modern Yupik and Inuit populations."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Thule Origins in the Old Bering Sea Culture",
+     "authors": "Mason, O.",
+     "year": 2016,
+     "doi": "10.1093/oxfordhb/9780199766956.013.26",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Old Bering Sea",
+     "url": "https://en.wikipedia.org/wiki/Old_Bering_Sea",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bering_Strait.jpeg/500px-Bering_Strait.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bering_Strait.jpeg",
+     "author": "NASA/GSFC/JPL/MISR-Team",
+     "license": "Public domain",
+     "title": "Bering_Strait.jpeg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "genetic-migrations",
+    "trade-networks",
+    "first-art",
+    "arctic-peoples",
+    "death-rites"
+   ]
+  },
+  {
+   "id": "nawarla-gabarnmang",
+   "title": "Nawarla Gabarnmang: a 48,000-year-old painted rock shelter in Australia's Arnhem Land",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -48000,
+   "end": null,
+   "dateNote": "occupied from c. 48,000 years ago to the recent past",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon dating",
+    "rock art",
+    "geomorphology"
+   ],
+   "mainstream": "High on the Arnhem Land plateau in Australia's Northern Territory, Nawarla Gabarnmang is a vast, open-sided quartzite rock shelter whose ceiling is supported by dozens of natural stone pillars and covered in layered Aboriginal paintings of fish, kangaroos, crocodiles, and ancestral figures. Excavations led by Bruno David, Jean-Jacques Delannoy, and Jawoyn traditional owners revealed human occupation extending back at least 48,000 years. Among the finds are a 35,500-year-old fragment of a ground-edge stone axe — one of the oldest known anywhere in the world — a 28,000-year-old charcoal drawing on a fallen ceiling slab, and evidence that ancient occupants deliberately quarried and reshaped stone pillars to enlarge the shelter's living space.",
+   "alternatives": [
+    {
+     "label": "Engineered shelter space",
+     "text": "Geomorphological mapping showed that people did not merely camp under an existing overhang; over millennia they removed rock blocks and pillars, effectively sculpting the shelter's interior."
+    },
+    {
+     "label": "Early ground-edge axes",
+     "text": "The 35,500-year-old axe fragment confirms that Pleistocene Australians developed ground-edge stone technology tens of thousands of years before it became common in Neolithic Eurasia."
+    },
+    {
+     "label": "Living cultural heritage",
+     "text": "Jawoyn elders remember the site as part of an active ancestral landscape, bridging deep Pleistocene archaeology and contemporary Indigenous stewardship."
+    }
+   ],
+   "sources": [
+    {
+     "title": "The past 500 years of rock art at Nawarla Gabarnmang, central-western Arnhem Land",
+     "authors": "Gunn, R. et al.",
+     "year": 2017,
+     "doi": "10.22459/ta47.11.2017.12",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Gabarnmung",
+     "url": "https://en.wikipedia.org/wiki/Gabarnmung",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Arnhem_Land_map.png/500px-Arnhem_Land_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Arnhem_Land_map.png",
+     "author": "Nigel Malone",
+     "license": "CC BY-SA 4.0",
+     "title": "Arnhem_Land_map.png"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "deep-oral-memory",
+    "human-origins",
+    "first-art",
+    "aboriginal-australia"
+   ]
   }
  ]
 }
