@@ -127088,6 +127088,521 @@
     "trade-networks",
     "southeast-asian-kingdoms"
    ]
+  },
+  {
+   "id": "apep-apophis",
+   "title": "Apep (Apophis): the Egyptian serpent of chaos who ambushes the sun god Ra every night",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": -2000,
+   "end": null,
+   "dateNote": "attested from the Middle Kingdom (c. 2000 BCE) through the Roman period",
+   "evidenceTypes": [
+    "mythological texts",
+    "funerary papyri",
+    "iconography"
+   ],
+   "mainstream": "In ancient Egyptian religion, Apep (Greek: Apophis) was the primordial serpent of isfet — chaos, darkness, and uncreation — locked in an endless nightly battle with the sun god Ra. As Ra's solar barque sailed through the underworld (Duat) between sunset and dawn, Apep lay coiled in wait to swallow the boat or freeze it with his gaze, while defender gods such as Set, Isis, and Bastet speared, bound, and sliced the serpent so the sun could rise again. Unlike other Egyptian deities, Apep was never worshipped; instead, priests performed daily execration rituals — burning wax effigies, spitting on papyrus drawings, and reciting the 'Book of Overthrowing Apep' — to keep cosmic order (Ma'at) intact.",
+   "alternatives": [
+    {
+     "label": "Eclipse and storm symbolism",
+     "text": "Egyptologists note that solar eclipses, red sunsets, and sudden sandstorms or earthquakes were often interpreted as moments when Apep temporarily gained the upper hand against Ra."
+    },
+    {
+     "label": "Not quite a Western \"devil\"",
+     "text": "While later readers sometimes likened Apep to Satan, scholars stress that Apep was less a fallen moral tempter than an impersonal force of non-existence threatening to undo creation itself."
+    },
+    {
+     "label": "Astronomical namesake",
+     "text": "In 2004 astronomers named the near-Earth asteroid 99942 Apophis after the Egyptian chaos serpent (via its pop-culture echo in Stargate), after initial calculations briefly gave it a small chance of striking Earth in 2029 — later ruled out."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Egyptian Magical Practice under the Roman Empire: the Demotic Spells and their Religious Context",
+     "authors": "Ritner, R.",
+     "year": 1995,
+     "doi": "10.1515/9783110875720-012",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Apophis",
+     "url": "https://en.wikipedia.org/wiki/Apophis",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Apep_%28Deity%29.svg/500px-Apep_%28Deity%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Apep_(Deity).svg",
+     "author": "PapaRappa97",
+     "license": "CC BY 4.0",
+     "title": "Apep_(Deity).svg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "serpent-beings",
+    "sun-cults",
+    "egypt-of-the-pharaohs"
+   ]
+  },
+  {
+   "id": "oshun-yoruba",
+   "title": "Oshun: the Yoruba river orisha of sweet water, fertility, diplomacy, and gold",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1000,
+   "end": null,
+   "dateNote": "deep Yoruba oral tradition; living religion in West Africa and the Americas",
+   "evidenceTypes": [
+    "oral tradition",
+    "ethnography",
+    "sacred sites",
+    "UNESCO"
+   ],
+   "mainstream": "In Yoruba religion of southwestern Nigeria and across the Atlantic diaspora (including Cuban Santería, Brazilian Candomblé, and Haitian Vodou), Oshun (Ọ̀ṣun) is the revered orisha of fresh water, rivers, fertility, love, beauty, diplomacy, and prosperity. Associated with the Osun River, brass, honey, mirrors, and peacocks, she is celebrated in sacred Ifá verses as the only female deity among the original group of orishas sent to establish the world — when the male deities sidelined her, their efforts failed until they honoured her power. Her forested sanctuary, the Osun-Osogbo Sacred Grove in Nigeria, remains an active pilgrimage site and UNESCO World Heritage landscape.",
+   "alternatives": [
+    {
+     "label": "Survival and reinvention across the Atlantic",
+     "text": "Carried by enslaved Yoruba people to the Americas, Oshun was often syncretised with Catholic figures such as Our Lady of Charity (Caridad del Cobre) in Cuba, becoming a major cultural and spiritual emblem across the Americas."
+    },
+    {
+     "label": "Ecology and sacred groves",
+     "text": "Conservationists note that the taboo against logging or hunting in the Osun-Osogbo Sacred Grove preserved one of the last intact remnants of primary high forest in southern Nigeria."
+    },
+    {
+     "label": "Power behind gentleness",
+     "text": "Yoruba oral tradition emphasises that Oshun is not merely a goddess of beauty: when slighted, she can withhold rain or flood rivers, embodying the double-edged power of water."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Osun Osogbo Sacred Grove",
+     "authors": "Probst, P.",
+     "year": null,
+     "doi": "10.4324/9781135000356-rem377-1",
+     "type": "paper"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Osun-Osogbo Sacred Grove",
+     "url": "https://whc.unesco.org/en/list/1118/",
+     "type": "reference"
+    },
+    {
+     "title": "Wikipedia: Oshun",
+     "url": "https://en.wikipedia.org/wiki/Oshun",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/WLA_haa_Kneeling_Female_Figure_Devotee_of_Oshun_Yoruba_people_2.jpg/500px-WLA_haa_Kneeling_Female_Figure_Devotee_of_Oshun_Yoruba_people_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WLA_haa_Kneeling_Female_Figure_Devotee_of_Oshun_Yoruba_people_2.jpg",
+     "author": "Wikipedia Loves Art participant \"Department_of_Trife\"",
+     "license": "CC BY-SA 2.5",
+     "title": "WLA_haa_Kneeling_Female_Figure_Devotee_of_Oshun_Yoruba_people_2.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "water-spirits",
+    "yoruba-worlds",
+    "myths-that-travelled"
+   ]
+  },
+  {
+   "id": "qilin",
+   "title": "The Qilin: East Asia's auspicious chimera — and the Ming giraffe hailed as its living proof",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": -500,
+   "end": null,
+   "dateNote": "attested from the Spring and Autumn period (c. 5th c. BCE); Ming giraffe 1414 CE",
+   "evidenceTypes": [
+    "historical texts",
+    "art history",
+    "ethnography"
+   ],
+   "mainstream": "In Chinese, Korean, Japanese (kirin), and Vietnamese tradition, the qilin is a gentle, auspicious chimeric creature typically depicted with a deer-like body, scales, an ox tail, horse hooves, and one or two fleshy antlers, said to walk so lightly it crushes neither grass nor insects. Classical texts state that a qilin appears only during the reign of a truly virtuous ruler or the birth of a great sage — legend holds that one appeared before Confucius's birth and another was captured shortly before his death. In 1414, when Admiral Zheng He's treasure fleet brought a live East African giraffe from Bengal (originally gifted from Malindi in modern Kenya) to the Ming court in Nanjing, officials and poets famously declared it a genuine qilin — a diplomatic triumph for the Yongle Emperor.",
+   "alternatives": [
+    {
+     "label": "Why a giraffe?",
+     "text": "The Somali word for giraffe (geri) sounded close to qilin, and the animal's tall, gentle bearing, spotted coat, and ossicones matched classical descriptions closely enough for Ming scholars to celebrate it as a heaven-sent omen."
+    },
+    {
+     "label": "Not quite a Western unicorn",
+     "text": "Early European translators rendered qilin as \"Chinese unicorn\", though Chinese art often gives it two horns and its moral symbolism is tied to wise governance rather than medieval European maiden-and-hunt lore."
+    },
+    {
+     "label": "Living language",
+     "text": "In modern Japanese and Korean, kirin/girin remains the everyday word for a giraffe as well as the mythical beast."
+    }
+   ],
+   "sources": [
+    {
+     "title": "How the Giraffe Became a Qilin: Intercultural Signification in Ming Dynasty Arts",
+     "authors": "Liscomb, K.",
+     "year": 2016,
+     "doi": "10.21313/hawaii/9780824846763.003.0010",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Qilin",
+     "url": "https://en.wikipedia.org/wiki/Qilin",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Qilin-shaped_incense_burner_1_CAC.JPG/500px-Qilin-shaped_incense_burner_1_CAC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Qilin-shaped_incense_burner_1_CAC.JPG",
+     "author": "BrokenSphere",
+     "license": "CC BY-SA 3.0",
+     "title": "Qilin-shaped_incense_burner_1_CAC.JPG"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "japanese-worlds",
+    "chinese-worlds",
+    "myths-that-travelled"
+   ]
+  },
+  {
+   "id": "bake-danuki",
+   "title": "Bake-danuki: Japan's shapeshifting raccoon-dog tricksters of folklore and art",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1200,
+   "end": null,
+   "dateNote": "medieval to modern Japanese folklore",
+   "evidenceTypes": [
+    "folklore",
+    "art history",
+    "ethnography"
+   ],
+   "mainstream": "In Japanese folklore, the real-life Japanese raccoon dog (Nyctereutes viverrinus, or tanuki) inspired the bake-danuki — a mischievous, jovial shapeshifting spirit (yōkai) celebrated in tales, woodblock prints, and ceramic statues outside shops and restaurants. Unlike the often seductive or vengeful fox spirit (kitsune), the bake-danuki is usually portrayed as a comic trickster who turns fallen leaves into fake money, drums on its round belly in moonlit forests (tanuki-bayashi), disguises itself as a tea kettle (as in the classic tale Bunbuku Chagama), or poses as a wandering monk. During the Edo period, artists such as Utagawa Kuniyoshi popularised exaggerated, bawdy depictions of tanuki using their magically oversized scrotums as umbrellas, fishing nets, and drums.",
+   "alternatives": [
+    {
+     "label": "Gold-beaters and good luck",
+     "text": "Historians of folklore note that tanuki pelts were traditionally used by Kanazawa goldsmiths to hammer gold leaf thin — a craft association that linked tanuki skin to stretching, wealth, and prosperity, reinforced by the pun kin-tama (\"golden balls\")."
+    },
+    {
+     "label": "From eerie forest spirit to mascot",
+     "text": "Earlier medieval tales treated tanuki as genuinely uncanny or dangerous mountain spirits; only in the Edo and modern eras did the creature soften into a symbol of hospitality and comic mischief."
+    },
+    {
+     "label": "Modern pop culture",
+     "text": "From Studio Ghibli's Pom Poko to video-game power-ups, the bake-danuki remains one of Japan's most recognisable folkloric exports."
+    }
+   ],
+   "sources": [
+    {
+     "title": "(Re)animating Folklore: Raccoon Dogs, Foxes, and Other Supernatural Japanese Citizens in Takahata Isao's <em>Heisei tanuki gassen pompoko</em>",
+     "authors": "Melek Ortabasi",
+     "year": 2013,
+     "doi": "10.13110/marvelstales.27.2.0254",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Bake-danuki",
+     "url": "https://en.wikipedia.org/wiki/Bake-danuki",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SekienTanuki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:SekienTanuki.jpg",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "SekienTanuki.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "shapeshifters",
+    "trickster-tales",
+    "japanese-worlds"
+   ]
+  },
+  {
+   "id": "barong-and-rangda",
+   "title": "Barong and Rangda: Bali's eternal ritual balance between protective lion-spirit and witch-queen",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1000,
+   "end": null,
+   "dateNote": "rooted in 11th-century Balinese–Javanese tradition; living ritual",
+   "evidenceTypes": [
+    "ethnography",
+    "performance traditions",
+    "historical texts"
+   ],
+   "mainstream": "In Balinese Hindu tradition, the masked dance-drama of Barong and Rangda stages a cosmic struggle that is never meant to end in total victory. Barong — most famously Barong Ket, a shaggy, lion-like guardian animated by two dancers — embodies protective, benevolent energy (dharma), while Rangda, the fanged, wild-haired 'widow' and queen of black-magic witches (leyak), embodies destructive chaos and grief (adharma). During temple performances, Barong's supporters fall into trance (kerauhan) and turn their wavy kris daggers against their own chests, protected from harm by Barong's spiritual power, before priests restore calm with holy water.",
+   "alternatives": [
+    {
+     "label": "Balance rather than good-versus-evil",
+     "text": "Anthropologists such as Jane Belo and Clifford Geertz emphasised that Balinese philosophy (Rwa Bhineda) views Barong and Rangda as complementary forces that must remain in equilibrium; Rangda is driven back, never destroyed."
+    },
+    {
+     "label": "Historical roots in Queen Mahendradatta",
+     "text": "Balinese legend links Rangda to the historical 11th-century Javanese princess Mahendradatta, mother of King Airlangga, who was accused of witchcraft and exiled — blending political memory with Hindu goddess (Durga) imagery."
+    },
+    {
+     "label": "Sacred rite and tourist stage",
+     "text": "Since the 1930s, shortened Barong-Rangda performances have also been staged for visitors, while full consecrated masks remain deeply sacred village heirlooms kept in local temples."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bali: Rangda and Barong",
+     "authors": "Cole, F. et al.",
+     "year": 1950,
+     "doi": "10.2307/594980",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Barong (mythology)",
+     "url": "https://en.wikipedia.org/wiki/Barong_(mythology)",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Barong%2C_Pura_Taman_Ayun_1501.jpg/500px-Barong%2C_Pura_Taman_Ayun_1501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Barong,_Pura_Taman_Ayun_1501.jpg",
+     "author": "Michael Gunther",
+     "license": "CC BY-SA 4.0",
+     "title": "Barong,_Pura_Taman_Ayun_1501.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "island-southeast-asia"
+   ]
+  },
+  {
+   "id": "tezcatlipoca",
+   "title": "Tezcatlipoca: the Aztec \"Smoking Mirror\" god of night, obsidian, fate, and cosmic ages",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1300,
+   "end": null,
+   "dateNote": "Postclassic Mesoamerica (c. 1300–1521 CE) and earlier roots",
+   "evidenceTypes": [
+    "codices",
+    "archaeological",
+    "ethnohistory"
+   ],
+   "mainstream": "Among the supreme deities of the Mexica (Aztec) pantheon, Tezcatlipoca — 'Lord of the Smoking Mirror' — was the omnipresent, unpredictable god of the night sky, jaguars, sorcery, royal authority, and shifting fortune. Depicted with a black-striped face and a polished black obsidian mirror replacing his missing right foot (bitten off by the earth monster Cipactli at creation), he could see every human deed and humble proud kings or raise slaves to power. In Aztec creation myths, Tezcatlipoca ruled the First Sun (the Jaguar Sun) before his rival and twin-like counterpart Quetzalcoatl struck him down, initiating the cycle of five world ages.",
+   "alternatives": [
+    {
+     "label": "Obsidian mirrors as real ritual tools",
+     "text": "Archaeologists have recovered finely polished obsidian mirrors from Mesoamerican sites — and one Aztec obsidian mirror famously ended up in the hands of Elizabethan polymath John Dee in England, used as a scrying glass."
+    },
+    {
+     "label": "The Toxcatl impersonator",
+     "text": "Every year during the festival of Toxcatl, a captive youth chosen to live for twelve months as the living embodiment (ixiptla) of Tezcatlipoca walked freely through Tenochtitlan playing the flute before ascending the temple steps to be sacrificed — a vivid expression of Aztec ideas about power and impermanence."
+    },
+    {
+     "label": "Patron of rulers and outcasts alike",
+     "text": "Historians of religion note that Tezcatlipoca's epithets (\"We Are His Slaves\", \"Enemy on Both Sides\") captured an Aztec worldview in which fate was inherently unstable and beyond human control."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mockeries and Metamorphoses of an Aztec God: Tezcatlipoca, \"Lord of the Smoking Mirror\":Mockeries and Metamorphoses of an Aztec God: Tezcatlipoca, \"Lord of the Smoking Mirror.\"",
+     "authors": "Hicks, F.",
+     "year": 2004,
+     "doi": "10.1525/jlat.2004.9.2.486",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Tezcatlipoca",
+     "url": "https://en.wikipedia.org/wiki/Tezcatlipoca",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Tezcatlipoca.png/500px-Tezcatlipoca.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Tezcatlipoca.png",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Tezcatlipoca.png"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "world-ages-and-resets",
+    "creation-myths",
+    "shapeshifters",
+    "human-sacrifice",
+    "central-america",
+    "trickster-tales"
+   ]
+  },
+  {
+   "id": "inkarri-myth",
+   "title": "Inkarrí: the Andean myth of the decapitated Inca whose body regrows underground to restore the world",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 1572,
+   "end": null,
+   "dateNote": "post-conquest Andean oral tradition (16th century onward; documented 1955)",
+   "evidenceTypes": [
+    "oral tradition",
+    "ethnography",
+    "historical texts"
+   ],
+   "mainstream": "Recorded by Peruvian anthropologists — including José María Arguedas — across Quechua communities in the southern Andes during the 1950s, the myth of Inkarrí ('Inca King', blending Quechua Inka and Spanish rey) tells of the culture hero and last sovereign who founded Cusco and ordered the world before being captured and beheaded by the Spanish 'Españarrí'. His severed head was buried beneath Lima or Cusco, yet it remains alive: slowly, underground, his body is regenerating downward from the head. When Inkarrí's body is finally complete, he will rise in a cosmic reversal (pachakuti) to judge the world and restore Andean order.",
+   "alternatives": [
+    {
+     "label": "Memory of Atahualpa and Túpac Amaru",
+     "text": "Historians trace the myth to the real executions of the Inca rulers Atahualpa (1533) and Túpac Amaru I (1572), and later the 1781 dismemberment of rebel leader Túpac Amaru II, whose severed head was displayed in Cusco."
+    },
+    {
+     "label": "A living political and cultural metaphor",
+     "text": "Scholars note that Inkarrí is not a single fixed story but a family of regional oral traditions expressing Indigenous resilience, colonial trauma, and hope for justice across Peru and Bolivia."
+    },
+    {
+     "label": "Parallel to sleeping-hero legends",
+     "text": "Folklorists compare Inkarrí to returning-sovereign motifs worldwide — from King Arthur and Frederick Barbarossa to Holger Danske — though rooted specifically in Andean concepts of cyclical time (pachakuti)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "El mito del Inkarri narrado por segunda vez diez años después",
+     "authors": "Ossio, J.",
+     "year": 1984,
+     "doi": "10.18800/anthropologica.198401.005",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Inkarri",
+     "url": "https://en.wikipedia.org/wiki/Inkarri",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/GuamanPomadeAyala-MuertedeAtagualpaInca.jpg/500px-GuamanPomadeAyala-MuertedeAtagualpaInca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:GuamanPomadeAyala-MuertedeAtagualpaInca.jpg",
+     "author": "Felipe Huaman Puma de Ayala",
+     "license": "Public domain",
+     "title": "GuamanPomadeAyala-MuertedeAtagualpaInca.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "world-ages-and-resets",
+    "returning-saviours",
+    "sleeping-heroes",
+    "andean-empires",
+    "resistance-to-empire"
+   ]
+  },
+  {
+   "id": "will-o-the-wisp",
+   "title": "Will-o'-the-wisp (ignis fatuus): ghostly marsh lights in world folklore and wetland gas chemistry",
+   "lane": "myth",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1500,
+   "end": null,
+   "dateNote": "documented in European texts from the 16th century onward; worldwide folklore",
+   "statusNote": "Folklore explanations are mythic; the existence of faint wetland lights is widely reported, though no single physical mechanism is universally proven for all sightings.",
+   "evidenceTypes": [
+    "folklore",
+    "chemistry",
+    "atmospheric physics"
+   ],
+   "mainstream": "For centuries, travellers crossing bogs, fens, and marshes across Europe, Asia, and the Americas have reported flickering, pale blue or yellow flames hovering above the ground at night and seemingly retreating when approached. Known in English as will-o'-the-wisp or jack-o'-lantern, in Latin as ignis fatuus ('foolish fire'), and in Japan as onibi or kitsunebi, the lights were blamed in folklore on mischievous fairies, restless souls, or trickster spirits luring wanderers off safe paths into the mire. Since the 18th century, scientists have sought natural explanations, most famously the spontaneous ignition of marsh gases — methane mixed with traces of phosphine (PH3) and diphosphane (P2H4) released by decaying organic matter.",
+   "alternatives": [
+    {
+     "label": "Biochemical gas ignition",
+     "text": "Laboratory studies confirm that trace diphosphane can ignite spontaneously in air and light accompanying methane, though field detections of naturally igniting marsh-gas flames remain rare and debated."
+    },
+    {
+     "label": "Bioluminescence and misperception",
+     "text": "Other researchers argue that many historical accounts combine several real phenomena: glowing fungi (foxfire), fireflies, barn owls with luminous feathers, distant lanterns seen over flat wetlands, or low-temperature chemiluminescence."
+    },
+    {
+     "label": "Why sightings declined",
+     "text": "Wetland ecologists point out that widespread drainage of European marshes and the spread of electric lighting dramatically reduced both the ecological conditions and the dark skies needed to notice faint wetland glows."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Will O' the Wisp—Ignis Fatuus—Irrlichter—Feux Follet",
+     "authors": "Whitney, R.",
+     "year": 1920,
+     "doi": "10.1038/scientificamerican05011920-390supp",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Will-o'-the-wisp",
+     "url": "https://en.wikipedia.org/wiki/Will-o'-the-wisp",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Will-o-the-wisp_and_snake_by_Hermann_Hendrich_1823.jpg/500px-Will-o-the-wisp_and_snake_by_Hermann_Hendrich_1823.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Will-o-the-wisp_and_snake_by_Hermann_Hendrich_1823.jpg",
+     "author": "Hermann Hendrich",
+     "license": "Public domain",
+     "title": "Will-o-the-wisp_and_snake_by_Hermann_Hendrich_1823.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "anomalies",
+    "science-cosmos"
+   ],
+   "threads": [
+    "mysterious-lights",
+    "trickster-tales",
+    "fortean-phenomena",
+    "myths-that-travelled"
+   ]
   }
  ]
 }
