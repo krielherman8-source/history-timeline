@@ -126476,6 +126476,618 @@
     "first-art",
     "aboriginal-australia"
    ]
+  },
+  {
+   "id": "jerash-gerasa",
+   "title": "Jerash (Gerasa): the colonnaded Decapolis caravan city shattered by the 749 CE earthquake",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -200,
+   "end": 749,
+   "dateNote": "major classical and early Islamic city c. 2nd c. BCE–749 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "epigraphy",
+    "geophysics",
+    "historical texts"
+   ],
+   "mainstream": "In the highlands of northern Jordan, ancient Gerasa (modern Jerash) grew from a Hellenistic settlement into one of the wealthiest cities of the Roman Decapolis, thriving on trade between Arabia, Damascus, and the Mediterranean. Its remarkably preserved limestone ruins include an unusual asymmetrical Oval Plaza, a long colonnaded Cardo Maximus, two theatres, the monumental Temple of Artemis, and more than fifteen Byzantine churches paved with intricate mosaics. After prospering into the early Islamic Umayyad period, Gerasa was devastated by the powerful Galilee earthquake of 749 CE and shrank to a small settlement before its ruins were rediscovered by European travellers in 1806.",
+   "alternatives": [
+    {
+     "label": "Continuity into the Islamic era",
+     "text": "Older scholarship assumed Gerasa declined abruptly after the 7th-century Arab conquest; recent excavations have revealed thriving Umayyad mosques, pottery kilns, and markets operating right up to the 749 CE quake."
+    },
+    {
+     "label": "The Oval Plaza's odd shape",
+     "text": "Architects debate why Gerasa's grand forum is oval rather than rectangular; most conclude it was an ingenious urban hinge connecting the Temple of Zeus on its hilltop with the skewed axis of the main colonnaded street."
+    },
+    {
+     "label": "Pompeii of the East",
+     "text": "Because the city was largely abandoned after the earthquake and covered by soil, its streets and waterworks offer one of the clearest pictures of provincial Roman-Byzantine urban life in the Near East."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Open-data presentation of a geophysical survey in Gerasa (Jerash), Jordan",
+     "authors": "Lichtenberger, A. et al.",
+     "year": 2019,
+     "doi": "10.15184/aqy.2019.157",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Jerash",
+     "url": "https://en.wikipedia.org/wiki/Jerash",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Oval_Plaza_%28Forum_Romanum%2C_Gerasa_-_Jerash%2C_Jordan%29_-_%D8%B3%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9%2C_%D8%AC%D8%B1%D8%B4.jpg/500px-Oval_Plaza_%28Forum_Romanum%2C_Gerasa_-_Jerash%2C_Jordan%29_-_%D8%B3%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9%2C_%D8%AC%D8%B1%D8%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Oval_Plaza_(Forum_Romanum,_Gerasa_-_Jerash,_Jordan)_-_%D8%B3%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9,_%D8%AC%D8%B1%D8%B4.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "title": "Oval_Plaza_(Forum_Romanum,_Gerasa_-_Jerash,_Jordan)_-_ساحة_الندوة,_جرش.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "catastrophes"
+   ],
+   "threads": [
+    "earthquake-lore",
+    "trade-networks",
+    "rediscovered-civilisations",
+    "byzantine-world"
+   ]
+  },
+  {
+   "id": "chersonesus-taurica",
+   "title": "Tauric Chersonesus: Greek democracy, Byzantine outpost, and the legendary baptism of Prince Vladimir in Crimea",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -422,
+   "end": 1399,
+   "dateNote": "c. 422 BCE–14th century CE",
+   "evidenceTypes": [
+    "archaeological",
+    "epigraphy",
+    "historical texts",
+    "UNESCO"
+   ],
+   "mainstream": "Founded in the late 5th century BCE by Dorian Greek colonists from Heraclea Pontica on the southwestern tip of Crimea, Tauric Chersonesus endured for nearly two millennia as a fortified port on the northern Black Sea. Its citizens swore a famous surviving marble-inscribed civic oath promising to defend democracy and never betray the city to Greeks or barbarians, and they divided the surrounding Heraclean Peninsula into a vast grid of walled agricultural plots and vineyards that remains visible from the air. Later a Roman garrison and a key Byzantine outpost in Crimea, Chersonesus is traditionally identified in the Primary Chronicle as the place where Prince Vladimir of Kievan Rus' was baptised in 988 CE before Christianising Rus'.",
+   "alternatives": [
+    {
+     "label": "Where was Vladimir baptised?",
+     "text": "While the Primary Chronicle links Vladimir's 988 CE siege of Chersonesus (Korsun) to his marriage to a Byzantine princess and baptism, some historians argue he may have been baptised earlier in Kyiv and that the Korsun story blended diplomatic and religious traditions."
+    },
+    {
+     "label": "An ancient agricultural grid",
+     "text": "Chersonesus's chora — hundreds of stone-walled farm plots laid out in geometric squares — is one of the best-preserved ancient land-division systems in the Mediterranean and Black Sea world."
+    },
+    {
+     "label": "Modern geopolitical sensitivity",
+     "text": "Inscribed as a UNESCO World Heritage site in 2013, the ruins sit in Sevastopol, making their conservation and legal stewardship a point of dispute since Russia's 2014 annexation of Crimea."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Chersonesus (2), the Crimea/Tauric Chersonese",
+     "authors": "Braund, D.",
+     "year": 2015,
+     "doi": "10.1093/acrefore/9780199381135.013.1537",
+     "type": "paper"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Ancient City of Tauric Chersonese and its Chora",
+     "url": "https://whc.unesco.org/en/list/1411/",
+     "type": "reference"
+    },
+    {
+     "title": "Wikipedia: Chersonesus",
+     "url": "https://en.wikipedia.org/wiki/Chersonesus",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chersonesos_ruins.jpg/500px-Chersonesos_ruins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Chersonesos_ruins.jpg",
+     "author": "Dmitry A. Mottl",
+     "license": "CC BY-SA 3.0",
+     "title": "Chersonesos_ruins.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "trade-networks",
+    "slavic-worlds",
+    "byzantine-world"
+   ]
+  },
+  {
+   "id": "sambor-prei-kuk",
+   "title": "Sambor Prei Kuk (Ishanapura): the octagonal brick temples of pre-Angkorian Cambodia (c. 6th–7th century CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 550,
+   "end": 700,
+   "dateNote": "peak c. 6th–7th century CE",
+   "evidenceTypes": [
+    "archaeological",
+    "epigraphy",
+    "architecture",
+    "UNESCO"
+   ],
+   "mainstream": "Two centuries before Angkor Wat, the Chenla kingdom built its royal capital of Ishanapura at Sambor Prei Kuk in central Cambodia. Spread across a forested plain north of Kampong Thom, the site contains more than a hundred brick temples, including rare octagonal towers whose exterior walls are carved with 'flying palaces' — miniature reliefs of celestial shrines — and ringed by Sanskrit and Old Khmer inscriptions. Dedicated chiefly to Shiva as Gambhireshvara, Sambor Prei Kuk pioneered the artistic and architectural vocabulary that would later flower across the Khmer Empire.",
+   "alternatives": [
+    {
+     "label": "Precursor to Angkor",
+     "text": "Art historians view the Sambor Prei Kuk style as the vital link between early Indian-influenced Funan art and the monumental stone architecture of Angkor."
+    },
+    {
+     "label": "Why octagonal temples?",
+     "text": "The unusual eight-sided towers are thought to represent celestial chariots or cosmic mandalas linked to Shaiva cosmology, a form largely unique to Chenla in Southeast Asia."
+    },
+    {
+     "label": "War scars and forest survival",
+     "text": "Heavily bombed during the Cambodian conflict in 1970, the temple zone still bears craters alongside strangler figs wrapping brick sanctuaries; UNESCO inscribed it as a World Heritage site in 2017."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sambor Prei Kuk",
+     "authors": "",
+     "year": 2021,
+     "doi": "10.1007/978-3-030-58292-0_190090",
+     "type": "paper"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Temple Zone of Sambor Prei Kuk",
+     "url": "https://whc.unesco.org/en/list/1532/",
+     "type": "reference"
+    },
+    {
+     "title": "Wikipedia: Sambor Prei Kuk",
+     "url": "https://en.wikipedia.org/wiki/Sambor_Prei_Kuk",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sambor_Prei_Kuk-Map1.png/500px-Sambor_Prei_Kuk-Map1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk-Map1.png",
+     "author": "Saxula",
+     "license": "CC BY 3.0",
+     "title": "Sambor_Prei_Kuk-Map1.png"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "southeast-asian-kingdoms"
+   ]
+  },
+  {
+   "id": "sijilmasa",
+   "title": "Sijilmasa: the lost oasis gateway of the medieval trans-Saharan gold trade (c. 757–1393 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 757,
+   "end": 1393,
+   "dateNote": "c. 757–1393 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "historical texts",
+    "numismatics",
+    "hydrology"
+   ],
+   "mainstream": "Founded around 757 CE by Berber Kharijite (Sufrite) communities in the Tafilalt oasis of southeastern Morocco, Sijilmasa became the premier northern terminus of the trans-Saharan gold trade for over six centuries. Caravans crossed the Sahara from ancient Ghana and Mali carrying West African gold dust, which Sijilmasa's mints struck into high-purity dinars that circulated across the Islamic Mediterranean and medieval Europe. Arab geographers such as Ibn Hawqal, al-Bakri, and Ibn Battuta marvelled at its date palms, diverted river canals, and cosmopolitan merchants — including a famous 10th-century credit cheque (sakk) worth 42,000 dinars. After shifting trade routes and political upheaval led to its abandonment around 1393, its mudbrick walls melted back into earthen mounds near modern Rissani.",
+   "alternatives": [
+    {
+     "label": "Gold mint of the Mediterranean",
+     "text": "Modern excavations by Moroccan-American teams confirmed massive hydraulic engineering, mint workshops, and a fortified citadel that controlled the flow of West African gold into North Africa."
+    },
+    {
+     "label": "A city of mudbrick",
+     "text": "Because Sijilmasa was built primarily of rammed earth (pisé) rather than stone, its ruins look modest on the surface despite its immense medieval fame — a reminder of how much African urban history lies beneath earthen mounds."
+    },
+    {
+     "label": "Early financial instruments",
+     "text": "Ibn Hawqal's account of seeing a 42,000-dinar promissory note written in Awdaghust on a merchant in Sijilmasa is often cited by economic historians as evidence of sophisticated medieval Islamic banking networks."
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Last Civilized Place",
+     "authors": "Messier, R. et al.",
+     "year": 2015,
+     "doi": "10.7560/766655",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Sijilmasa",
+     "url": "https://en.wikipedia.org/wiki/Sijilmasa",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/1886608-the_ruins_of_Sijilmassa-Rissani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:1886608-the_ruins_of_Sijilmassa-Rissani.jpg",
+     "author": "Loonybad",
+     "license": "CC BY-SA 3.0",
+     "title": "1886608-the_ruins_of_Sijilmassa-Rissani.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "water-engineering",
+    "trade-networks",
+    "rediscovered-civilisations",
+    "sahel-kingdoms",
+    "islamic-golden-age"
+   ]
+  },
+  {
+   "id": "el-tajin",
+   "title": "El Tajín: the 365-niche pyramid and ritual ballcourts of Classic Veracruz (c. 600–1200 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 600,
+   "end": 1200,
+   "dateNote": "peak c. 600–1200 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "architecture",
+    "iconography",
+    "UNESCO"
+   ],
+   "mainstream": "Nestled in the humid foothills of northern Veracruz, Mexico, El Tajín flourished between roughly 600 and 1200 CE as the dominant urban and ceremonial centre of the Classic Veracruz culture. Its signature monument, the Pyramid of the Niches, rises in seven stepped tiers studded with 365 deeply recessed square niches — widely linked to the days of the solar year — that cast dramatic shifting shadows as the sun moves. Equally remarkable is the city's obsession with the Mesoamerican ballgame: archaeologists have identified at least seventeen stone ballcourts, whose carved relief panels depict elaborate ceremonies, ballplayer decapitation, and the mythic origins of pulque.",
+   "alternatives": [
+    {
+     "label": "Who built El Tajín?",
+     "text": "Although modern Totonac people live in the region and maintain traditions such as the Danza de los Voladores nearby, archaeologists debate whether El Tajín's original builders were Totonac, Huastec, or a multi-ethnic Gulf Coast elite."
+    },
+    {
+     "label": "Solar calendar in stone",
+     "text": "The 365 niches of the main pyramid are generally read as a monumental expression of Mesoamerican calendrical science, though some scholars note that parts of the staircase cover a few niches and debate exact counts."
+    },
+    {
+     "label": "Ballgame as statecraft",
+     "text": "With more ballcourts than almost any other Mesoamerican city, El Tajín appears to have used ritual ballgames to stage political alliances, tribute disputes, and cosmic renewal."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Terminal Classic Sacred Place and Factional Politics at El Tajin, Veracruz",
+     "authors": "Koontz, R.",
+     "year": 2015,
+     "doi": "10.2307/jj.30347747.11",
+     "type": "paper"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: El Tajin, Pre-Hispanic City",
+     "url": "https://whc.unesco.org/en/list/631/",
+     "type": "reference"
+    },
+    {
+     "title": "Wikipedia: El Tajín",
+     "url": "https://en.wikipedia.org/wiki/El_Taj%C3%ADn",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/El_Taj%C3%ADn_1.jpg/500px-El_Taj%C3%ADn_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:El_Taj%C3%ADn_1.jpg",
+     "author": "Unknown",
+     "license": "CC BY-SA 2.0",
+     "title": "El_Tajín_1.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "ancient-astronomy",
+    "human-sacrifice",
+    "central-america"
+   ]
+  },
+  {
+   "id": "ani-armenia",
+   "title": "Ani, \"City of 1,001 Churches\": the ruined medieval Armenian capital on the Silk Road (c. 961–1319 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 961,
+   "end": 1319,
+   "dateNote": "royal capital from 961 CE; major earthquake 1319 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "architecture",
+    "historical texts",
+    "UNESCO"
+   ],
+   "mainstream": "Perched on a triangular plateau above the Akhurian River gorge on today's closed Turkish–Armenian border, Ani became the capital of the Bagratid Kingdom of Armenia in 961 CE and grew into a walled metropolis of perhaps 50,000–100,000 people astride Silk Road caravan routes. Known poetically as the 'City of 1,001 Churches', Ani produced daring architectural innovations — most famously the Cathedral of Ani (completed 1001 by the master architect Trdat, who also repaired the dome of Hagia Sophia in Constantinople), whose pointed arches and clustered piers anticipated elements of European Gothic architecture. Conquered successively by Byzantines, Seljuks, Georgians, and Mongols, Ani was crippled by a major earthquake in 1319 and gradually abandoned.",
+   "alternatives": [
+    {
+     "label": "Anticipating Gothic architecture",
+     "text": "Art historians have long debated whether Ani's pointed arches and ribbed vaults influenced Western European Gothic design via Crusaders and travellers or represent an independent structural evolution."
+    },
+    {
+     "label": "A ghost city on a sealed border",
+     "text": "Because Ani stands just inside modern Turkey facing Armenia across a militarised ravine, its conservation and historical interpretation have been entangled in modern Armenian–Turkish politics, though UNESCO inscribed it in 2016."
+    },
+    {
+     "label": "Multi-faith Silk Road hub",
+     "text": "Alongside Armenian Apostolic cathedrals, Ani housed Georgian Orthodox churches, a Seljuk mosque (Menuçehr), and Zoroastrian-era remnants, reflecting its cosmopolitan trade role."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Relations Between the Ecclesiastical and PoliticalAuthorities of Armenia on the Eve of the Fall of the Bagratid Kingdom of Ani-Shirak",
+     "authors": "Alexanyan, V.",
+     "year": 2024,
+     "doi": "10.54503/1829-4073-2024.1.19-41",
+     "type": "paper"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Archaeological Site of Ani",
+     "url": "https://whc.unesco.org/en/list/1518/",
+     "type": "reference"
+    },
+    {
+     "title": "Wikipedia: Ani",
+     "url": "https://en.wikipedia.org/wiki/Ani",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ani_Harabeleri_2.jpg/500px-Ani_Harabeleri_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ani_Harabeleri_2.jpg",
+     "author": "Engin Tavlı",
+     "license": "CC BY-SA 4.0",
+     "title": "Ani_Harabeleri_2.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "earthquake-lore",
+    "trade-networks",
+    "silk-road",
+    "caucasus-crossroads",
+    "byzantine-world"
+   ]
+  },
+  {
+   "id": "rani-ki-vav",
+   "title": "Rani ki Vav: the subterranean inverted-temple stepwell of Patan, Gujarat (c. 1063 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1063,
+   "end": null,
+   "dateNote": "c. 1063–1083 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "architecture",
+    "hydrology",
+    "UNESCO"
+   ],
+   "mainstream": "Commissioned in the late 11th century CE by Queen Udayamati in memory of her husband, King Bhima I of the Chaulukya (Solanki) dynasty, Rani ki Vav ('the Queen's Stepwell') in Patan, Gujarat, is one of the finest water monuments ever built in South Asia. Descending seven storeys into the earth in the Māru-Gurjara architectural style, it was conceived as an inverted temple honouring the sanctity of water, with more than 500 principal sandstone sculptures and over a thousand smaller carvings of Vishnu's avatars, celestial nymphs, and sages lining its shaded pavilions. Silted over for centuries after the nearby Saraswati River shifted course, the stepwell was excavated by the Archaeological Survey of India in the late 20th century in an astonishing state of preservation.",
+   "alternatives": [
+    {
+     "label": "Water engineering as sacred art",
+     "text": "In semi-arid Gujarat, deep stepwells (vavs) provided cool drinking water, social gathering spaces, and travellers' rest stops while turning groundwater management into an act of royal piety."
+    },
+    {
+     "label": "Preserved by silt",
+     "text": "Ironically, the flooding and silting that buried Rani ki Vav for centuries protected its delicate sandstone carvings from weathering and iconoclastic damage."
+    },
+    {
+     "label": "Female patronage in medieval India",
+     "text": "Like many Indian stepwells, Rani ki Vav highlights the prominent role of royal women as architectural patrons and public benefactors."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Protecting the Tangible and Intangible Heritage of Rani ki Vav: A Unique Subterranean Step Well in Gujarat",
+     "authors": "Priya, T.",
+     "year": 2010,
+     "doi": "10.4028/www.scientific.net/amr.133-134.1057",
+     "type": "paper"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Rani-ki-Vav (the Queen's Stepwell) at Patan, Gujarat",
+     "url": "https://whc.unesco.org/en/list/922/",
+     "type": "reference"
+    },
+    {
+     "title": "Wikipedia: Rani ki Vav",
+     "url": "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Rani_ki_vav_02.jpg/500px-Rani_ki_vav_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Rani_ki_vav_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "title": "Rani_ki_vav_02.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "water-engineering",
+    "rediscovered-civilisations",
+    "south-asian-worlds"
+   ]
+  },
+  {
+   "id": "mitla",
+   "title": "Mitla: the Zapotec–Mixtec \"Place of the Dead\" and its mortarless geometric stone-mosaic fretwork (c. 900–1521 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 900,
+   "end": 1521,
+   "dateNote": "Postclassic peak c. 900–1521 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "architecture",
+    "ethnohistory",
+    "geophysics"
+   ],
+   "mainstream": "In the Valley of Oaxaca, Mexico, Mitla (from Nahuatl Mictlan, 'place of the dead'; Zapotec Lyobaa, 'place of rest') rose after the decline of Monte Albán to become the chief religious centre of the Postclassic Zapotecs, blending Zapotec and Mixtec artistic traditions. Unlike most Mesoamerican sites covered in human or animal reliefs, Mitla's palaces are famed for intricate, mortarless stone mosaics (grecas) made from tens of thousands of individually cut, interlocking volcanic-tuff tiles arranged in fourteen distinct geometric step-fret patterns. Beneath its halls lie cruciform subterranean tombs where high priests and rulers were buried, and in 2023 geophysical scans confirmed extensive buried chambers and tunnels beneath the colonial church built atop one of the palace groups.",
+   "alternatives": [
+    {
+     "label": "Underground chambers confirmed",
+     "text": "In 2023 the Lyobaa Project used ground-penetrating radar, electrical resistivity, and seismic noise tomography to detect a large void and passages beneath the Church of San Pablo, matching 17th-century Spanish descriptions of a sealed Zapotec entrance to the underworld."
+    },
+    {
+     "label": "Textiles translated into stone",
+     "text": "Art historians note that Mitla's step-fret mosaics closely echo woven Zapotec and Mixtec textiles, turning sacred cloth patterns into permanent architecture."
+    },
+    {
+     "label": "Precision without metal tools",
+     "text": "Alternative writers sometimes cite Mitla's tight-fitting stone mosaics as anomalous; archaeologists document how skilled Mesoamerican masons shaped soft ignimbrite tuff using harder stone hammers, obsidian, and sand abrasives."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Now We Are Civilized: A Study of the World View of the Zapotec Indians of Mitla, Oaxaca",
+     "authors": "Hackenberg, R. et al.",
+     "year": 1961,
+     "doi": "10.2307/480365",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Mitla",
+     "url": "https://en.wikipedia.org/wiki/Mitla",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/12-05oaxaca076.jpg/500px-12-05oaxaca076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:12-05oaxaca076.jpg",
+     "author": "Uploaded into English Wikipedia by en:User:Bobak Ha'Eri",
+     "license": "CC BY 2.0",
+     "title": "12-05oaxaca076.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "religion",
+    "history"
+   ],
+   "threads": [
+    "hidden-tombs",
+    "underground-worlds",
+    "central-america",
+    "death-rites"
+   ]
+  },
+  {
+   "id": "mrauk-u",
+   "title": "Mrauk U: the fortified temple-city of the medieval Kingdom of Arakan in Myanmar (1430–1785 CE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1430,
+   "end": 1785,
+   "dateNote": "1430–1785 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "historical texts",
+    "numismatics",
+    "architecture"
+   ],
+   "mainstream": "Founded in 1430 by King Min Saw Mon in the coastal hills of Rakhine (western Myanmar), Mrauk U served for 355 years as the capital of the maritime Kingdom of Arakan. Positioned where the Bay of Bengal met Southeast Asia, Arakan grew rich on rice exports, Indian Ocean trade, and diplomatic ties stretching from Bengal and the Portuguese to the Dutch East India Company, minting its own silver coins inscribed in Arakanese, Persian, and Bengali. Unlike Bagan's brick stupas on an open plain, Mrauk U's thick-walled stone shrines — such as the fortress-like Shittaung ('Temple of 80,000 Images') and Koe-thaung — doubled as defensive refuges amid tidal creeks and earthen ramparts, until the Konbaung Burmese conquered the city in 1785.",
+   "alternatives": [
+    {
+     "label": "Temples built as fortresses",
+     "text": "Because Arakan faced raids from Bengal, Portuguese corsairs, and Burmese armies, Mrauk U's architects engineered massive sandstone pagodas with narrow vaulted corridors that could shelter defenders during sieges."
+    },
+    {
+     "label": "A crossroads of Buddhist and Islamic worlds",
+     "text": "Though the Arakanese kings were Theravada Buddhists, they also adopted Persian-style Muslim titles on coinage and hosted Bengali poets and officials at court — a plural history that contrasts sharply with modern communal tensions in Rakhine State."
+    },
+    {
+     "label": "Heritage under threat",
+     "text": "Long proposed for UNESCO World Heritage status, Mrauk U's monuments have suffered damage from cyclones and recent armed conflict in Myanmar."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Arakan",
+     "authors": "Gutman, P. et al.",
+     "year": 2003,
+     "doi": "10.1093/gao/9781884446054.article.t003606",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Mrauk U",
+     "url": "https://en.wikipedia.org/wiki/Mrauk_U",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/MysticalMraukU.jpg/500px-MysticalMraukU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:MysticalMraukU.jpg",
+     "author": "Jmhullot",
+     "license": "CC BY 3.0",
+     "title": "MysticalMraukU.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "trade-networks",
+    "southeast-asian-kingdoms"
+   ]
   }
  ]
 }
