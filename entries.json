@@ -127603,6 +127603,647 @@
     "fortean-phenomena",
     "myths-that-travelled"
    ]
+  },
+  {
+   "id": "tangaroa",
+   "title": "Tangaroa (Ta'aroa): god of the sea — and supreme creator in eastern Polynesia",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 2,
+   "start": 500,
+   "end": null,
+   "dateNote": "pan-Polynesian oral tradition spanning millennia of Pacific settlement",
+   "evidenceTypes": [
+    "oral tradition",
+    "ethnography",
+    "material culture"
+   ],
+   "mainstream": "Across Polynesia, Tangaroa (also called Tagaloa in Sāmoa, Taʻaroa in Tahiti, and Kanaloa in Hawaiʻi) is one of the great foundational deities, yet his role shifts dramatically across the Pacific. In Māori tradition of Aotearoa (New Zealand), Tangaroa is a son of Ranginui (Sky Father) and Papatūānuku (Earth Mother), ruler of the ocean, fish, and reptiles — locked in an ancient rivalry with his brother Tāne, god of the forests, which explains why wooden canoes venture onto the sea. In Sāmoa, Tahiti, and parts of central-eastern Polynesia, however, Tagaloa/Taʻaroa was elevated to the supreme creator who hatched from a cosmic egg (Rumia) in the primordial void and fashioned the sky, earth, and other gods from his shell.",
+   "alternatives": [
+    {
+     "label": "A map of Polynesian migration",
+     "text": "Comparative mythologists trace how Tangaroa's shifting rank — supreme creator in western and central Polynesia, sea god in Aotearoa, companion of Kāne in Hawaiʻi — reflects centuries of island settlement and local theological innovation."
+    },
+    {
+     "label": "The Rurutu carving",
+     "text": "One of the most famous Polynesian sculptures in the British Museum is the 18th-century wooden figure from Rurutu (Austral Islands), traditionally identified as A'a or Tangaroa, covered in small emerging human figures and hollowed out to hold ancestral figurines."
+    },
+    {
+     "label": "Marine stewardship",
+     "text": "In contemporary Aotearoa and Pacific communities, Tangaroa remains a living framework for ocean conservation and customary fishing ethics."
+    }
+   ],
+   "sources": [
+    {
+     "title": "CREATOR GOD",
+     "authors": "",
+     "year": 2013,
+     "doi": "10.2307/j.ctt22nm8kz.6",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Tangaroa",
+     "url": "https://en.wikipedia.org/wiki/Tangaroa",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Rurutu.jpg/500px-Rurutu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Rurutu.jpg",
+     "author": "NASA",
+     "license": "Public domain",
+     "title": "Rurutu.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "creation-myths",
+    "ocean-voyagers",
+    "water-spirits"
+   ]
+  },
+  {
+   "id": "unzen-1792",
+   "title": "The 1792 Mount Unzen landslide and tsunami: Japan's deadliest volcanic disaster",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1792,
+   "end": null,
+   "dateNote": "21 May 1792",
+   "evidenceTypes": [
+    "historical texts",
+    "geology",
+    "tsunami modelling"
+   ],
+   "mainstream": "On 21 May 1792, following months of volcanic activity and earthquakes at Mount Unzen on Japan's Shimabara Peninsula in Kyushu, the entire eastern flank of the neighbouring Mayuyama lava dome collapsed into the Ariake Sea. Roughly 340 million cubic metres of rock slammed into the shallow bay, generating a tsunami up to 55 metres high that raced across to the opposite shore of Higo Province (modern Kumamoto) and reflected back onto Shimabara. Around 15,000 people were killed — remembered in the Japanese saying 'Shimabara erupted, Higo affected' — making it the deadliest volcanic disaster in Japanese history.",
+   "alternatives": [
+    {
+     "label": "Earthquake-triggered flank collapse",
+     "text": "Modern geological surveys and numerical simulations confirm that the Mayuyama dome itself did not erupt; instead, two strong local earthquakes destabilised its water-saturated flank, triggering a debris avalanche into the sea."
+    },
+    {
+     "label": "Preserved in landscapes and memorials",
+     "text": "The landslide left behind dozens of small hummocky islands (Tsukumo-jima) off Shimabara and a towering scar on Mayuyama that remains visible today, alongside stone tsunami-height markers erected by survivors."
+    },
+    {
+     "label": "A lasting warning",
+     "text": "Unzen erupted fatally again in 1991, killing 43 people — including volcanologists Katia and Maurice Krafft and Harry Glicken — in a pyroclastic flow, reinforcing Japan's strict volcano-monitoring systems."
+    }
+   ],
+   "sources": [
+    {
+     "title": "A new landslide-induced tsunami simulation model and its application to the 1792 Unzen-Mayuyama landslide-and-tsunami disaster",
+     "authors": "Sassa, K. et al.",
+     "year": 2016,
+     "doi": "10.1007/s10346-016-0691-9",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: 1792 Unzen landslide and tsunami",
+     "url": "https://en.wikipedia.org/wiki/1792_Unzen_landslide_and_tsunami",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/%E5%B3%B6%E5%8E%9F%E5%A4%A7%E5%A4%89%E8%82%A5%E5%BE%8C%E8%BF%B7%E6%83%91.jpg/500px-%E5%B3%B6%E5%8E%9F%E5%A4%A7%E5%A4%89%E8%82%A5%E5%BE%8C%E8%BF%B7%E6%83%91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:%E5%B3%B6%E5%8E%9F%E5%A4%A7%E5%A4%89%E8%82%A5%E5%BE%8C%E8%BF%B7%E6%83%91.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "島原大変肥後迷惑.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history",
+    "science-cosmos"
+   ],
+   "threads": [
+    "volcanoes-and-memory",
+    "tsunami-memory",
+    "japanese-worlds"
+   ]
+  },
+  {
+   "id": "dreadnought-hoax-1910",
+   "title": "The Dreadnought Hoax (1910): Virginia Woolf and friends fool the Royal Navy as \"Abyssinian princes\"",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1910,
+   "end": null,
+   "dateNote": "7 February 1910",
+   "evidenceTypes": [
+    "historical texts",
+    "photographs",
+    "press archives"
+   ],
+   "mainstream": "On 7 February 1910, prankster Horace de Vere Cole and five friends — including the young writer Virginia Stephen (later Virginia Woolf), her brother Adrian, and artist Duncan Grant — boarded HMS Dreadnought, the flagship and technological pride of Britain's Royal Navy, disguised in theatrical robes, false beards, and dark makeup as the 'Emperor of Abyssinia' and his entourage. Having sent a forged telegram from the Foreign Office, the group received a full red-carpet inspection, a military band (which played the anthem of Zanzibar for lack of an Ethiopian one), and a 40-minute tour while muttering garbled Latin and Swahili and exclaiming 'Bunga! Bunga!'. When Cole leaked the photograph and story to the Daily Mirror, the Admiralty faced public ridicule and parliamentary questions.",
+   "alternatives": [
+    {
+     "label": "Satire of empire and naval pomp",
+     "text": "Biographers and cultural historians view the hoax as an irreverent Bloomsbury jab at Edwardian militarism, imperial hierarchy, and official gullibility."
+    },
+    {
+     "label": "Racialized theatricality",
+     "text": "Modern historians also note that the prank relied on blackface disguise and colonial stereotypes of East Africans — an aspect that went largely unremarked in 1910 Britain but is scrutinised today."
+    },
+    {
+     "label": "An ironic footnote",
+     "text": "Despite the embarrassment, no laws had been broken, though naval officers briefly tracked down and ceremonially tapped two of the male hoaxers with canes; in 1915, when HMS Dreadnought rammed a German U-boat, a congratulatory telegram arrived signed simply \"BUNGA BUNGA\"."
+    }
+   ],
+   "sources": [
+    {
+     "title": "How the World Turns: Two Case Studies: The Dreadnought Hoax and Julian Bell",
+     "authors": "Stansky, P.",
+     "year": 2022,
+     "doi": "10.34068/31.01.19",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Dreadnought hoax",
+     "url": "https://en.wikipedia.org/wiki/Dreadnought_hoax",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Dreadnought_hoax_larger_photo_%28cropped%29.png/500px-Dreadnought_hoax_larger_photo_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dreadnought_hoax_larger_photo_(cropped).png",
+     "author": "James Lafayette",
+     "license": "Public domain",
+     "title": "Dreadnought_hoax_larger_photo_(cropped).png"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "history"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "showmen-and-spectacle"
+   ]
+  },
+  {
+   "id": "florence-ufo-1954",
+   "title": "The 1954 Florence stadium UFO sighting and \"angel hair\": a football match halted under falling silver filaments",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 2,
+   "start": 1954,
+   "end": null,
+   "dateNote": "27 October 1954",
+   "evidenceTypes": [
+    "eyewitness accounts",
+    "press archives",
+    "chemistry"
+   ],
+   "mainstream": "On 27 October 1954, a friendly football match between Fiorentina and Pistoiese at Florence's Stadio Artemio Franchi — watched by roughly 10,000 spectators — came to a halt as players and fans stared upward at gleaming, cigar- or egg-shaped objects drifting silently across the afternoon sky. Moments later, sticky white filaments ('angel hair') drifted down over the stadium and across parts of Tuscany, disintegrating quickly when touched. A sample collected by a student and analysed at the University of Florence was reported to contain boron, silicon, calcium, and magnesium, sparking decades of debate between UFO researchers and sceptics.",
+   "alternatives": [
+    {
+     "label": "Migrating ballooning spiders",
+     "text": "The leading natural explanation, supported by entomologists and sceptical investigators, notes that late October is peak season in northern Italy for young spiders dispersing on windborne silk threads (\"gossamer\"), which glint brilliantly in sunlight and can look like hovering objects or falling filaments."
+    },
+    {
+     "label": "Military aircraft and visual contagion",
+     "text": "Some investigators add that high-altitude military jets or weather balloons over Tuscany could have triggered the initial crowd sighting, with drifting spider silk arriving at the same time."
+    },
+    {
+     "label": "Anomalous UFO hypothesis",
+     "text": "UFO researchers and several former players who witnessed the event maintain that the objects moved in formation too deliberately to be spider webs or aircraft, and point to the reported chemical analysis — though no original sample survives for modern testing; extraterrestrial claims remain speculative."
+    }
+   ],
+   "sources": [
+    {
+     "title": "BBC News Magazine: The day UFOs stopped play (2014)",
+     "url": "https://www.bbc.com/news/magazine-29342407",
+     "type": "news"
+    },
+    {
+     "title": "Wikipedia: Angel hair (folklore)",
+     "url": "https://en.wikipedia.org/wiki/Angel_hair_(folklore)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Stadio Artemio Franchi",
+     "url": "https://en.wikipedia.org/wiki/Stadio_Artemio_Franchi",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Firenze%2C_stadio_artemio_franchi%2C_campo_da_gioco%2C_10%2C0.jpg/500px-Firenze%2C_stadio_artemio_franchi%2C_campo_da_gioco%2C_10%2C0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Firenze,_stadio_artemio_franchi,_campo_da_gioco,_10,0.jpg",
+     "author": "Sailko",
+     "license": "CC BY 3.0",
+     "title": "Firenze,_stadio_artemio_franchi,_campo_da_gioco,_10,0.jpg"
+    }
+   ],
+   "categories": [
+    "aliens-ufo",
+    "anomalies"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "seeing-what-we-expect",
+    "fortean-phenomena"
+   ]
+  },
+  {
+   "id": "surtsey-1963",
+   "title": "The birth of Surtsey (1963–1967): a new volcanic island rising from the sea as a living laboratory",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1963,
+   "end": 1967,
+   "dateNote": "eruptions 14 November 1963 – 5 June 1967",
+   "evidenceTypes": [
+    "geology",
+    "ecology",
+    "photographs",
+    "UNESCO"
+   ],
+   "mainstream": "On 14 November 1963, the crew of an Icelandic trawler off the Vestmannaeyjar archipelago spotted a dark column of smoke and ash erupting from the North Atlantic. Over the next three and a half years, submarine and subaerial eruptions built a brand-new volcanic island — named Surtsey after the Norse fire giant Surtr — reaching 2.7 square kilometres before eruptions ceased in June 1967. Iceland immediately declared Surtsey a strict nature reserve off-limits to the public so biologists could watch, from day zero, how life colonises sterile volcanic rock by wind, ocean currents, and seabirds.",
+   "alternatives": [
+    {
+     "label": "A textbook of primary succession",
+     "text": "Within months, moulds, bacteria, and coastal plants such as sea rocket arrived; by 1970 fulmars and guillemots were nesting, and gull colonies later fertilised a lush green meadow, making Surtsey one of ecology's purest natural experiments."
+    },
+    {
+     "label": "An island already shrinking",
+     "text": "Because Surtsey's loose volcanic tephra is pounded by fierce North Atlantic waves, erosion has already cut its area roughly in half, though its hardened palagonite tuff core is expected to survive for centuries."
+    },
+    {
+     "label": "A cautionary contamination story",
+     "text": "Despite strict rules, a single tomato plant sprouted on Surtsey in 1969 — traced to an unauthorised human bowel movement — and was promptly uprooted to preserve the scientific record."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Plant Colonization of A Volcanic Island, Surtsey, Iceland",
+     "authors": "Fridriksson, S.",
+     "year": 1987,
+     "doi": "10.1080/00040851.1987.12002623",
+     "type": "paper"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Surtsey",
+     "url": "https://whc.unesco.org/en/list/1267/",
+     "type": "reference"
+    },
+    {
+     "title": "Wikipedia: Surtsey",
+     "url": "https://en.wikipedia.org/wiki/Surtsey",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Surtsey_eruption_1963.jpg/500px-Surtsey_eruption_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Surtsey_eruption_1963.jpg",
+     "author": "Howell Williams, NOAA",
+     "license": "Public domain",
+     "title": "Surtsey_eruption_1963.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "volcanoes-and-memory",
+    "norse-worlds"
+   ]
+  },
+  {
+   "id": "vajont-dam-1963",
+   "title": "The Vajont Dam disaster (1963): a mountainside landslide sends a 250-metre megatsunami over an intact dam",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1963,
+   "end": null,
+   "dateNote": "9 October 1963",
+   "evidenceTypes": [
+    "geology",
+    "engineering",
+    "judicial archives"
+   ],
+   "mainstream": "Late on the night of 9 October 1963, roughly 260 million cubic metres of limestone and clay detached from the slope of Mount Toc in northern Italy and plunged at high speed into the reservoir behind the newly completed Vajont Dam — then one of the tallest thin-arch concrete dams in the world. The landslide displaced a colossal wave of water up to 250 metres high that vaulted clean over the crest of the dam, roared down the narrow gorge into the Piave Valley, and obliterated the town of Longarone and several neighbouring villages within minutes, killing nearly 2,000 people. Astonishingly, the concrete dam itself remained standing almost undamaged.",
+   "alternatives": [
+    {
+     "label": "A disaster foretold",
+     "text": "Geologists — notably Edoardo Semenza — had warned before and during reservoir filling that Mount Toc's slope sat on an ancient prehistoric landslide plane and was creeping downhill as water rose; court proceedings later found negligence by engineers and utility managers who failed to evacuate the valley."
+    },
+    {
+     "label": "A watershed in engineering geology",
+     "text": "UNESCO cited Vajont in 2008 as a classic example of a preventable human-triggered geological catastrophe, reshaping how reservoir slopes are monitored worldwide."
+    },
+    {
+     "label": "A dry monument",
+     "text": "The intact concrete arch still towers over a valley choked with landslide rubble, preserved as a stark memorial."
+    }
+   ],
+   "sources": [
+    {
+     "title": "A Geomechanical Evaluation of the Rock Mass Involved in the 1963 Vajont Landslide (NE Italy)",
+     "authors": "Superchi, L. et al.",
+     "year": 2013,
+     "doi": "10.1007/978-3-642-31319-6_16",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: Vajont Dam",
+     "url": "https://en.wikipedia.org/wiki/Vajont_Dam",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/VajontDiga.jpg/500px-VajontDiga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:VajontDiga.jpg",
+     "author": "Sebi1",
+     "license": "Public domain",
+     "title": "VajontDiga.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history"
+   ],
+   "threads": [
+    "tsunami-memory"
+   ]
+  },
+  {
+   "id": "bhola-cyclone-1970",
+   "title": "The 1970 Bhola Cyclone: the deadliest tropical cyclone on record and catalyst of Bangladeshi independence",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 1,
+   "start": 1970,
+   "end": null,
+   "dateNote": "12–13 November 1970",
+   "evidenceTypes": [
+    "meteorology",
+    "historical texts",
+    "demographic records"
+   ],
+   "mainstream": "On the night of 12–13 November 1970, a severe cyclonic storm struck the low-lying Ganges–Brahmaputra delta of East Pakistan (modern Bangladesh) at high tide, driving a storm surge up to 10 metres high across densely populated coastal islands and mudflats. Between 300,000 and 500,000 people perished — mostly by drowning — making the Bhola Cyclone the deadliest tropical cyclone ever recorded. The slow, widely criticised relief response by Pakistan's military government in West Pakistan ignited public outrage, propelled the Awami League to a landslide victory in the December 1970 election, and helped trigger the 1971 Bangladesh Liberation War.",
+   "alternatives": [
+    {
+     "label": "Why the toll was so catastrophic",
+     "text": "Meteorologists and geographers point to the funnel-shaped Bay of Bengal, extremely flat delta islands, a lack of cyclone shelters, and limited local warning dissemination despite satellite tracking."
+    },
+    {
+     "label": "A turning point in disaster preparedness",
+     "text": "In the decades since 1970, Bangladesh built thousands of concrete cyclone shelters and a volunteer early-warning network that has cut death tolls from comparable modern storms by more than a hundredfold."
+    },
+    {
+     "label": "Climate shock and political history",
+     "text": "Historians and economists frequently cite the Bhola Cyclone as one of the clearest modern examples of a natural catastrophe accelerating a major geopolitical breakup."
+    }
+   ],
+   "sources": [
+    {
+     "title": "How Climate Shocks Produce Armed Rebellion: The 1970 Bhola Cyclone and the Birth of Bangladesh",
+     "authors": "Mehmood, S. et al.",
+     "year": 2026,
+     "doi": "10.3386/w35360",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: 1970 Bhola cyclone",
+     "url": "https://en.wikipedia.org/wiki/1970_Bhola_cyclone",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/15B_1970-11-12_0956Z.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:15B_1970-11-12_0956Z.png",
+     "author": "NOAA",
+     "license": "Public domain",
+     "title": "15B_1970-11-12_0956Z.png"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history"
+   ],
+   "threads": [
+    "storms-that-changed-history",
+    "south-asian-worlds"
+   ]
+  },
+  {
+   "id": "skunk-ape",
+   "title": "The Skunk Ape: Florida's foul-smelling swamp hominid folklore and the 2000 Myakka photographs",
+   "lane": "myth",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1960,
+   "end": null,
+   "dateNote": "modern reports prominent from the 1960s; Myakka photos December 2000",
+   "statusNote": "The cultural folklore and eyewitness reports are documented; the existence of an unknown hominid species in Florida is unsupported by physical evidence.",
+   "evidenceTypes": [
+    "folklore",
+    "eyewitness accounts",
+    "photographs",
+    "zoology"
+   ],
+   "mainstream": "Since the 1960s and 1970s — with echoes in earlier Seminole and settler stories — residents and visitors around Florida's Everglades and Big Cypress Swamp have occasionally reported a tall, shaggy, bipedal ape-like creature dubbed the 'Skunk Ape' for the pungent sulphur- or rotten-egg odour said to accompany it. Interest surged in late 2000 when an anonymous woman mailed two flash photographs to the Sarasota County Sheriff's Office showing a dark, long-haired ape-like figure crouching behind palmetto fronds in her backyard, claiming it had been stealing apples. Wildlife biologists and primatologists point out that no physical remains, verified DNA, or breeding population of an unknown North American ape have ever been found.",
+   "alternatives": [
+    {
+     "label": "Black bears, escaped apes, and swamp gas",
+     "text": "Biologists attribute most sightings to Florida black bears standing upright (especially bears with mange), misidentified shadows, or occasionally escaped exotic primates such as orangutans — and note that marsh hydrogen sulfide naturally smells like rotten eggs."
+    },
+    {
+     "label": "The Myakka photographs",
+     "text": "Primatologists and sceptical analysts who examined the 2000 Myakka photos generally conclude they depict either a costumed hoaxer or a real captive/escaped orangutan; some cryptozoologists still argue the anatomy looks distinct, though this remains unverified."
+    },
+    {
+     "label": "Regional cultural icon",
+     "text": "Like Bigfoot in the Pacific Northwest, the Skunk Ape has become a beloved fixture of Florida roadside folklore, complete with a tongue-in-cheek \"Skunk Ape Research Headquarters\" in Ochopee."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Smithsonian Magazine: On the Trail of Florida's Bigfoot, the Skunk Ape",
+     "url": "https://www.smithsonianmag.com/science-nature/on-the-trail-of-floridas-bigfoot-the-skunk-ape-180949981/",
+     "type": "news"
+    },
+    {
+     "title": "Wikipedia: Skunk ape",
+     "url": "https://en.wikipedia.org/wiki/Skunk_ape",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/The_Florida_Skunk_Ape_-_panoramio.jpg/500px-The_Florida_Skunk_Ape_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Florida_Skunk_Ape_-_panoramio.jpg",
+     "author": "MikesMegapixels",
+     "license": "CC BY 3.0",
+     "title": "The_Florida_Skunk_Ape_-_panoramio.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "anomalies"
+   ],
+   "threads": [
+    "seeing-what-we-expect",
+    "modern-legends",
+    "wild-people-of-the-woods"
+   ]
+  },
+  {
+   "id": "norwegian-spiral-2009",
+   "title": "The 2009 Norwegian spiral anomaly: a giant glowing sky vortex traced to a failed Russian missile test",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 2,
+   "start": 2009,
+   "end": null,
+   "dateNote": "9 December 2009",
+   "statusNote": "The sky phenomenon was real and widely photographed; alien, wormhole, and weather-weapon explanations were debunked by Russian missile-test confirmation and trajectory physics.",
+   "evidenceTypes": [
+    "photographs",
+    "astronomy",
+    "military records"
+   ],
+   "mainstream": "Before dawn on 9 December 2009, thousands of people across northern Norway and Sweden watched in astonishment as a brilliant blue beam of light rose from behind the mountains and blossomed into an enormous, spinning white-and-blue spiral filling the Arctic sky before fading after several minutes. Photographs and videos went viral worldwide within hours, fuelling immediate speculation about UFOs, wormholes, CERN, or HAARP experiments. Within a day, astronomers and the Russian Ministry of Defence confirmed the true cause: a failed test launch of a submarine-launched RSM-56 Bulava intercontinental ballistic missile from the White Sea, whose malfunctioning third stage sent it tumbling end-over-end while venting sunlit exhaust high in the upper atmosphere.",
+   "alternatives": [
+    {
+     "label": "Why it looked so eerie",
+     "text": "In the near-vacuum of the upper atmosphere, there is little air to disperse a rocket plume, so a spinning, out-of-control missile venting propellant traces a crisp, gigantic geometric spiral that glows brightly when struck by sunlight above the dark horizon."
+    },
+    {
+     "label": "A recurring class of \"UFO\"",
+     "text": "Astronomers note that similar rocket-fuel spirals have since been photographed over Hawaii, New Zealand, and Europe — often from routine SpaceX upper-stage deorbit burns — making the 2009 Norway event a textbook case of how unfamiliar aerospace physics creates dramatic sky anomalies."
+    },
+    {
+     "label": "Lingering fringe claims",
+     "text": "Despite Russian confirmation and detailed trajectory reconstructions matching the White Sea launch, some online commentators still cite the spiral in conspiracy lore; no evidence supports any non-missile explanation."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Amazing Sky Spiral Generated by Out-of-Control Missile",
+     "authors": "",
+     "year": 2021,
+     "doi": "10.1126/article.41145",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: 2009 Norwegian spiral anomaly",
+     "url": "https://en.wikipedia.org/wiki/2009_Norwegian_spiral_anomaly",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/NorwayRegions.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:NorwayRegions.png",
+     "author": "thi version created by Airin",
+     "license": "Public domain",
+     "title": "NorwayRegions.png"
+    }
+   ],
+   "categories": [
+    "aliens-ufo",
+    "anomalies",
+    "science-cosmos"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "mysterious-lights",
+    "seeing-what-we-expect",
+    "twenty-first-century"
+   ]
+  },
+  {
+   "id": "bicep2-2014",
+   "title": "The BICEP2 primordial gravitational waves false alarm (2014): cosmic inflation undone by Milky Way dust",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 2,
+   "start": 2014,
+   "end": 2015,
+   "dateNote": "announced March 2014; refuted by joint Planck analysis January 2015",
+   "statusNote": "The 2014 claim of detecting primordial gravitational waves was refuted by the 2015 BICEP2/Planck joint analysis; the underlying cosmic inflation theory remains an active hypothesis.",
+   "evidenceTypes": [
+    "astrophysics",
+    "observational data",
+    "peer review"
+   ],
+   "mainstream": "In March 2014, astrophysicists running the BICEP2 microwave telescope at the South Pole held a celebrated press conference announcing the first direct detection of swirling 'B-mode' polarisation patterns in the cosmic microwave background — hailed as smoking-gun proof of primordial gravitational waves from cosmic inflation a tiny fraction of a second after the Big Bang. Within months, however, independent cosmologists questioned whether BICEP2 had underestimated polarised emission from interstellar dust inside our own Milky Way. When the BICEP2 team joined forces with the European Space Agency's Planck satellite to analyse higher-frequency dust maps, their joint 2015 paper concluded that the entire signal could be explained by galactic dust, with no statistically significant detection of primordial gravitational waves.",
+   "alternatives": [
+    {
+     "label": "Science self-correcting in public",
+     "text": "Many physicists praised the episode as a healthy demonstration of open scrutiny and collaboration — Planck and BICEP2 pooled their data rather than digging into rival camps — while also warning against announcing landmark results via press conference before peer review."
+    },
+    {
+     "label": "Inflation itself not disproved",
+     "text": "Retracting the BICEP2 detection did not rule out cosmic inflation; it only showed that any primordial gravitational-wave signal is weaker than BICEP2's claimed value, prompting next-generation experiments such as the Simons Observatory and CMB-S4."
+    },
+    {
+     "label": "A lesson in foreground noise",
+     "text": "Just as early radio astronomers had to separate cosmic signals from local interference, BICEP2 underscored how deeply our view of the early universe is filtered through the dust of our own galaxy."
+    }
+   ],
+   "changed": "Hailed in March 2014 as Nobel-calibre proof of cosmic inflation, the BICEP2 signal was shown within a year to be polarised Milky Way dust.",
+   "sources": [
+    {
+     "title": "Joint Analysis of BICEP2/ Keck Array and Planck Data",
+     "authors": "Ade, P. et al.",
+     "year": 2015,
+     "doi": "10.1103/PhysRevLett.114.101301",
+     "type": "paper"
+    },
+    {
+     "title": "Wikipedia: BICEP and Keck Array",
+     "url": "https://en.wikipedia.org/wiki/BICEP_and_Keck_Array",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Cosmic_Microwave_Background_%28CMB%29.jpeg/500px-Cosmic_Microwave_Background_%28CMB%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(CMB).jpeg",
+     "author": "ESA and the Planck Collaboration",
+     "license": "CC BY 4.0",
+     "title": "Cosmic_Microwave_Background_(CMB).jpeg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "anomalies"
+   ],
+   "threads": [
+    "changed-understanding",
+    "seeing-what-we-expect",
+    "twenty-first-century",
+    "scientific-false-alarms"
+   ]
   }
  ]
 }
