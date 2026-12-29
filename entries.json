@@ -130051,6 +130051,662 @@
     "deep-oral-memory",
     "aotearoa"
    ]
+  },
+  {
+   "id": "zealandia",
+   "title": "Zealandia: the mostly submerged continent beneath New Zealand and the south-west Pacific",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -83000000,
+   "end": -79000000,
+   "dateNote": "Separated from Gondwana c. 83–79 million years ago; named and proposed as a continent in 1995",
+   "statusNote": "The submerged continental crust is confirmed; its classification as a continent is debated.",
+   "evidenceTypes": [
+    "geological",
+    "geophysics",
+    "tectonics"
+   ],
+   "mainstream": "Zealandia, called Te Riu-a-Māui in Māori, is a mass of continental crust of about 4.9 million square kilometres that separated from Gondwana around 83–79 million years ago. About 94 per cent of it now lies beneath the Pacific Ocean; New Zealand and New Caledonia are its largest exposed parts. The name and concept were proposed by geologist Bruce Luyendyk in 1995, and mapping of the region was completed in 2023.",
+   "alternatives": [
+    {
+     "label": "Continent or microcontinent",
+     "text": "Some geologists argue that Zealandia meets the criteria for a continent, citing its size and the thickness and density of its crust. Others describe it as a continental fragment or microcontinent."
+    },
+    {
+     "label": "Not a lost human civilisation",
+     "text": "Geological evidence places most of Zealandia’s submergence millions of years before humans. It is therefore distinct from legendary or hypothetical lost continents such as Lemuria and Mu, which have sometimes been imagined in the Pacific."
+    },
+    {
+     "label": "Changing estimates of age",
+     "text": "A 2021 study suggested that parts of Zealandia are more than a billion years old, about twice the age previously thought, showing that understanding of the region continues to develop."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Zealandia",
+     "url": "https://en.wikipedia.org/wiki/Zealandia",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Gondwana",
+     "url": "https://en.wikipedia.org/wiki/Gondwana",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Zealandia-Continent_map_en.svg/500px-Zealandia-Continent_map_en.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Zealandia-Continent_map_en.svg",
+     "author": "Alexrk",
+     "license": "CC BY-SA 3.0",
+     "title": "Zealandia-Continent_map_en.svg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "lost-civilisations"
+   ],
+   "threads": [
+    "lost-continents",
+    "vanished-landscapes",
+    "deep-time-earth",
+    "twenty-first-century",
+    "aotearoa"
+   ]
+  },
+  {
+   "id": "shaanxi-earthquake-1556",
+   "title": "The 1556 Shaanxi earthquake: one of the deadliest earthquakes in recorded history",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1556,
+   "end": null,
+   "dateNote": "23 January 1556",
+   "evidenceTypes": [
+    "textual",
+    "geological",
+    "seismology"
+   ],
+   "mainstream": "In the early morning of 23 January 1556, a great earthquake struck the Wei River valley of Shaanxi, China, during the Ming dynasty. Huaxian was destroyed, and more than 97 counties across several provinces were affected. Many people lived in yaodong, dwellings dug into loess cliffs, which collapsed on those sleeping inside. The China Earthquake Administration estimates about 100,000 direct deaths; a further 700,000 or more people migrated or died in subsequent famine and epidemics, for a recorded population loss of about 830,000.",
+   "alternatives": [
+    {
+     "label": "Reinterpreting the death toll",
+     "text": "The figure of 830,000 is often quoted as the number killed directly. Modern analyses distinguish direct deaths from later deaths and migration, and individual Chinese scientists have offered different estimates of the total mortality."
+    },
+    {
+     "label": "Religious interpretations at the time",
+     "text": "The Portuguese Dominican friar Gaspar da Cruz, who heard of the earthquake in Guangzhou later that year, wrote that it might have been a punishment for sins and that the comet of 1556 might have been a warning."
+    },
+    {
+     "label": "Estimating the magnitude",
+     "text": "Seismologists attribute the earthquake to faulting in the Weihe Basin and surrounding rift system. Estimates of its magnitude based on observed damage are higher than some estimates based on fault lengths, and researchers disagree about which surface scarps were produced in 1556."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1556 Shaanxi earthquake",
+     "url": "https://en.wikipedia.org/wiki/1556_Shaanxi_earthquake",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Shaanxi_1556_earthquake_map_of_provinces.png/500px-Shaanxi_1556_earthquake_map_of_provinces.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Shaanxi_1556_earthquake_map_of_provinces.png",
+     "author": "Unknown",
+     "license": "CC BY-SA 3.0",
+     "title": "Shaanxi_1556_earthquake_map_of_provinces.png"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history"
+   ],
+   "threads": [
+    "sky-omens",
+    "earthquake-lore",
+    "disasters-and-scapegoats",
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "pre-adamite-hypothesis",
+   "title": "Pre-Adamite ideas: theories of people or earlier beings before the biblical Adam",
+   "lane": "history",
+   "status": "hypothesis",
+   "priority": 3,
+   "start": 1655,
+   "end": null,
+   "dateNote": "Earlier related traditions; La Peyrère’s influential book published 1655",
+   "evidenceTypes": [
+    "textual",
+    "speculative"
+   ],
+   "mainstream": "Pre-Adamism is the belief that humans, or other intelligent beings, existed before the biblical Adam. Older traditions, including some early Islamic accounts of jinn, also spoke of beings preceding Adam. The idea became widely known in Europe through the French writer Isaac La Peyrère, whose Prae-Adamitae (1655) argued from the Epistle to the Romans and the story of Cain that other people had been created before Adam, whom he regarded as the father of the Hebrews alone.",
+   "alternatives": [
+    {
+     "label": "Mainstream religious reading",
+     "text": "Most Jewish and Christian interpreters have read Genesis as presenting Adam as the first human, and La Peyrère’s theory met widespread theological opposition."
+    },
+    {
+     "label": "Attempts to reconcile scripture and antiquity",
+     "text": "Some later writers used pre-Adamite ideas to reconcile biblical chronology with evidence or claims of a much longer human past."
+    },
+    {
+     "label": "Racist appropriations",
+     "text": "In the 19th century, several writers, including Alexander Winchell in 1878, adopted pre-Adamite theories to support claims of racial hierarchy. These uses are regarded as expressions of scientific and religious racism."
+    },
+    {
+     "label": "Modern science",
+     "text": "Modern palaeoanthropology and genetics describe all living humans as members of one species with a shared evolutionary history, a framework separate from the theological debate over Adam."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Pre-Adamite",
+     "url": "https://en.wikipedia.org/wiki/Pre-Adamite",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Isaac La Peyrère",
+     "url": "https://en.wikipedia.org/wiki/Isaac_La_Peyr%C3%A8re",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Michelangelo%2C_Creation_of_Adam_03.jpg/500px-Michelangelo%2C_Creation_of_Adam_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Michelangelo,_Creation_of_Adam_03.jpg",
+     "author": "Michelangelo",
+     "license": "Public domain",
+     "title": "Michelangelo,_Creation_of_Adam_03.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history",
+    "lost-civilisations"
+   ],
+   "threads": [
+    "world-ages-and-resets",
+    "human-origins",
+    "suppressed-beliefs",
+    "contested-texts"
+   ]
+  },
+  {
+   "id": "bonilla-observation-1883",
+   "title": "The Bonilla observation: hundreds of objects photographed crossing the Sun over Zacatecas, Mexico",
+   "lane": "myth",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1883,
+   "end": null,
+   "dateNote": "12 August 1883",
+   "evidenceTypes": [
+    "textual",
+    "astronomical photography",
+    "speculative"
+   ],
+   "mainstream": "On 12 August 1883, José Bonilla, director of the astronomical observatory in Zacatecas, Mexico, observed and photographed hundreds of dark, misty objects crossing the face of the Sun. His photographs, published in the French magazine L’Astronomie in 1886, are regarded as among the earliest known photographs of unidentified flying objects.",
+   "alternatives": [
+    {
+     "label": "Birds, insects or dust",
+     "text": "Camille Flammarion, the editor who published Bonilla’s report, did not reach a firm conclusion but thought Bonilla might have mistaken birds, insects or dust near the telescope for distant objects. High-flying geese have also been suggested."
+    },
+    {
+     "label": "Fragments of a comet",
+     "text": "In 2011, astronomers at the National Autonomous University of Mexico proposed that Bonilla saw fragments of a broken comet, calculating distances of roughly 538 to 8,062 kilometres above the Earth."
+    },
+    {
+     "label": "Extraterrestrial interpretation",
+     "text": "Some ufological writing interprets the photographs as alien spacecraft or as an unsolved mystery; no evidence beyond the photographs and Bonilla’s notes supports this speculative reading."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bonilla observation",
+     "url": "https://en.wikipedia.org/wiki/Bonilla_observation",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: UFO sightings in Mexico",
+     "url": "https://en.wikipedia.org/wiki/UFO_sightings_in_Mexico",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Jose_Bonilla_UFO_observation_12_August_1883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Jose_Bonilla_UFO_observation_12_August_1883.jpg",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "Jose_Bonilla_UFO_observation_12_August_1883.jpg"
+    }
+   ],
+   "categories": [
+    "aliens-ufo",
+    "anomalies",
+    "science-cosmos"
+   ],
+   "threads": [
+    "cosmic-impacts",
+    "ufo-encounters",
+    "seeing-what-we-expect",
+    "anomalous-photos",
+    "central-america"
+   ]
+  },
+  {
+   "id": "nebraska-man",
+   "title": "Nebraska Man: a fossil tooth mistaken for an early North American ape",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1922,
+   "end": 1927,
+   "dateNote": "1922–1927; tooth found 1917",
+   "evidenceTypes": [
+    "palaeontology",
+    "textual"
+   ],
+   "mainstream": "In 1922 Henry Fairfield Osborn described a tooth found by Harold Cook in Nebraska as belonging to an anthropoid ape, named Hesperopithecus haroldcookii and popularly called Nebraska Man. Further excavations in 1925 and 1926 showed that the badly worn tooth belonged to an extinct peccary, and the identification was retracted in 1927.",
+   "alternatives": [
+    {
+     "label": "An honest scientific error",
+     "text": "Historians of science distinguish Nebraska Man from deliberate hoaxes such as Piltdown Man: the original identification was mistaken, and further fieldwork led to its withdrawal."
+    },
+    {
+     "label": "Use in debates over evolution",
+     "text": "The episode coincided with the controversy surrounding the 1925 Scopes trial. Creationist writers have cited it as evidence that palaeontological claims about human evolution are unreliable."
+    },
+    {
+     "label": "A contested discovery from the start",
+     "text": "Many scientists considered the original evidence inconclusive at the time, and Osborn himself criticised a popular 1922 illustration of the supposed animal as a figment of the imagination."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nebraska Man",
+     "url": "https://en.wikipedia.org/wiki/Nebraska_Man",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Forestier_Nebraska_Man_1922.jpg/500px-Forestier_Nebraska_Man_1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Forestier_Nebraska_Man_1922.jpg",
+     "author": "Amédée Forestier (1847-1930)",
+     "license": "Public domain",
+     "title": "Forestier_Nebraska_Man_1922.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "scientific-false-alarms"
+   ]
+  },
+  {
+   "id": "trunko-1924",
+   "title": "Trunko: the unidentified carcass washed ashore at Margate, South Africa",
+   "lane": "myth",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1924,
+   "end": null,
+   "dateNote": "October 1924",
+   "evidenceTypes": [
+    "textual",
+    "photography",
+    "speculative"
+   ],
+   "mainstream": "On 25 October 1924, a large unusual animal or carcass was reported at Margate on the coast of South Africa. A London Daily Mail article that December described a white, fur-like creature said to have fought two killer whales before washing ashore. Beachgoers reportedly measured it at about 47 feet long. No scientist examined it, and it remained on the beach for ten days. The British writer Karl Shuker gave it the name Trunko in 1996.",
+   "alternatives": [
+    {
+     "label": "Decomposing whale",
+     "text": "Photographs that came to light in 2010 led the palaeontologist Darren Naish to identify the remains as most likely a rotting whale, whose decaying collagen can resemble fur."
+    },
+    {
+     "label": "Unknown sea animal",
+     "text": "Cryptozoological accounts have treated Trunko as a possible unknown marine animal, relying on the early reports of white fur and a trunk-like feature."
+    },
+    {
+     "label": "Unreliable reporting",
+     "text": "Because no scientific examination took place, the descriptions depend on newspaper reports and later retellings, some of which added features that were not attributed to named witnesses."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Trunko",
+     "url": "https://en.wikipedia.org/wiki/Trunko",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Globster",
+     "url": "https://en.wikipedia.org/wiki/Globster",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [],
+   "categories": [
+    "anomalies",
+    "myth-legend"
+   ],
+   "threads": [
+    "cryptids",
+    "sea-mysteries",
+    "southern-africa",
+    "mistaken-animals"
+   ]
+  },
+  {
+   "id": "beardmore-relics",
+   "title": "The Beardmore Relics: genuine Viking artefacts said to have been found in northern Ontario",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1931,
+   "end": 1957,
+   "dateNote": "Claimed discovery 1931; sold 1936; withdrawn c. 1956–1957",
+   "evidenceTypes": [
+    "archaeological",
+    "textual"
+   ],
+   "mainstream": "In 1936 James Edward Dodd sold the Royal Ontario Museum a Viking Age sword, an axe head and an iron bar, saying he had unearthed them near Beardmore, Ontario, in 1931. Experts confirmed that the objects were genuine Norse artefacts, and some writers presented them as proof that Norse people had reached northern Ontario. In 1956 or 1957 Dodd’s son Walter stated under oath that he had seen his father plant the relics, and the museum removed them from display.",
+   "alternatives": [
+    {
+     "label": "Genuine objects, false discovery",
+     "text": "The authenticity of the artefacts themselves is generally accepted, while the story of their discovery in Ontario is considered a hoax. Contemporary critics noted that Dodd changed his account several times."
+    },
+    {
+     "label": "The museum’s handling of the case",
+     "text": "The anthropologist Edmund Carpenter wrote that museum staff had known much of the true history before the son’s statement. The museum returned the relics to public display in the 1990s."
+    },
+    {
+     "label": "Separate evidence for the Norse in America",
+     "text": "The archaeological site at L’Anse aux Meadows in Newfoundland, identified in the 1960s, provides independent and widely accepted evidence of Norse presence in North America, unrelated to the Beardmore claim."
+    }
+   ],
+   "changed": "Withdrawn from display in the mid-1950s, the relics were exhibited again by the Royal Ontario Museum from the 1990s.",
+   "sources": [
+    {
+     "title": "Wikipedia: Beardmore Relics",
+     "url": "https://en.wikipedia.org/wiki/Beardmore_Relics",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: L'Anse aux Meadows",
+     "url": "https://en.wikipedia.org/wiki/L'Anse_aux_Meadows",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Beardmore_Relics.svg/500px-Beardmore_Relics.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Beardmore_Relics.svg",
+     "author": "Brianann MacAmhlaidh",
+     "license": "CC BY-SA 3.0",
+     "title": "Beardmore_Relics.svg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "old-world-inscriptions-in-america",
+    "who-got-there-first",
+    "norse-worlds",
+    "canadian-worlds"
+   ]
+  },
+  {
+   "id": "aztec-saucer-hoax-1948",
+   "title": "The Aztec crashed saucer: a claimed 1948 UFO recovery in New Mexico exposed as a fraud",
+   "lane": "myth",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1948,
+   "end": 1953,
+   "dateNote": "Claimed crash 1948; published 1949; fraud convictions 1953",
+   "evidenceTypes": [
+    "textual",
+    "speculative"
+   ],
+   "mainstream": "In 1949 the journalist Frank Scully published columns, expanded into the 1950 book Behind the Flying Saucers, claiming that a flying saucer containing sixteen small bodies had been recovered near Aztec, New Mexico, in March 1948 and secretly taken by the military. In 1952 the story was exposed as a fabrication by Silas Newton and Leo Gebauer, who used such claims to sell materials supposedly incorporating extraterrestrial technology; both were convicted of fraud in 1953.",
+   "alternatives": [
+    {
+     "label": "Revival by later ufologists",
+     "text": "From the 1970s, some UFO writers again presented the Aztec crash as real, and elements of the story became mixed with later narratives about Roswell."
+    },
+    {
+     "label": "The Hottel memo",
+     "text": "A 1950 FBI memo by agent Guy Hottel, widely circulated after the FBI released documents in 2013, was cited by some as support for the story. The FBI described the memo as a second- or third-hand claim that it had never investigated."
+    },
+    {
+     "label": "Local testimony",
+     "text": "Researchers have found no contemporary press reports of a recovery, and local residents, including law-enforcement officials and the family that owned the land, denied that any retrieval took place."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Aztec crashed saucer hoax",
+     "url": "https://en.wikipedia.org/wiki/Aztec_crashed_saucer_hoax",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/FBI_Hottel_Memo.jpg/500px-FBI_Hottel_Memo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:FBI_Hottel_Memo.jpg",
+     "author": "Guy Hottel",
+     "license": "Public domain",
+     "title": "FBI Hottel Memo.jpg"
+    }
+   ],
+   "categories": [
+    "aliens-ufo",
+    "hoaxes"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "hoaxes-exposed",
+    "rumour-and-disinformation"
+   ]
+  },
+  {
+   "id": "ancash-earthquake-1970",
+   "title": "The 1970 Ancash earthquake and the avalanche that buried Yungay, Peru",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1970,
+   "end": null,
+   "dateNote": "31 May 1970",
+   "evidenceTypes": [
+    "textual",
+    "geological",
+    "seismology"
+   ],
+   "mainstream": "On 31 May 1970, a magnitude 7.9 earthquake struck off the coast of Peru, where the Nazca Plate subducts beneath the South American Plate. It destabilised the northern wall of Mount Huascarán, sending a vast avalanche of rock, ice and snow down the valley at an estimated average speed of 280–335 km/h. The avalanche buried the towns of Yungay and Ranrahirca. Together, the earthquake and landslides killed an estimated 66,794–70,000 people, making it the most catastrophic natural disaster in Peru’s history.",
+   "alternatives": [
+    {
+     "label": "A natural trigger amplified by the setting",
+     "text": "Seismologists and geologists explain the disaster as the combination of an undersea earthquake, an unstable glaciated mountain wall and settlements located in the valley below."
+    },
+    {
+     "label": "Memory and commemoration",
+     "text": "The Peruvian government forbade excavation of buried Yungay and declared the area a national cemetery. Since 2000, 31 May has been observed as a national day of education and reflection on natural disasters."
+    },
+    {
+     "label": "Uncertainty in the toll",
+     "text": "The destruction of communications and of entire communities means that the death toll is known only as a range of estimates."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1970 Ancash earthquake",
+     "url": "https://en.wikipedia.org/wiki/1970_Ancash_earthquake",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Statue_of_Christ_at_Cemetery_Hill_overlooking_old_Yungay.jpg/500px-Statue_of_Christ_at_Cemetery_Hill_overlooking_old_Yungay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Christ_at_Cemetery_Hill_overlooking_old_Yungay.jpg",
+     "author": "U.S. Geological Survey",
+     "license": "Public domain",
+     "title": "Statue_of_Christ_at_Cemetery_Hill_overlooking_old_Yungay.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history"
+   ],
+   "threads": [
+    "vanished-landscapes",
+    "earthquake-lore",
+    "andean-empires"
+   ]
+  },
+  {
+   "id": "banqiao-dam-1975",
+   "title": "The 1975 Banqiao Dam failure: typhoon, collapsing dams and a disaster long kept from public view in China",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": 1975,
+   "end": null,
+   "dateNote": "August 1975",
+   "evidenceTypes": [
+    "textual",
+    "engineering records",
+    "meteorology"
+   ],
+   "mainstream": "In August 1975, extraordinary rainfall from Typhoon Nina caused the Banqiao Dam and 61 other dams in Henan, China, to collapse. The resulting flood affected about 12,000 square kilometres and a population of around ten million, and destroyed millions of houses. Estimates of the death toll range from 26,000 to 240,000. The dam was rebuilt between 1986 and 1993.",
+   "alternatives": [
+    {
+     "label": "Extreme weather",
+     "text": "Banqiao had been designed for a rainfall of 300 mm per day, whereas near the centre of the typhoon more than the region’s normal yearly rainfall fell in a single day."
+    },
+    {
+     "label": "Design and political decisions",
+     "text": "The hydrologist Chen Xing had recommended twelve sluice gates; the number was reduced to five, and Chen was twice removed from the project. Some experts also point to poor construction quality during the Great Leap Forward and to deforestation in the region as contributing causes."
+    },
+    {
+     "label": "Concealment and disclosure",
+     "text": "Details of the disaster were concealed by parts of the Chinese government until the 1990s, when a book on China’s great floods revealed them; official documents were declassified in 2005. The wide range of death estimates reflects the limited and delayed information."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1975 Banqiao Dam failure",
+     "url": "https://en.wikipedia.org/wiki/1975_Banqiao_Dam_failure",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Banqiao Dam",
+     "url": "https://en.wikipedia.org/wiki/Banqiao_Dam",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Banqiao_Dam_Failure.svg/500px-Banqiao_Dam_Failure.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Banqiao_Dam_Failure.svg",
+     "author": "Stevenliuyi",
+     "license": "CC BY-SA 4.0",
+     "title": "Banqiao_Dam_Failure.svg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history"
+   ],
+   "threads": [
+    "water-engineering",
+    "storms-that-changed-history",
+    "secrets-kept-for-decades",
+    "chinese-worlds",
+    "industrial-age-disasters"
+   ]
+  },
+  {
+   "id": "brazil-ufo-night-1986",
+   "title": "Brazil’s ‘Night of the UFOs’: fighter jets scramble after radar and visual contacts",
+   "lane": "myth",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1986,
+   "end": null,
+   "dateNote": "19 May 1986",
+   "evidenceTypes": [
+    "textual",
+    "eyewitness testimony",
+    "radar reports",
+    "speculative"
+   ],
+   "mainstream": "On the night of 19 May 1986, air traffic controllers, civilian pilots and radar stations reported unidentified lights and contacts over several Brazilian states. The Brazilian Air Force scrambled fighter aircraft, and 21 radar plots were recorded in total. At a press conference on 23 May, the air force commander said there were several hypotheses and technically no explanation. The official report was declassified in 2009.",
+   "alternatives": [
+    {
+     "label": "Unknown controlled craft",
+     "text": "The declassified air force report described the phenomena as hovering, changing speed and direction abruptly, and appearing to maintain distance from observers. UFO proponents cite this language as support for the possibility of advanced non-human craft."
+    },
+    {
+     "label": "Unconfirmed conventional or instrumental causes",
+     "text": "Not all observations were consistent: some pilots reported both visual and radar contacts, others only radar contacts, and different radar stations did not always detect the same targets. No physical evidence identifying the objects has been established."
+    },
+    {
+     "label": "Official position",
+     "text": "The Brazilian authorities publicly confirmed that the events had been reported and investigated, while stating that they had no explanation."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1986 Brazilian UFO incident",
+     "url": "https://en.wikipedia.org/wiki/1986_Brazilian_UFO_incident",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Aeroporto_de_s%C3%A3o_jos%C3%A9_dos_campos.jpg/500px-Aeroporto_de_s%C3%A3o_jos%C3%A9_dos_campos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Aeroporto_de_s%C3%A3o_jos%C3%A9_dos_campos.jpg",
+     "author": "Fontela01",
+     "license": "Public domain",
+     "title": "Aeroporto_de_são_josé_dos_campos.jpg"
+    }
+   ],
+   "categories": [
+    "aliens-ufo",
+    "anomalies"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "collective-experiences",
+    "official-ufo-investigations",
+    "radar-cases",
+    "brazilian-worlds"
+   ]
   }
  ]
 }
