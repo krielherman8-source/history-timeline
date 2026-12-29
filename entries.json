@@ -128298,6 +128298,594 @@
     "twenty-first-century",
     "scientific-false-alarms"
    ]
+  },
+  {
+   "id": "huronian-glaciation",
+   "title": "The Huronian (Makganyene) glaciations: early ice ages recorded in Canada and South Africa (c. 2.4–2.1 billion years ago)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -2400000000,
+   "end": -2100000000,
+   "dateNote": "c. 2.4–2.1 billion years ago (Paleoproterozoic)",
+   "evidenceTypes": [
+    "geological",
+    "stratigraphy",
+    "palaeomagnetism",
+    "speculative"
+   ],
+   "mainstream": "Between roughly 2.4 and 2.1 billion years ago, a series of three glacial periods left diamictites — poorly sorted rocks interpreted as glacial deposits — in the Huronian Supergroup north of Lake Huron in Ontario, Canada. Rocks of roughly comparable age occur in the Makganyene Formation of South Africa, as well as in India and Australia. Arthur Coleman inferred a 'lower Huronian ice age' in 1907. Only the Pongola glaciation is known to be older. The interval broadly coincides with the Great Oxidation Event, when oxygen produced by cyanobacteria began to accumulate in the atmosphere.",
+   "alternatives": [
+    {
+     "label": "Loss of methane greenhouse",
+     "text": "A widely discussed explanation is that rising oxygen destroyed atmospheric methane, a strong greenhouse gas, at a time when the Sun was fainter, thereby pushing the planet into an icehouse state."
+    },
+    {
+     "label": "A global Snowball Earth?",
+     "text": "Some researchers propose that one or more of these glaciations covered all or most of Earth. Others regard this as unsettled: the palaeomagnetic evidence for low-latitude ice is contested, and the glacial layers alternate with rocks indicating more temperate climates."
+    },
+    {
+     "label": "Effects on early life",
+     "text": "It has been suggested that the combined stresses of oxygen and cold may have caused an extinction among anaerobic microbial mats; the extent of any such extinction is not directly known."
+    }
+   ],
+   "changed": "Often described as a single long ice age, the Huronian is recognised in its type region as three separate glacial units with intervening non-glacial deposits.",
+   "sources": [
+    {
+     "title": "Wikipedia: Huronian glaciation",
+     "url": "https://en.wikipedia.org/wiki/Huronian_glaciation",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Great Oxidation Event",
+     "url": "https://en.wikipedia.org/wiki/Great_Oxidation_Event",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Snowball_Huronian.jpg/500px-Snowball_Huronian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Snowball_Huronian.jpg",
+     "author": "Oleg Kuznetsov - 3depix -  http://3depix.com/",
+     "license": "CC BY-SA 4.0",
+     "title": "Snowball_Huronian.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "catastrophes"
+   ],
+   "threads": [
+    "deep-time-earth",
+    "southern-africa",
+    "abrupt-climate-shocks",
+    "canadian-worlds"
+   ]
+  },
+  {
+   "id": "great-unconformity",
+   "title": "The Great Unconformity: the missing stretches of time beneath Cambrian rocks in the Grand Canyon",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -720000000,
+   "end": -540000000,
+   "dateNote": "Erosion of uncertain timing, ending with early Cambrian–Ordovician seas; gap represented varies by location",
+   "statusNote": "The geological boundary is confirmed; its cause and timing remain debated.",
+   "evidenceTypes": [
+    "geological",
+    "stratigraphy",
+    "geochronology"
+   ],
+   "mainstream": "Across Laurentia, the ancient core of North America, Cambrian and Early Ordovician sedimentary rocks rest directly on much older strata. In the Grand Canyon, where John Wesley Powell observed this boundary in 1869, the gap ranges from about 175 million years to as much as 1.2–1.6 billion years where Cambrian sandstone lies on the Vishnu Basement Rocks. John Newberry had recognised the same feature in New Mexico during the 1857–1858 Ives expedition, but his observations remained little known. The boundary records a long period in which continents were exposed and deeply eroded before a shallow sea spread over them.",
+   "alternatives": [
+    {
+     "label": "Snowball Earth erosion",
+     "text": "One hypothesis attributes much of the erosion to glaciers during the Neoproterozoic Snowball Earth periods, beginning around 720 million years ago."
+    },
+    {
+     "label": "Several tectonic episodes",
+     "text": "Another view is that multiple smaller events, including the assembly and breakup of the supercontinent Rodinia, produced different unconformities at different places and times. Geoscientists have not reached a single widely accepted explanation."
+    },
+    {
+     "label": "Link to the Cambrian explosion",
+     "text": "Some researchers have proposed that erosion associated with the unconformity helped trigger the Cambrian diversification of animal life; this is a hypothesis about the timing of the two phenomena."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Great Unconformity",
+     "url": "https://en.wikipedia.org/wiki/Great_Unconformity",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Formation of the ‘Great Unconformity’ as a trigger for the Cambrian explosion",
+     "authors": "Peters, S. et al.",
+     "year": 2012,
+     "doi": "10.1038/nature10969",
+     "type": "paper"
+    },
+    {
+     "title": "Neoproterozoic glacial origin of the Great Unconformity",
+     "authors": "Keller, C. et al.",
+     "year": 2018,
+     "doi": "10.1073/pnas.1804350116",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Great_Unconformity_Tapeats_Sandstone_over_Vishnu_Schist_from_Hopi_Point.jpg/500px-Great_Unconformity_Tapeats_Sandstone_over_Vishnu_Schist_from_Hopi_Point.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Great_Unconformity_Tapeats_Sandstone_over_Vishnu_Schist_from_Hopi_Point.jpg",
+     "author": "Mikenorton",
+     "license": "CC BY-SA 4.0",
+     "title": "Great Unconformity Tapeats Sandstone over Vishnu Schist from Hopi Point.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos"
+   ],
+   "threads": [
+    "vanished-landscapes",
+    "deep-time-earth",
+    "dating-the-past"
+   ]
+  },
+  {
+   "id": "chengjiang-biota",
+   "title": "Chengjiang biota: early Cambrian soft-bodied animals preserved in the Maotianshan Shales of Yunnan",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -518000000,
+   "end": null,
+   "dateNote": "c. 518 million years ago (Early Cambrian)",
+   "evidenceTypes": [
+    "palaeontology",
+    "geological",
+    "taphonomy"
+   ],
+   "mainstream": "The Maotianshan Shales near Chengjiang in Yunnan, China, preserve an Early Cambrian marine community dated to about 518 million years ago. The soft tissues of animals that rarely fossilise survive here in exceptional detail. The site's importance was recognised in 1984, when a soft-bodied relative of trilobites was discovered there, and a 512-hectare area was inscribed by UNESCO in 2012. UNESCO describes the site as documenting at least sixteen phyla and about 196 species. Among the fossils are small fish-like animals such as Myllokunmingia and Haikouichthys, relevant to the early history of chordates and vertebrates.",
+   "alternatives": [
+    {
+     "label": "A rapid diversification",
+     "text": "The Chengjiang fossils are treated as one of the clearest records of the Cambrian explosion; being around ten million years older than Canada's Burgess Shale, they indicate that many animal groups had diversified earlier than the Burgess Shale alone showed."
+    },
+    {
+     "label": "Changing classifications",
+     "text": "Many Chengjiang animals have been reassigned as new specimens appeared. Yunnanozoon, for example, has been interpreted as an early chordate, a hemichordate, or a member of other groups, and its position remains debated."
+    },
+    {
+     "label": "A preservation window",
+     "text": "Researchers also study how preservation itself shaped what is seen: differences in burial and fossilisation can affect which animals and tissues appear in the record."
+    }
+   ],
+   "changed": "Since the 1984 discovery, Chengjiang has pushed back the detailed record of complex animal communities and prompted repeated revisions of early animal family trees.",
+   "sources": [
+    {
+     "title": "Wikipedia: Maotianshan Shales",
+     "url": "https://en.wikipedia.org/wiki/Maotianshan_Shales",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Chengjiang Fossil Site",
+     "url": "https://whc.unesco.org/en/list/1388/",
+     "type": "institutional"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Maotianshan_shale_outcrop.JPG/500px-Maotianshan_shale_outcrop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Maotianshan_shale_outcrop.JPG",
+     "author": "Martin Smith",
+     "license": "CC BY-SA 4.0",
+     "title": "Maotianshan_shale_outcrop.JPG"
+    }
+   ],
+   "categories": [
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "deep-time-earth",
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "karoo-supergroup",
+   "title": "The Karoo Supergroup: southern Africa's record from glacial basins to the reptiles before mammals and early dinosaurs",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -320000000,
+   "end": -180000000,
+   "dateNote": "Late Carboniferous to Early Jurassic, c. 120 million years; dates approximate",
+   "evidenceTypes": [
+    "geological",
+    "palaeontology",
+    "stratigraphy"
+   ],
+   "mainstream": "The Karoo Supergroup is a thick sequence of mostly non-marine rocks deposited in southern Africa from the Late Carboniferous to the Early Jurassic, over about 120 million years. Related rocks occur in other parts of Africa and on other continents that once formed Gondwana. Its lowest deposits record an ice age, when Gondwana lay over the South Pole. Above them, the Beaufort deposits preserve numerous therapsids and other vertebrates, including the passage through the end-Permian mass extinction, after which Lystrosaurus became widespread. Higher layers contain early dinosaurs, including fossil eggs of Massospondylus. The sequence ends with extensive volcanic lavas erupted around 182 million years ago as Gondwana began to break apart.",
+   "alternatives": [
+    {
+     "label": "A standard for land fossils",
+     "text": "Palaeontologists use the Karoo fossil zones as an international reference for correlating Permian to Jurassic non-marine rocks elsewhere in the world."
+    },
+    {
+     "label": "Therapsids and mammal origins",
+     "text": "The therapsids and cynodonts of the Karoo document stages in the evolution of the lineage that eventually led to mammals."
+    },
+    {
+     "label": "A record shaped by the basin",
+     "text": "The basin formed as mountains rose along the southern margin of Gondwana; geologists reconstruct its history from changing sediments, fossils and the final flood basalts."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Karoo Supergroup",
+     "url": "https://en.wikipedia.org/wiki/Karoo_Supergroup",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Karoo basins of south-central Africa",
+     "authors": "Catuneanu, O. et al.",
+     "year": 2005,
+     "doi": "10.1016/j.jafrearsci.2005.07.007",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Lystr_georg1DB.jpg/500px-Lystr_georg1DB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lystr_georg1DB.jpg",
+     "author": "Dmitry Bogdanov",
+     "license": "CC BY-SA 3.0",
+     "title": "Lystr georg1DB.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos"
+   ],
+   "threads": [
+    "dragons-and-fossils",
+    "mass-extinctions",
+    "vanished-landscapes",
+    "deep-time-earth",
+    "southern-africa"
+   ]
+  },
+  {
+   "id": "riversleigh-fossils",
+   "title": "Riversleigh: rainforest fossils of ancient marsupials, bats and monotremes in Queensland, Australia",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -25000000,
+   "end": -5000000,
+   "dateNote": "Mainly Late Oligocene to Miocene, from c. 25 million years ago, with some younger deposits",
+   "evidenceTypes": [
+    "palaeontology",
+    "geological"
+   ],
+   "mainstream": "In the limestone country near the Gregory River in north-western Queensland, Riversleigh preserves fossils of animals that lived when the region was wet rainforest. Some fossils are about 25 million years old, and the record spans more than 20 million years of mammalian evolution as Australia moved north and became drier. Soft freshwater limestone preserved many remains in three dimensions, often in caves that acted as pitfall traps. The fauna includes early relatives of the thylacine and the platypus-like monotreme Obdurodon dicksoni. Fossils were first noted in 1901, and in 1994 Riversleigh and South Australia's Naracoorte Caves were jointly listed as a World Heritage Site.",
+   "alternatives": [
+    {
+     "label": "Climate and changing habitats",
+     "text": "The sequence is read as a record of transition from rich rainforest to a semi-arid grassland community, with habitat loss proposed as a cause of some local extinctions."
+    },
+    {
+     "label": "Traps and caves",
+     "text": "Researchers attribute many concentrations of bones to natural pitfall traps and predator feeding places in caves, where bat guano aided preservation."
+    },
+    {
+     "label": "Revising the counts",
+     "text": "Popular figures for the site have changed with research: an often-repeated claim of thirty-five fossil bat species has been superseded by lower counts of formally described species."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Riversleigh World Heritage Area",
+     "url": "https://en.wikipedia.org/wiki/Riversleigh_World_Heritage_Area",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "UNESCO World Heritage Centre: Australian Fossil Mammal Sites (Riversleigh / Naracoorte)",
+     "url": "https://whc.unesco.org/en/list/698/",
+     "type": "institutional"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Riversleigh.jpg/500px-Riversleigh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Riversleigh.jpg",
+     "author": "Huygens",
+     "license": "CC BY-SA 2.0",
+     "title": "Riversleigh.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos"
+   ],
+   "threads": [
+    "vanished-landscapes",
+    "vanished-species",
+    "deep-time-earth"
+   ]
+  },
+  {
+   "id": "swartkrans",
+   "title": "Swartkrans cave: Paranthropus and early Homo together, bone tools, fire and the question of hunters or hunted",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -2000000,
+   "end": null,
+   "dateNote": "Oldest deposits c. 2.1–1.9 million years ago; later deposits younger",
+   "evidenceTypes": [
+    "archaeological",
+    "palaeoanthropology",
+    "taphonomy"
+   ],
+   "mainstream": "Swartkrans, a limestone cave in South Africa's Cradle of Humankind about 32 km from Johannesburg, contains deposits whose oldest parts are about 2.1–1.9 million years old. Discovered in 1948 and first excavated by Robert Broom, it was the first site where fossils of both Paranthropus and Homo were found together, showing that the two lived at the same time. Later excavations by C. K. Brain recovered hundreds of hominin remains, bone tools dating to about 1.8 million years ago, and evidence interpreted as an early use of fire.",
+   "alternatives": [
+    {
+     "label": "Hunters or hunted?",
+     "text": "Earlier portrayals depicted early hominins as aggressive killers. Brain argued that many of the Swartkrans hominins were themselves prey of big cats, a view now generally associated with leopards or the sabre-toothed Megantereon."
+    },
+    {
+     "label": "What the bone tools were for",
+     "text": "The bone tools were first thought to have been used for digging up tubers; wear studies suggest they were also, or instead, used to extract termites, and they may have served several purposes."
+    },
+    {
+     "label": "Who made the tools and used fire",
+     "text": "Because Paranthropus and early Homo both occur at the cave, researchers cannot always determine which hominin made particular tools. Burnt bones have been cited as early evidence of controlled fire, a subject on which interpretations of the earliest fire evidence vary."
+    }
+   ],
+   "changed": "From the mid-1960s to the 1980s, C. K. Brain's taphonomic work shifted the interpretation of many Swartkrans hominin remains from that of hunters to that of victims of predation.",
+   "sources": [
+    {
+     "title": "Wikipedia: Swartkrans",
+     "url": "https://en.wikipedia.org/wiki/Swartkrans",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Evidence from the Swartkrans cave for the earliest use of fire",
+     "authors": "Brain, C. et al.",
+     "year": 1988,
+     "doi": "10.1038/336464a0",
+     "type": "paper"
+    },
+    {
+     "title": "Evidence of termite foraging by Swartkrans early hominids",
+     "authors": "Backwell, L. et al.",
+     "year": 2001,
+     "doi": "10.1073/pnas.021551598",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Original_of_Paranthropus_robustus_Face.jpg/500px-Original_of_Paranthropus_robustus_Face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Original_of_Paranthropus_robustus_Face.jpg",
+     "author": "Ditsong National Museum of Natural History",
+     "license": "CC BY-SA 4.0",
+     "title": "Original_of_Paranthropus_robustus_Face.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "human-origins",
+    "mastering-fire",
+    "southern-africa",
+    "cradle-of-humankind"
+   ]
+  },
+  {
+   "id": "yana-rhs",
+   "title": "Yana Rhinoceros Horn Site: Ice Age hunters and artists north of the Arctic Circle in Siberia (c. 32,000 years ago)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -30000,
+   "end": -19000,
+   "dateNote": "c. 32,000 calibrated years before present; culture gone by c. 21,000 years ago",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon",
+    "genetic"
+   ],
+   "mainstream": "Near the lower Yana River in north-eastern Siberia, north of the Arctic Circle, the Yana Rhinoceros Horn Site preserves evidence of human settlement around 32,000 years ago. A geologist found a spear foreshaft made of woolly rhinoceros horn in 1993, and Vladimir Pitulko and colleagues located the main site in 2001. Finds include animal bones, ivory and bone tools, needles, ornaments made partly from amber, and nineteen small antler animal figurines, probably representing mammoths. The site is regarded as the earliest archaeological evidence for people living north of the Arctic Circle.",
+   "alternatives": [
+    {
+     "label": "Ancient North Siberians",
+     "text": "A 2019 study of DNA from two young males found at Yana identified a distinct population, called Ancient North Siberians."
+    },
+    {
+     "label": "Mammoth hunting",
+     "text": "The site may preserve the earliest unambiguous evidence of people hunting mammoths; researchers continue to examine how the bones accumulated and how much of the hunting was directed at mammoths."
+    },
+    {
+     "label": "Disappearance before the Last Glacial Maximum",
+     "text": "The culture disappeared by the Last Glacial Maximum, around 21,000 years ago. Why the inhabitants left or vanished is not directly recorded; the severe climate of the approaching glacial peak is a relevant context."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Yana Rhinoceros Horn Site",
+     "url": "https://en.wikipedia.org/wiki/Yana_Rhinoceros_Horn_Site",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Yana RHS Site: Humans in the Arctic Before the Last Glacial Maximum",
+     "authors": "Pitulko, V. et al.",
+     "year": 2004,
+     "doi": "10.1126/science.1085219",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Yana_RHS_site.jpg/500px-Yana_RHS_site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Yana_RHS_site.jpg",
+     "author": "Pitulko VV and Pavlova EY (2022)",
+     "license": "CC BY-SA 4.0",
+     "title": "Yana RHS site.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "human-origins",
+    "genetic-migrations",
+    "first-art",
+    "mongolia-and-siberia",
+    "arctic-peoples"
+   ]
+  },
+  {
+   "id": "folsom-tradition",
+   "title": "Folsom: spear points among extinct bison in New Mexico and the recognition of Ice Age people in the Americas",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 2,
+   "start": -10800,
+   "end": -10200,
+   "dateNote": "c. 10,800–10,200 BCE; confirmed by excavations in 1926–1927",
+   "evidenceTypes": [
+    "archaeological",
+    "textual"
+   ],
+   "mainstream": "The Folsom tradition was a Paleo-Indian culture of central North America, dated to roughly 10,800–10,200 BCE. In 1908 a flood exposed large bones in Wild Horse Arroyo near Folsom, New Mexico, where the cowboy George McJunkin also noticed projectile points. He died in 1922 before scientists visited. On 29 August 1927, an excavator found a spear point clearly associated with the bones of the extinct Bison antiquus; invited archaeologists examined it in place and agreed that the point and bones were contemporaneous.",
+   "alternatives": [
+    {
+     "label": "The earlier short chronology",
+     "text": "In the early twentieth century, influential Smithsonian scholars including Aleš Hrdlička and William Henry Holmes held that people had lived in the Americas for no more than about 3,000 years, and dismissed earlier reported associations as unconvincing."
+    },
+    {
+     "label": "A contested claim confirmed",
+     "text": "Folsom is widely regarded as the discovery that overturned that short chronology. It has been cited as a case in which institutional authority delayed acceptance of evidence, while defenders of the earlier scepticism note that some previous claims of great antiquity had indeed proved unfounded."
+    },
+    {
+     "label": "Earlier and earlier arrivals",
+     "text": "Later discoveries, including sites older than the Clovis culture, showed that Folsom and Clovis hunters were not the first people in the Americas, extending the timeline still further."
+    }
+   ],
+   "changed": "Accepted in the late 1920s, the Folsom find replaced the view that human presence in the Americas was only a few thousand years old.",
+   "sources": [
+    {
+     "title": "Wikipedia: Folsom tradition",
+     "url": "https://en.wikipedia.org/wiki/Folsom_tradition",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Folsom (Paleoindian) Type Site: Past Investigations, Current Studies",
+     "authors": "Meltzer, D. et al.",
+     "year": 2002,
+     "doi": "10.2307/2694875",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Folsom_point.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Folsom_point.png",
+     "author": "US depatament of the Interior, Bureau of Land Magement",
+     "license": "Public domain",
+     "title": "Folsom point.png"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "stories-proven-true",
+    "knowledge-and-power",
+    "rejected-pioneers",
+    "first-americans",
+    "native-north-america"
+   ]
+  },
+  {
+   "id": "afanasievo-culture",
+   "title": "The Afanasievo culture: early herders and metalworkers of southern Siberia, the Altai and Mongolia (c. 3300–2500 BCE)",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -3300,
+   "end": -2500,
+   "dateNote": "c. 3300–2500 BCE",
+   "evidenceTypes": [
+    "archaeological",
+    "genetic",
+    "radiocarbon",
+    "linguistic"
+   ],
+   "mainstream": "The Afanasievo culture occupied the Minusinsk Basin and the Altai Mountains of southern Siberia around 3300–2500 BCE, with burials extending into central Mongolia. Named after a mountain in Khakassia and first excavated by Sergei Teploukhov in the 1920s, it is known for burials containing copper, bronze, gold and silver objects. Its people kept cattle, sheep and goats and are considered among the earliest herders to bring pastoralism into Inner and East Asia. Ancient genomes show that they were closely related to the Yamnaya of the Pontic–Caspian steppe.",
+   "alternatives": [
+    {
+     "label": "Migrants from the western steppe",
+     "text": "David W. Anthony and others see the Afanasievo as migrants who crossed the Eurasian steppe from the Volga–Ural region, introducing a new way of life among earlier Siberian populations."
+    },
+    {
+     "label": "Tocharian language hypothesis",
+     "text": "Several linguists and archaeologists have linked the Afanasievo to the ancestors of the extinct Tocharian languages of the Tarim Basin. No writing survives from the Afanasievo themselves, so this link is inferred."
+    },
+    {
+     "label": "The Tarim mummies",
+     "text": "The early Tarim mummies were once thought to descend from Afanasievo people; a 2021 genetic study found that they belonged to a distinct, isolated population that adopted farming and herding from neighbours."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Afanasievo culture",
+     "url": "https://en.wikipedia.org/wiki/Afanasievo_culture",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The genomic origins of the Bronze Age Tarim Basin mummies",
+     "authors": "Zhang, F. et al.",
+     "year": 2021,
+     "doi": "10.1038/s41586-021-04052-7",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Afanasievo_ceramic_vessels_%28cropped%29.jpg/500px-Afanasievo_ceramic_vessels_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Afanasievo_ceramic_vessels_(cropped).jpg",
+     "author": "Алексей",
+     "license": "CC BY 2.5",
+     "title": "Afanasievo ceramic vessels (cropped).jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "genetic-migrations",
+    "bronze-age-world",
+    "steppe-empires",
+    "mongolia-and-siberia",
+    "death-rites"
+   ]
   }
  ]
 }
