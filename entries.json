@@ -131894,6 +131894,559 @@
     "great-lakes-africa",
     "congo-worlds"
    ]
+  },
+  {
+   "id": "pazuzu",
+   "title": "Pazuzu: the Mesopotamian wind demon whose frightening image was used for protection",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": -800,
+   "end": -300,
+   "dateNote": "first millennium BCE; living presence in modern popular culture",
+   "evidenceTypes": [
+    "archaeological",
+    "textual",
+    "mythological"
+   ],
+   "mainstream": "Pazuzu was a demonic deity in Babylonian and Assyrian religion during the first millennium BCE, depicted with a canine face, a scaly body, wings and bird talons. He personified destructive winds, yet amulets bearing his image were also placed in houses and worn by pregnant women to protect them and their infants from the demoness Lamashtu.",
+   "alternatives": [
+    {
+     "label": "Protection through fear",
+     "text": "One scholarly interpretation is that the grotesque form of Pazuzu was meant to frighten away other harmful spirits, including the wind demons that served him."
+    },
+    {
+     "label": "Ancient belief and modern popular culture",
+     "text": "Ancient Mesopotamians treated Pazuzu as a real spiritual power that could both harm and protect. Modern Western audiences know him chiefly through the 1971 novel The Exorcist and its 1973 film adaptation, which present a version focused on possession."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Pazuzu",
+     "url": "https://en.wikipedia.org/wiki/Pazuzu",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Counterintuitive Demons: Pazuzu and Lamaštu in Iconography, Text, and Cognition",
+     "authors": "Maiden, B.",
+     "year": 2018,
+     "doi": "10.1163/15692124-12341295",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/PazuzuDemonAssyria1stMillenniumBCE_no_CGI_dropshadow_-_gradient_based_on.jpg/500px-PazuzuDemonAssyria1stMillenniumBCE_no_CGI_dropshadow_-_gradient_based_on.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:PazuzuDemonAssyria1stMillenniumBCE_no_CGI_dropshadow_-_gradient_based_on.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "CC BY 2.5",
+     "title": "PazuzuDemonAssyria1stMillenniumBCE_no_CGI_dropshadow_-_gradient_based_on.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "sacred-relics",
+    "plagues-and-epidemics",
+    "mesopotamia-and-anatolia",
+    "night-demons"
+   ]
+  },
+  {
+   "id": "teshub-kumarbi",
+   "title": "Teshub and Ullikummi: the Hurrian storm god and the stone giant",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": -1500,
+   "end": -700,
+   "dateNote": "c. 1500–700 BCE; myths set in primordial time",
+   "evidenceTypes": [
+    "textual",
+    "archaeological",
+    "mythological"
+   ],
+   "mainstream": "Teshub was the head of the Hurrian pantheon, a weather god whose winds, lightning and rain could destroy or bring fertility. His worship, prominent in northern Mesopotamia and Anatolia in the second millennium BCE, was adopted into Hittite religion. In the Kumarbi Cycle, the former king of the gods, Kumarbi, produces challengers to Teshub, including the stone giant Ullikummi.",
+   "alternatives": [
+    {
+     "label": "Parallels with Greek myth",
+     "text": "Comparative scholars have noted similarities between the Kumarbi Cycle and Greek myths in Hesiod, including the struggle between Zeus and Typhon. These parallels are often discussed as evidence of the transmission of stories from Anatolia and the Near East to Greece."
+    },
+    {
+     "label": "Other interpretations of the cycle",
+     "text": "The same body of myths is conventionally named after Kumarbi, while some scholars argue that Teshub is its main character. Whether Kumarbi himself was primarily an agricultural god is also debated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Teshub",
+     "url": "https://en.wikipedia.org/wiki/Teshub",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Ullikummi",
+     "url": "https://en.wikipedia.org/wiki/Ullikummi",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Chamber_A%2C_Yazilikaya_06.jpg/500px-Chamber_A%2C_Yazilikaya_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Chamber_A,_Yazilikaya_06.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "title": "Chamber_A,_Yazilikaya_06.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "creation-myths",
+    "giants-and-little-people",
+    "mesopotamia-and-anatolia",
+    "thunder-gods",
+    "myths-that-travelled"
+   ]
+  },
+  {
+   "id": "keyumars",
+   "title": "Keyumars: the first human and first king in Iranian mythology",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": -1000,
+   "end": null,
+   "dateNote": "Primordial time in Iranian myth; recorded in ancient Avestan and later Persian texts",
+   "evidenceTypes": [
+    "textual",
+    "mythological"
+   ],
+   "mainstream": "Keyumars, also known as Gayomard or Kiomars, appears in Zoroastrian and later Persian traditions. In the Zoroastrian account of creation he is the first human, created by Ahura Mazda and who died after the destructive spirit Ahriman attacked the world. In Ferdowsi's Shahnameh, completed around 1010 CE, he is the first king of the world.",
+   "alternatives": [
+    {
+     "label": "Religious and epic forms",
+     "text": "Zoroastrian scripture and commentary place Gayomard within a cosmic struggle between good and evil, while the Shahnameh presents Keyumars as the beginning of a line of earthly kings."
+    },
+    {
+     "label": "Dates of the traditions",
+     "text": "Iranian mythical history does not provide a verifiable historical date for Keyumars. The surviving texts were composed and recorded over many centuries, and some older Zoroastrian works that referred to him are lost."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Keyumars",
+     "url": "https://en.wikipedia.org/wiki/Keyumars",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Encyclopaedia Iranica: Gayōmard",
+     "url": "https://www.iranicaonline.org/articles/gayomard/",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ahrimane_%28Mythologie_pittoresque%2C_pl._18%29.jpg/500px-Ahrimane_%28Mythologie_pittoresque%2C_pl._18%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ahrimane_(Mythologie_pittoresque,_pl._18).jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Ahrimane_(Mythologie_pittoresque,_pl._18).jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "creation-myths",
+    "founding-ancestors",
+    "origin-of-death",
+    "iranian-worlds"
+   ]
+  },
+  {
+   "id": "yemoja",
+   "title": "Yemoja: Yoruba mother of waters, known as Yemayá and Yemanjá across the Atlantic",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1500,
+   "end": null,
+   "dateNote": "Traditional Yoruba religion of uncertain age; spread to the Americas from the era of the transatlantic slave trade; living tradition",
+   "evidenceTypes": [
+    "mythological",
+    "oral tradition",
+    "textual"
+   ],
+   "mainstream": "Yemoja is an orisha in Yoruba religion, the patron spirit of the Ogun River in Nigeria and of women, motherhood and healing. In some accounts, water flowing from her body formed rivers, and the first mortal humans came from her womb. Through the transatlantic slave trade her worship spread to the Americas, where as Yemayá in Cuba and Yemanjá in Brazil she is also associated with the ocean.",
+   "alternatives": [
+    {
+     "label": "Religious devotion",
+     "text": "Yoruba and Afro-diasporic devotees understand Yemoja as a living divine being who protects and comforts her children."
+    },
+    {
+     "label": "Syncretism in the diaspora",
+     "text": "During and after slavery, Yemoja was associated in the Americas with Catholic figures such as Our Lady of Regla. Historians and anthropologists study this as part of the adaptation and survival of African religions under colonial rule."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Yemọja",
+     "url": "https://en.wikipedia.org/wiki/Yem%E1%BB%8Dja",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Candomblé",
+     "url": "https://en.wikipedia.org/wiki/Candombl%C3%A9",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Abeokuta_procession.jpg/500px-Abeokuta_procession.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Abeokuta_procession.jpg",
+     "author": "Manu Herbstein",
+     "license": "CC BY-SA 4.0",
+     "title": "Abeokuta_procession.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "flood-myths",
+    "creation-myths",
+    "water-spirits",
+    "yoruba-worlds",
+    "caribbean-worlds",
+    "brazilian-worlds"
+   ]
+  },
+  {
+   "id": "nyikang",
+   "title": "Nyikang: semi-legendary founder of the Shilluk Kingdom on the White Nile",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1500,
+   "end": null,
+   "dateNote": "traditionally c. 16th century",
+   "evidenceTypes": [
+    "oral tradition",
+    "mythological",
+    "textual"
+   ],
+   "mainstream": "Nyikang is the semi-legendary founder of the Shilluk Kingdom in present-day South Sudan, traditionally placed around the 16th century. Shilluk oral traditions tell of a succession dispute after which Nyikang left his homeland and migrated to the area near the mouth of the Sobat River. Some accounts describe his mother as a river spirit, half woman and half crocodile, and attribute supernatural deeds to him.",
+   "alternatives": [
+    {
+     "label": "Sacred ancestry",
+     "text": "For the Shilluk, Nyikang is the ancestral figure through whom the community understands its unity, and his memory has been honoured at shrines."
+    },
+    {
+     "label": "Historical migration",
+     "text": "Historians have examined the traditions for memories of actual migrations and political founding. Versions recorded by early 20th-century researchers differ in their details, some emphasising succession, others cattle or conflict with neighbouring peoples."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nyikang",
+     "url": "https://en.wikipedia.org/wiki/Nyikang",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Shilluk Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Shilluk_Kingdom",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Shrine_of_Nyikang.png/500px-Shrine_of_Nyikang.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Shrine_of_Nyikang.png",
+     "author": "Georg Buschan",
+     "license": "Public domain",
+     "title": "Shrine of Nyikang.png"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "history"
+   ],
+   "threads": [
+    "deep-oral-memory",
+    "sacred-kingship",
+    "ancestral-homelands",
+    "founding-ancestors"
+   ]
+  },
+  {
+   "id": "camazotz",
+   "title": "Camazotz: the death bats of the Maya underworld in the Popol Vuh",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1500,
+   "end": null,
+   "dateNote": "Traditional myth; Popol Vuh written down in the 16th century",
+   "evidenceTypes": [
+    "textual",
+    "archaeological",
+    "mythological"
+   ],
+   "mainstream": "In the Kʼicheʼ Maya Popol Vuh, Camazotz are bat spirits serving the lords of the underworld, Xibalba. The Hero Twins Hunahpu and Xbalanque hide inside their blowguns to survive a night in the House of Bats. When Hunahpu looks out to see whether the sun has risen, a bat removes his head and carries it to the ballcourt.",
+   "alternatives": [
+    {
+     "label": "Continuity from earlier Maya art",
+     "text": "Bats were associated with night, death and disease in Classic Maya imagery, and earlier scholars often identified such images as Camazotz."
+    },
+    {
+     "label": "Distinct bat figures",
+     "text": "Brady and Coltman argued that Classic Maya bat images appear in varied contexts and should not all be treated as representations of the bat described in the later Popol Vuh."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Camazotz",
+     "url": "https://en.wikipedia.org/wiki/Camazotz",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Zotz_en_Guate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Zotz_en_Guate.jpg",
+     "author": "Tracy Barnett",
+     "license": "CC BY-SA 2.0",
+     "title": "Zotz_en_Guate.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "central-america",
+    "divine-twins",
+    "descents-to-the-underworld"
+   ]
+  },
+  {
+   "id": "supay",
+   "title": "Supay: Andean spirits of the underworld, recast as devils under Spanish rule",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1400,
+   "end": null,
+   "dateNote": "Pre-colonial Andean tradition; recorded in colonial texts from the 16th century",
+   "evidenceTypes": [
+    "textual",
+    "mythological",
+    "oral tradition"
+   ],
+   "mainstream": "In Quechua, Aymara and Inca traditions, supay referred to spirits associated with shadow and the inner world. The 1560 Quechua–Spanish dictionary of Domingo de Santo Tomás records the term as morally neutral, allowing for both good and bad spirits. Supay is also described as a guide of the dead.",
+   "alternatives": [
+    {
+     "label": "Colonial Christian interpretation",
+     "text": "Spanish missionaries and colonial writers increasingly used Supay to mean the Christian Devil or demons, changing the meaning of the term in many later records."
+    },
+    {
+     "label": "Andean perspectives",
+     "text": "Accounts drawing on Andean traditions describe Supay as an ambivalent being encompassing both harmful and protective aspects, rather than as a purely evil figure."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Supay",
+     "url": "https://en.wikipedia.org/wiki/Supay",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Diablo_pune%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Diablo_pune%C3%B1o.jpg",
+     "author": "Trajesdeluces207.jpg: Aldoz\nderivative work: Roblespepe (talk)",
+     "license": "CC BY-SA 3.0",
+     "title": "Diablo_puneño.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "underground-worlds",
+    "suppressed-beliefs",
+    "andean-empires"
+   ]
+  },
+  {
+   "id": "anhanga",
+   "title": "Anhangá: Tupi spirit of the forest and guardian of game in Brazil",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1550,
+   "end": null,
+   "dateNote": "Indigenous tradition; recorded by Europeans from the 16th century",
+   "evidenceTypes": [
+    "textual",
+    "oral tradition",
+    "mythological"
+   ],
+   "mainstream": "Anhangá is a spirit found in the beliefs of several Indigenous peoples of Brazil, especially Tupi-speaking groups. Anhangá is described as a spirit that torments the souls of the dead and manifests in the noise of storms. In later folklore, recorded especially from the 19th century, Anhangá appears as a white deer with fiery eyes that protects animals and punishes hunters who kill females with young.",
+   "alternatives": [
+    {
+     "label": "Changing representations",
+     "text": "The animal-protecting form familiar in modern Brazilian folklore may differ from earlier Indigenous understandings. Much of the early record was written by European travellers and missionaries, who often interpreted Indigenous spirits through Christian ideas about demons."
+    },
+    {
+     "label": "Local variations",
+     "text": "Different communities describe Anhangá differently; among the Sateré-Mawé, for example, Anhangá is described as a follower of Yurupari."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Anhangá",
+     "url": "https://en.wikipedia.org/wiki/Anhang%C3%A1",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Lery%281580%29-p235-Aygnan.jpg/500px-Lery%281580%29-p235-Aygnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lery(1580)-p235-Aygnan.jpg",
+     "author": "Jean de Léry",
+     "license": "Public domain",
+     "title": "Lery(1580)-p235-Aygnan.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "spirits-of-house-and-forest",
+    "cautionary-bogeymen",
+    "brazilian-worlds"
+   ]
+  },
+  {
+   "id": "dewi-sri",
+   "title": "Dewi Sri: the rice goddess of Java, Bali and the Sundanese lands",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 800,
+   "end": null,
+   "dateNote": "Traditional belief; possibly rooted in prehistoric rice cultivation; living tradition",
+   "evidenceTypes": [
+    "mythological",
+    "oral tradition",
+    "archaeological",
+    "textual"
+   ],
+   "mainstream": "Dewi Sri is the goddess of rice and fertility among Javanese, Sundanese and Balinese communities in Indonesia, where she is still widely honoured. In a Sundanese story, the goddess, known as Nyai Pohaci Sanghyang Asri, is poisoned and buried, and useful plants grow from her body, including rice, coconut and other crops.",
+   "alternatives": [
+    {
+     "label": "Indian origin",
+     "text": "Some scholars trace the figure to India, noting that her name derives from the Sanskrit Sri, another name of the Hindu goddess Lakshmi, with whom she is often identified."
+    },
+    {
+     "label": "Older local roots",
+     "text": "Other researchers, including the archaeologist Titi Surti Nastiti, suggest that veneration of a rice goddess began in the Indonesian archipelago before Hindu and Buddhist influence, noting that similar beliefs occur in areas little affected by Indian religions."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Dewi Sri",
+     "url": "https://en.wikipedia.org/wiki/Dewi_Sri",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Dewi_Sri_Lakshmi_Ancient_Java_in_Sonobudoyo.jpg/500px-Dewi_Sri_Lakshmi_Ancient_Java_in_Sonobudoyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dewi_Sri_Lakshmi_Ancient_Java_in_Sonobudoyo.jpg",
+     "author": "Gunawan Kartapranata",
+     "license": "CC BY-SA 4.0",
+     "title": "Dewi_Sri_Lakshmi_Ancient_Java_in_Sonobudoyo.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "island-southeast-asia",
+    "origins-of-farming",
+    "crops-from-a-slain-body"
+   ]
+  },
+  {
+   "id": "bathala",
+   "title": "Bathala: the creator and supreme being of the pre-colonial Tagalog people",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1500,
+   "end": null,
+   "dateNote": "Pre-colonial Tagalog religion; recorded from the late 16th century",
+   "evidenceTypes": [
+    "textual",
+    "mythological",
+    "oral tradition"
+   ],
+   "mainstream": "Bathala, also called Maykapal, was the creator and ruler of the universe in the Indigenous religion of the Tagalog people of Luzon in the Philippines. Sixteenth-century Spanish accounts, such as those of Miguel de Loarca, Juan de Plasencia and Pedro Chirino, describe offerings made to Bathala and to ancestral spirits known as anito.",
+   "alternatives": [
+    {
+     "label": "Origin of the name",
+     "text": "Most scholars derive the name Bathala from Sanskrit bhattara, meaning noble lord, transmitted through other parts of Southeast Asia. Other etymologies, such as a derivation from avatara, have also been proposed."
+    },
+    {
+     "label": "Identification with the Christian God",
+     "text": "After the arrival of Spanish missionaries, Bathala was identified with the Christian God. Over time the terms used for God shifted mainly to Christian-derived or later Tagalog words."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bathala",
+     "url": "https://en.wikipedia.org/wiki/Bathala",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/BathalaDiwataPhilippinemythology.jpg/500px-BathalaDiwataPhilippinemythology.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:BathalaDiwataPhilippinemythology.jpg",
+     "author": "Illustrator and uploader Dragonbite.",
+     "license": "CC BY-SA 1.0",
+     "title": "BathalaDiwataPhilippinemythology.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "sky-beings",
+    "creation-myths",
+    "island-southeast-asia"
+   ]
   }
  ]
 }
