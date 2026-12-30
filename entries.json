@@ -132447,6 +132447,542 @@
     "creation-myths",
     "island-southeast-asia"
    ]
+  },
+  {
+   "id": "kikai-akahoya-eruption",
+   "title": "Kikai–Akahoya eruption: one of the largest volcanic eruptions of the Holocene, off southern Japan",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -5300,
+   "end": null,
+   "dateNote": "c. 7,300–7,200 years ago",
+   "evidenceTypes": [
+    "geological",
+    "archaeological"
+   ],
+   "mainstream": "Kikai Caldera is a mostly submerged volcanic caldera in the Ōsumi Islands of southern Japan. About 7,200–7,300 years ago it produced the Kikai–Akahoya eruption, one of the largest of the Holocene. Pyroclastic flows travelled as far as the southern coast of Kyushu, and ash fell as far away as Hokkaido.",
+   "alternatives": [
+    {
+     "label": "Extent of the impact on Jōmon communities",
+     "text": "The eruption severely affected Jōmon communities in southern Kyushu. Some accounts describe an almost complete disaster, while archaeological evidence that certain pottery traditions continued across the eruption suggests that the disruption was less complete than those accounts imply."
+    },
+    {
+     "label": "How the eruption spread",
+     "text": "Because the centre of the volcano was underwater, researchers interpret the event as a series of powerful steam-driven explosions. Models also describe flows of volcanic material that spread underwater and across the surface of the sea."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kikai Caldera",
+     "url": "https://en.wikipedia.org/wiki/Kikai_Caldera",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kikai_Caldera_Relief_Map%2C_SRTM%2C_English.jpg/500px-Kikai_Caldera_Relief_Map%2C_SRTM%2C_English.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kikai_Caldera_Relief_Map,_SRTM,_English.jpg",
+     "author": "Batholith",
+     "license": "Public domain",
+     "title": "Kikai_Caldera_Relief_Map,_SRTM,_English.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "science-cosmos",
+    "archaeology"
+   ],
+   "threads": [
+    "volcanoes-and-memory",
+    "abrupt-climate-shocks",
+    "japanese-worlds"
+   ]
+  },
+  {
+   "id": "great-hurricane-1780",
+   "title": "Great Hurricane of 1780: the deadliest recorded Atlantic hurricane, during the American Revolutionary War",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1780,
+   "end": null,
+   "evidenceTypes": [
+    "textual"
+   ],
+   "mainstream": "Between 10 and 16 October 1780, a hurricane swept through the Lesser Antilles and then affected Puerto Rico and Hispaniola. An estimated 22,000 people died, making it the deadliest Atlantic hurricane on record. Barbados was struck with extreme force, and the storm destroyed British and other European ships during the American Revolutionary War.",
+   "alternatives": [
+    {
+     "label": "Uncertain strength and toll",
+     "text": "The hurricane occurred before the official Atlantic hurricane database begins in 1851. Its track, strength and death toll are reconstructed from written accounts, and estimates therefore vary."
+    },
+    {
+     "label": "Consequences for the war",
+     "text": "The loss of naval vessels weakened British control in the Atlantic. The storm affected the fleets of both sides, and its longer-term effect on the outcome of the war is harder to separate from other military and political developments."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Great Hurricane of 1780",
+     "url": "https://en.wikipedia.org/wiki/Great_Hurricane_of_1780",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: 1780 Atlantic hurricane season",
+     "url": "https://en.wikipedia.org/wiki/1780_Atlantic_hurricane_season",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Great_Hurricane_%281780%29_areas_affected.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Great_Hurricane_(1780)_areas_affected.png",
+     "author": "from en:Image:LocationLesserAntilles.png",
+     "license": "CC BY-SA 3.0",
+     "title": "Great_Hurricane_(1780)_areas_affected.png"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history"
+   ],
+   "threads": [
+    "storms-that-changed-history",
+    "caribbean-worlds",
+    "shipwrecks"
+   ]
+  },
+  {
+   "id": "yellow-river-flood-1887",
+   "title": "1887 Yellow River flood: the deadliest flood in Chinese history",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1887,
+   "end": null,
+   "evidenceTypes": [
+    "textual"
+   ],
+   "mainstream": "Around 28 September 1887, after days of heavy rain, the Yellow River broke through dikes near Zhengzhou in Henan, during the Qing dynasty. The river carried large amounts of silt, which had raised its bed over the centuries. Floodwater spread across an estimated 130,000 square kilometres of low-lying land and killed at least 930,000 people.",
+   "alternatives": [
+    {
+     "label": "Estimates of the dead",
+     "text": "Estimates of the death toll range from about 900,000 to 2,000,000, reflecting the difficulty of counting deaths over such a large area in the 19th century."
+    },
+    {
+     "label": "Natural and human causes",
+     "text": "The immediate cause was heavy rainfall, but the long-term management of the river also contributed: confining the sediment-laden river between dikes raised the riverbed and made a breach more destructive."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1887 Yellow River flood",
+     "url": "https://en.wikipedia.org/wiki/1887_Yellow_River_flood",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Yellow River",
+     "url": "https://en.wikipedia.org/wiki/Yellow_River",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Yellow_river_-_A._Holdrinet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Yellow_river_-_A._Holdrinet.jpg",
+     "author": "André Holdrinet at English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "title": "Yellow_river_-_A._Holdrinet.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history"
+   ],
+   "threads": [
+    "water-engineering",
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "haiyuan-earthquake-1920",
+   "title": "1920 Haiyuan earthquake: tens of thousands of landslides in northwestern China",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1920,
+   "end": null,
+   "evidenceTypes": [
+    "geological",
+    "textual"
+   ],
+   "mainstream": "On 16 December 1920, a major earthquake struck Haiyuan County, then part of Gansu and now in Ningxia, China. It triggered more than 50,000 landslides, one of which buried the village of Sujiahe. Estimates of the death toll range from about 259,000 to 273,000. Many survivors later died during the severe winter, because repeated aftershocks made people afraid to build anything beyond temporary shelters.",
+   "alternatives": [
+    {
+     "label": "Revised magnitude",
+     "text": "The earthquake was long cited as having a magnitude of about 8.5. Because instruments in 1920 were limited, later studies have regarded this as an overestimate and put the moment magnitude at about 7.9."
+    },
+    {
+     "label": "Causes of the death toll",
+     "text": "Deaths resulted from the shaking itself, widespread landslides and the subsequent winter conditions. Histories of the disaster give different weight to these combined causes."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1920 Haiyuan earthquake",
+     "url": "https://en.wikipedia.org/wiki/1920_Haiyuan_earthquake",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Landslides of the 1920 Haiyuan earthquake, northern China",
+     "authors": "Xu, Y. et al.",
+     "year": 2020,
+     "doi": "10.1007/s10346-020-01512-5",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/1920_Gansu_earthquake.png/500px-1920_Gansu_earthquake.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:1920_Gansu_earthquake.png",
+     "author": "Joowwww, TheFEARgod (Ч) 11:30, 25 May 2008 (UTC)",
+     "license": "Public domain",
+     "title": "1920 Gansu earthquake.png"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "science-cosmos"
+   ],
+   "threads": [
+    "earthquake-lore",
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "buss-island",
+   "title": "Buss Island: the phantom North Atlantic island charted for more than two centuries",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1578,
+   "end": 1818,
+   "dateNote": "reported 1578; final disproof 1818",
+   "evidenceTypes": [
+    "textual",
+    "speculative"
+   ],
+   "mainstream": "In September 1578, sailors on the Emanuel, a ship returning from Martin Frobisher's third expedition, reported land in the North Atlantic. Named Buss Island after the type of ship, it appeared on maps for centuries. A Thomas Shepard claimed to have explored it in 1671. As later voyages failed to find it, it was relabelled the Sunken Land of Buss; John Ross found no island at the location in 1818.",
+   "alternatives": [
+    {
+     "label": "Navigational error",
+     "text": "The usual explanation is that the returning ship misjudged its position and mistook optical effects near Greenland for new land."
+    },
+    {
+     "label": "A sunken island",
+     "text": "Eighteenth- and nineteenth-century charts preserved the idea that the island had sunk, partly because the supposed area was thought to be relatively shallow. No evidence supports the former existence of such an island at that location."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Buss Island",
+     "url": "https://en.wikipedia.org/wiki/Buss_Island",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Buss_Island.jpg/500px-Buss_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Buss_Island.jpg",
+     "author": "John Seller's",
+     "license": "Public domain",
+     "title": "Buss_Island.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "anomalies"
+   ],
+   "threads": [
+    "lost-continents",
+    "phantom-islands",
+    "map-mysteries",
+    "mirages-and-optical-illusions"
+   ]
+  },
+  {
+   "id": "oera-linda-book",
+   "title": "Oera Linda Book: a supposed ancient Frisian chronicle and its later occult reception",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1867,
+   "end": null,
+   "evidenceTypes": [
+    "textual",
+    "mythological",
+    "speculative"
+   ],
+   "mainstream": "The Oera Linda Book is a manuscript in imitated Old Frisian that surfaced in 1867, when Cornelis Over de Linden presented it as a family inheritance. It purports to recount history, myth and religion from 2194 BCE to 803 CE. Although Jan Gerhardus Ottema defended it as genuine in 1872, philologists soon concluded that it was a modern composition.",
+   "alternatives": [
+    {
+     "label": "Defenders and later esoteric uses",
+     "text": "Some 19th-century readers accepted the manuscript as an authentic ancient record. It later attracted interest from Heinrich Himmler and others associated with Nazi occultism, and it continues to appear in esoteric and Atlantis literature."
+    },
+    {
+     "label": "Hoax or literary exercise",
+     "text": "The author remains uncertain. Historian Goffe Jensma suggested in 2004 that it was probably a hoax or literary experiment by the theologian and poet François Haverschmidt, pointing to numerous puns; other explanations include parody or a poetic fantasy."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Oera Linda Book",
+     "url": "https://en.wikipedia.org/wiki/Oera_Linda_Book",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Manuscript_Thet_Oera_Linda_Bok%2C_pagina_48.jpg/500px-Manuscript_Thet_Oera_Linda_Bok%2C_pagina_48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Manuscript_Thet_Oera_Linda_Bok,_pagina_48.jpg",
+     "author": "Cornelis over de Linden (1811-1874)?",
+     "license": "Public domain",
+     "title": "Manuscript_Thet_Oera_Linda_Bok,_pagina_48.jpg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "lost-civilisations"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "lost-continents",
+    "forged-documents",
+    "hidden-scriptures"
+   ]
+  },
+  {
+   "id": "nampa-figurine",
+   "title": "Nampa figurine: a tiny clay doll said to have come from deep beneath Idaho",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1889,
+   "end": null,
+   "statusNote": "Claimed great age rejected; exact origin of the figurine disputed",
+   "evidenceTypes": [
+    "archaeological",
+    "textual",
+    "speculative"
+   ],
+   "mainstream": "In 1889, workers drilling a well near Nampa, Idaho, reported that a fired clay figurine about 38 mm long, depicting a clothed female figure, had come up from a depth of roughly 80–90 metres. Some early estimates gave it an age of about two million years. Archaeologists today agree that it is not that old, and most regard it as a hoax.",
+   "alternatives": [
+    {
+     "label": "A displaced recent object",
+     "text": "Some investigators, including George Frederick Wright and William Henry Holmes, proposed that a more recent object had moved downward through natural processes or been displaced by drilling. Daniel Garrison Brinton and John Wesley Powell suggested it was a 19th-century Native American doll."
+    },
+    {
+     "label": "Later controversies",
+     "text": "The unusual circumstances of the reported discovery, and the long disagreement over the figurine, have given rise to various alternative theories about its origin. None of these has changed the archaeological consensus that the figurine is far younger than two million years."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nampa figurine",
+     "url": "https://en.wikipedia.org/wiki/Nampa_figurine",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Nampa_figurine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Nampa_figurine.jpg",
+     "author": "John W. Powell/Mark A. Kurtz",
+     "license": "Public domain",
+     "title": "Nampa_figurine.jpg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "anomalies",
+    "archaeology"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "first-americans",
+    "out-of-place-artifacts",
+    "native-north-america"
+   ]
+  },
+  {
+   "id": "de-loys-ape",
+   "title": "De Loys's ape: the 1920 photograph of an alleged unknown South American primate",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1920,
+   "end": null,
+   "dateNote": "reported encounter 1920; published 1929",
+   "evidenceTypes": [
+    "textual",
+    "photographic",
+    "speculative"
+   ],
+   "mainstream": "The Swiss geologist François de Loys said that in 1920 his expedition near the Colombia–Venezuela border killed a large ape-like animal. A single photograph, published from 1929, is the only surviving evidence. Most scientists consider the animal to have been a spider monkey, either misidentified or deliberately presented as something else.",
+   "alternatives": [
+    {
+     "label": "An unknown species",
+     "text": "De Loys and George Montandon argued that the animal was a previously unknown primate, which Montandon named Ameranthropoides loysi. Montandon used it to support a theory of separate origins for human races, an idea now regarded as scientific racism."
+    },
+    {
+     "label": "Spider monkey",
+     "text": "Critics such as Arthur Keith noted that the photograph did not clearly show the size of the animal and hid its rear, where a tail might have been visible. Occasional later writers in cryptozoology have kept open the possibility of an unknown animal."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: De Loys's ape",
+     "url": "https://en.wikipedia.org/wiki/De_Loys's_ape",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "100. The Alleged Discovery of an Anthropoid Ape in South America",
+     "authors": "Keith, A.",
+     "year": 1929,
+     "doi": "10.2307/2790525",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/De_Loys%27_Ape.jpg/500px-De_Loys%27_Ape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:De_Loys%27_Ape.jpg",
+     "author": "Francois de Loys",
+     "license": "Public domain",
+     "title": "De_Loys'_Ape.jpg"
+    }
+   ],
+   "categories": [
+    "anomalies",
+    "hoaxes"
+   ],
+   "threads": [
+    "cryptids",
+    "anomalous-photos",
+    "wild-people-of-the-woods",
+    "mistaken-animals"
+   ]
+  },
+  {
+   "id": "wonsan-sunchon-ufo-1952",
+   "title": "Wonsan–Sunchon UFO incident: orange lights reported by bomber crews during the Korean War",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1952,
+   "end": null,
+   "evidenceTypes": [
+    "textual",
+    "testimony"
+   ],
+   "mainstream": "On the night of 29 January 1952, crew members of two American B-29 bombers reported orange, globe-shaped lights over Wonsan and Sunchon in northern Korea. The reports received wide newspaper coverage in the United States. General Otto P. Weyland said that the Air Force was investigating and that a conclusive answer would require more data.",
+   "alternatives": [
+    {
+     "label": "Suspected Soviet technology",
+     "text": "During the Cold War and the Korean War, some contemporary commentary considered whether such sightings involved advanced Soviet aircraft. No conclusion identifying the lights was recorded."
+    },
+    {
+     "label": "Unidentified object",
+     "text": "Edward J. Ruppelt, formerly head of Project Blue Book, later wrote that the incident helped start a growing wave of UFO publicity. Historians such as Curtis Peebles likewise see it as contributing to the 1952 wave of reports."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Wonsan-Sunchon UFO incident",
+     "url": "https://en.wikipedia.org/wiki/Wonsan-Sunchon_UFO_incident",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/B-29_in_flight.jpg/500px-B-29_in_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:B-29_in_flight.jpg",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "B-29 in flight.jpg"
+    }
+   ],
+   "categories": [
+    "aliens-ufo",
+    "history"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "mysterious-lights",
+    "cold-war-secrets",
+    "official-ufo-investigations"
+   ]
+  },
+  {
+   "id": "passaic-ufo-photographs-1952",
+   "title": "Passaic photographs: images of a domed flying saucer during the 1952 UFO wave",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1952,
+   "end": null,
+   "statusNote": "Widely regarded as a hoax; the photographer's account differed",
+   "evidenceTypes": [
+    "photographic",
+    "textual"
+   ],
+   "mainstream": "On 31 July 1952, George Stock reportedly photographed a domed flying saucer in Passaic, New Jersey. His friend John Riley said that the silent object had hovered over Stock's home. The photographs were widely published during the large wave of UFO reports that summer and have often been reprinted since.",
+   "alternatives": [
+    {
+     "label": "A hoax",
+     "text": "Many commentators, including the UFO researcher Kevin Randle, have described the photographs as a hoax. The object in the images has often been compared to a woman's sun hat."
+    },
+    {
+     "label": "Witness account",
+     "text": "Stock and Riley maintained that they had seen a real object about 30 feet wide. The photographs remained popular among UFO researchers, and George Adamski published other images of a domed saucer later in 1952."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Passaic UFO photographs",
+     "url": "https://en.wikipedia.org/wiki/Passaic_UFO_photographs",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Supposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg/500px-Supposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Supposed_UFO,_Passaic,_New_Jersey_(cropped).jpg",
+     "author": "George Stock\nderivative work: thumperward (talk)",
+     "license": "Public domain",
+     "title": "Supposed_UFO,_Passaic,_New_Jersey_(cropped).jpg"
+    }
+   ],
+   "categories": [
+    "aliens-ufo",
+    "hoaxes"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "hoaxes-exposed",
+    "cold-war-secrets",
+    "anomalous-photos"
+   ]
   }
  ]
 }
