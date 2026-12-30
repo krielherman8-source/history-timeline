@@ -1,0 +1,82 @@
+{
+ "sudbury-impact": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=6XhoOe_5pcY",
+   "title": "Discover Sudbury - Meteorite Impact",
+   "channel": "Science North"
+  }
+ ],
+ "rhynie-chert": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=cpYgRxfr3fY",
+   "title": "An introduction to the Rhynie chert, the hidden gem of Scottish geology",
+   "channel": "Scottish Geology Trust"
+  }
+ ],
+ "jehol-biota": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=aOeFRg_1_Yg",
+   "title": "The Facts About Dinosaurs & Feathers",
+   "channel": "PBS Eons"
+  }
+ ],
+ "wadi-al-hitan": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=q553LpBWaVM",
+   "title": "Wadi Al-Hitan (Whale Valley) (UNESCO/NHK)",
+   "channel": "UNESCO"
+  }
+ ],
+ "qataban-kingdom": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=9FM4my7UCmY",
+   "title": "Ancient Yemen: Incense, Art, and Trade",
+   "channel": "Smithsonian National Museum of Asian Art"
+  }
+ ],
+ "teuchitlan-guachimontones": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=0P7Ohi7ExSg",
+   "title": "Guachimontones, Jalisco en la Lotería Nacional",
+   "channel": "INAH TV"
+  }
+ ],
+ "polonnaruwa-kingdom": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=BiHH4d-BbeU",
+   "title": "Ancient City of Polonnaruwa (UNESCO/NHK)",
+   "channel": "UNESCO"
+  }
+ ],
+ "pazuzu": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=FOT75GB64Hw",
+   "title": "Ancient Demons with Irving Finkel I Curator's Corner S3 Ep7 #CuratorsCorner",
+   "channel": "The British Museum"
+  }
+ ],
+ "camazotz": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=s-kDttqywJ4",
+   "title": "The twins who tricked the Maya gods of death - Ilan Stavans",
+   "channel": "TED-Ed"
+  }
+ ],
+ "yellow-river-flood-1887": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=Vd10Brhv220",
+   "title": "Tackling China’s Devastating Yellow River Floods",
+   "channel": "Scientific American"
+  }
+ ]
+}
