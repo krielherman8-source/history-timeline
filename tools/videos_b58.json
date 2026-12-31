@@ -1,0 +1,74 @@
+{
+ "acasta-gneiss": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=L76mti4OVC0",
+   "title": "How the Oldest Rocks on Earth Changed History",
+   "channel": "SciShow"
+  }
+ ],
+ "messel-pit": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=3Xdgw-TeahU",
+   "title": "Messel Pit Fossil Site (UNESCO/NHK)",
+   "channel": "UNESCO"
+  }
+ ],
+ "ashfall-fossil-beds": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=u5NlLnSG2fw",
+   "title": "Ashfall Fossil Beds State Historical Park",
+   "channel": "University of Nebraska State Museum"
+  }
+ ],
+ "alaska-earthquake-1964": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=lE2j10xyOgI",
+   "title": "1964 Quake: The Great Alaska Earthquake",
+   "channel": "USGS"
+  }
+ ],
+ "novarupta-1912": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=1JFWkNvUV4Q",
+   "title": "ShAKe 06: 1912 Katmai Eruption",
+   "channel": "UA Museum of the North"
+  }
+ ],
+ "saola-1992": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=dsJHaeV7mSA",
+   "title": "Saving one of the Earth's Rarest Species: Saola",
+   "channel": "Saola Foundation"
+  }
+ ],
+ "chongoni-rock-art": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=iZDwhiCYxUM",
+   "title": "Stone Age rock art in Malawi receives conservation and tourism boost",
+   "channel": "AP Archive"
+  }
+ ],
+ "ahom-kingdom": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=SPmu5Bs98Zs",
+   "title": "Charaideo Moidams: India's 43rd UNESCO World Heritage Site",
+   "channel": "PIB Guwahati"
+  }
+ ],
+ "ruaumoko": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=fjQZYvsBkgE",
+   "title": "Ruaumoko - the Mountain is Me",
+   "channel": "Earth Sciences New Zealand"
+  }
+ ]
+}
