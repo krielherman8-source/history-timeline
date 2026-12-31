@@ -133043,6 +133043,628 @@
     "cold-war-secrets",
     "anomalous-photos"
    ]
+  },
+  {
+   "id": "acasta-gneiss",
+   "title": "Acasta Gneiss: early continental crust in northern Canada, about four billion years old",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -4020000000,
+   "end": -2900000000,
+   "dateNote": "c. 4.02–2.9 billion years ago",
+   "evidenceTypes": [
+    "geological",
+    "radiometric"
+   ],
+   "mainstream": "The Acasta Gneiss of the Northwest Territories, Canada, about 300 km north of Yellowknife, preserves some of the oldest known continental crust. Uranium–lead dating of zircons in the Idiwhaa tonalitic gneiss gave a crystallization age of about 4.02 billion years. The complex records repeated episodes of magma formation and metamorphism extending to about 2.9 billion years ago.",
+   "alternatives": [
+    {
+     "label": "Rival candidates for the oldest rocks",
+     "text": "The Nuvvuagittuq rocks in Quebec have been interpreted from samarium–neodymium isotopes as 4.3 billion years old. Their age, and therefore which rocks are the oldest on Earth, remains debated."
+    },
+    {
+     "label": "Formation of the earliest crust",
+     "text": "Geochemical studies indicate that felsic magmas at Acasta formed by partial melting of older mafic crust. These older rocks imply that crust already existed there before the oldest surviving felsic rocks formed."
+    }
+   ],
+   "changed": "Named informally in 1985 after the Acasta River; a 2014 study identified the relatively homogeneous, exceptionally old Idiwhaa tonalitic gneiss.",
+   "sources": [
+    {
+     "title": "Wikipedia: Acasta Gneiss",
+     "url": "https://en.wikipedia.org/wiki/Acasta_Gneiss",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Earth’s Oldest Rocks - The Acasta Gneiss Complex",
+     "url": "https://opengeology.org/historicalgeology/case-studies/earths-oldest-rocks/",
+     "type": "educational"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Acasta_gneiss.jpg/500px-Acasta_gneiss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Acasta_gneiss.jpg",
+     "author": "Pedroalexandrade",
+     "license": "CC BY-SA 3.0",
+     "title": "Acasta_gneiss.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos"
+   ],
+   "threads": [
+    "deep-time-earth",
+    "dating-the-past",
+    "canadian-worlds"
+   ]
+  },
+  {
+   "id": "gunflint-chert",
+   "title": "Gunflint chert: microfossils near Lake Superior that opened the study of Precambrian life",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -1880000000,
+   "end": null,
+   "dateNote": "c. 1.88 billion years ago (Paleoproterozoic)",
+   "evidenceTypes": [
+    "geological",
+    "palaeontological"
+   ],
+   "mainstream": "The Gunflint chert, about 1.88 billion years old, lies along the north shore of Lake Superior in Ontario and Minnesota. In 1953 Stanley Tyler noticed stromatolites and sampled black chert containing microscopic spheres, rods and filaments. Tyler and Elso Barghoorn published the microfossils in 1965, then the oldest known fossils of this kind.",
+   "alternatives": [
+    {
+     "label": "Photosynthetic cyanobacteria",
+     "text": "Many filamentous fossils were described as cyanobacteria, and the Gunflint assemblage was long taken as early evidence of photosynthesis."
+    },
+    {
+     "label": "Mixed microbial community",
+     "text": "Other studies interpret the assemblage as a mixture of photosynthetic cyanobacteria and iron-oxidizing bacteria. The spherical microfossils have variously been read as cyanobacteria, bacterial spores or other organisms."
+    }
+   ],
+   "changed": "After 1965 researchers intensified searches for Precambrian microfossils; older microfossils have since been reported elsewhere.",
+   "sources": [
+    {
+     "title": "Wikipedia: Gunflint chert",
+     "url": "https://en.wikipedia.org/wiki/Gunflint_chert",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Significance of the Gunflint (Precambrian) Microflora",
+     "authors": "Cloud, P.",
+     "year": 1965,
+     "doi": "10.1126/science.148.3666.27",
+     "type": "paper"
+    },
+    {
+     "title": "The age of the Gunflint Formation, Ontario, Canada: single zircon U–Pb age determinations from reworked volcanic ash",
+     "authors": "Fralick, P. et al.",
+     "year": 2002,
+     "doi": "10.1139/E02-028",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Microfossils_of_microbes_similar_to_cyanobacteria%2C_Gunflint_Formation%2C_north_shore_of_Lake_Superior%2C_1.9_billion_years_old%2C_chert_-_Redpath_Museum_-_McGill_University_-_Montreal%2C_Canada_-_DSC07897.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Microfossils_of_microbes_similar_to_cyanobacteria,_Gunflint_Formation,_north_shore_of_Lake_Superior,_1.9_billion_years_old,_chert_-_Redpath_Museum_-_McGill_University_-_Montreal,_Canada_-_DSC07897.jpg",
+     "author": "Daderot",
+     "license": "CC0",
+     "title": "Microfossils_of_microbes_similar_to_cyanobacteria,_Gunflint_Formation,_north_shore_of_Lake_Superior,_1.9_billion_years_old,_chert_-_Redpath_Museum_-_McGill_University_-_Montreal,_Canada_-_DSC07897.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "deep-time-earth",
+    "how-life-began",
+    "canadian-worlds"
+   ]
+  },
+  {
+   "id": "popigai-impact",
+   "title": "Popigai crater: a Siberian impact that turned graphite into diamonds",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -35000000,
+   "end": null,
+   "dateNote": "c. 35 million years ago (late Eocene)",
+   "evidenceTypes": [
+    "geological",
+    "radiometric"
+   ],
+   "mainstream": "The Popigai impact structure in northern Siberia is an eroded crater about 100 km across, formed roughly 35 million years ago in the late Eocene. The shock transformed graphite in the ground into diamonds. The diamond deposits kept the area off limits for decades, and a major research expedition took place in 1997.",
+   "alternatives": [
+    {
+     "label": "Relationship to extinctions",
+     "text": "Studies of the age of the crater have examined how closely it coincides with the Eocene–Oligocene boundary. Whether the impact contributed to the extinctions around that boundary remains uncertain."
+    },
+    {
+     "label": "Multiple or related impacts",
+     "text": "The Chesapeake Bay and Toms Canyon craters formed at roughly similar times. It has been suggested, as a less likely possibility, that Popigai formed simultaneously with one or both of them."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Popigai impact structure",
+     "url": "https://en.wikipedia.org/wiki/Popigai_impact_structure",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The age of the Popigai impact event and its relation to events at the Eocene/Oligocene boundary",
+     "authors": "Bottomley, R. et al.",
+     "year": 1997,
+     "doi": "10.1038/41073",
+     "type": "paper"
+    },
+    {
+     "title": "Popigai, Siberia—well preserved giant impact structure, national treasury, and world’s geological heritage",
+     "authors": "Deutsch, A. et al.",
+     "year": 2000,
+     "doi": "10.18814/epiiugs/2000/v23i1/002",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Popigai_crater_russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Popigai_crater_russia.jpg",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "Popigai_crater_russia.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "catastrophes"
+   ],
+   "threads": [
+    "cosmic-impacts",
+    "knowledge-and-power",
+    "mongolia-and-siberia",
+    "deep-time-earth"
+   ]
+  },
+  {
+   "id": "messel-pit",
+   "title": "Messel Pit: an Eocene lake in Germany that preserved fur, feathers and skin",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -47000000,
+   "end": null,
+   "dateNote": "c. 47 million years ago (Eocene)",
+   "statusNote": "Fossils confirmed; causes of death debated",
+   "evidenceTypes": [
+    "palaeontological",
+    "geological"
+   ],
+   "mainstream": "The Messel Pit in Hesse, Germany, is a former oil-shale quarry whose rocks formed in a deep lake about 47 million years ago. Oxygen-poor bottom water preserved more than 1,400 taxa, sometimes including outlines of fur, feathers and skin. Local opposition stopped plans to turn the quarry into a landfill, and UNESCO listed it in 1995.",
+   "alternatives": [
+    {
+     "label": "Volcanic gases",
+     "text": "Jens Franzen and others proposed that periodic releases of volcanic gases, comparable to the 1986 Lake Nyos disaster, killed birds, bats and land animals near the lake."
+    },
+    {
+     "label": "Toxic algal blooms",
+     "text": "Wighart von Koenigswald and others suggested that animals died after drinking water contaminated by cyanobacterial blooms."
+    },
+    {
+     "label": "Ordinary accidents",
+     "text": "Krister T. Smith and colleagues compared the number of fossil bats with modern accidental drownings and argued that unusual mass-mortality events may not be needed to explain the bats."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Messel Pit",
+     "url": "https://en.wikipedia.org/wiki/Messel_Pit",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Messel Pit Fossil Site",
+     "url": "https://whc.unesco.org/en/list/720",
+     "type": "heritage"
+    },
+    {
+     "title": "The biodiversity of the Eocene Messel Pit",
+     "authors": "Smith, K. et al.",
+     "year": 2024,
+     "doi": "10.1007/s12549-024-00633-2",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/20060827_Oelschiefer_Eozaen_Grube-Messel_Germany.jpg/500px-20060827_Oelschiefer_Eozaen_Grube-Messel_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:20060827_Oelschiefer_Eozaen_Grube-Messel_Germany.jpg",
+     "author": "Amaltheus",
+     "license": "CC BY-SA 4.0",
+     "title": "20060827_Oelschiefer_Eozaen_Grube-Messel_Germany.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos"
+   ],
+   "threads": [
+    "vanished-landscapes",
+    "vanished-species",
+    "deep-time-earth"
+   ]
+  },
+  {
+   "id": "ashfall-fossil-beds",
+   "title": "Ashfall Fossil Beds: Nebraska animals buried by volcanic ash from Idaho",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -12000000,
+   "end": null,
+   "dateNote": "c. 12 million years ago (Miocene)",
+   "evidenceTypes": [
+    "palaeontological",
+    "geological"
+   ],
+   "mainstream": "At the Ashfall Fossil Beds in northeastern Nebraska, volcanic ash from the Bruneau-Jarbidge eruption, nearly 1,600 km away in present-day Idaho, buried rhinoceroses, horses, camels and birds at a waterhole about 12 million years ago. Many skeletons remain articulated. Michael Voorhies found the site in 1971 when he noticed a juvenile rhinoceros skull eroding from a gully.",
+   "alternatives": [
+    {
+     "label": "Death from inhaled ash",
+     "text": "Bone changes suggest that animals died of lung damage caused by inhaling volcanic ash; smaller animals appear to have died before larger ones."
+    },
+    {
+     "label": "Sequence of deaths",
+     "text": "The surviving assemblage also records events after death: bite marks indicate that scavengers, including the bone-crushing dog Aelurodon, fed on some carcasses. One interpretation therefore treats the site as both a record of the ash fall and of later scavenging."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ashfall Fossil Beds",
+     "url": "https://en.wikipedia.org/wiki/Ashfall_Fossil_Beds",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Ashfall Fossil Beds, National Natural Landmarks",
+     "url": "https://www.nps.gov/subjects/nnlandmarks/site.htm?Site=ASFO-NE",
+     "type": "government"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/USA_ne_creighton_ashfallshp2.jpg/500px-USA_ne_creighton_ashfallshp2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:USA_ne_creighton_ashfallshp2.jpg",
+     "author": "Unknown",
+     "license": "CC BY-SA 2.0",
+     "title": "USA_ne_creighton_ashfallshp2.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "catastrophes"
+   ],
+   "threads": [
+    "volcanoes-and-memory",
+    "vanished-species",
+    "accidental-discoveries",
+    "deep-time-earth"
+   ]
+  },
+  {
+   "id": "lantian-man",
+   "title": "Lantian Man: early Homo erectus fossils from Shaanxi, China",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -1650000,
+   "end": -684000,
+   "dateNote": "c. 1.65 million–684,000 years ago",
+   "evidenceTypes": [
+    "fossil",
+    "geological",
+    "archaeological"
+   ],
+   "mainstream": "Fossils attributed to Homo erectus were found in Lantian County, Shaanxi, on the Loess Plateau: a jaw at Chenjiawo in 1963 and a partial skull at Gongwangling in 1964. The Gongwangling skull is now dated to about 1.65–1.59 million years ago and has an estimated brain volume of about 780 cc. The Chenjiawo jaw is much later, at roughly 710,000–684,000 years ago.",
+   "alternatives": [
+    {
+     "label": "Ancestor of Peking Man",
+     "text": "Woo Ju-Kan, who first described the fossils in 1964, regarded Lantian Man as an ancestor of the Peking Man population."
+    },
+    {
+     "label": "Broader Asian Homo erectus",
+     "text": "The fossils were initially called Sinanthropus lantianensis. They are now generally classified within Homo erectus, and comparisons consider the wider cranial variation among Asian Homo erectus rather than a single direct line of descent."
+    }
+   ],
+   "changed": "A 2015 reassessment of the loess stratigraphy revised the ages, making the Gongwangling skull considerably older than previously thought.",
+   "sources": [
+    {
+     "title": "Wikipedia: Lantian Man",
+     "url": "https://en.wikipedia.org/wiki/Lantian_Man",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Skull of Lantian Man",
+     "authors": "Ju-Kang, W.",
+     "year": 1966,
+     "doi": "10.1086/200664",
+     "type": "paper"
+    },
+    {
+     "title": "New Magnetostratigraphic Dates of Lantian Homo erectus",
+     "authors": "Zhisheng, A. et al.",
+     "year": 1989,
+     "doi": "10.1016/0033-5894(89)90077-x",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lantian_Man_IVPP.jpg/500px-Lantian_Man_IVPP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lantian_Man_IVPP.jpg",
+     "author": "Jonathan Chen",
+     "license": "CC BY 4.0",
+     "title": "Lantian_Man_IVPP.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "archaeology"
+   ],
+   "threads": [
+    "human-origins",
+    "dating-the-past",
+    "chinese-worlds",
+    "out-of-africa-waves"
+   ]
+  },
+  {
+   "id": "isimila",
+   "title": "Isimila: Acheulean handaxes and cleavers among eroded sandstone pillars in Tanzania",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -500000,
+   "end": null,
+   "dateNote": "Middle Pleistocene, c. 500,000 years ago; lower deposits possibly older",
+   "evidenceTypes": [
+    "archaeological",
+    "palaeontological"
+   ],
+   "mainstream": "Isimila, near Iringa in Tanzania, contains large numbers of Middle Pleistocene Acheulean tools, including handaxes, cleavers, picks and scrapers, in a landscape of eroded sandstone pillars. Animal remains include extinct elephants, rhinoceroses and zebras. An amateur archaeologist noticed artefacts there in 1951, and University of Chicago excavations in 1957–58 brought the site wide attention.",
+   "alternatives": [
+    {
+     "label": "A long sequence of activity",
+     "text": "The main site is often dated to around 500,000 years ago, while the lowest deposits have been placed between about 900,000 and 500,000 years ago. Uranium-series and electron spin resonance dating have been used to investigate and reassess this chronology."
+    },
+    {
+     "label": "Repeated visits",
+     "text": "Different layers contain different proportions of cleavers, handaxes and smaller quartz tools. This variation can be read as evidence of changing activities over time, although erosion and acidic sediments limit reconstruction of individual occupations."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Isimila Stone Age Site",
+     "url": "https://en.wikipedia.org/wiki/Isimila_Stone_Age_Site",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Isimila: A Paleolithic Site in Africa",
+     "authors": "Howell, F.",
+     "year": 1961,
+     "doi": "10.1038/scientificamerican1061-118",
+     "type": "paper"
+    },
+    {
+     "title": "Isimila Prehistoric Site, Tanzania: Comparative Faunal Datings and ESR, with a Reassessment",
+     "authors": "Kleindienst, M. et al.",
+     "year": 2024,
+     "doi": "10.1016/j.jafrearsci.2023.105156",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Isimila.jpg/500px-Isimila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Isimila.jpg",
+     "author": "Shah Mjanja",
+     "license": "CC BY-SA 4.0",
+     "title": "Isimila.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "ancient-technology",
+    "human-origins",
+    "accidental-discoveries"
+   ]
+  },
+  {
+   "id": "qesem-cave",
+   "title": "Qesem Cave: early habitual fire, hunting and shared meals in the Levant",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -420000,
+   "end": -220000,
+   "dateNote": "c. 420,000–220,000 years ago",
+   "statusNote": "Site confirmed; identity of inhabitants disputed",
+   "evidenceTypes": [
+    "archaeological",
+    "radiometric"
+   ],
+   "mainstream": "Qesem Cave, near Kafr Qasim in Israel, was discovered in 2000 when road construction destroyed its roof. It was occupied from about 420,000 to 220,000 years ago. Burnt bones and heated soil indicate repeated use of fire, and cut-marked bones show that selected parts of large animals were brought to the cave and butchered.",
+   "alternatives": [
+    {
+     "label": "Early members of the modern human lineage",
+     "text": "In December 2010, media reports suggested that researchers had found the earliest evidence yet of modern humans at the cave. Commentators noted that these reports inaccurately reflected the underlying scientific study."
+    },
+    {
+     "label": "Another Middle Pleistocene population",
+     "text": "The archaeological assemblage belongs to the Acheulo-Yabrudian tradition, with distinct Amudian and Yabrudian stone-tool industries. Who made these tools is not settled by the stone tools themselves."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Qesem Cave",
+     "url": "https://en.wikipedia.org/wiki/Qesem_Cave",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Uranium series dates from Qesem Cave, Israel, and the end of the Lower Palaeolithic",
+     "authors": "Barkai, R. et al.",
+     "year": 2003,
+     "doi": "10.1038/nature01718",
+     "type": "paper"
+    },
+    {
+     "title": "Human remains spark spat",
+     "authors": "Watzman, H.",
+     "year": 2010,
+     "doi": "10.1038/news.2010.700",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%D7%9E%D7%A2%D7%A8%D7%AA_%D7%A7%D7%A1%D7%9D_2.jpg/500px-%D7%9E%D7%A2%D7%A8%D7%AA_%D7%A7%D7%A1%D7%9D_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A2%D7%A8%D7%AA_%D7%A7%D7%A1%D7%9D_2.jpg",
+     "author": "66AVI",
+     "license": "CC BY-SA 3.0",
+     "title": "מערת_קסם_2.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "science-cosmos"
+   ],
+   "threads": [
+    "human-origins",
+    "accidental-discoveries",
+    "mastering-fire",
+    "levant-crossroads"
+   ]
+  },
+  {
+   "id": "jeulmun-pottery",
+   "title": "Jeulmun pottery period: early Korean ceramics made by fishers, hunters and small-scale cultivators",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -8000,
+   "end": -1500,
+   "dateNote": "c. 8000–1500 BCE",
+   "evidenceTypes": [
+    "archaeological",
+    "radiocarbon"
+   ],
+   "mainstream": "The Jeulmun period on the Korean Peninsula, broadly dated to 8000–1500 BCE, is named after comb-patterned pottery. Its people hunted, gathered and fished, including in the open sea, and lived in pit-houses near coasts and inland. Small-scale cultivation of plants such as millet appears alongside these activities.",
+   "alternatives": [
+    {
+     "label": "An even earlier beginning",
+     "text": "Some archaeologists date raised-pattern pottery from Gosan-ni on Jeju Island to around 10,000 BCE. Other radiocarbon dates are later, and further dating has been called for."
+    },
+    {
+     "label": "Transition to farming",
+     "text": "Cultivation seems to have supplemented foraging. The shift to the following Mumun period has been explained by environmental change, internal adaptation, or the arrival of groups practising different farming methods."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Jeulmun pottery period",
+     "url": "https://en.wikipedia.org/wiki/Jeulmun_pottery_period",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/KoreanEarthenwareJar4000BCEAmsa-DongNearSeoul.jpg/500px-KoreanEarthenwareJar4000BCEAmsa-DongNearSeoul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:KoreanEarthenwareJar4000BCEAmsa-DongNearSeoul.jpg",
+     "author": "Unknown",
+     "license": "CC BY-SA 3.0",
+     "title": "KoreanEarthenwareJar4000BCEAmsa-DongNearSeoul.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history"
+   ],
+   "threads": [
+    "ancient-technology",
+    "korean-kingdoms",
+    "origins-of-farming"
+   ]
+  },
+  {
+   "id": "chongoni-rock-art",
+   "title": "Chongoni Rock Art Area: centuries of hunter-gatherer and Chewa paintings in Malawi",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -500,
+   "end": null,
+   "dateNote": "Late Stone Age (artefacts dated to c. 2,500 years ago) to continuing traditions",
+   "evidenceTypes": [
+    "archaeological",
+    "rock art",
+    "oral tradition"
+   ],
+   "mainstream": "The Chongoni Rock Art Area in central Malawi contains 127 sites with paintings on granite. Earlier red paintings are attributed to BaTwa hunter-gatherers, while later white clay paintings, associated with Chewa farming communities from the first millennium CE, remain connected with women's initiation rituals, rain-making and funerary rites. UNESCO listed the area in 2006.",
+   "alternatives": [
+    {
+     "label": "A living religious tradition",
+     "text": "For Chewa communities, the paintings are connected with continuing ceremonies, and the art also serves as a symbol associated with the Nyau society."
+    },
+    {
+     "label": "Archaeological interpretation",
+     "text": "Researchers distinguish the paintings by colour and style, attributing earlier red images to hunter-gatherers and later white images to farming communities that moved into the area."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Chongoni Rock Art Area",
+     "url": "https://en.wikipedia.org/wiki/Chongoni_Rock_Art_Area",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Chongoni Rock-Art Area",
+     "url": "https://whc.unesco.org/en/list/476",
+     "type": "heritage"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Chongoni_rock_art.jpg/500px-Chongoni_rock_art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Chongoni_rock_art.jpg",
+     "author": "「Malawi」",
+     "license": "Public domain",
+     "title": "Chongoni_rock_art.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "rain-and-drought",
+    "secret-societies",
+    "first-art",
+    "southern-africa"
+   ]
   }
  ]
 }
