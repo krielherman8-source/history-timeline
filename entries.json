@@ -133665,6 +133665,583 @@
     "first-art",
     "southern-africa"
    ]
+  },
+  {
+   "id": "caucasian-iberia",
+   "title": "Kingdom of Iberia (Kartli): an ancient kingdom in the eastern Caucasus",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -302,
+   "end": 580,
+   "dateNote": "Traditional start c. 302 BCE; monarchy abolished 580 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "textual",
+    "epigraphic"
+   ],
+   "mainstream": "The Kingdom of Iberia, known locally as Kartli, was centred in what is now eastern Georgia. It existed independently or under the influence of larger powers, including Rome and the Sasanian Empire. In the 4th century CE, under Mirian III, Christianity became the state religion. In 580 the Sasanian ruler Hormizd IV abolished the monarchy.",
+   "alternatives": [
+    {
+     "label": "Medieval Georgian chronicles",
+     "text": "Chronicles such as the Conversion of Kartli tell of an early ruler, Azo, and of Pharnavaz as the first king. Modern historians generally treat these accounts of the early kingdom as partly legendary."
+    },
+    {
+     "label": "Origins of the name",
+     "text": "One scholarly suggestion holds that the Greeks gave the name Iberia both to the Caucasian kingdom and to the western European peninsula because both were associated with legendary wealth."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kingdom of Iberia",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Iberia",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Pharnavaz I",
+     "url": "https://en.wikipedia.org/wiki/Pharnavaz_I",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ujarma_from_road_site.JPG/500px-Ujarma_from_road_site.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ujarma_from_road_site.JPG",
+     "author": "პაატა შ",
+     "license": "CC BY-SA 3.0",
+     "title": "Ujarma from road site.JPG"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "caucasus-crossroads",
+    "medieval-legends-and-chronicles"
+   ]
+  },
+  {
+   "id": "kamarupa",
+   "title": "Kamarupa: the early kingdom of the Brahmaputra Valley in Assam",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 350,
+   "end": 1140,
+   "dateNote": "c. 350–1140 CE",
+   "evidenceTypes": [
+    "epigraphic",
+    "textual",
+    "archaeological"
+   ],
+   "mainstream": "Kamarupa, also called Pragjyotisha-Kamarupa, was an early kingdom in Assam, lasting from about 350 to 1140 CE. Three successive dynasties ruled it, and at its greatest extent it covered the Brahmaputra Valley and parts of neighbouring regions. Its history is reconstructed from royal inscriptions and accounts such as that of the Chinese pilgrim Xuanzang in the 7th century.",
+   "alternatives": [
+    {
+     "label": "Dynastic claims of epic descent",
+     "text": "Kamarupa rulers associated their kingdom with the Pragjyotisha of the Indian epics and traced their lineage to Naraka and Bhagadatta. Historians read these genealogies as royal claims as well as records of tradition."
+    },
+    {
+     "label": "Extent of the kingdom",
+     "text": "Later texts describe broad traditional boundaries. Some scholars note that not all of these claims are supported by contemporary inscriptions, and that the actual boundaries changed over time."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kamarupa",
+     "url": "https://en.wikipedia.org/wiki/Kamarupa",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Pre-Ahom Roots and the Medieval State in Assam: A Reply",
+     "authors": "Guha, A.",
+     "year": 1984,
+     "doi": "10.2307/3517005",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kamarupa_map.png/500px-Kamarupa_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kamarupa_map.png",
+     "author": "Chaipau",
+     "license": "CC BY-SA 4.0",
+     "title": "Kamarupa_map.png"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "royal-propaganda",
+    "south-asian-worlds"
+   ]
+  },
+  {
+   "id": "lucayan-people",
+   "title": "Lucayan people: the first inhabitants of the Bahamas and Turks and Caicos",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 500,
+   "end": 1520,
+   "dateNote": "c. 500–1520 CE",
+   "evidenceTypes": [
+    "archaeological",
+    "genetic",
+    "textual"
+   ],
+   "mainstream": "The Lucayan people inhabited the Bahamas and the Turks and Caicos Islands. Settlers began arriving by canoe from the Greater Antilles between about 500 and 800 CE. They were the first Indigenous Americans encountered by Christopher Columbus, in October 1492. Spanish slave raids followed, and by 1520 the Lucayans had been removed from the Bahamas.",
+   "alternatives": [
+    {
+     "label": "A branch of the Taíno",
+     "text": "Julian Granberry, Gary Vescelius and others classify the Lucayans as a branch of the Taíno, who lived across much of the Caribbean."
+    },
+    {
+     "label": "A distinct Caribbean people",
+     "text": "Other scholars, including L. Antonio Curet and William F. Keegan, do not classify the Lucayans as Taíno. Ancient DNA from a woman buried on Eleuthera showed her closest affinities among present populations to Arawakan-speaking peoples of South America."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lucayan people",
+     "url": "https://en.wikipedia.org/wiki/Lucayan_people",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Origins and genetic legacies of the Caribbean Taino",
+     "authors": "Schroeder, H. et al.",
+     "year": 2018,
+     "doi": "10.1073/pnas.1716839115",
+     "type": "paper"
+    },
+    {
+     "title": "Lucayan–Taíno burials from Preacher's cave, Eleuthera, Bahamas",
+     "authors": "Schaffer, W. et al.",
+     "year": 2012,
+     "doi": "10.1002/oa.1180",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Guanahani_indicated_in_Juan_de_la_Cosa_map_from_1500.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Guanahani_indicated_in_Juan_de_la_Cosa_map_from_1500.png",
+     "author": "Juan de la Cosa",
+     "license": "Public domain",
+     "title": "Guanahani indicated in Juan de la Cosa map from 1500.png"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "ocean-voyagers",
+    "genetic-migrations",
+    "caribbean-worlds"
+   ]
+  },
+  {
+   "id": "kingdom-of-nri",
+   "title": "Kingdom of Nri: Igbo priest-kings and the tradition of Eri, the founder from the sky",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 900,
+   "end": null,
+   "dateNote": "Traditions and remains from about the 9th century CE onward",
+   "evidenceTypes": [
+    "oral tradition",
+    "archaeological",
+    "textual"
+   ],
+   "mainstream": "The Kingdom of Nri in southeastern Nigeria was a sphere of religious and political influence administered by a priest-king, the Eze Nri. Nri influence spread largely through alliances and the adoption of its religious rites rather than conquest. Remnants of its hierarchy persisted into the colonial period, and the office continues as a traditional institution.",
+   "alternatives": [
+    {
+     "label": "Nri tradition",
+     "text": "Nri tradition holds that the founder Eri was a being sent from the sky by Chukwu, the creator, who brought order to the people of the region. Descendants of Eri also associate the bronzes of nearby Igbo-Ukwu with the Nri rulers."
+    },
+    {
+     "label": "Historical and archaeological readings",
+     "text": "An oral tradition cited by M. Angulu Onwuejeogwu (1981) places Eri's accession in 1043. He suggested that Nri influence in Igboland may go back as far as the 12th century, while royal burials have been found dating to at least the 9th century."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kingdom of Nri",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Nri",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Eri (king)",
+     "url": "https://en.wikipedia.org/wiki/Eri_(king)",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Kingdom_of_Nri_%281%29.jpg/500px-Kingdom_of_Nri_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kingdom_of_Nri_(1).jpg",
+     "author": "Akwugo",
+     "license": "CC BY-SA 3.0",
+     "title": "Kingdom of Nri (1).jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion",
+    "myth-legend"
+   ],
+   "threads": [
+    "sky-beings",
+    "sacred-kingship",
+    "civilising-teachers",
+    "founding-ancestors"
+   ]
+  },
+  {
+   "id": "liao-dynasty",
+   "title": "Liao dynasty: the Khitan empire of northern East Asia",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 916,
+   "end": 1125,
+   "evidenceTypes": [
+    "textual",
+    "archaeological",
+    "epigraphic"
+   ],
+   "mainstream": "The Liao dynasty, also known as the Khitan State, was founded by Yelü Abaoji in 916 and lasted until 1125. At its height it ruled Manchuria, the Mongolian Plateau and parts of northern China, Siberia and Korea. It governed through separate Northern and Southern administrations, the latter modelled more closely on earlier Chinese institutions. The European name Cathay derives from the name of the Khitans.",
+   "alternatives": [
+    {
+     "label": "Xianbei and Xiongnu origins",
+     "text": "The Book of Wei describes the Khitans as originating among the Xianbei. Some Song-dynasty scholars suggested a Xiongnu origin, while many modern historians regard the Khitans as having more complex or mixed origins."
+    },
+    {
+     "label": "Dual government",
+     "text": "The Liao divided administration between northern and southern branches. The southern branch was brought closer to the model of the earlier Tang dynasty, while the emperor also devoted much of his time to tribal affairs outside the capital cities."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Liao dynasty",
+     "url": "https://en.wikipedia.org/wiki/Liao_dynasty",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "FRONTIER, FORTIFICATION, AND FORESTATION: DEFENSIVE WOODLAND ON THE SONG–LIAO BORDER IN THE LONG ELEVENTH CENTURY",
+     "authors": "Chen, Y.",
+     "year": 2018,
+     "doi": "10.1017/jch.2018.7",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Liao_circuits.png/500px-Liao_circuits.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Liao_circuits.png",
+     "author": "SY",
+     "license": "CC BY-SA 4.0",
+     "title": "Liao_circuits.png"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "steppe-empires",
+    "mongolia-and-siberia",
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "ahom-kingdom",
+   "title": "Ahom kingdom: six centuries of rule in the Brahmaputra Valley",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1228,
+   "end": 1826,
+   "evidenceTypes": [
+    "textual",
+    "archaeological",
+    "architectural"
+   ],
+   "mainstream": "The Ahom kingdom was founded in 1228 by Sukapha, a Tai prince who settled in the upper Brahmaputra Valley. Beginning as a small wet-rice state, it expanded from the 16th century into a multi-ethnic kingdom and repelled several Mughal attempts to expand into the region. After internal rebellions and Burmese interventions, control passed to the British East India Company in 1826.",
+   "alternatives": [
+    {
+     "label": "Descent from the lord of heaven",
+     "text": "Early Ahom kings claimed descent from Lengdon, the lord of heaven in the Ahom religion. As Hinduism gained influence, Lengdon was identified with Indra."
+    },
+    {
+     "label": "Heirs of Kamarupa",
+     "text": "From the 16th century the Ahoms presented themselves as heirs of the ancient kingdom of Kamarupa. Historians also describe the kingdom's growth as a process of ethnogenesis in which many groups adopted Ahom identity."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ahom kingdom",
+     "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Ahom Political System: An Enquiry into the State Formation Process in Medieval Assam (1228-1714)",
+     "authors": "Guha, A.",
+     "year": 1983,
+     "doi": "10.2307/3516963",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rangghar_Assam.JPG/500px-Rangghar_Assam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Rangghar_Assam.JPG",
+     "author": "Porikolpok Oxom",
+     "license": "Public domain",
+     "title": "Rangghar Assam.JPG"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "himalayan-kingdoms",
+    "resistance-to-empire",
+    "south-asian-worlds"
+   ]
+  },
+  {
+   "id": "ternate-sultanate",
+   "title": "Sultanate of Ternate: a clove-producing power in the Maluku Islands",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1257,
+   "end": null,
+   "dateNote": "Traditional foundation 1257; greatest power in the 15th–17th centuries",
+   "evidenceTypes": [
+    "textual",
+    "oral tradition",
+    "historical records"
+   ],
+   "mainstream": "Ternate in the Maluku Islands of eastern Indonesia was traditionally united in 1257 under Momole Cico. Its royal family adopted Islam in the late 15th century. Ternate rivalled neighbouring Tidore for control of the spice trade and reached its greatest extent under Sultan Baabullah (1570–1583).",
+   "alternatives": [
+    {
+     "label": "Political origins through trade",
+     "text": "One account says that four villages traded spices with Arab, Malay and Chinese merchants and united to protect themselves from pirates, electing Momole Cico as their first ruler."
+    },
+    {
+     "label": "Shared legendary ancestry",
+     "text": "Ternatan legend connects the rulers of four Malukan realms through four brothers. The youngest, associated with Ternate, was said to have been born in heaven, which gave his descendants a special claim to authority."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sultanate of Ternate",
+     "url": "https://en.wikipedia.org/wiki/Sultanate_of_Ternate",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Two Malay Letters from Ternate in the Moluccas, Written in 1521 and 1522",
+     "authors": "Blagden, C.",
+     "year": 1930,
+     "doi": "10.1017/S0041977X00090960",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/COLLECTIE_TROPENMUSEUM_Kraton_van_de_Sultan_van_Ternate_TMnr_10021083.jpg/500px-COLLECTIE_TROPENMUSEUM_Kraton_van_de_Sultan_van_Ternate_TMnr_10021083.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Kraton_van_de_Sultan_van_Ternate_TMnr_10021083.jpg",
+     "author": "H. (Hendrik) Veen (Fotograaf/photographer).",
+     "license": "CC BY-SA 3.0",
+     "title": "COLLECTIE TROPENMUSEUM Kraton van de Sultan van Ternate TMnr 10021083.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "trade-networks",
+    "founding-ancestors",
+    "island-southeast-asia",
+    "indian-ocean-world"
+   ]
+  },
+  {
+   "id": "ajuran-sultanate",
+   "title": "Ajuran Sultanate: wells, river works and trade in the medieval Horn of Africa",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1300,
+   "end": 1700,
+   "dateNote": "c. 13th century–late 17th century",
+   "evidenceTypes": [
+    "textual",
+    "archaeological",
+    "oral tradition",
+    "architectural"
+   ],
+   "mainstream": "The Ajuran (Ajuuraan) Sultanate was a Muslim state in the Horn of Africa that rose during the 13th and 14th centuries. Control of water resources, including stone wells and dykes and dams on the Shebelle River, was an important source of its rulers' power over inland pastoral communities. The state also took part in coastal and Indian Ocean trade and declined toward the end of the 17th century.",
+   "alternatives": [
+    {
+     "label": "Traditional accounts of origin",
+     "text": "The precise origins of the Ajuran are uncertain, and accounts rooted in Somali oral tradition differ."
+    },
+    {
+     "label": "Extent and character of the state",
+     "text": "Some descriptions call the Ajuran Africa's only hydraulic empire and emphasize centralized administration. The surviving record combines oral tradition, physical remains and external accounts, and the chronology of the state's rise and decline is not precisely established."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ajuran Sultanate",
+     "url": "https://en.wikipedia.org/wiki/Ajuran_Sultanate",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ajuuraan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Ajuuraan.png",
+     "author": "Runehelmet",
+     "license": "CC BY-SA 3.0",
+     "title": "Ajuuraan.png"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "water-engineering",
+    "trade-networks",
+    "horn-of-africa",
+    "indian-ocean-world"
+   ]
+  },
+  {
+   "id": "kingdom-of-loango",
+   "title": "Kingdom of Loango: cloth, copper and sacred kingship on the Central African coast",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1500,
+   "end": null,
+   "dateNote": "c. 16th–19th centuries",
+   "evidenceTypes": [
+    "textual",
+    "oral tradition",
+    "travellers' accounts"
+   ],
+   "mainstream": "The Kingdom of Loango, north of the Kingdom of Kongo, lay in what is now the western Republic of the Congo, southern Gabon and Cabinda. It exported cloth and copper and, at its height in the 17th century, controlled a coast stretching almost to the mouth of the Congo River. Its merchants also took part in the slave trade. The kingdom ended during European colonization in the 19th century.",
+   "alternatives": [
+    {
+     "label": "Foundation by war and alliance",
+     "text": "An account collected by Dutch visitors and reported by Olfert Dapper says the founder came from the area of Kakongo and used alliances to subdue rival small polities."
+    },
+    {
+     "label": "Other oral traditions",
+     "text": "The English traveller Andrew Battel, around 1610, named a ruler called Njimbe, possibly the founder. Oral traditions collected in the 20th century refer to a common ancestress, Ngu Na, sometimes interpreted as a reference to the primordial forest."
+    },
+    {
+     "label": "Theory and practice of royal power",
+     "text": "In theory the kings of Loango held absolute and even divine power. In practice, distant districts often followed their own elites under the supervision of court officials, and merchants enriched by external trade shared power."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kingdom of Loango",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Loango",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Court_of_Loango.png/500px-Court_of_Loango.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Court_of_Loango.png",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "Court of Loango.png"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "trade-networks",
+    "travellers-tales",
+    "congo-worlds"
+   ]
+  },
+  {
+   "id": "zenu",
+   "title": "Zenú: canal builders and goldworkers of northern Colombia",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -200,
+   "end": 1535,
+   "dateNote": "c. 200 BCE–1535 CE; Zenú people continue to the present",
+   "evidenceTypes": [
+    "archaeological",
+    "textual",
+    "oral tradition"
+   ],
+   "mainstream": "The Zenú, or Sinú, culture developed in the Sinú and San Jorge river valleys and along the Caribbean coast of Colombia. From about 200 BCE its communities built extensive channels to control seasonal flooding and support farming and settlement, and artisans made gold ornaments. Spanish conquest, disease and the looting of tombs devastated Zenú communities between 1510 and 1535. Zenú communities continue to live in Colombia.",
+   "alternatives": [
+    {
+     "label": "Zenú founding tradition",
+     "text": "Zenú tradition recorded around the Spanish conquest tells of the chief Zenúfana, who organized the territory and assigned complementary political, religious and economic duties to related chiefs."
+    },
+    {
+     "label": "Archaeological interpretation",
+     "text": "Archaeologists identify a shared Zenú tradition through waterworks and material culture, while noting regional differences in the work of local artisans. The causes of a population decline and movement to higher ground after about 1100 are unknown."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Zenú",
+     "url": "https://en.wikipedia.org/wiki/Zen%C3%BA",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Colombia-_Zen%C3%BA_indigenous_culture_200BC_-_1600AD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Colombia-_Zen%C3%BA_indigenous_culture_200BC_-_1600AD.png",
+     "author": "Jan Arkesteijn",
+     "license": "CC BY-SA 3.0",
+     "title": "Colombia-_Zenú_indigenous_culture_200BC_-_1600AD.png"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "civilisation-collapses",
+    "water-engineering",
+    "resistance-to-empire"
+   ]
   }
  ]
 }
