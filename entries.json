@@ -134242,6 +134242,550 @@
     "water-engineering",
     "resistance-to-empire"
    ]
+  },
+  {
+   "id": "kutkh",
+   "title": "Kutkh: the raven creator and trickster of Kamchatka and the Russian Far East",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1700,
+   "end": null,
+   "dateNote": "Oral tradition of uncertain age; date shown is approximate",
+   "evidenceTypes": [
+    "oral tradition",
+    "ethnographic"
+   ],
+   "mainstream": "Kutkh is a raven spirit in the traditions of Indigenous peoples of the Russian Far East, especially the Koryaks and Itelmens of Kamchatka and the Chukchi. Stories describe him variously as a creator, an ancestor, a powerful shaman and a trickster. In some versions Kamchatka formed when he dropped a feather; others tell how the sun and moon were released through trickery.",
+   "alternatives": [
+    {
+     "label": "Indigenous readings of the landscape",
+     "text": "Several traditions explain the difficult volcanic terrain and swift rivers of Kamchatka as reflections of Kutkh's capricious character. The stories survive in many, sometimes contradictory, versions."
+    },
+    {
+     "label": "Connections across the northern Pacific",
+     "text": "The resemblance between Kutkh and Raven stories of the Pacific Northwest Coast has led to the suggestion that peoples of Asia and North America had indirect cultural contact over a long period."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kutkh",
+     "url": "https://en.wikipedia.org/wiki/Kutkh",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Kutkh.jpg/500px-Kutkh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kutkh.jpg",
+     "author": "Eliezg",
+     "license": "CC BY 3.0",
+     "title": "Kutkh.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "creation-myths",
+    "mongolia-and-siberia",
+    "arctic-peoples",
+    "trickster-tales",
+    "myths-that-travelled"
+   ]
+  },
+  {
+   "id": "aralez",
+   "title": "Aralez: winged dog-like spirits of Armenian myth that revive fallen heroes",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 400,
+   "end": null,
+   "dateNote": "Traditional Armenian myth; attested in late antique and early medieval histories",
+   "evidenceTypes": [
+    "textual",
+    "oral tradition"
+   ],
+   "mainstream": "In Armenian mythology, the aralez are winged, dog-like spirits said to descend and lick the wounds of dead heroes to bring them back to life. They are associated with Mount Ararat. One legend says that the Assyrian queen Semiramis called on them to revive Ara the Handsome after he was killed in battle.",
+   "alternatives": [
+    {
+     "label": "Persistence of earlier beliefs",
+     "text": "The history attributed to Faustus of Byzantium says that relatives of Mushegh Mamikonian placed his body on a tower in the hope that the aralez would revive him. This is taken to indicate that the belief continued after Armenia adopted Christianity."
+    },
+    {
+     "label": "Disputed etymology",
+     "text": "A popular explanation derives the name from Ara and the verb 'to lick'. Linguists regard this and a similar derivation from a word meaning 'eternally' as folk etymologies; the word's origin remains disputed."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Aralez (mythology)",
+     "url": "https://en.wikipedia.org/wiki/Aralez_(mythology)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Ara the Handsome",
+     "url": "https://en.wikipedia.org/wiki/Ara_the_Handsome",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Aralez.jpg/500px-Aralez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Aralez.jpg",
+     "author": "Gegart",
+     "license": "CC BY 3.0",
+     "title": "Aralez.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "suppressed-beliefs",
+    "caucasus-crossroads",
+    "sacred-rocks-and-mountains"
+   ]
+  },
+  {
+   "id": "seolmundae-halmang",
+   "title": "Seolmundae Halmang: the giant grandmother who shaped Jeju Island",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1700,
+   "end": null,
+   "dateNote": "Oral tradition of uncertain age; recorded in 18th-century texts",
+   "evidenceTypes": [
+    "oral tradition",
+    "textual",
+    "ethnographic"
+   ],
+   "mainstream": "Seolmundae Halmang is a giant creator figure prominent in the mythology and shamanism of Jeju Island, Korea. In one story she gathered soil in her skirt and poured it into the sea, forming the island's many small volcanoes and finally Hallasan. She is mentioned in 18th-century texts and in oral tradition.",
+   "alternatives": [
+    {
+     "label": "Jeju traditional accounts",
+     "text": "Local legends attribute particular rocks, craters and islets to her actions, and shamanic traditions honour her as a holy mother. Stories give her both divine and human qualities, including mortality."
+    },
+    {
+     "label": "Folklore and geology",
+     "text": "The tales have been described as combining mythology and tall tales. Geologically, Jeju and Hallasan are volcanic in origin; the legends offer a separate, traditional explanation of the same landscape."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Seolmundae Halmang",
+     "url": "https://en.wikipedia.org/wiki/Seolmundae_Halmang",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Hallasan_Above.jpg/500px-Hallasan_Above.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Hallasan_Above.jpg",
+     "author": "LG전자",
+     "license": "CC BY 2.0",
+     "title": "Hallasan_Above.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "creation-myths",
+    "volcanoes-and-memory",
+    "giants-and-little-people",
+    "korean-kingdoms"
+   ]
+  },
+  {
+   "id": "damballa",
+   "title": "Damballa: the serpent creator spirit of West African Vodun and Haitian Vodou",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1600,
+   "end": null,
+   "dateNote": "West African tradition of uncertain age; carried to the Caribbean through the era of the transatlantic slave trade; living tradition",
+   "evidenceTypes": [
+    "oral tradition",
+    "ethnographic"
+   ],
+   "mainstream": "Damballa is a major spirit, or lwa, in West African Vodun and in Haitian Vodou and other African diaspora religions. Associated with Ouidah in present-day Benin, he is usually portrayed as a great serpent and is regarded as wise, patient and benevolent.",
+   "alternatives": [
+    {
+     "label": "Primordial creator",
+     "text": "Some Vodou communities regard Damballa as the primordial creator, whose coils formed the stars and planets and the hills and valleys of the Earth."
+    },
+    {
+     "label": "First created being",
+     "text": "Other communities regard him as the first being created by God, through whom creation took place. In Haiti he is commonly associated with Saint Patrick or Moses, while his partner Ayida Wedo is sometimes understood as his wife and sometimes as another aspect of a dual spirit."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Damballa",
+     "url": "https://en.wikipedia.org/wiki/Damballa",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "Wikipedia: Ayida Wedo",
+     "url": "https://en.wikipedia.org/wiki/Ayida_Wedo",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Damballah_La_Flambeau.jpg/500px-Damballah_La_Flambeau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Damballah_La_Flambeau.jpg",
+     "author": "Hector Hyppolite",
+     "license": "Public domain",
+     "title": "Damballah_La_Flambeau.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "serpent-beings",
+    "creation-myths",
+    "caribbean-worlds",
+    "myths-that-travelled",
+    "spirit-possession"
+   ]
+  },
+  {
+   "id": "ruaumoko",
+   "title": "Rūaumoko: Māori god of earthquakes, volcanoes and the seasons",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1800,
+   "end": null,
+   "dateNote": "Traditional Māori mythology of uncertain age; living tradition",
+   "evidenceTypes": [
+    "oral tradition",
+    "textual"
+   ],
+   "mainstream": "In Māori tradition, Rūaumoko is the youngest child of Ranginui, the Sky Father, and Papatūānuku, the Earth Mother. He lives beneath the Earth, and his movements are said to cause earthquakes and volcanic eruptions. He is also associated with the changing seasons.",
+   "alternatives": [
+    {
+     "label": "Carried beneath the Earth",
+     "text": "One version says that when Papatūānuku was turned face down after her separation from Ranginui, Rūaumoko was nursing and was carried with her into the world below, where another being gave him fire for warmth."
+    },
+    {
+     "label": "Remaining in the womb",
+     "text": "Another version says he remained in his mother's womb, in some tellings to keep her company, and that his movements there cause earthquakes."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Rūaumoko",
+     "url": "https://en.wikipedia.org/wiki/R%C5%ABaumoko",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Mt_Taranaki_%28Mt_Egmont%29.JPG/500px-Mt_Taranaki_%28Mt_Egmont%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mt_Taranaki_(Mt_Egmont).JPG",
+     "author": "Kumara (Volker Koenigschulte) at de.wikipedia",
+     "license": "CC BY-SA 3.0",
+     "title": "Mt_Taranaki_(Mt_Egmont).JPG"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "volcanoes-and-memory",
+    "earthquake-lore",
+    "aotearoa"
+   ]
+  },
+  {
+   "id": "dali-georgian-goddess",
+   "title": "Dali: Svan and Georgian goddess of hunting and mountain animals",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1000,
+   "end": null,
+   "dateNote": "Traditional Georgian mythology of uncertain age; date shown is approximate",
+   "evidenceTypes": [
+    "oral tradition",
+    "ethnographic"
+   ],
+   "mainstream": "Dali is a hunting goddess of Georgian mythology, best known from the traditions of the Svans in northwestern Georgia. She protects ibexes, deer and other mountain animals. Hunters who observed her taboos were promised success, while those who broke them faced severe punishment. Some stories name her as the mother of the hero Amirani.",
+   "alternatives": [
+    {
+     "label": "A guardian of wild animals",
+     "text": "Svan stories describe a golden-haired, radiant woman living in a high mountain cavern, sometimes taking the form of one of the animals she protects."
+    },
+    {
+     "label": "Transformation after Christianization",
+     "text": "After Christianity spread in Georgia, stories increasingly presented Saint George as able to overrule Dali, and she came to be conflated with a malicious nature spirit called the ali."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Dali (goddess)",
+     "url": "https://en.wikipedia.org/wiki/Dali_(goddess)",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "The Association of the Lady and the Unicorn, and the Hunting Mythology of the Caucasus",
+     "authors": "Hunt, D.",
+     "year": 2003,
+     "doi": "10.1080/0015587032000059889",
+     "type": "paper"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mulakhi_and_Mujali_communities_in_Svaneti_%28Bernoville%2C_1875%29.JPG/500px-Mulakhi_and_Mujali_communities_in_Svaneti_%28Bernoville%2C_1875%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mulakhi_and_Mujali_communities_in_Svaneti_(Bernoville,_1875).JPG",
+     "author": "Jules Laurens",
+     "license": "Public domain",
+     "title": "Mulakhi and Mujali communities in Svaneti (Bernoville, 1875).JPG"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "shapeshifters",
+    "suppressed-beliefs",
+    "caucasus-crossroads",
+    "spirits-of-house-and-forest"
+   ]
+  },
+  {
+   "id": "itzamna",
+   "title": "Itzamná: Maya creator god associated with writing, medicine and the priesthood",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 300,
+   "end": 1600,
+   "dateNote": "Classic and Postclassic Maya periods; recorded in colonial sources",
+   "evidenceTypes": [
+    "archaeological",
+    "iconographic",
+    "textual"
+   ],
+   "mainstream": "Itzamná was one of the principal gods of the Classic and Postclassic Maya, regarded as a creator who dwells in the sky. He appears in pre-Columbian books and on ceramics under the designation archaeologists call 'God D'. Early colonial Spanish sources describe rituals in which books were sprinkled in his honour.",
+   "alternatives": [
+    {
+     "label": "Divine creator and inventor",
+     "text": "Colonial accounts credit Itzamná with creating humanity and inventing the priestly art of writing, and they associate him with medicine and the sun deity."
+    },
+    {
+     "label": "A founding priest",
+     "text": "Another tradition recorded by Diego López de Cogolludo presents Zamná as a kind of priest who divided the land of Yucatán and named its features."
+    },
+    {
+     "label": "Meaning of the name",
+     "text": "J. Eric S. Thompson interpreted the name as 'lizard house', a reading now largely abandoned. There is no consensus on its meaning; one proposal connects it with a root referring to dew, sap and sorcery."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Itzamna",
+     "url": "https://en.wikipedia.org/wiki/Itzamna",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/God_D_Itzamna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:God_D_Itzamna.jpg",
+     "author": "unknown Maya artist",
+     "license": "Public domain",
+     "title": "God_D_Itzamna.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion",
+    "archaeology"
+   ],
+   "threads": [
+    "creation-myths",
+    "origins-of-writing",
+    "civilising-teachers",
+    "central-america"
+   ]
+  },
+  {
+   "id": "kikimora",
+   "title": "Kikimora: the female household and night spirit of Slavic folklore",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 800,
+   "end": null,
+   "dateNote": "Traditions traced to c. 8th–13th centuries; continuing folklore",
+   "evidenceTypes": [
+    "oral tradition",
+    "ethnographic",
+    "linguistic"
+   ],
+   "mainstream": "The kikimora is a female household spirit in Slavic folklore, often paired with the domovoy. She could be helpful or harmful depending on how the homeowner behaved. Belief in her persisted after the Christianization of Slavic peoples, and a more recent image presents her as a spirit of swamps.",
+   "alternatives": [
+    {
+     "label": "Household folklore",
+     "text": "Traditional accounts describe the kikimora in varying forms: an old woman, a young girl, a deceased relative, or a being with animal features. Her behaviour toward a household reflects its members' conduct."
+    },
+    {
+     "label": "Linguistic connections",
+     "text": "Most sources connect the second part of her name with Slavic and Germanic words for night spirits and bad dreams, related to the second element of the English word 'nightmare'."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kikimora",
+     "url": "https://en.wikipedia.org/wiki/Kikimora",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Kikimora.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Kikimora.jpg",
+     "author": "Ivan Bilibin",
+     "license": "Public domain",
+     "title": "Kikimora.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "slavic-worlds",
+    "night-demons",
+    "spirits-of-house-and-forest"
+   ]
+  },
+  {
+   "id": "cihuateteo",
+   "title": "Cihuateteo: Aztec spirits of women who died in childbirth",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1300,
+   "end": 1521,
+   "dateNote": "Late Postclassic central Mexico, c. 1300–1521",
+   "evidenceTypes": [
+    "textual",
+    "archaeological",
+    "iconographic"
+   ],
+   "mainstream": "In Aztec belief, the Cihuateteo, or 'divine women', were the spirits of women who died in childbirth. Childbirth was likened to battle, and these women were compared with warriors who died in combat. They lived in the west and escorted the sun from noon to sunset.",
+   "alternatives": [
+    {
+     "label": "Honoured souls",
+     "text": "Aztec tradition gave these spirits an honoured role guiding the sun, a role shared only with the spirits of fallen warriors."
+    },
+    {
+     "label": "Dangerous visitors",
+     "text": "On five particular days of the calendar they were believed to descend to Earth and haunt crossroads, where they could harm children or cause illness. Roadside shrines were built to appease them."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Cihuateteo",
+     "url": "https://en.wikipedia.org/wiki/Cihuateteo",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Cihuateotl_MET_DT5116.jpg/500px-Cihuateotl_MET_DT5116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cihuateotl_MET_DT5116.jpg",
+     "author": "Unknown",
+     "license": "CC0",
+     "title": "Cihuateotl_MET_DT5116.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "sun-cults",
+    "night-demons",
+    "cautionary-bogeymen",
+    "death-rites"
+   ]
+  },
+  {
+   "id": "daramulum",
+   "title": "Daramulum: sky hero and ancestral being of southeastern Aboriginal Australia",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1800,
+   "end": null,
+   "dateNote": "Traditional Aboriginal Australian belief of uncertain age; living tradition",
+   "evidenceTypes": [
+    "oral tradition",
+    "rock art",
+    "ethnographic"
+   ],
+   "mainstream": "Daramulum is a sky hero in Aboriginal cultures of southeastern Australia, associated with Baiame and with initiation ceremonies. He is described as a shapeshifter, and his voice is heard in the sound of the bullroarer used during initiation. A religious tradition centred on him is characteristic of the Yuin nation.",
+   "alternatives": [
+    {
+     "label": "Sky and stars",
+     "text": "For the Guringai, Daramulum is represented by Alpha Crucis in the Southern Cross, while the rest of the cross represents the head of his emu wife. Engravings associated with him are sometimes accompanied by marks that may represent star groups."
+    },
+    {
+     "label": "The living bush",
+     "text": "Other accounts say that Daramulum now lives in trees, particularly in burls on their trunks, and leaves them for initiation ceremonies. A bullroarer is to be cut from a tree containing his spirit."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Daramulum",
+     "url": "https://en.wikipedia.org/wiki/Daramulum",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Engraving_of_Daramulum.svg/500px-Engraving_of_Daramulum.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Engraving_of_Daramulum.svg",
+     "author": "Sanglorian",
+     "license": "CC BY-SA 4.0",
+     "title": "Engraving_of_Daramulum.svg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "sky-beings",
+    "shapeshifters",
+    "star-lore",
+    "aboriginal-australia"
+   ]
   }
  ]
 }
