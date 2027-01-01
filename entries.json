@@ -137067,6 +137067,550 @@
     "decipherments",
     "moon-myths"
    ]
+  },
+  {
+   "id": "china-floods-1931",
+   "title": "1931 China floods: catastrophe along the Yangtze and Huai rivers",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1931,
+   "end": null,
+   "dateNote": "1931",
+   "evidenceTypes": [
+    "textual",
+    "meteorological",
+    "historical records"
+   ],
+   "mainstream": "From June to August 1931, floods devastated central China, affecting cities including Wuhan and Nanjing. Melting snow and unusually heavy rain followed several years of drought. Death estimates vary widely; an official report attributed two million deaths to drowning or lack of food.",
+   "alternatives": [
+    {
+     "label": "Meteorological and social causes",
+     "text": "Historical accounts attribute the floods to snowmelt and exceptionally heavy rainfall. The disaster also coincided with civil conflict, the Great Depression and Japanese invasion, which complicated relief."
+    },
+    {
+     "label": "Anger of the Dragon King",
+     "text": "A Dragon King temple in Wuhan had been demolished shortly before the floods during an anti-superstition campaign. Many local people linked the disaster to the anger of the Dragon King, and local officials subsequently performed rituals to the deity."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1931 China floods",
+     "url": "https://en.wikipedia.org/wiki/1931_China_floods",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Hankow_city_hall.jpg/500px-Hankow_city_hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Hankow_city_hall.jpg",
+     "author": "新浪博客「武汉一中老校友」（轉載讀者稿件）",
+     "license": "Public domain",
+     "title": "Hankow_city_hall.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history"
+   ],
+   "threads": [
+    "rain-and-drought",
+    "plagues-and-epidemics",
+    "divine-punishment",
+    "water-engineering",
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "burchardi-flood-1634",
+   "title": "Burchardi flood of 1634: the North Sea storm surge that broke up the island of Strand",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1634,
+   "end": null,
+   "dateNote": "11–12 October 1634",
+   "evidenceTypes": [
+    "textual",
+    "historical records"
+   ],
+   "mainstream": "On the night of 11–12 October 1634, a storm tide overwhelmed dikes on the North Sea coast of North Frisia, Dithmarschen and southwestern Jutland. Between 8,000 and 15,000 people drowned. Most of the island of Strand was washed away, leaving Nordstrand, Pellworm and several smaller halligen.",
+   "alternatives": [
+    {
+     "label": "War and neglected dikes",
+     "text": "The flood occurred during the Thirty Years’ War. Conflict and earlier floods and ice had damaged coastal defences, and the dikes had been insufficiently maintained."
+    },
+    {
+     "label": "Divine punishment",
+     "text": "Contemporaries commonly interpreted the flood as a punishment sent by God."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Burchardi flood",
+     "url": "https://en.wikipedia.org/wiki/Burchardi_flood",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Die_erschreckliche_Wasser-Fluth_%28Burchardiflut_1634%2C_Stich%29.jpg/500px-Die_erschreckliche_Wasser-Fluth_%28Burchardiflut_1634%2C_Stich%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Die_erschreckliche_Wasser-Fluth_(Burchardiflut_1634,_Stich).jpg",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "Die_erschreckliche_Wasser-Fluth_(Burchardiflut_1634,_Stich).jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "history"
+   ],
+   "threads": [
+    "vanished-landscapes",
+    "divine-punishment",
+    "water-engineering",
+    "storms-that-changed-history"
+   ]
+  },
+  {
+   "id": "agadir-earthquake-1960",
+   "title": "1960 Agadir earthquake: a shallow earthquake that devastated a Moroccan city",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1960,
+   "end": null,
+   "dateNote": "29 February 1960",
+   "evidenceTypes": [
+    "geological",
+    "historical records"
+   ],
+   "mainstream": "On 29 February 1960, an earthquake of moment magnitude 5.8 struck near Agadir, Morocco. Despite its moderate magnitude, it killed between 12,000 and 15,000 people, about a third of the city’s population, making it the deadliest recorded earthquake in Moroccan history.",
+   "alternatives": [
+    {
+     "label": "Shallow depth and proximity",
+     "text": "Seismologists and engineers attributed the destruction partly to the earthquake’s shallow depth of about 15 kilometres and its closeness to the city."
+    },
+    {
+     "label": "Building vulnerability",
+     "text": "They also identified unsatisfactory construction methods as a major reason for the scale of destruction."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1960 Agadir earthquake",
+     "url": "https://en.wikipedia.org/wiki/1960_Agadir_earthquake",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "M 5.8 earthquake, Agadir, Morocco, 29 February 1960 - USGS",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/iscgem878424",
+     "type": "scientific"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/AgadirEarthquakeBuilding1.jpg/500px-AgadirEarthquakeBuilding1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:AgadirEarthquakeBuilding1.jpg",
+     "author": "American Red Cross, Boston Metropolitan Chapter",
+     "license": "Public domain",
+     "title": "AgadirEarthquakeBuilding1.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "earthquake-lore",
+    "iberia-and-the-maghreb"
+   ]
+  },
+  {
+   "id": "mount-lamington-1951",
+   "title": "1951 eruption of Mount Lamington: a Papua New Guinean mountain revealed as a volcano",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1951,
+   "end": null,
+   "dateNote": "January–March 1951",
+   "evidenceTypes": [
+    "geological",
+    "historical records",
+    "volcanological"
+   ],
+   "mainstream": "Mount Lamington in Oro Province, Papua New Guinea, was a forested peak that had not been recognised as a volcano before it erupted in January 1951. A violent eruption on 21 January blew away much of its northern side and sent pyroclastic flows across the surrounding area. About 3,000 people died and more than 5,000 were made homeless.",
+   "alternatives": [
+    {
+     "label": "Unrecognised volcanic hazard",
+     "text": "Before 1951 the peak had not been identified as a volcano, so the eruption revealed a previously unrecognised hazard."
+    },
+    {
+     "label": "Scientific observation during the eruption",
+     "text": "Tony Taylor, a former Australian Army warrant officer who became a volcanologist, studied the volcano during the eruptive cycle."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Mount Lamington",
+     "url": "https://en.wikipedia.org/wiki/Mount_Lamington",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Mount_Lamington_1951.jpg/500px-Mount_Lamington_1951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mount_Lamington_1951.jpg",
+     "author": "Wally Johnson, Australia Bureau of Mineral Resources",
+     "license": "Public domain",
+     "title": "Mount_Lamington_1951.jpg"
+    }
+   ],
+   "categories": [
+    "catastrophes",
+    "science-cosmos",
+    "history"
+   ],
+   "threads": [
+    "changed-understanding",
+    "volcanoes-and-memory",
+    "colonial-pacific"
+   ]
+  },
+  {
+   "id": "archaic-mark-forgery",
+   "title": "Archaic Mark: a Gospel manuscript exposed as a modern forgery",
+   "lane": "history",
+   "status": "debunked",
+   "priority": 3,
+   "start": 1890,
+   "end": 2006,
+   "dateNote": "Created no earlier than the late 19th century; exposed in 2006",
+   "evidenceTypes": [
+    "textual",
+    "palaeographic"
+   ],
+   "mainstream": "Codex 2427, formerly known as Archaic Mark, is a small illuminated Greek manuscript of the Gospel of Mark held by the University of Chicago. It was found among the possessions of the Athenian collector John Askitopoulos after his death in 1917. Scholars had assigned it dates ranging from the 13th to the 18th century until 2006, when it was shown to be a forgery no older than the late 19th century.",
+   "alternatives": [
+    {
+     "label": "Earlier view as an ancient or medieval manuscript",
+     "text": "The manuscript was made in the style of a medieval codex, and some scholars considered its unusual omissions possibly significant for the history of the Gospel text."
+    },
+    {
+     "label": "Exposure through digital images",
+     "text": "After digital images were published online in early 2006, Stephen Carlson showed that the text closely followed a modern printed edition by Buttmann, demonstrating that it was a recent fabrication."
+    }
+   ],
+   "changed": "In 2006, online publication of digital images enabled the manuscript to be identified as a forgery.",
+   "sources": [
+    {
+     "title": "Wikipedia: Minuscule 2427",
+     "url": "https://en.wikipedia.org/wiki/Minuscule_2427",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Archaic_mark_session.jpg/500px-Archaic_mark_session.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Archaic_mark_session.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "title": "Archaic_mark_session.jpg"
+    }
+   ],
+   "categories": [
+    "hoaxes",
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "hoaxes-exposed",
+    "sacred-relics",
+    "forged-documents",
+    "bible-and-archaeology",
+    "contested-texts"
+   ]
+  },
+  {
+   "id": "casket-letters",
+   "title": "Casket letters: disputed letters linking Mary, Queen of Scots, to Darnley’s murder",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1567,
+   "end": null,
+   "dateNote": "1567",
+   "evidenceTypes": [
+    "textual"
+   ],
+   "mainstream": "The Casket letters are eight letters and some sonnets said to have been written by Mary, Queen of Scots, to the Earl of Bothwell in early 1567. Scottish lords opposed to Mary presented them as evidence that she had been involved in the murder of her husband, Lord Darnley. The originals are lost and the texts survive only in copies.",
+   "alternatives": [
+    {
+     "label": "Authentic correspondence",
+     "text": "Mary’s opponents presented the letters as genuine writings by the queen and used them to support accusations against her."
+    },
+    {
+     "label": "Forgeries",
+     "text": "Mary’s contemporary supporters dismissed the letters as complete forgeries or as letters written by her servant Mary Beaton. Some historians likewise argue that they were fabricated to discredit her."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Casket letters",
+     "url": "https://en.wikipedia.org/wiki/Casket_letters",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Maryincaptivity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Maryincaptivity.jpg",
+     "author": "anonymous",
+     "license": "Public domain",
+     "title": "Maryincaptivity.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "hoaxes",
+    "anomalies"
+   ],
+   "threads": [
+    "lost-evidence",
+    "forged-documents",
+    "royal-propaganda",
+    "contested-texts"
+   ]
+  },
+  {
+   "id": "green-fireballs",
+   "title": "Green fireballs: unexplained bright lights over New Mexico in the late 1940s",
+   "lane": "history",
+   "status": "disputed",
+   "priority": 3,
+   "start": 1948,
+   "end": null,
+   "dateNote": "From 1948",
+   "evidenceTypes": [
+    "eyewitness testimony",
+    "official investigations"
+   ],
+   "mainstream": "Since late 1948, bright green fireballs have been reported, especially in the southwestern United States. Civilian and military aircrews reported them in New Mexico near sensitive installations. A February 1949 conference at Los Alamos did not identify their origin. The observation programme Project Twinkle ended with the official conclusion that the phenomena were probably natural.",
+   "alternatives": [
+    {
+     "label": "Bright meteors",
+     "text": "The main conventional explanation is that the fireballs were bolides, exceptionally bright meteors, possibly containing magnesium and nickel."
+    },
+    {
+     "label": "Military or foreign activity",
+     "text": "Some officials suspected foreign experiments. Other proposals have included secret military aircraft and effects of atomic weapons tests."
+    },
+    {
+     "label": "Extraterrestrial interpretation",
+     "text": "Some UFO researchers have suggested that the green fireballs were artificial objects of extraterrestrial origin."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Green fireballs",
+     "url": "https://en.wikipedia.org/wiki/Green_fireballs",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "APOD: 1998 November 20 - Green Fireball - NASA Science",
+     "url": "https://apod.nasa.gov/apod/ap981120.html",
+     "type": "scientific"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Bolide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Bolide.jpg",
+     "author": "Boliden-Phasen.jpg: Thomas Grau\nderivative work: Basilicofresco (msg)",
+     "license": "Public domain",
+     "title": "Bolide.jpg"
+    }
+   ],
+   "categories": [
+    "aliens-ufo",
+    "anomalies",
+    "science-cosmos"
+   ],
+   "threads": [
+    "ufo-encounters",
+    "mysterious-lights",
+    "cold-war-secrets",
+    "official-ufo-investigations",
+    "sky-stones"
+   ]
+  },
+  {
+   "id": "arecibo-message-1974",
+   "title": "Arecibo message: a radio message carrying information about humanity sent toward a star cluster",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1974,
+   "end": null,
+   "dateNote": "16 November 1974",
+   "evidenceTypes": [
+    "historical records",
+    "scientific"
+   ],
+   "mainstream": "On 16 November 1974, the Arecibo radio telescope in Puerto Rico transmitted a 1,679-bit message toward the globular cluster Messier 13, about 25,000 light-years away. Designed mainly by Frank Drake and colleagues, it encoded numbers, chemical elements, DNA, a human figure, the Solar System and the telescope. It was intended primarily as a demonstration of human technological achievement.",
+   "alternatives": [
+    {
+     "label": "Demonstration rather than conversation",
+     "text": "The creators presented the transmission as a demonstration. Because of the distance to Messier 13, a reply could not return for at least 50,000 years."
+    },
+    {
+     "label": "Chilbolton crop formation",
+     "text": "In 2001 a crop formation resembling an altered version of the message appeared near the Chilbolton radio telescope in Hampshire, England. Some interpreted it as an extraterrestrial reply, while the SETI Institute said there was no evidence of an origin other than on Earth."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Arecibo message",
+     "url": "https://en.wikipedia.org/wiki/Arecibo_message",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Arecibo_message.svg/500px-Arecibo_message.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Arecibo_message.svg",
+     "author": "Arne Nordmann (norro)",
+     "license": "CC BY-SA 3.0",
+     "title": "Arecibo message.svg"
+    }
+   ],
+   "categories": [
+    "science-cosmos",
+    "aliens-ufo",
+    "history"
+   ],
+   "threads": [
+    "life-beyond-earth",
+    "contact-attempts",
+    "space-race"
+   ]
+  },
+  {
+   "id": "longyou-caves",
+   "title": "Longyou Caves: vast hand-cut underground chambers in Zhejiang, China",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -200,
+   "end": null,
+   "dateNote": "Date of construction unknown; associated pottery c. 206 BCE–23 CE; rediscovered 1992",
+   "statusNote": "The caves are real; their date and original purpose are uncertain",
+   "evidenceTypes": [
+    "archaeological",
+    "textual"
+   ],
+   "mainstream": "The Longyou Caves in Zhejiang, China, are 24 artificial sandstone caverns, each with an average floor area of more than 1,000 square metres. Local farmers rediscovered the first chamber in 1992 while draining a pond. Their date and purpose remain uncertain; a seventeenth-century poem mentions them, and clay from pots dated between 206 BCE and 23 CE was found in silt inside.",
+   "alternatives": [
+    {
+     "label": "Early date from pottery",
+     "text": "Clay associated with pottery from the Han period has been cited as evidence that the caves are more than 2,000 years old."
+    },
+    {
+     "label": "Qin military construction",
+     "text": "Official Chinese authorities state that the caves were built for military purposes during the Qin dynasty under Qin Shi Huang. No surviving historical document records their construction."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Longyou Caves",
+     "url": "https://en.wikipedia.org/wiki/Longyou_Caves",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Longyou_Xiaonanhai_Shishi_2016.12.11_16-10-51.jpg/500px-Longyou_Xiaonanhai_Shishi_2016.12.11_16-10-51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Longyou_Xiaonanhai_Shishi_2016.12.11_16-10-51.jpg",
+     "author": "Zhangzhugang",
+     "license": "CC BY-SA 4.0",
+     "title": "Longyou_Xiaonanhai_Shishi_2016.12.11_16-10-51.jpg"
+    }
+   ],
+   "categories": [
+    "archaeology",
+    "anomalies",
+    "lost-civilisations"
+   ],
+   "threads": [
+    "giant-monuments",
+    "ancient-technology",
+    "underground-worlds",
+    "accidental-discoveries",
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "laotian-rock-rat",
+   "title": "Laotian rock rat: a living relative of a rodent family thought extinct",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 2005,
+   "end": null,
+   "dateNote": "Specimens found 1996; described 2005",
+   "evidenceTypes": [
+    "zoological",
+    "genetic",
+    "palaeontological"
+   ],
+   "mainstream": "The Laotian rock rat, or kha-nyou, is a rodent of the Khammouan region of Laos. Biologist Robert Timmins found specimens sold as meat in a market in Thakhek in 1996, and Paulina Jenkins and colleagues formally described the species in 2005.",
+   "alternatives": [
+    {
+     "label": "A new rodent family",
+     "text": "Jenkins and colleagues considered the animal sufficiently different from other living rodents to place it in a new family, Laonastidae."
+    },
+    {
+     "label": "Survivor of an ancient lineage",
+     "text": "In 2006 Mary Dawson and colleagues proposed that it belongs to the Diatomyidae, a family previously known from fossils and thought to have become extinct about 11 million years ago."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Laotian rock rat",
+     "url": "https://en.wikipedia.org/wiki/Laotian_rock_rat",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Laonastes_aenigmamus_-_young_male_JP_Hugot_PLOS_ONE.jpg/500px-Laonastes_aenigmamus_-_young_male_JP_Hugot_PLOS_ONE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Laonastes_aenigmamus_-_young_male_JP_Hugot_PLOS_ONE.jpg",
+     "author": "Jean-Pierre Hugot",
+     "license": "CC BY 2.5",
+     "title": "Laonastes_aenigmamus_-_young_male_JP_Hugot_PLOS_ONE.jpg"
+    }
+   ],
+   "categories": [
+    "science-cosmos"
+   ],
+   "threads": [
+    "changed-understanding",
+    "stories-proven-true",
+    "vanished-species",
+    "twenty-first-century"
+   ]
   }
  ]
 }

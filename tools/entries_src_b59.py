@@ -171,3 +171,57 @@ X('ixchel', 'Ixchel: Maya goddess of midwifery and medicine', 'myth', 'myth-lege
  ['wiki:Ixchel'], img='File:Ixchel_Dresden.jpg', end=1600, dateNote='Classic Maya period to sixteenth-century colonial records'),
 
 ]
+
+# --- part 4: Catastrophes, forged documents, anomalies & UFO reports ---
+E+=[
+X('china-floods-1931', '1931 China floods: catastrophe along the Yangtze and Huai rivers', 'history', 'confirmed', 3, 1931, ['textual', 'meteorological', 'historical records'],
+ 'From June to August 1931, floods devastated central China, affecting cities including Wuhan and Nanjing. Melting snow and unusually heavy rain followed several years of drought. Death estimates vary widely; an official report attributed two million deaths to drowning or lack of food.',
+ [('Meteorological and social causes', 'Historical accounts attribute the floods to snowmelt and exceptionally heavy rainfall. The disaster also coincided with civil conflict, the Great Depression and Japanese invasion, which complicated relief.'), ('Anger of the Dragon King', 'A Dragon King temple in Wuhan had been demolished shortly before the floods during an anti-superstition campaign. Many local people linked the disaster to the anger of the Dragon King, and local officials subsequently performed rituals to the deity.')],
+ ['wiki:1931_China_floods'], img='File:Hankow_city_hall.jpg', dateNote='1931'),
+
+X('burchardi-flood-1634', 'Burchardi flood of 1634: the North Sea storm surge that broke up the island of Strand', 'history', 'confirmed', 3, 1634, ['textual', 'historical records'],
+ 'On the night of 11–12 October 1634, a storm tide overwhelmed dikes on the North Sea coast of North Frisia, Dithmarschen and southwestern Jutland. Between 8,000 and 15,000 people drowned. Most of the island of Strand was washed away, leaving Nordstrand, Pellworm and several smaller halligen.',
+ [('War and neglected dikes', 'The flood occurred during the Thirty Years’ War. Conflict and earlier floods and ice had damaged coastal defences, and the dikes had been insufficiently maintained.'), ('Divine punishment', 'Contemporaries commonly interpreted the flood as a punishment sent by God.')],
+ ['wiki:Burchardi_flood'], img='File:Die_erschreckliche_Wasser-Fluth_(Burchardiflut_1634,_Stich).jpg', dateNote='11–12 October 1634'),
+
+X('agadir-earthquake-1960', '1960 Agadir earthquake: a shallow earthquake that devastated a Moroccan city', 'history', 'confirmed', 3, 1960, ['geological', 'historical records'],
+ 'On 29 February 1960, an earthquake of moment magnitude 5.8 struck near Agadir, Morocco. Despite its moderate magnitude, it killed between 12,000 and 15,000 people, about a third of the city’s population, making it the deadliest recorded earthquake in Moroccan history.',
+ [('Shallow depth and proximity', 'Seismologists and engineers attributed the destruction partly to the earthquake’s shallow depth of about 15 kilometres and its closeness to the city.'), ('Building vulnerability', 'They also identified unsatisfactory construction methods as a major reason for the scale of destruction.')],
+ ['wiki:1960_Agadir_earthquake', 'url:https://earthquake.usgs.gov/earthquakes/eventpage/iscgem878424|M 5.8 earthquake, Agadir, Morocco, 29 February 1960 - USGS|scientific'], img='File:AgadirEarthquakeBuilding1.jpg', dateNote='29 February 1960'),
+
+X('mount-lamington-1951', '1951 eruption of Mount Lamington: a Papua New Guinean mountain revealed as a volcano', 'history', 'confirmed', 3, 1951, ['geological', 'historical records', 'volcanological'],
+ 'Mount Lamington in Oro Province, Papua New Guinea, was a forested peak that had not been recognised as a volcano before it erupted in January 1951. A violent eruption on 21 January blew away much of its northern side and sent pyroclastic flows across the surrounding area. About 3,000 people died and more than 5,000 were made homeless.',
+ [('Unrecognised volcanic hazard', 'Before 1951 the peak had not been identified as a volcano, so the eruption revealed a previously unrecognised hazard.'), ('Scientific observation during the eruption', 'Tony Taylor, a former Australian Army warrant officer who became a volcanologist, studied the volcano during the eruptive cycle.')],
+ ['wiki:Mount_Lamington'], img='File:Mount_Lamington_1951.jpg', dateNote='January–March 1951'),
+
+X('archaic-mark-forgery', 'Archaic Mark: a Gospel manuscript exposed as a modern forgery', 'history', 'debunked', 3, 1890, ['textual', 'palaeographic'],
+ 'Codex 2427, formerly known as Archaic Mark, is a small illuminated Greek manuscript of the Gospel of Mark held by the University of Chicago. It was found among the possessions of the Athenian collector John Askitopoulos after his death in 1917. Scholars had assigned it dates ranging from the 13th to the 18th century until 2006, when it was shown to be a forgery no older than the late 19th century.',
+ [('Earlier view as an ancient or medieval manuscript', 'The manuscript was made in the style of a medieval codex, and some scholars considered its unusual omissions possibly significant for the history of the Gospel text.'), ('Exposure through digital images', 'After digital images were published online in early 2006, Stephen Carlson showed that the text closely followed a modern printed edition by Buttmann, demonstrating that it was a recent fabrication.')],
+ ['wiki:Minuscule_2427'], img='File:Archaic_mark_session.jpg', end=2006, changed='In 2006, online publication of digital images enabled the manuscript to be identified as a forgery.', dateNote='Created no earlier than the late 19th century; exposed in 2006'),
+
+X('casket-letters', 'Casket letters: disputed letters linking Mary, Queen of Scots, to Darnley’s murder', 'history', 'disputed', 3, 1567, ['textual'],
+ 'The Casket letters are eight letters and some sonnets said to have been written by Mary, Queen of Scots, to the Earl of Bothwell in early 1567. Scottish lords opposed to Mary presented them as evidence that she had been involved in the murder of her husband, Lord Darnley. The originals are lost and the texts survive only in copies.',
+ [('Authentic correspondence', 'Mary’s opponents presented the letters as genuine writings by the queen and used them to support accusations against her.'), ('Forgeries', 'Mary’s contemporary supporters dismissed the letters as complete forgeries or as letters written by her servant Mary Beaton. Some historians likewise argue that they were fabricated to discredit her.')],
+ ['wiki:Casket_letters'], img='File:Maryincaptivity.jpg', dateNote='1567'),
+
+X('green-fireballs', 'Green fireballs: unexplained bright lights over New Mexico in the late 1940s', 'history', 'disputed', 3, 1948, ['eyewitness testimony', 'official investigations'],
+ 'Since late 1948, bright green fireballs have been reported, especially in the southwestern United States. Civilian and military aircrews reported them in New Mexico near sensitive installations. A February 1949 conference at Los Alamos did not identify their origin. The observation programme Project Twinkle ended with the official conclusion that the phenomena were probably natural.',
+ [('Bright meteors', 'The main conventional explanation is that the fireballs were bolides, exceptionally bright meteors, possibly containing magnesium and nickel.'), ('Military or foreign activity', 'Some officials suspected foreign experiments. Other proposals have included secret military aircraft and effects of atomic weapons tests.'), ('Extraterrestrial interpretation', 'Some UFO researchers have suggested that the green fireballs were artificial objects of extraterrestrial origin.')],
+ ['wiki:Green_fireballs', 'url:https://apod.nasa.gov/apod/ap981120.html|APOD: 1998 November 20 - Green Fireball - NASA Science|scientific'], img='File:Bolide.jpg', dateNote='From 1948'),
+
+X('arecibo-message-1974', 'Arecibo message: a radio message carrying information about humanity sent toward a star cluster', 'history', 'confirmed', 3, 1974, ['historical records', 'scientific'],
+ 'On 16 November 1974, the Arecibo radio telescope in Puerto Rico transmitted a 1,679-bit message toward the globular cluster Messier 13, about 25,000 light-years away. Designed mainly by Frank Drake and colleagues, it encoded numbers, chemical elements, DNA, a human figure, the Solar System and the telescope. It was intended primarily as a demonstration of human technological achievement.',
+ [('Demonstration rather than conversation', 'The creators presented the transmission as a demonstration. Because of the distance to Messier 13, a reply could not return for at least 50,000 years.'), ('Chilbolton crop formation', 'In 2001 a crop formation resembling an altered version of the message appeared near the Chilbolton radio telescope in Hampshire, England. Some interpreted it as an extraterrestrial reply, while the SETI Institute said there was no evidence of an origin other than on Earth.')],
+ ['wiki:Arecibo_message'], img='File:Arecibo message.svg', dateNote='16 November 1974'),
+
+X('longyou-caves', 'Longyou Caves: vast hand-cut underground chambers in Zhejiang, China', 'history', 'confirmed', 3, -200, ['archaeological', 'textual'],
+ 'The Longyou Caves in Zhejiang, China, are 24 artificial sandstone caverns, each with an average floor area of more than 1,000 square metres. Local farmers rediscovered the first chamber in 1992 while draining a pond. Their date and purpose remain uncertain; a seventeenth-century poem mentions them, and clay from pots dated between 206 BCE and 23 CE was found in silt inside.',
+ [('Early date from pottery', 'Clay associated with pottery from the Han period has been cited as evidence that the caves are more than 2,000 years old.'), ('Qin military construction', 'Official Chinese authorities state that the caves were built for military purposes during the Qin dynasty under Qin Shi Huang. No surviving historical document records their construction.')],
+ ['wiki:Longyou_Caves'], img='File:Longyou_Xiaonanhai_Shishi_2016.12.11_16-10-51.jpg', dateNote='Date of construction unknown; associated pottery c. 206 BCE–23 CE; rediscovered 1992', statusNote='The caves are real; their date and original purpose are uncertain'),
+
+X('laotian-rock-rat', 'Laotian rock rat: a living relative of a rodent family thought extinct', 'history', 'confirmed', 3, 2005, ['zoological', 'genetic', 'palaeontological'],
+ 'The Laotian rock rat, or kha-nyou, is a rodent of the Khammouan region of Laos. Biologist Robert Timmins found specimens sold as meat in a market in Thakhek in 1996, and Paulina Jenkins and colleagues formally described the species in 2005.',
+ [('A new rodent family', 'Jenkins and colleagues considered the animal sufficiently different from other living rodents to place it in a new family, Laonastidae.'), ('Survivor of an ancient lineage', 'In 2006 Mary Dawson and colleagues proposed that it belongs to the Diatomyidae, a family previously known from fossils and thought to have become extinct about 11 million years ago.')],
+ ['wiki:Laotian_rock_rat'], img='File:Laonastes_aenigmamus_-_young_male_JP_Hugot_PLOS_ONE.jpg', dateNote='Specimens found 1996; described 2005'),
+
+]
