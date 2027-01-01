@@ -63,3 +63,57 @@ X('tadrart-acacus', 'Tadrart Acacus: Saharan rock art recording a greener Libya'
  ['wiki:Acacus_Mountains', 'url:https://whc.unesco.org/en/list/287|Rock-Art Sites of Tadrart Acacus - UNESCO World Heritage Centre|heritage'], img='File:Tadrart_Acacus_1.jpg', end=100, dateNote='Rock art c. 12,000 BCE–100 CE'),
 
 ]
+
+# --- part 2: Ancient & medieval worlds ---
+E+=[
+X('mannaea', 'Mannaea: an Iron Age kingdom south of Lake Urmia between Assyria and Urartu', 'history', 'confirmed', 3, -1000, ['textual', 'archaeological'],
+ 'Mannaea was a kingdom in northwestern Iran, mainly south and southeast of Lake Urmia, that flourished roughly from the 10th to the 7th century BCE. It had fortified cities and regional governors and shifted between alliances and rivalry with Assyria and Urartu. By the late 7th century BCE it had been absorbed by the Medes.',
+ [('Hurro-Urartian connection', 'The Mannaean language is unidentified. Some scholars have proposed a link with the Hurro-Urartian language family.'), ('Other linguistic affiliations', 'Other proposals, drawing in part on genetic evidence from Hasanlu Tepe, suggest ties to Armenian or to a distinct non-Indo-Iranian language.')],
+ ['wiki:Mannaea', 'url:https://www.iranicaonline.org/articles/mannea|MANNEA - Encyclopaedia Iranica|web'], img='File:UrmiaM2KP.jpg', end=-600, dateNote='c. 10th–late 7th century BCE'),
+
+X('tuyuhun', 'Tuyuhun: a Xianbei kingdom of Qinghai on the southern Silk Road', 'history', 'confirmed', 3, 284, ['textual'],
+ 'The Tuyuhun kingdom was established by nomadic peoples related to the Xianbei, traditionally in 284 under Murong Tuyuhun, in what is now Qinghai and Gansu in China. It controlled trade routes between east and west and developed the southern route of the Silk Road. Caught between the Tang and Tibetan empires, it was absorbed by the Tibetan Empire in the mid-7th century.',
+ [('Migration narratives and chronology', 'Chinese historical accounts describe a migration led by Murong Tuyuhun from Liaodong toward the west. The recorded dates are not entirely consistent: the kingdom is said to have been established in 284, while his crossing into eastern Qinghai is placed in 307–313.'), ('Divided leadership before the fall', 'In the kingdom’s final period its government split between factions favouring the Tang and factions favouring Tibet, and the latter cooperated with the Tibetan invasion.')],
+ ['wiki:Tuyuhun'], img='File:Nirun,_Tuyuhun,_Yueban,_Tuoba_Wei.jpg', end=670, dateNote='284–mid-7th century CE'),
+
+X('sulayhid-dynasty', 'Sulayhid dynasty: Ismaili rulers of Yemen and the reign of Queen Arwa', 'history', 'confirmed', 3, 1047, ['textual'],
+ 'Ali ibn Muhammad al-Sulayhi founded the Ismaili Sulayhid dynasty in 1047. Aligned with the Fatimid Caliphate in Cairo, it ruled most of Yemen at its height and opposed the Zaydi rulers of the country. In 1086 governance passed to Arwa al-Sulayhi, whose reign lasted until the dynasty ended in 1138.',
+ [('Taiyabi and Hafizi allegiances', 'Arwa aligned herself with the Taiyabi Ismaili community, whereas other Ismaili dynasties in Yemen, such as the Zurayids and Hamdanids, followed the Hafizi branch.'), ('Rival religious and political claims', 'The dynasty’s rule formed part of a longer struggle in Yemen between Fatimid-linked Ismailis and the Zaydi Rassids, each asserting religious and political authority.')],
+ ['wiki:Sulayhid_dynasty'], img='File:Jibla IMG 5662.JPG', end=1138, dateNote='1047–1138'),
+
+X('kalabhras', 'Kalabhras: poorly documented rulers of the Tamil country between the early dynasties', 'history', 'confirmed', 3, 300, ['textual'],
+ 'The Kalabhras ruled all or parts of the Tamil region at some time between the 3rd and 6th centuries CE. Their origins and history are uncertain, and much of what is known comes from later inscriptions and literature. Their rule had ended by the last quarter of the 6th century, when the Pallavas and Pandyas consolidated their power.',
+ [('A dark age', 'The period is sometimes called a dark age of Tamil history because so few contemporary records survive.'), ('A flourishing literary age', 'In 1922, M. S. Ramaswami Aiyangar called the Kalabhra period the Augustan age of Tamil literature.'), ('Religious patronage', 'Some scholars infer from limited evidence that the Kalabhras supported Jainism and other traditions such as Buddhism, and may have reduced grants to Hindu temples.')],
+ ['wiki:Kalabhra_dynasty'], img='File:8th Century Grantha and Vatteluttu Scripts Velvikudi Grant in Sanskrit and Tamil, with labels.jpg', end=575, dateNote='Between the 3rd and late 6th centuries CE', statusNote='Origins, chronology and religious policies remain uncertain'),
+
+X('sultanate-of-sulu', 'Sultanate of Sulu: a maritime Muslim state between the Philippines and Borneo', 'history', 'confirmed', 3, 1405, ['textual', 'oral tradition'],
+ 'The Sultanate of Sulu was a Sunni Muslim Tausug state in the Sulu Archipelago that at times extended to parts of Mindanao, Palawan and northeastern Borneo. Tradition attributes its foundation to Sharif ul-Hashim, in either 1405 or 1457. Its political sovereignty ended under the 1915 Carpenter Agreement with the United States, after which it continued as a ceremonial institution.',
+ [('Two foundation dates', 'Different accounts date the sultanate’s foundation to 1405 and to 1457, both associating it with Sharif ul-Hashim.'), ('Cession or lease of Sabah', 'The English text of an 1878 agreement describes the sultan as ceding northeastern Borneo, while the Malay term has been interpreted by some as meaning a lease. This difference contributed to the North Borneo dispute.')],
+ ['wiki:Sultanate_of_Sulu'], img='File:Daru Jambangan.jpg', end=1915, dateNote='1405 or 1457–1915'),
+
+X('sultanate-of-darfur', 'Sultanate of Darfur: the Fur kingdom of western Sudan', 'history', 'confirmed', 3, 1550, ['textual', 'oral tradition'],
+ 'The Sultanate of Darfur was a state of the Fur people in present-day western Sudan, ruled by the Keira dynasty. In the mid-17th century Sulayman made it an Islamic state. It reached its greatest extent around the late 18th and early 19th centuries, declined and fell in 1874, and was restored by Ali Dinar before the British conquest in 1916.',
+ [('Traditional founding story', 'Tradition says that Daali founded the state at Turra by overthrowing the tyrannical Tunjur king Shaw Dorsid. Historians regard the exact timing of the transition from Tunjur to Keira rule as unclear.'), ('Trade, pilgrimage and slavery', 'Darfur lay on pilgrimage routes, and its rulers encouraged religious scholars. Raids ordered by the sultans also supplied enslaved people, who were among the goods exchanged for weapons, horses and cloth.')],
+ ['wiki:Sultanate_of_Darfur'], img='File:Darfur Wingate horse.jpg', end=1916, dateNote='c. mid-16th century–1916'),
+
+X('charrua', 'Charrúa: Indigenous nation of Uruguay and neighbouring lands', 'history', 'confirmed', 3, 1515, ['textual', 'oral tradition', 'ethnographic'],
+ 'The Charrúa are an Indigenous people of present-day Uruguay and adjacent parts of Argentina and Brazil. They were semi-nomadic hunter-gatherers whose movements followed seasonal conditions. The Uruguayan army killed many Charrúa in the 1831 Salsipuedes campaign, and four Charrúa were taken to Paris and exhibited in 1833.',
+ [('Colonial accounts', 'Most early written knowledge comes from Spanish observers. The Jesuit Pedro Lozano accused the Charrúa of killing the explorer Juan Díaz de Solís during his 1515 voyage.'), ('Extinction narrative and continuing identity', 'After 1831 the Charrúa were officially described as extinct. Communities survived in neighbouring countries, and contemporary descendants organize to preserve Charrúa memory.')],
+ ['wiki:Charrúa'], img='File:Debret2.jpg', dateNote='Documented European contact from 1515; descendants continue to the present'),
+
+X('canari', 'Cañari: an Ecuadorian confederation, its flood tradition and the Inca conquest', 'history', 'confirmed', 3, 1460, ['textual', 'archaeological', 'oral tradition'],
+ 'The Cañari were an Indigenous confederation of what is now Azuay and Cañar in Ecuador, centred on the area of Tumebamba, present-day Cuenca. After prolonged resistance they were conquered by the Inca under Huayna Capac. In the Inca civil war they supported Huáscar, and later they allied with the Spanish against the Inca. Cañari communities continue in Ecuador.',
+ [('Cañari creation tradition', 'Cañari oral tradition tells of a great flood survived by two brothers on a high mountain. One brother married a being with the face of a macaw, and their offspring repopulated the world.'), ('Alliance with the Spanish', 'The Cañari allied with the Spanish against the Inca after having resisted Inca expansion and supported Huáscar in the civil war against Atahualpa.')],
+ ['wiki:Cañari'], img='File:Ingapirca Canari storage ruins.jpg', dateNote='Pre-Columbian confederation; known historically especially from the late 15th century to the present', statusNote='Historical people; the creation account is a traditional narrative'),
+
+X('tui-manua', 'Tui Manuʻa: the paramount chiefs of Manuʻa in Samoan oral history', 'history', 'confirmed', 3, 900, ['oral tradition', 'textual'],
+ 'Tui Manuʻa was the title of the paramount chief of the Manuʻa Islands, now in American Samoa. The title is regarded as the most senior in Samoa. In 1904 the last sovereign holder, Elisala, signed the cession of Manuʻa to the United States, and the title has since remained unoccupied.',
+ [('Divine origin', 'Samoan oral histories say that the first Tui Manuʻa was a son of the supreme god Tagaloa and that Manuʻa was the first land created or drawn from the sea.'), ('A widespread maritime confederacy', 'Samoan and Tongan oral traditions describe a wide network under the Tui Manuʻa, extending at times to Tonga, parts of Fiji, Rarotonga and Hawaiʻi. Exchange between western Polynesian societies is well documented; the extent of political control is less certain.')],
+ ['wiki:Tui_Manuʻa'], img='File:Elisala.jpg', end=1904, dateNote='Date of origin unknown; traditional accounts precede the expansion of Tonga around 950 CE; sovereignty ended in 1904', statusNote='Chiefdom confirmed; its origins and wider extent derive from oral tradition'),
+
+X('carantania', 'Carantania: an early Slavic principality in the eastern Alps', 'history', 'confirmed', 3, 650, ['textual', 'archaeological'],
+ 'Carantania was a Slavic principality that emerged in the second half of the 7th century in present-day southern Austria and northeastern Slovenia. Allied with Bavaria against the Avars from the mid-8th century, it became a Frankish vassal and underwent Christianisation led largely by Salzburg. Its internal autonomy ended by 828.',
+ [('The Prince’s Stone', 'Carantania is known for an installation ritual in which a free peasant, speaking Slovene at the Prince’s Stone, questioned the new ruler about his integrity and duties. The ceremony continued in later Carinthia.'), ('Origins of the name', 'The name has been traced through Slavic to a pre-Indo-European word associated with rock, or alternatively to a Celtic word meaning friend or ally.')],
+ ['wiki:Carantania'], img='File:Carantania 800 AD-en.PNG', end=828, dateNote='Second half of the 7th century–828'),
+
+]

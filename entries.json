@@ -135998,6 +135998,533 @@
     "origins-of-farming",
     "when-the-sahara-was-green"
    ]
+  },
+  {
+   "id": "mannaea",
+   "title": "Mannaea: an Iron Age kingdom south of Lake Urmia between Assyria and Urartu",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": -1000,
+   "end": -600,
+   "dateNote": "c. 10th–late 7th century BCE",
+   "evidenceTypes": [
+    "textual",
+    "archaeological"
+   ],
+   "mainstream": "Mannaea was a kingdom in northwestern Iran, mainly south and southeast of Lake Urmia, that flourished roughly from the 10th to the 7th century BCE. It had fortified cities and regional governors and shifted between alliances and rivalry with Assyria and Urartu. By the late 7th century BCE it had been absorbed by the Medes.",
+   "alternatives": [
+    {
+     "label": "Hurro-Urartian connection",
+     "text": "The Mannaean language is unidentified. Some scholars have proposed a link with the Hurro-Urartian language family."
+    },
+    {
+     "label": "Other linguistic affiliations",
+     "text": "Other proposals, drawing in part on genetic evidence from Hasanlu Tepe, suggest ties to Armenian or to a distinct non-Indo-Iranian language."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Mannaea",
+     "url": "https://en.wikipedia.org/wiki/Mannaea",
+     "type": "encyclopedia"
+    },
+    {
+     "title": "MANNEA - Encyclopaedia Iranica",
+     "url": "https://www.iranicaonline.org/articles/mannea",
+     "type": "web"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/UrmiaM2KP.jpg/500px-UrmiaM2KP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:UrmiaM2KP.jpg",
+     "author": "Yak",
+     "license": "CC BY-SA 3.0",
+     "title": "UrmiaM2KP.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "civilisation-collapses",
+    "iranian-worlds",
+    "caucasus-crossroads",
+    "mesopotamia-and-anatolia"
+   ]
+  },
+  {
+   "id": "tuyuhun",
+   "title": "Tuyuhun: a Xianbei kingdom of Qinghai on the southern Silk Road",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 284,
+   "end": 670,
+   "dateNote": "284–mid-7th century CE",
+   "evidenceTypes": [
+    "textual"
+   ],
+   "mainstream": "The Tuyuhun kingdom was established by nomadic peoples related to the Xianbei, traditionally in 284 under Murong Tuyuhun, in what is now Qinghai and Gansu in China. It controlled trade routes between east and west and developed the southern route of the Silk Road. Caught between the Tang and Tibetan empires, it was absorbed by the Tibetan Empire in the mid-7th century.",
+   "alternatives": [
+    {
+     "label": "Migration narratives and chronology",
+     "text": "Chinese historical accounts describe a migration led by Murong Tuyuhun from Liaodong toward the west. The recorded dates are not entirely consistent: the kingdom is said to have been established in 284, while his crossing into eastern Qinghai is placed in 307–313."
+    },
+    {
+     "label": "Divided leadership before the fall",
+     "text": "In the kingdom’s final period its government split between factions favouring the Tang and factions favouring Tibet, and the latter cooperated with the Tibetan invasion."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Tuyuhun",
+     "url": "https://en.wikipedia.org/wiki/Tuyuhun",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Nirun%2C_Tuyuhun%2C_Yueban%2C_Tuoba_Wei.jpg/500px-Nirun%2C_Tuyuhun%2C_Yueban%2C_Tuoba_Wei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Nirun,_Tuyuhun,_Yueban,_Tuoba_Wei.jpg",
+     "author": "Khiruge",
+     "license": "CC BY-SA 4.0",
+     "title": "Nirun,_Tuyuhun,_Yueban,_Tuoba_Wei.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "civilisation-collapses",
+    "silk-road",
+    "steppe-empires",
+    "himalayan-kingdoms",
+    "chinese-worlds"
+   ]
+  },
+  {
+   "id": "sulayhid-dynasty",
+   "title": "Sulayhid dynasty: Ismaili rulers of Yemen and the reign of Queen Arwa",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1047,
+   "end": 1138,
+   "dateNote": "1047–1138",
+   "evidenceTypes": [
+    "textual"
+   ],
+   "mainstream": "Ali ibn Muhammad al-Sulayhi founded the Ismaili Sulayhid dynasty in 1047. Aligned with the Fatimid Caliphate in Cairo, it ruled most of Yemen at its height and opposed the Zaydi rulers of the country. In 1086 governance passed to Arwa al-Sulayhi, whose reign lasted until the dynasty ended in 1138.",
+   "alternatives": [
+    {
+     "label": "Taiyabi and Hafizi allegiances",
+     "text": "Arwa aligned herself with the Taiyabi Ismaili community, whereas other Ismaili dynasties in Yemen, such as the Zurayids and Hamdanids, followed the Hafizi branch."
+    },
+    {
+     "label": "Rival religious and political claims",
+     "text": "The dynasty’s rule formed part of a longer struggle in Yemen between Fatimid-linked Ismailis and the Zaydi Rassids, each asserting religious and political authority."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sulayhid dynasty",
+     "url": "https://en.wikipedia.org/wiki/Sulayhid_dynasty",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Jibla_IMG_5662.JPG/500px-Jibla_IMG_5662.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Jibla_IMG_5662.JPG",
+     "author": "Waleed uuw",
+     "license": "CC BY-SA 3.0",
+     "title": "Jibla IMG 5662.JPG"
+    }
+   ],
+   "categories": [
+    "history",
+    "religion"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "islamic-golden-age",
+    "arabian-worlds"
+   ]
+  },
+  {
+   "id": "kalabhras",
+   "title": "Kalabhras: poorly documented rulers of the Tamil country between the early dynasties",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 300,
+   "end": 575,
+   "dateNote": "Between the 3rd and late 6th centuries CE",
+   "statusNote": "Origins, chronology and religious policies remain uncertain",
+   "evidenceTypes": [
+    "textual"
+   ],
+   "mainstream": "The Kalabhras ruled all or parts of the Tamil region at some time between the 3rd and 6th centuries CE. Their origins and history are uncertain, and much of what is known comes from later inscriptions and literature. Their rule had ended by the last quarter of the 6th century, when the Pallavas and Pandyas consolidated their power.",
+   "alternatives": [
+    {
+     "label": "A dark age",
+     "text": "The period is sometimes called a dark age of Tamil history because so few contemporary records survive."
+    },
+    {
+     "label": "A flourishing literary age",
+     "text": "In 1922, M. S. Ramaswami Aiyangar called the Kalabhra period the Augustan age of Tamil literature."
+    },
+    {
+     "label": "Religious patronage",
+     "text": "Some scholars infer from limited evidence that the Kalabhras supported Jainism and other traditions such as Buddhism, and may have reduced grants to Hindu temples."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kalabhra dynasty",
+     "url": "https://en.wikipedia.org/wiki/Kalabhra_dynasty",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/8th_Century_Grantha_and_Vatteluttu_Scripts_Velvikudi_Grant_in_Sanskrit_and_Tamil%2C_with_labels.jpg/500px-8th_Century_Grantha_and_Vatteluttu_Scripts_Velvikudi_Grant_in_Sanskrit_and_Tamil%2C_with_labels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:8th_Century_Grantha_and_Vatteluttu_Scripts_Velvikudi_Grant_in_Sanskrit_and_Tamil,_with_labels.jpg",
+     "author": "Ms Sarah Welch",
+     "license": "CC BY-SA 4.0",
+     "title": "8th Century Grantha and Vatteluttu Scripts Velvikudi Grant in Sanskrit and Tamil, with labels.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "knowledge-and-power",
+    "lost-evidence",
+    "chronology-wars",
+    "south-asian-worlds"
+   ]
+  },
+  {
+   "id": "sultanate-of-sulu",
+   "title": "Sultanate of Sulu: a maritime Muslim state between the Philippines and Borneo",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1405,
+   "end": 1915,
+   "dateNote": "1405 or 1457–1915",
+   "evidenceTypes": [
+    "textual",
+    "oral tradition"
+   ],
+   "mainstream": "The Sultanate of Sulu was a Sunni Muslim Tausug state in the Sulu Archipelago that at times extended to parts of Mindanao, Palawan and northeastern Borneo. Tradition attributes its foundation to Sharif ul-Hashim, in either 1405 or 1457. Its political sovereignty ended under the 1915 Carpenter Agreement with the United States, after which it continued as a ceremonial institution.",
+   "alternatives": [
+    {
+     "label": "Two foundation dates",
+     "text": "Different accounts date the sultanate’s foundation to 1405 and to 1457, both associating it with Sharif ul-Hashim."
+    },
+    {
+     "label": "Cession or lease of Sabah",
+     "text": "The English text of an 1878 agreement describes the sultan as ceding northeastern Borneo, while the Malay term has been interpreted by some as meaning a lease. This difference contributed to the North Borneo dispute."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sultanate of Sulu",
+     "url": "https://en.wikipedia.org/wiki/Sultanate_of_Sulu",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Daru_Jambangan.jpg/500px-Daru_Jambangan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Daru_Jambangan.jpg",
+     "author": "anonymous",
+     "license": "Public domain",
+     "title": "Daru Jambangan.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "trade-networks",
+    "island-southeast-asia",
+    "resistance-to-empire"
+   ]
+  },
+  {
+   "id": "sultanate-of-darfur",
+   "title": "Sultanate of Darfur: the Fur kingdom of western Sudan",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1550,
+   "end": 1916,
+   "dateNote": "c. mid-16th century–1916",
+   "evidenceTypes": [
+    "textual",
+    "oral tradition"
+   ],
+   "mainstream": "The Sultanate of Darfur was a state of the Fur people in present-day western Sudan, ruled by the Keira dynasty. In the mid-17th century Sulayman made it an Islamic state. It reached its greatest extent around the late 18th and early 19th centuries, declined and fell in 1874, and was restored by Ali Dinar before the British conquest in 1916.",
+   "alternatives": [
+    {
+     "label": "Traditional founding story",
+     "text": "Tradition says that Daali founded the state at Turra by overthrowing the tyrannical Tunjur king Shaw Dorsid. Historians regard the exact timing of the transition from Tunjur to Keira rule as unclear."
+    },
+    {
+     "label": "Trade, pilgrimage and slavery",
+     "text": "Darfur lay on pilgrimage routes, and its rulers encouraged religious scholars. Raids ordered by the sultans also supplied enslaved people, who were among the goods exchanged for weapons, horses and cloth."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sultanate of Darfur",
+     "url": "https://en.wikipedia.org/wiki/Sultanate_of_Darfur",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Darfur_Wingate_horse.jpg/500px-Darfur_Wingate_horse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Darfur_Wingate_horse.jpg",
+     "author": "Anonymous",
+     "license": "Public domain",
+     "title": "Darfur Wingate horse.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "trade-networks",
+    "founding-ancestors",
+    "sahel-kingdoms",
+    "resistance-to-empire"
+   ]
+  },
+  {
+   "id": "charrua",
+   "title": "Charrúa: Indigenous nation of Uruguay and neighbouring lands",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1515,
+   "end": null,
+   "dateNote": "Documented European contact from 1515; descendants continue to the present",
+   "evidenceTypes": [
+    "textual",
+    "oral tradition",
+    "ethnographic"
+   ],
+   "mainstream": "The Charrúa are an Indigenous people of present-day Uruguay and adjacent parts of Argentina and Brazil. They were semi-nomadic hunter-gatherers whose movements followed seasonal conditions. The Uruguayan army killed many Charrúa in the 1831 Salsipuedes campaign, and four Charrúa were taken to Paris and exhibited in 1833.",
+   "alternatives": [
+    {
+     "label": "Colonial accounts",
+     "text": "Most early written knowledge comes from Spanish observers. The Jesuit Pedro Lozano accused the Charrúa of killing the explorer Juan Díaz de Solís during his 1515 voyage."
+    },
+    {
+     "label": "Extinction narrative and continuing identity",
+     "text": "After 1831 the Charrúa were officially described as extinct. Communities survived in neighbouring countries, and contemporary descendants organize to preserve Charrúa memory."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Charrúa",
+     "url": "https://en.wikipedia.org/wiki/Charr%C3%BAa",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Debret2.jpg/500px-Debret2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Debret2.jpg",
+     "author": "Jean-Baptiste Debret",
+     "license": "Public domain",
+     "title": "Debret2.jpg"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "ancestral-homelands",
+    "erased-from-history",
+    "southern-cone",
+    "resistance-to-empire"
+   ]
+  },
+  {
+   "id": "canari",
+   "title": "Cañari: an Ecuadorian confederation, its flood tradition and the Inca conquest",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1460,
+   "end": null,
+   "dateNote": "Pre-Columbian confederation; known historically especially from the late 15th century to the present",
+   "statusNote": "Historical people; the creation account is a traditional narrative",
+   "evidenceTypes": [
+    "textual",
+    "archaeological",
+    "oral tradition"
+   ],
+   "mainstream": "The Cañari were an Indigenous confederation of what is now Azuay and Cañar in Ecuador, centred on the area of Tumebamba, present-day Cuenca. After prolonged resistance they were conquered by the Inca under Huayna Capac. In the Inca civil war they supported Huáscar, and later they allied with the Spanish against the Inca. Cañari communities continue in Ecuador.",
+   "alternatives": [
+    {
+     "label": "Cañari creation tradition",
+     "text": "Cañari oral tradition tells of a great flood survived by two brothers on a high mountain. One brother married a being with the face of a macaw, and their offspring repopulated the world."
+    },
+    {
+     "label": "Alliance with the Spanish",
+     "text": "The Cañari allied with the Spanish against the Inca after having resisted Inca expansion and supported Huáscar in the civil war against Atahualpa."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Cañari",
+     "url": "https://en.wikipedia.org/wiki/Ca%C3%B1ari",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Ingapirca_Canari_storage_ruins.jpg/500px-Ingapirca_Canari_storage_ruins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ingapirca_Canari_storage_ruins.jpg",
+     "author": "Cayambe",
+     "license": "CC BY-SA 3.0",
+     "title": "Ingapirca Canari storage ruins.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "archaeology",
+    "myth-legend"
+   ],
+   "threads": [
+    "flood-myths",
+    "creation-myths",
+    "andean-empires",
+    "resistance-to-empire"
+   ]
+  },
+  {
+   "id": "tui-manua",
+   "title": "Tui Manuʻa: the paramount chiefs of Manuʻa in Samoan oral history",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 900,
+   "end": 1904,
+   "dateNote": "Date of origin unknown; traditional accounts precede the expansion of Tonga around 950 CE; sovereignty ended in 1904",
+   "statusNote": "Chiefdom confirmed; its origins and wider extent derive from oral tradition",
+   "evidenceTypes": [
+    "oral tradition",
+    "textual"
+   ],
+   "mainstream": "Tui Manuʻa was the title of the paramount chief of the Manuʻa Islands, now in American Samoa. The title is regarded as the most senior in Samoa. In 1904 the last sovereign holder, Elisala, signed the cession of Manuʻa to the United States, and the title has since remained unoccupied.",
+   "alternatives": [
+    {
+     "label": "Divine origin",
+     "text": "Samoan oral histories say that the first Tui Manuʻa was a son of the supreme god Tagaloa and that Manuʻa was the first land created or drawn from the sea."
+    },
+    {
+     "label": "A widespread maritime confederacy",
+     "text": "Samoan and Tongan oral traditions describe a wide network under the Tui Manuʻa, extending at times to Tonga, parts of Fiji, Rarotonga and Hawaiʻi. Exchange between western Polynesian societies is well documented; the extent of political control is less certain."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Tui Manuʻa",
+     "url": "https://en.wikipedia.org/wiki/Tui_Manu%CA%BBa",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Elisala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Elisala.jpg",
+     "author": "unknown, uploaded by user:Taulapapa at en.wiki",
+     "license": "Public domain",
+     "title": "Elisala.jpg"
+    }
+   ],
+   "categories": [
+    "history",
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "deep-oral-memory",
+    "ocean-voyagers",
+    "sacred-kingship",
+    "pacific-wayfinding",
+    "colonial-pacific"
+   ]
+  },
+  {
+   "id": "carantania",
+   "title": "Carantania: an early Slavic principality in the eastern Alps",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 650,
+   "end": 828,
+   "dateNote": "Second half of the 7th century–828",
+   "evidenceTypes": [
+    "textual",
+    "archaeological"
+   ],
+   "mainstream": "Carantania was a Slavic principality that emerged in the second half of the 7th century in present-day southern Austria and northeastern Slovenia. Allied with Bavaria against the Avars from the mid-8th century, it became a Frankish vassal and underwent Christianisation led largely by Salzburg. Its internal autonomy ended by 828.",
+   "alternatives": [
+    {
+     "label": "The Prince’s Stone",
+     "text": "Carantania is known for an installation ritual in which a free peasant, speaking Slovene at the Prince’s Stone, questioned the new ruler about his integrity and duties. The ceremony continued in later Carinthia."
+    },
+    {
+     "label": "Origins of the name",
+     "text": "The name has been traced through Slavic to a pre-Indo-European word associated with rock, or alternatively to a Celtic word meaning friend or ally."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Carantania",
+     "url": "https://en.wikipedia.org/wiki/Carantania",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Carantania_800_AD-en.PNG/500px-Carantania_800_AD-en.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Carantania_800_AD-en.PNG",
+     "author": "Carantania_800_AD.PNG: *Waterways_of_SE_Central_Europe.svg: Kmiki87\nderivative work: Bostjan46 (talk)\nWaterways_of_SE_Ce",
+     "license": "Public domain",
+     "title": "Carantania 800 AD-en.PNG"
+    }
+   ],
+   "categories": [
+    "history"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "slavic-worlds",
+    "christianising-the-north"
+   ]
   }
  ]
 }
