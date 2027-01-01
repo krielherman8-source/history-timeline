@@ -1,0 +1,74 @@
+{
+ "isua-greenstone-belt": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=dz7PAkbl4kU",
+   "title": "NASA's Our Alien Earth: The Ancient Isua Greenstone Belt, Greenland",
+   "channel": "NASA Astrobiology"
+  }
+ ],
+ "mistaken-point": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=jE_wDeHvAV4",
+   "title": "Land & Sea: Mistaken Point mystique",
+   "channel": "CBC News NL - Newfoundland and Labrador"
+  }
+ ],
+ "cerro-ballena": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=iNk6r5WljGc",
+   "title": "How the Andes Mountains Might Have Killed a Bunch of Whales",
+   "channel": "PBS Eons"
+  }
+ ],
+ "tadrart-acacus": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=C_OxZpaOShg",
+   "title": "Rock-Art Sites of Tadrart Acacus (UNESCO/NHK)",
+   "channel": "UNESCO"
+  }
+ ],
+ "ixchel": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=aQibQlpNIfw",
+   "title": "The myth of the moon goddess - Cynthia Fay Davis",
+   "channel": "TED-Ed"
+  }
+ ],
+ "semar": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=pfydro4X2t0",
+   "title": "The Wayang Puppet Theatre",
+   "channel": "UNESCO"
+  }
+ ],
+ "agadir-earthquake-1960": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=-sUiMfh_aPo",
+   "title": "Morocco earthquake revives memories of 1960 tremor that flattened Agadir • FRANCE 24 English",
+   "channel": "FRANCE 24 English"
+  }
+ ],
+ "mount-lamington-1951": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=0M0mlcM8e6Q",
+   "title": "1951 PAPUA NEW GUINEA: Volcanoes:  Mount Lamington erupts",
+   "channel": "Reuters Connect"
+  }
+ ],
+ "sultanate-of-sulu": [
+  {
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=eB5uyVOlHOE",
+   "title": "Inside Story - Sultanate of Sulu : Pawn or legacy ?",
+   "channel": "Al Jazeera English"
+  }
+ ]
+}
