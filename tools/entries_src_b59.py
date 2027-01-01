@@ -117,3 +117,57 @@ X('carantania', 'Carantania: an early Slavic principality in the eastern Alps', 
  ['wiki:Carantania'], img='File:Carantania 800 AD-en.PNG', end=828, dateNote='Second half of the 7th century–828'),
 
 ]
+
+# --- part 3: World myths, sacred traditions & folklore ---
+E+=[
+X('yucahu', 'Yúcahu: Taíno spirit of cassava and fertility in the Caribbean', 'myth', 'myth-legend', 3, 1490, ['oral tradition', 'textual', 'archaeological'],
+ 'Yúcahu was the principal deity, or zemi, of the Taíno people of the Caribbean, associated with cassava, agriculture and fertility. His mother Atabey was his feminine counterpart. Because the Taíno had no writing system, the earliest written account comes from the Spanish friar Ramón Pané after European contact.',
+ [('Taíno religious tradition', 'Yúcahu was regarded as a benevolent deity of agriculture. Modern neo-Taíno groups include him in adaptations of traditional Taíno religion.'), ('Transmission through colonial accounts', 'Knowledge of Yúcahu depends largely on phonetic spellings recorded by Ramón Pané and Bartolomé de las Casas. The name Bagua, part of his titles, has been translated both as the sea and as master of the sea.')],
+ ['wiki:Yúcahu'], img='File:Three-pointed_sculpture_with_carved_face_(zimi),_Taino_Culture,_Puerto_Rico,_c._1000-1494_AD,_stone_-_Fitchburg_Art_Museum_-_DSC08790.JPG', dateNote='Pre-Columbian Taíno tradition; first recorded in writing after European contact in the late 15th century'),
+
+X('waaq', 'Waaq: the sky god of Cushitic-speaking peoples in the Horn of Africa', 'myth', 'myth-legend', 3, 1800, ['oral tradition', 'linguistic', 'textual', 'ethnographic'],
+ 'Waaq, also Waq or Waaqa, is the name of the sky god in several Cushitic languages. The Oromo still use Waaqa for God, and the word survives in Somali personal and place names, although Somali now mainly uses the Arabic-derived Allaah. The Oromo Irreecha festival is a thanksgiving to Waaqa.',
+ [('An independent Cushitic religion', 'Waaq has been described as the god of a pre-Abrahamic Cushitic faith, possibly brought to the Horn of Africa by Proto-Cushitic speakers. In this account it was not derived from later Abrahamic religions.'), ('Religious change and revival', 'Use of the name declined as Christianity and Islam spread. Since the later 20th century, a minority revival of Waaqeffanna has taken place, particularly among some Oromo.')],
+ ['wiki:Waaq'], img='File:Irrecha ritual.jpg', dateNote='Religious tradition of uncertain age; living and revived traditions'),
+
+X('beaivi', 'Beaivi: the Sámi deity of the sun, spring and reindeer', 'myth', 'myth-legend', 3, 1600, ['oral tradition', 'textual', 'ethnographic', 'iconographic'],
+ 'Beaivi is the sun deity of the Sámi and bears the same name as the sun itself. Associated with spring and the fertility of plants and animals, especially reindeer, the sun was depicted on Sámi drums: as a circle on northern drums and as a central square with four radiating lines on southern drums.',
+ [('Regional Sámi traditions', 'In southern Sápmi the sun deity is female, while among the Skolt Sámi and on the Kola Peninsula it is male. Samuel Rheen recorded Beaivi as the mother of all living things.'), ('Missionary suppression', 'Christian missionaries opposed Sámi religious practices. Sigvard Kildal is said to have burned more than forty Sámi altars in Ofoten in 1722.')],
+ ['wiki:Beaivi'], img='File:Beivve_Sun_symbol.png', dateNote='Sámi tradition of uncertain age; recorded in early modern accounts'),
+
+X('semar', 'Semar: the divine clown and guardian spirit of Java', 'myth', 'myth-legend', 3, 1358, ['oral tradition', 'textual', 'iconographic', 'archaeological'],
+ 'Semar is a clown servant in Javanese wayang shadow plays who is also regarded as a wise divine being and the guardian spirit of Java. The earliest known depiction is a relief of 1358 from the Majapahit period. In some accounts he is the god Sang Hyang Ismaya in human form.',
+ [('Indigenous deity', 'One hypothesis holds that Semar and his sons were older indigenous Javanese gods, reduced to the role of servants when heroes from Indian epics were adopted.'), ('Indian dramatic influence', 'Semar also resembles the vidushaka, the clown figure of Indian Sanskrit drama, suggesting another possible source.'), ('Differing Javanese genealogies', 'Some Javanese stories make Semar the elder brother of Batara Guru, king of the gods. Another genealogy makes him a son of Adam and Eve.')],
+ ['wiki:Semar'], img='File:Wayang Kulit of Semar.jpg', dateNote='Origin uncertain; first known depiction 1358; continuing tradition'),
+
+X('palden-lhamo', 'Palden Lhamo: wrathful protectress of Tibet in Buddhist tradition', 'myth', 'myth-legend', 3, 1600, ['textual', 'oral tradition', 'iconographic'],
+ 'Palden Lhamo, meaning Glorious Goddess, is a female protector deity of Tibetan Vajrayana Buddhism. Tibetan Buddhists consider her an enlightened being and the principal protectress of Tibet. She is especially associated with the Dalai Lamas and is also venerated in Mongolia.',
+ [('Buddhist religious understanding', 'The Gelug school generally regards Palden Lhamo as a wrathful emanation of Tara. In one narrative, she tried repeatedly and unsuccessfully to convert her husband, the wicked king of Lanka, to Buddhism.'), ('Multiple identities', 'The name Palden Lhamo can refer to a range of wrathful female protectors. She appears independently or in association with other deities such as Mahakala and Ekajati.')],
+ ['wiki:Palden_Lhamo'], img='File:Palden_Lhamo,_Tawang_Monastery.jpg', dateNote='Tibetan Buddhist tradition of uncertain age; living tradition'),
+
+X('bulul', 'Bulul: Ifugao ancestral figures guarding the rice harvest', 'history', 'confirmed', 3, 1800, ['ethnographic', 'oral tradition', 'archaeological'],
+ 'Bulul are carved wooden figures made by the Ifugao and Kalanguya peoples of northern Luzon in the Philippines. Representing ancestors, they are placed with rice in houses and granaries and are used in ceremonies connected with rice growing and healing.',
+ [('Ifugao beliefs', 'Ifugao tradition holds that a priest’s ritual empowers a bulul and that ancestral spirits associated with it protect and multiply the rice. Mishandling the figures risks bringing sickness.'), ('Cultural and artistic interpretation', 'Bulul are also studied as expressions of Ifugao carving skill and of the relationship between agriculture, ancestry and household ritual.')],
+ ['wiki:Bulul'], img='File:Ifugao_sculpture_Louvre_70-1999-4-1.jpg', dateNote='Ifugao tradition of uncertain age; continuing tradition', statusNote='Objects and rituals are documented; the ancestral spirits are a matter of belief'),
+
+X('ekeko', 'Ekeko: Andean figure of abundance and the Alasitas festival', 'myth', 'myth-legend', 3, 300, ['archaeological', 'ethnographic', 'oral tradition'],
+ 'Ekeko, or Iqiqu in modern Aymara spelling, is a figure of abundance and prosperity among peoples of the Altiplano. Depicted as a man laden with food and household goods, Ekeko is central to the Alasitas fair held on 24 January in La Paz, Bolivia. A disputed statuette that the Aymara consider an Ekeko was returned from Switzerland to Bolivia in 2014.',
+ [('Ancient Andean origins', 'Ekeko is commonly traced to pre-Columbian Andean religion. Carlos Ponce Sanginés considered certain anthropomorphic figures from the Inca period predecessors of the colonial Ekeko, while others connect earlier offerings of miniatures to Tiwanaku.'), ('Seasonal festivals', 'Antonio Paredes Candia interpreted early figurines as remains of sacred festivities at the summer solstice in the Southern Hemisphere. Arthur Posnansky described Tiwanaku offerings of miniatures representing things people wished to obtain.')],
+ ['wiki:Ekeko'], img='File:Ekeko.jpg', dateNote='Pre-Columbian roots; living tradition'),
+
+X('qat-vanuatu', 'Qat: creator and culture hero of the Banks Islands, Vanuatu', 'myth', 'myth-legend', 3, 1880, ['oral tradition', 'linguistic', 'ethnographic'],
+ 'Qat is the principal figure in the oral mythology of the Banks Islands of northern Vanuatu. Stories credit Qat with creating the islands, people, night and several social customs. In one account Qat carved the first people from dracaena wood and brought them to life with drumming.',
+ [('Banks Islands oral tradition', 'Although Qat was not formally worshipped, islanders attribute aspects of the world and their culture, including marriage rules and a special song language, to Qat. Related figures occur elsewhere in Vanuatu under the name Tagaro.'), ('Linguistic reconstruction', 'Linguists reconstruct the various local forms of Qat’s name to an ancestral Proto-Torres–Banks word, connecting the name with initiation societies and ritual dances associated with ancestral spirits.')],
+ ['wiki:Qat_(deity)'], img='File:Banks Islands, Vanuatu, Sentinel-2.jpg', dateNote='Oral tradition of uncertain age; first documented in the late 19th century'),
+
+X('kurma', 'Kurma: Vishnu’s tortoise incarnation and the turtle supporting the world', 'myth', 'myth-legend', 3, -500, ['textual', 'iconographic'],
+ 'Kurma, the tortoise, is counted as the second of the ten principal incarnations of Vishnu in Hindu tradition. Kurma plays a prominent part in the story of the churning of the Ocean of Milk and is identified with Akupara, the world turtle that supports the Earth.',
+ [('Vedic origins', 'Early Vedic literature refers to a tortoise figure associated with the sage Kashyapa. Later Puranic texts developed Kurma as an incarnation of Vishnu.'), ('Place among Vishnu’s incarnations', 'Kurma is listed second in the Dashavatara, the ten principal incarnations of Vishnu, the preserver deity in Hinduism.'), ('Cosmological image', 'Kurma is identified with Akupara, the World-Turtle said to support the Earth.')],
+ ['wiki:Kurma'], img='File:Kurma_Avatar_by_Raja_Ravi_Varma.jpg', dateNote='Roots in Vedic literature; developed in later Puranic texts; date shown is approximate'),
+
+X('ixchel', 'Ixchel: Maya goddess of midwifery and medicine', 'myth', 'myth-legend', 3, 300, ['textual', 'archaeological', 'iconographic'],
+ 'Ixchel, or Ix Chel, is the sixteenth-century name recorded for a Maya goddess of childbirth and medicine. Diego de Landa described physicians and diviners celebrating a feast involving her during the month of Zip. Karl Taube identified her with Goddess O, an aged woman with jaguar features depicted in the codices.',
+ [('Aged goddess of midwifery and medicine', 'Taube’s identification connects Ixchel with Goddess O and with a Classic Maya vessel showing childbirth attended by elderly female figures.'), ('Earlier identification as a moon goddess', 'Ixchel was formerly often identified as the Yucatec moon goddess because both were linked to fertility. Critics note that colonial and ethnographic sources do not directly identify her as the moon, and that the Classic Maya moon goddess is shown as a young woman.')],
+ ['wiki:Ixchel'], img='File:Ixchel_Dresden.jpg', end=1600, dateNote='Classic Maya period to sixteenth-century colonial records'),
+
+]

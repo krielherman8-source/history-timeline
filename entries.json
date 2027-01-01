@@ -136525,6 +136525,548 @@
     "slavic-worlds",
     "christianising-the-north"
    ]
+  },
+  {
+   "id": "yucahu",
+   "title": "Yúcahu: Taíno spirit of cassava and fertility in the Caribbean",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1490,
+   "end": null,
+   "dateNote": "Pre-Columbian Taíno tradition; first recorded in writing after European contact in the late 15th century",
+   "evidenceTypes": [
+    "oral tradition",
+    "textual",
+    "archaeological"
+   ],
+   "mainstream": "Yúcahu was the principal deity, or zemi, of the Taíno people of the Caribbean, associated with cassava, agriculture and fertility. His mother Atabey was his feminine counterpart. Because the Taíno had no writing system, the earliest written account comes from the Spanish friar Ramón Pané after European contact.",
+   "alternatives": [
+    {
+     "label": "Taíno religious tradition",
+     "text": "Yúcahu was regarded as a benevolent deity of agriculture. Modern neo-Taíno groups include him in adaptations of traditional Taíno religion."
+    },
+    {
+     "label": "Transmission through colonial accounts",
+     "text": "Knowledge of Yúcahu depends largely on phonetic spellings recorded by Ramón Pané and Bartolomé de las Casas. The name Bagua, part of his titles, has been translated both as the sea and as master of the sea."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Yúcahu",
+     "url": "https://en.wikipedia.org/wiki/Y%C3%BAcahu",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Three-pointed_sculpture_with_carved_face_%28zimi%29%2C_Taino_Culture%2C_Puerto_Rico%2C_c._1000-1494_AD%2C_stone_-_Fitchburg_Art_Museum_-_DSC08790.JPG/500px-Three-pointed_sculpture_with_carved_face_%28zimi%29%2C_Taino_Culture%2C_Puerto_Rico%2C_c._1000-1494_AD%2C_stone_-_Fitchburg_Art_Museum_-_DSC08790.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Three-pointed_sculpture_with_carved_face_(zimi),_Taino_Culture,_Puerto_Rico,_c._1000-1494_AD,_stone_-_Fitchburg_Art_Museum_-_DSC08790.JPG",
+     "author": "Daderot",
+     "license": "CC0",
+     "title": "Three-pointed_sculpture_with_carved_face_(zimi),_Taino_Culture,_Puerto_Rico,_c._1000-1494_AD,_stone_-_Fitchburg_Art_Museum_-_DSC08790.JPG"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "suppressed-beliefs",
+    "caribbean-worlds",
+    "origins-of-farming",
+    "sacred-rocks-and-mountains"
+   ]
+  },
+  {
+   "id": "waaq",
+   "title": "Waaq: the sky god of Cushitic-speaking peoples in the Horn of Africa",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1800,
+   "end": null,
+   "dateNote": "Religious tradition of uncertain age; living and revived traditions",
+   "evidenceTypes": [
+    "oral tradition",
+    "linguistic",
+    "textual",
+    "ethnographic"
+   ],
+   "mainstream": "Waaq, also Waq or Waaqa, is the name of the sky god in several Cushitic languages. The Oromo still use Waaqa for God, and the word survives in Somali personal and place names, although Somali now mainly uses the Arabic-derived Allaah. The Oromo Irreecha festival is a thanksgiving to Waaqa.",
+   "alternatives": [
+    {
+     "label": "An independent Cushitic religion",
+     "text": "Waaq has been described as the god of a pre-Abrahamic Cushitic faith, possibly brought to the Horn of Africa by Proto-Cushitic speakers. In this account it was not derived from later Abrahamic religions."
+    },
+    {
+     "label": "Religious change and revival",
+     "text": "Use of the name declined as Christianity and Islam spread. Since the later 20th century, a minority revival of Waaqeffanna has taken place, particularly among some Oromo."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Waaq",
+     "url": "https://en.wikipedia.org/wiki/Waaq",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Irrecha_ritual.jpg/500px-Irrecha_ritual.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Irrecha_ritual.jpg",
+     "author": "HewanHuletShi",
+     "license": "CC BY-SA 4.0",
+     "title": "Irrecha ritual.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "sky-beings",
+    "ancestral-homelands",
+    "suppressed-beliefs",
+    "horn-of-africa"
+   ]
+  },
+  {
+   "id": "beaivi",
+   "title": "Beaivi: the Sámi deity of the sun, spring and reindeer",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1600,
+   "end": null,
+   "dateNote": "Sámi tradition of uncertain age; recorded in early modern accounts",
+   "evidenceTypes": [
+    "oral tradition",
+    "textual",
+    "ethnographic",
+    "iconographic"
+   ],
+   "mainstream": "Beaivi is the sun deity of the Sámi and bears the same name as the sun itself. Associated with spring and the fertility of plants and animals, especially reindeer, the sun was depicted on Sámi drums: as a circle on northern drums and as a central square with four radiating lines on southern drums.",
+   "alternatives": [
+    {
+     "label": "Regional Sámi traditions",
+     "text": "In southern Sápmi the sun deity is female, while among the Skolt Sámi and on the Kola Peninsula it is male. Samuel Rheen recorded Beaivi as the mother of all living things."
+    },
+    {
+     "label": "Missionary suppression",
+     "text": "Christian missionaries opposed Sámi religious practices. Sigvard Kildal is said to have burned more than forty Sámi altars in Ofoten in 1722."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Beaivi",
+     "url": "https://en.wikipedia.org/wiki/Beaivi",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Beivve_Sun_symbol.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Beivve_Sun_symbol.png",
+     "author": "Christopher Forster",
+     "license": "CC BY-SA 3.0",
+     "title": "Beivve_Sun_symbol.png"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "suppressed-beliefs",
+    "sun-cults",
+    "arctic-peoples",
+    "christianising-the-north",
+    "uralic-worlds"
+   ]
+  },
+  {
+   "id": "semar",
+   "title": "Semar: the divine clown and guardian spirit of Java",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1358,
+   "end": null,
+   "dateNote": "Origin uncertain; first known depiction 1358; continuing tradition",
+   "evidenceTypes": [
+    "oral tradition",
+    "textual",
+    "iconographic",
+    "archaeological"
+   ],
+   "mainstream": "Semar is a clown servant in Javanese wayang shadow plays who is also regarded as a wise divine being and the guardian spirit of Java. The earliest known depiction is a relief of 1358 from the Majapahit period. In some accounts he is the god Sang Hyang Ismaya in human form.",
+   "alternatives": [
+    {
+     "label": "Indigenous deity",
+     "text": "One hypothesis holds that Semar and his sons were older indigenous Javanese gods, reduced to the role of servants when heroes from Indian epics were adopted."
+    },
+    {
+     "label": "Indian dramatic influence",
+     "text": "Semar also resembles the vidushaka, the clown figure of Indian Sanskrit drama, suggesting another possible source."
+    },
+    {
+     "label": "Differing Javanese genealogies",
+     "text": "Some Javanese stories make Semar the elder brother of Batara Guru, king of the gods. Another genealogy makes him a son of Adam and Eve."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Semar",
+     "url": "https://en.wikipedia.org/wiki/Semar",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wayang_Kulit_of_Semar.jpg/500px-Wayang_Kulit_of_Semar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Wayang_Kulit_of_Semar.jpg",
+     "author": "Crisco 1492",
+     "license": "CC BY-SA 3.0",
+     "title": "Wayang Kulit of Semar.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "island-southeast-asia",
+    "trickster-tales",
+    "myths-that-travelled"
+   ]
+  },
+  {
+   "id": "palden-lhamo",
+   "title": "Palden Lhamo: wrathful protectress of Tibet in Buddhist tradition",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1600,
+   "end": null,
+   "dateNote": "Tibetan Buddhist tradition of uncertain age; living tradition",
+   "evidenceTypes": [
+    "textual",
+    "oral tradition",
+    "iconographic"
+   ],
+   "mainstream": "Palden Lhamo, meaning Glorious Goddess, is a female protector deity of Tibetan Vajrayana Buddhism. Tibetan Buddhists consider her an enlightened being and the principal protectress of Tibet. She is especially associated with the Dalai Lamas and is also venerated in Mongolia.",
+   "alternatives": [
+    {
+     "label": "Buddhist religious understanding",
+     "text": "The Gelug school generally regards Palden Lhamo as a wrathful emanation of Tara. In one narrative, she tried repeatedly and unsuccessfully to convert her husband, the wicked king of Lanka, to Buddhism."
+    },
+    {
+     "label": "Multiple identities",
+     "text": "The name Palden Lhamo can refer to a range of wrathful female protectors. She appears independently or in association with other deities such as Mahakala and Ekajati."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Palden Lhamo",
+     "url": "https://en.wikipedia.org/wiki/Palden_Lhamo",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Palden_Lhamo%2C_Tawang_Monastery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Palden_Lhamo,_Tawang_Monastery.jpg",
+     "author": "Unknown",
+     "license": "Public domain",
+     "title": "Palden_Lhamo,_Tawang_Monastery.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "sacred-kingship",
+    "divine-punishment",
+    "himalayan-kingdoms"
+   ]
+  },
+  {
+   "id": "bulul",
+   "title": "Bulul: Ifugao ancestral figures guarding the rice harvest",
+   "lane": "history",
+   "status": "confirmed",
+   "priority": 3,
+   "start": 1800,
+   "end": null,
+   "dateNote": "Ifugao tradition of uncertain age; continuing tradition",
+   "statusNote": "Objects and rituals are documented; the ancestral spirits are a matter of belief",
+   "evidenceTypes": [
+    "ethnographic",
+    "oral tradition",
+    "archaeological"
+   ],
+   "mainstream": "Bulul are carved wooden figures made by the Ifugao and Kalanguya peoples of northern Luzon in the Philippines. Representing ancestors, they are placed with rice in houses and granaries and are used in ceremonies connected with rice growing and healing.",
+   "alternatives": [
+    {
+     "label": "Ifugao beliefs",
+     "text": "Ifugao tradition holds that a priest’s ritual empowers a bulul and that ancestral spirits associated with it protect and multiply the rice. Mishandling the figures risks bringing sickness."
+    },
+    {
+     "label": "Cultural and artistic interpretation",
+     "text": "Bulul are also studied as expressions of Ifugao carving skill and of the relationship between agriculture, ancestry and household ritual."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bulul",
+     "url": "https://en.wikipedia.org/wiki/Bulul",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ifugao_sculpture_Louvre_70-1999-4-1.jpg/500px-Ifugao_sculpture_Louvre_70-1999-4-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ifugao_sculpture_Louvre_70-1999-4-1.jpg",
+     "author": "Unknown artistUnknown artist",
+     "license": "Public domain",
+     "title": "Ifugao_sculpture_Louvre_70-1999-4-1.jpg"
+    }
+   ],
+   "categories": [
+    "religion",
+    "history",
+    "archaeology"
+   ],
+   "threads": [
+    "sacred-relics",
+    "island-southeast-asia",
+    "origins-of-farming",
+    "ordinary-lives"
+   ]
+  },
+  {
+   "id": "ekeko",
+   "title": "Ekeko: Andean figure of abundance and the Alasitas festival",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 300,
+   "end": null,
+   "dateNote": "Pre-Columbian roots; living tradition",
+   "evidenceTypes": [
+    "archaeological",
+    "ethnographic",
+    "oral tradition"
+   ],
+   "mainstream": "Ekeko, or Iqiqu in modern Aymara spelling, is a figure of abundance and prosperity among peoples of the Altiplano. Depicted as a man laden with food and household goods, Ekeko is central to the Alasitas fair held on 24 January in La Paz, Bolivia. A disputed statuette that the Aymara consider an Ekeko was returned from Switzerland to Bolivia in 2014.",
+   "alternatives": [
+    {
+     "label": "Ancient Andean origins",
+     "text": "Ekeko is commonly traced to pre-Columbian Andean religion. Carlos Ponce Sanginés considered certain anthropomorphic figures from the Inca period predecessors of the colonial Ekeko, while others connect earlier offerings of miniatures to Tiwanaku."
+    },
+    {
+     "label": "Seasonal festivals",
+     "text": "Antonio Paredes Candia interpreted early figurines as remains of sacred festivities at the summer solstice in the Southern Hemisphere. Arthur Posnansky described Tiwanaku offerings of miniatures representing things people wished to obtain."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ekeko",
+     "url": "https://en.wikipedia.org/wiki/Ekeko",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ekeko.jpg/500px-Ekeko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ekeko.jpg",
+     "author": "Ener6",
+     "license": "CC BY-SA 4.0",
+     "title": "Ekeko.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion",
+    "archaeology"
+   ],
+   "threads": [
+    "sacred-relics",
+    "andean-empires",
+    "repatriation-debates",
+    "ordinary-lives"
+   ]
+  },
+  {
+   "id": "qat-vanuatu",
+   "title": "Qat: creator and culture hero of the Banks Islands, Vanuatu",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 1880,
+   "end": null,
+   "dateNote": "Oral tradition of uncertain age; first documented in the late 19th century",
+   "evidenceTypes": [
+    "oral tradition",
+    "linguistic",
+    "ethnographic"
+   ],
+   "mainstream": "Qat is the principal figure in the oral mythology of the Banks Islands of northern Vanuatu. Stories credit Qat with creating the islands, people, night and several social customs. In one account Qat carved the first people from dracaena wood and brought them to life with drumming.",
+   "alternatives": [
+    {
+     "label": "Banks Islands oral tradition",
+     "text": "Although Qat was not formally worshipped, islanders attribute aspects of the world and their culture, including marriage rules and a special song language, to Qat. Related figures occur elsewhere in Vanuatu under the name Tagaro."
+    },
+    {
+     "label": "Linguistic reconstruction",
+     "text": "Linguists reconstruct the various local forms of Qat’s name to an ancestral Proto-Torres–Banks word, connecting the name with initiation societies and ritual dances associated with ancestral spirits."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Qat (deity)",
+     "url": "https://en.wikipedia.org/wiki/Qat_(deity)",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Banks_Islands%2C_Vanuatu%2C_Sentinel-2.jpg/500px-Banks_Islands%2C_Vanuatu%2C_Sentinel-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Banks_Islands,_Vanuatu,_Sentinel-2.jpg",
+     "author": "Sentinel-2 cloudless 2016 by EOX IT Services GmbH is licensed under a Creative Commons Attribution 4.0 International Lic",
+     "license": "CC BY-SA 4.0",
+     "title": "Banks Islands, Vanuatu, Sentinel-2.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend"
+   ],
+   "threads": [
+    "creation-myths",
+    "civilising-teachers",
+    "pacific-wayfinding",
+    "origin-of-death"
+   ]
+  },
+  {
+   "id": "kurma",
+   "title": "Kurma: Vishnu’s tortoise incarnation and the turtle supporting the world",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": -500,
+   "end": null,
+   "dateNote": "Roots in Vedic literature; developed in later Puranic texts; date shown is approximate",
+   "evidenceTypes": [
+    "textual",
+    "iconographic"
+   ],
+   "mainstream": "Kurma, the tortoise, is counted as the second of the ten principal incarnations of Vishnu in Hindu tradition. Kurma plays a prominent part in the story of the churning of the Ocean of Milk and is identified with Akupara, the world turtle that supports the Earth.",
+   "alternatives": [
+    {
+     "label": "Vedic origins",
+     "text": "Early Vedic literature refers to a tortoise figure associated with the sage Kashyapa. Later Puranic texts developed Kurma as an incarnation of Vishnu."
+    },
+    {
+     "label": "Place among Vishnu’s incarnations",
+     "text": "Kurma is listed second in the Dashavatara, the ten principal incarnations of Vishnu, the preserver deity in Hinduism."
+    },
+    {
+     "label": "Cosmological image",
+     "text": "Kurma is identified with Akupara, the World-Turtle said to support the Earth."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kurma",
+     "url": "https://en.wikipedia.org/wiki/Kurma",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Kurma_Avatar_by_Raja_Ravi_Varma.jpg/500px-Kurma_Avatar_by_Raja_Ravi_Varma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kurma_Avatar_by_Raja_Ravi_Varma.jpg",
+     "author": "Raja Ravi Varma",
+     "license": "Public domain",
+     "title": "Kurma_Avatar_by_Raja_Ravi_Varma.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "creation-myths",
+    "shapeshifters",
+    "south-asian-epics",
+    "world-trees",
+    "south-asian-worlds"
+   ]
+  },
+  {
+   "id": "ixchel",
+   "title": "Ixchel: Maya goddess of midwifery and medicine",
+   "lane": "myth",
+   "status": "myth-legend",
+   "priority": 3,
+   "start": 300,
+   "end": 1600,
+   "dateNote": "Classic Maya period to sixteenth-century colonial records",
+   "evidenceTypes": [
+    "textual",
+    "archaeological",
+    "iconographic"
+   ],
+   "mainstream": "Ixchel, or Ix Chel, is the sixteenth-century name recorded for a Maya goddess of childbirth and medicine. Diego de Landa described physicians and diviners celebrating a feast involving her during the month of Zip. Karl Taube identified her with Goddess O, an aged woman with jaguar features depicted in the codices.",
+   "alternatives": [
+    {
+     "label": "Aged goddess of midwifery and medicine",
+     "text": "Taube’s identification connects Ixchel with Goddess O and with a Classic Maya vessel showing childbirth attended by elderly female figures."
+    },
+    {
+     "label": "Earlier identification as a moon goddess",
+     "text": "Ixchel was formerly often identified as the Yucatec moon goddess because both were linked to fertility. Critics note that colonial and ethnographic sources do not directly identify her as the moon, and that the Classic Maya moon goddess is shown as a young woman."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ixchel",
+     "url": "https://en.wikipedia.org/wiki/Ixchel",
+     "type": "encyclopedia"
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Ixchel_Dresden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Ixchel_Dresden.jpg",
+     "author": "Unknown artistUnknown artist",
+     "license": "Public domain",
+     "title": "Ixchel_Dresden.jpg"
+    }
+   ],
+   "categories": [
+    "myth-legend",
+    "religion"
+   ],
+   "threads": [
+    "changed-understanding",
+    "decipherments",
+    "moon-myths"
+   ]
   }
  ]
 }
